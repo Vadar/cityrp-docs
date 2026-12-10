@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatKinds · CityRP Documentation</title>
+<meta name="description" content="The message kinds the chat pipeline itself sends; other systems send their own kinds from the catalogue.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#section-method">Methods (1)</a></li>
+<li><a href="#section-const">Constants (45)</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><strong>CityRP.Core.Chat</strong></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Chat</a></div>
+<div class="page-header"><h1>ChatKinds</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public static class ChatKinds</code></pre></div>
+<p>The message kinds the chat pipeline itself sends; other systems send their own kinds from the catalogue.</p>
+<p class="declared">Declared in <code>game/Libraries/cityrp.core/Code/Chat/ChatConstants.cs</code></p>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="ChatKinds.IsInCharacter"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsInCharacter(string kind)</code><a class="anchor" href="#ChatKinds.IsInCharacter" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a kind is spoken in character, so a masked speaker shows only their alias.</p><h4>Parameters</h4><ul class="args"><li><code>kind</code><span>The kind.</span></li></ul></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="ChatKinds.Ic"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Ic</code><a class="anchor" href="#ChatKinds.Ic" aria-label="Link to this member">#</a></div><div class="member-body"><p>In-character speech.</p></div></div>
+<div class="member" id="ChatKinds.Arrested"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Arrested</code><a class="anchor" href="#ChatKinds.Arrested" aria-label="Link to this member">#</a></div><div class="member-body"><p>In-character speech from an arrested player.</p></div></div>
+<div class="member" id="ChatKinds.Hostaged"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Hostaged</code><a class="anchor" href="#ChatKinds.Hostaged" aria-label="Link to this member">#</a></div><div class="member-body"><p>In-character speech from a hostaged player.</p></div></div>
+<div class="member" id="ChatKinds.Gagged"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Gagged</code><a class="anchor" href="#ChatKinds.Gagged" aria-label="Link to this member">#</a></div><div class="member-body"><p>In-character speech from a gagged player, words replaced.</p></div></div>
+<div class="member" id="ChatKinds.Yell"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Yell</code><a class="anchor" href="#ChatKinds.Yell" aria-label="Link to this member">#</a></div><div class="member-body"><p>A yell.</p></div></div>
+<div class="member" id="ChatKinds.Whisper"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Whisper</code><a class="anchor" href="#ChatKinds.Whisper" aria-label="Link to this member">#</a></div><div class="member-body"><p>A whisper.</p></div></div>
+<div class="member" id="ChatKinds.Me"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Me</code><a class="anchor" href="#ChatKinds.Me" aria-label="Link to this member">#</a></div><div class="member-body"><p>An emote.</p></div></div>
+<div class="member" id="ChatKinds.It"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string It</code><a class="anchor" href="#ChatKinds.It" aria-label="Link to this member">#</a></div><div class="member-body"><p>An environmental emote.</p></div></div>
+<div class="member" id="ChatKinds.Ooc"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Ooc</code><a class="anchor" href="#ChatKinds.Ooc" aria-label="Link to this member">#</a></div><div class="member-body"><p>Out of character, to everyone.</p></div></div>
+<div class="member" id="ChatKinds.Looc"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Looc</code><a class="anchor" href="#ChatKinds.Looc" aria-label="Link to this member">#</a></div><div class="member-body"><p>Out of character, within the talk radius.</p></div></div>
+<div class="member" id="ChatKinds.Help"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Help</code><a class="anchor" href="#ChatKinds.Help" aria-label="Link to this member">#</a></div><div class="member-body"><p>A player's help request to the team.</p></div></div>
+<div class="member" id="ChatKinds.HelpInternal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string HelpInternal</code><a class="anchor" href="#ChatKinds.HelpInternal" aria-label="Link to this member">#</a></div><div class="member-body"><p>A team member's help message, seen by the team and Contributors.</p></div></div>
+<div class="member" id="ChatKinds.AResponse"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string AResponse</code><a class="anchor" href="#ChatKinds.AResponse" aria-label="Link to this member">#</a></div><div class="member-body"><p>A staff response to a player's report (<code>!respond</code>, <code>!icissue</code>); CityRP2's <code>aresponse</code>.</p></div></div>
+<div class="member" id="ChatKinds.TResponse"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string TResponse</code><a class="anchor" href="#ChatKinds.TResponse" aria-label="Link to this member">#</a></div><div class="member-body"><p>A help-team response (<code>!tr</code>); CityRP2's <code>tresponse</code>.</p></div></div>
+<div class="member" id="ChatKinds.AdminHelp"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string AdminHelp</code><a class="anchor" href="#ChatKinds.AdminHelp" aria-label="Link to this member">#</a></div><div class="member-body"><p>The <code>@</code> staff help line (a separate net message in CityRP2).</p></div></div>
+<div class="member" id="ChatKinds.AdminChat"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string AdminChat</code><a class="anchor" href="#ChatKinds.AdminChat" aria-label="Link to this member">#</a></div><div class="member-body"><p>The <code>@@</code> admin chat line (a separate net message in CityRP2).</p></div></div>
+<div class="member" id="ChatKinds.Pm"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Pm</code><a class="anchor" href="#ChatKinds.Pm" aria-label="Link to this member">#</a></div><div class="member-body"><p>A private message, as the target sees it (sender is the author).</p></div></div>
+<div class="member" id="ChatKinds.PmTo"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string PmTo</code><a class="anchor" href="#ChatKinds.PmTo" aria-label="Link to this member">#</a></div><div class="member-body"><p>A private message, as the author sees it (sender is the target).</p></div></div>
+<div class="member" id="ChatKinds.PmAttempt"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string PmAttempt</code><a class="anchor" href="#ChatKinds.PmAttempt" aria-label="Link to this member">#</a></div><div class="member-body"><p>The jail switchboard line the author of a PM to an arrested player sees.</p></div></div>
+<div class="member" id="ChatKinds.PmAttemptReturn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string PmAttemptReturn</code><a class="anchor" href="#ChatKinds.PmAttemptReturn" aria-label="Link to this member">#</a></div><div class="member-body"><p>The line an arrested player sees when someone tried to PM them.</p></div></div>
+<div class="member" id="ChatKinds.Radio"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Radio</code><a class="anchor" href="#ChatKinds.Radio" aria-label="Link to this member">#</a></div><div class="member-body"><p>Team or group radio.</p></div></div>
+<div class="member" id="ChatKinds.Distress"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Distress</code><a class="anchor" href="#ChatKinds.Distress" aria-label="Link to this member">#</a></div><div class="member-body"><p>Team or group radio within the distress window after <code>/panic</code>.</p></div></div>
+<div class="member" id="ChatKinds.Anpr"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Anpr</code><a class="anchor" href="#ChatKinds.Anpr" aria-label="Link to this member">#</a></div><div class="member-body"><p>A plate reader alert to the officer whose car read it (CityRP2).</p></div></div>
+<div class="member" id="ChatKinds.Urgent"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Urgent</code><a class="anchor" href="#ChatKinds.Urgent" aria-label="Link to this member">#</a></div><div class="member-body"><p>An urgent call to the government (<code>/backup</code>, <code>/pursuit</code>; CityRP2 class <code>urgent</code>).</p></div></div>
+<div class="member" id="ChatKinds.Fire"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Fire</code><a class="anchor" href="#ChatKinds.Fire" aria-label="Link to this member">#</a></div><div class="member-body"><p>A fire alarm or fire alarm pull's alert to the government or the rescue team (CityRP2).</p></div></div>
+<div class="member" id="ChatKinds.Panic"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Panic</code><a class="anchor" href="#ChatKinds.Panic" aria-label="Link to this member">#</a></div><div class="member-body"><p>A panic button's broadcast (CityRP2).</p></div></div>
+<div class="member" id="ChatKinds.Request"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Request</code><a class="anchor" href="#ChatKinds.Request" aria-label="Link to this member">#</a></div><div class="member-body"><p>A <code>/request</code> to the government; its detail is <code>arrested</code> from an arrested sender.</p></div></div>
+<div class="member" id="ChatKinds.Taxi"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Taxi</code><a class="anchor" href="#ChatKinds.Taxi" aria-label="Link to this member">#</a></div><div class="member-body"><p>A <code>/taxi</code> request, told to every taxi driver.</p></div></div>
+<div class="member" id="ChatKinds.Emergency"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Emergency</code><a class="anchor" href="#ChatKinds.Emergency" aria-label="Link to this member">#</a></div><div class="member-body"><p>A <code>/911</code> call to the government.</p></div></div>
+<div class="member" id="ChatKinds.CRadio"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string CRadio</code><a class="anchor" href="#ChatKinds.CRadio" aria-label="Link to this member">#</a></div><div class="member-body"><p>Clan radio (<code>/cradio</code>).</p></div></div>
+<div class="member" id="ChatKinds.CAdvert"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string CAdvert</code><a class="anchor" href="#ChatKinds.CAdvert" aria-label="Link to this member">#</a></div><div class="member-body"><p>An advert sent on behalf of the sender's clan (<code>/cadvert</code>).</p></div></div>
+<div class="member" id="ChatKinds.Rpm"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Rpm</code><a class="anchor" href="#ChatKinds.Rpm" aria-label="Link to this member">#</a></div><div class="member-body"><p>The sender's own echo of a reply queued to a remote PM (<code>/r</code> fallback).</p></div></div>
+<div class="member" id="ChatKinds.RadioAdmin"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string RadioAdmin</code><a class="anchor" href="#ChatKinds.RadioAdmin" aria-label="Link to this member">#</a></div><div class="member-body"><p>A staff monitor's copy of government, rebel or mafia radio.</p></div></div>
+<div class="member" id="ChatKinds.PRadio"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string PRadio</code><a class="anchor" href="#ChatKinds.PRadio" aria-label="Link to this member">#</a></div><div class="member-body"><p>Private radio on a frequency.</p></div></div>
+<div class="member" id="ChatKinds.Advert"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Advert</code><a class="anchor" href="#ChatKinds.Advert" aria-label="Link to this member">#</a></div><div class="member-body"><p>An advert to everyone; the message detail is the colour name.</p></div></div>
+<div class="member" id="ChatKinds.Tweet"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Tweet</code><a class="anchor" href="#ChatKinds.Tweet" aria-label="Link to this member">#</a></div><div class="member-body"><p>A tweet to everyone; the message detail is the handle.</p></div></div>
+<div class="member" id="ChatKinds.Join"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Join</code><a class="anchor" href="#ChatKinds.Join" aria-label="Link to this member">#</a></div><div class="member-body"><p>A player joined.</p></div></div>
+<div class="member" id="ChatKinds.Leave"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Leave</code><a class="anchor" href="#ChatKinds.Leave" aria-label="Link to this member">#</a></div><div class="member-body"><p>A player left.</p></div></div>
+<div class="member" id="ChatKinds.Random"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Random</code><a class="anchor" href="#ChatKinds.Random" aria-label="Link to this member">#</a></div><div class="member-body"><p>A <code>/roll</code> or <code>/pick</code> result, told to players near the caller.</p></div></div>
+<div class="member" id="ChatKinds.Broadcast"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Broadcast</code><a class="anchor" href="#ChatKinds.Broadcast" aria-label="Link to this member">#</a></div><div class="member-body"><p>A server-wide government announcement, such as <code>/wanted</code> (CityRP2).</p></div></div>
+<div class="member" id="ChatKinds.FireAlert"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string FireAlert</code><a class="anchor" href="#ChatKinds.FireAlert" aria-label="Link to this member">#</a></div><div class="member-body"><p>A downed fire crew member's ADSU, told to the rescue group (CityRP2).</p></div></div>
+<div class="member" id="ChatKinds.LifeAlert"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string LifeAlert</code><a class="anchor" href="#ChatKinds.LifeAlert" aria-label="Link to this member">#</a></div><div class="member-body"><p>A life alert bracelet to rescue and law enforcement.</p></div></div>
+<div class="member" id="ChatKinds.LifeAlertClan"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string LifeAlertClan</code><a class="anchor" href="#ChatKinds.LifeAlertClan" aria-label="Link to this member">#</a></div><div class="member-body"><p>A life alert bracelet to the wearer's clan.</p></div></div>
+<div class="member" id="ChatKinds.LifeAlertPRadio"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string LifeAlertPRadio</code><a class="anchor" href="#ChatKinds.LifeAlertPRadio" aria-label="Link to this member">#</a></div><div class="member-body"><p>A life alert bracelet on the wearer's private frequency; the detail is the frequency.</p></div></div>
+<div class="member" id="ChatKinds.Print"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Print</code><a class="anchor" href="#ChatKinds.Print" aria-label="Link to this member">#</a></div><div class="member-body"><p>A plain line, as CityRP2's <code>ChatPrint</code> showed it, such as a <code>/countdown</code> tick.</p></div></div>
+</section>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

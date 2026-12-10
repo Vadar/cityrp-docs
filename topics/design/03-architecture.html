@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Architecture · CityRP Documentation</title>
+<meta name="description" content="Where code lives, which layer owns what, the runtime and repository topology, and the libraries in use.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#principles">Principles</a></li>
+<li><a href="#runtime-topology">Runtime topology</a></li>
+<li><a href="#repository-topology">Repository topology</a></li>
+<li><a href="#layers-and-the-dependency-rule">Layers and the dependency rule</a></li>
+<li><a href="#cityrpcore-module-map">CityRP.Core module map</a></li>
+<li><a href="#adapter-patterns">Adapter patterns</a></li>
+<li><a href="#state-and-networking">State and networking</a></li>
+<li><a href="#persistence">Persistence</a></li>
+<li><a href="#libraries">Libraries</a></li>
+<li><a href="#the-sandbox-fork">The Sandbox fork</a></li>
+<li><a href="#configuration-and-environments">Configuration and environments</a></li>
+<li><a href="#observability">Observability</a></li>
+<li><a href="#proposed-decisions">Proposed decisions</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details open><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><strong>Architecture</strong></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › <a href="index.html">Design</a></div><div class="page-header"><h1>Architecture</h1><p class="page-meta"><span class="badge">Design</span> Last updated <time datetime="2026-12-10">10 December 2026</time></p></div><article class="prose"><p>Where code lives, which layer owns what, the runtime and repository topology, and the libraries in
+use. Security rules are in <span class="unlinked">an internal document</span>; this document says where things go.</p>
+<h2 id="principles">Principles</h2>
+<ol><li><strong>Rules are engine-free.</strong> A rule that can be stated without a <code>GameObject</code> lives in <code>CityRP.Core</code>.</li><li><strong>The adapter is thin.</strong> Engine code translates between the scene and the core; it holds no rule.</li><li><strong>The host is the only authority.</strong> Clients render state and send intents.</li><li><strong>Tradeable state is transactional.</strong> Money and items change inside a database transaction or not at all.</li><li><strong>Content is data.</strong> Items, jobs, loadouts, laws and limits are files, read by the game, the tests and the backend alike.</li><li><strong>One upstream.</strong> Building tools come from a tracked fork of Facepunch's Sandbox, kept close to upstream.</li></ol>
+<h2 id="runtime-topology">Runtime topology</h2>
+<pre><code>  Players (S&amp;Box clients)                       untrusted
+        │  Steam Datagram Relay
+        ▼
+  Game servers: sbox-server.exe × N             trusted, one per server code
+   ├─ Sandbox fork        (building, weapons, base player)
+   ├─ CityRP adapter      (host systems, components, RPC endpoints, Razor UI)
+   └─ CityRP.Core         (rules; same source the backend compiles)
+        │  HTTPS + signed requests     (WebSocket for backend → server pushes)
+        ▼
+  CityRP API: ASP.NET Core, .NET 10             trusted, private network
+   ├─ validates and commits every tradeable change
+   ├─ owns sessions, characters, ledger, bans, logs, clans, properties
+   └─ runs migrations and reconciliation jobs
+        │
+        ▼
+  MariaDB 12: new schema `cityrp_sbox`          private network
+        ▲
+        │ read-only views / agreed tables
+  Existing Limelight services (website, ACP, Discord relay, `ll_shared_db`)</code></pre>
+<ul><li>Game servers never open a database connection. The engine cannot, and the design does not want it.</li><li>The API is reachable only from game servers and Limelight services, never from clients.</li><li>Each game server authenticates with its own credential, so one compromised server can be cut off.</li><li>One character holds one session lease at a time across all servers.</li></ul>
+<h2 id="repository-topology">Repository topology</h2>
+<pre><code>sboxcityrp/
+├─ AGENTS.md, CLAUDE.md
+├─ docs/
+│  ├─ plan/            this plan, plus parity tables, runbooks-in-progress and work plans
+│  ├─ reference/       generated reference pages (tools/docs/gen-reference.py); do not edit
+│  ├─ ops/             public test server runbook, engine updates, content packs
+│  ├─ adr/             accepted decisions, one file each
+│  ├─ briefs/          one port brief per CityRP2 system (see 05-porting-method.md)
+│  ├─ handoffs/, reviews/, research/, design/, ux/, legal/, templates/, STATUS.md
+├─ game/               S&amp;Box project root; created with `sbox-cli --new`, never by hand
+│  ├─ cityrp.sbproj
+│  ├─ Code/
+│  │  ├─ Sandbox/      upstream Sandbox code, changed as little as possible
+│  │  ├─ UI/, Probe/   shared UI helpers; engine probes
+│  │  └─ CityRP/
+│  │     ├─ Adapters/  engine adapters for core ports (clock, scene, data files, audit log)
+│  │     ├─ Backend/   backend client and its configuration (`*.Server.cs`)
+│  │     ├─ Endpoints/ endpoint guard, rate limiter, payload types
+│  │     ├─ Modules/   module host over core manifests
+│  │     ├─ Systems/   one folder per system key: system, components, endpoints, events, `&lt;Key&gt;.Module.cs`
+│  │     └─ UI/        Razor panels and the SCSS kit
+│  ├─ Editor/          editor tools (item and weapon-icon editors); never shipped to clients
+│  ├─ Assets/
+│  │  ├─ data/         items, jobs, loadouts, laws, limits, commands, access, servers (JSON)
+│  │  └─ …             prefabs, scenes, ui, models/limelight/…
+│  ├─ Libraries/
+│  │  └─ cityrp.core/  the core library as an S&amp;Box library project (pure C#)
+│  └─ ProjectSettings/
+├─ core/
+│  ├─ CityRP.Core.csproj        plain .NET project that links game/Libraries/cityrp.core/Code/**
+│  ├─ CityRP.Core.ClientRealm/  compile check of the client-safe subset
+│  └─ CityRP.Core.Tests/        xUnit
+├─ backend/
+│  ├─ CityRP.Api/               ASP.NET Core service; references CityRP.Core.csproj
+│  ├─ CityRP.Api.Tests/         unit and MariaDB integration tests
+│  └─ migrations/               `YYYYMMDDNN_description.sql` (see the migrations rule in 14-data-integration.md)
+├─ tools/
+│  ├─ extract/         Lua → JSON extractors for items, jobs, commands, loadouts
+│  ├─ dev/             gates (format, whitelist, host gates), parity scans, test-server and slice scripts
+│  ├─ docs/            docs site generator, generated reference pages (gen-reference.py), docs-drift gate (check-docs.py)
+│  ├─ ops/             release, packs, package staging, credits, updates feed, ops CLI
+│  ├─ db/              local MariaDB scripts
+│  ├─ assets/, audio/, casino/, mapconvert/, textures/   content pipeline scripts
+├─ .claude/            agents, path-scoped rules, skills, hooks
+└─ no CI folder        there is no CI; the same scripts run as local gates (08-testing.md). A private-remote CI is future work</code></pre>
+<p>Planned and not built (the first plan listed them): tools/index (a generated symbol index for agents), tools/smoke (wrappers for the smoke tiers; today the smoke skill and the slice scripts under tools/dev do this) and a CI workflow folder. The docs-drift gate that tools/docs-check was meant to be is <code>tools/docs/check-docs.py</code>.</p>
+<p>The per-system file layout is in <a href="13-module-topology.html">Module topology: files, realms and UI</a>; the database, API
+and webhook design is in <span class="unlinked">an internal document</span>.</p>
+<p><code>[V]</code> A local library at <code>game/Libraries/cityrp.core/</code> compiles into the game and reaches joining
+clients (P0-1, 2026-11-15); the <code>game/Code/Core/</code> fallback is not needed. Either way the
+plain <code>CityRP.Core.csproj</code> references no engine assembly, so an engine type in core code fails
+<code>dotnet build</code>. The compiler enforces principle 1.</p>
+<h2 id="layers-and-the-dependency-rule">Layers and the dependency rule</h2>
+<pre><code>  UI (Razor)  ──reads──▶  synced state            UI sends intents only through endpoints
+  Systems/&lt;Key&gt; (adapter)  ──calls──▶  CityRP.Core  ──through ports──▶  Host services ──▶ API
+  Code/Sandbox  ◀──events──  Systems/&lt;Key&gt;        CityRP listens to Sandbox events; Sandbox never references CityRP</code></pre>
+<div class="table-wrap"><table><thead><tr><th>Layer</th><th>May reference</th><th>Must not reference</th></tr></thead><tbody><tr><td><code>CityRP.Core</code></td><td>.NET base library allowed by the whitelist, its own ports</td><td><code>Sandbox.*</code>, the adapter, the backend</td></tr><tr><td><code>Code/CityRP</code></td><td>Core, engine, <code>Code/Sandbox</code> public types and events</td><td>The backend's internals</td></tr><tr><td><code>Code/Sandbox</code></td><td>Engine</td><td><code>CityRP.*</code> (extension is by events and small, marked patches)</td></tr><tr><td><code>backend/</code></td><td>Core, ASP.NET, data libraries</td><td>Engine assemblies</td></tr></tbody></table></div>
+<h2 id="cityrpcore-module-map"><code>CityRP.Core</code> module map</h2>
+<p>One namespace per row. "From" names the CityRP2 source; class A and B systems in
+<span class="unlinked">an internal document</span> land here first.</p>
+<div class="table-wrap"><table><thead><tr><th>Namespace</th><th>Owns</th><th>From</th></tr></thead><tbody><tr><td><code>Core.Ports</code></td><td><code>IClock</code>, <code>IRandom</code>, <code>IAuditLog</code>, <code>IDiagnostics</code>, <code>IPersistence</code>, <code>INotifier</code></td><td>new</td></tr><tr><td><code>Core.Contracts</code></td><td>DTOs shared with the backend; versioned</td><td>new</td></tr><tr><td><code>Core.Access</code></td><td>Permission names, default set, checks</td><td><code>sh_access</code>, <code>sv_access</code></td></tr><tr><td><code>Core.Commands</code></td><td>Command registry, parser, <code>/</code> and <code>!</code> routing, mandatory category/syntax/tip</td><td><code>sv_commands</code> libraries</td></tr><tr><td><code>Core.Modules</code></td><td>Module manifest, dependencies, availability by server and map</td><td><code>sh_plugin</code></td></tr><tr><td><code>Core.Layers</code></td><td>Stacked modifiers per attribute with combine rules</td><td><code>sv_layers</code></td></tr><tr><td><code>Core.Limits</code></td><td>Per-player limit registry over layers</td><td><code>sh_playerlimits</code></td></tr><tr><td><code>Core.Items</code></td><td>Item definitions, meta schema, stacking keys, behaviours</td><td>item libraries</td></tr><tr><td><code>Core.Inventory</code></td><td>Stacks, weight and space, transfer rules</td><td><code>sv_inventory</code>, <code>weight</code></td></tr><tr><td><code>Core.Economy</code></td><td>Money operations, prices, salary, tax, transaction requests</td><td><code>sh_currency</code>, <code>employee_salary</code>, <code>generic</code></td></tr><tr><td><code>Core.Jobs</code></td><td>Job definitions, slots, limits, groups, demotion, leaders</td><td><code>sh_team</code>, <code>generic</code></td></tr><tr><td><code>Core.Loadouts</code></td><td>Kits as slots, issue, stash, release</td><td><code>loadouts</code></td></tr><tr><td><code>Core.Law</code></td><td>Warrants, arrest and jail terms, laws, police records</td><td><code>generic</code>, <code>policedb</code>, <code>warrant_delegation</code>, <code>laws</code></td></tr><tr><td><code>Core.Property</code></td><td>Doors, ownership, keys, areas, purchase rules</td><td><code>doors</code>, <code>area</code></td></tr><tr><td><code>Core.Survival</code></td><td>Hunger, stamina, drowning, injury, knockout state machine</td><td><code>hunger</code>, <code>stamina</code>, <code>injuryinfo</code>, <code>generic</code></td></tr><tr><td><code>Core.TimedActions</code></td><td>Host-clocked actions with cancel conditions</td><td><code>sv_timedaction</code></td></tr><tr><td><code>Core.Progression</code></td><td>REP, XP, MESKA skills and achievements</td><td><code>rep</code>, MESKA</td></tr><tr><td><code>Core.Clans</code></td><td>Clans, ranks, invites</td><td><code>clans</code></td></tr><tr><td><code>Core.Crime</code></td><td>Weed, meth, contraband rules; boosting rules later</td><td><code>weed</code>, <code>meth</code></td></tr><tr><td><code>Core.Gathering</code></td><td>Mining, mixtures, cooking, fishing rules</td><td><code>mining</code>, <code>mixtures</code>, stove</td></tr><tr><td><code>Core.Casino</code></td><td>Holdem, machines, cards</td><td><code>holdem</code>, <code>pcasino</code></td></tr><tr><td><code>Core.Comms</code></td><td>Radio channels, phonebook, chat channels and ranges</td><td><code>radio</code>, <code>phonebook</code>, chat</td></tr><tr><td><code>Core.Moderation</code></td><td>Warnings, ban records, passive mode rules</td><td><code>warning</code>, <code>bans</code>, <code>passivemode</code></td></tr><tr><td><code>Core.World</code></td><td>Clock, weather state, zones</td><td><code>time-and-weather</code>, zones</td></tr></tbody></table></div>
+<p>Core code is deterministic: time comes from <code>IClock</code>, randomness from <code>IRandom</code>, so every rule is testable.</p>
+<h2 id="adapter-patterns">Adapter patterns</h2>
+<p>Each system folder under <code>Code/CityRP/Systems/&lt;Key&gt;/</code> uses the same four shapes. Member names in
+code are confirmed against the engine docs when written; the shapes are fixed here.</p>
+<div class="table-wrap"><table><thead><tr><th>Shape</th><th>Role</th><th>Engine basis</th></tr></thead><tbody><tr><td><strong>System</strong> <code>&lt;Key&gt;System</code></td><td>Host-side service for the system; owns core objects, subscribes to events</td><td><code>GameObjectSystem&lt;T&gt;</code> <code>[V]</code></td></tr><tr><td><strong>Component</strong></td><td>State and behaviour on one object (a door, a plant, a player aspect)</td><td><code>Component</code> with <code>[Sync( SyncFlags.FromHost )]</code> properties <code>[V]</code></td></tr><tr><td><strong>Endpoint</strong></td><td>The only way a client asks for something: a host RPC that runs the guard, then calls core</td><td><code>[Rpc.Host]</code>, <code>Rpc.Caller</code> <code>[V]</code></td></tr><tr><td><strong>Events</strong></td><td>Typed veto and lifecycle events other systems listen to</td><td><code>ISceneEvent&lt;T&gt;</code> interfaces, as Sandbox's <code>IToolActionEvents</code> <code>[V]</code></td></tr></tbody></table></div>
+<p>Supporting conventions:</p>
+<ul><li><strong>Modules.</strong> Each system declares a key and dependencies; server profiles enable or disable modules by server code and map. Cross-system calls check <code>Modules.IsAvailable( key )</code>. This replaces CityRP2; the per-realm trap is gone because one assembly holds both sides.</li><li><strong>Events replace hooks.</strong> For each action: one veto event (<code>Can&lt;Verb&gt;&lt;Object&gt;</code>) whose default rule is in core, and one lifecycle event (<code>&lt;Object&gt;&lt;Verb-ed&gt;</code>). Staff overrides and kill switches are guards that run before the veto event. This is CityRP2's ADR 0003, kept.</li><li><strong>Commands.</strong> Chat text goes to one endpoint, then to <code>Core.Commands</code>. A command without category, syntax and tip fails registration.</li><li><strong>Interactions.</strong> Usable objects implement one interaction contract with primary, secondary and recover actions (<a href="07-standards.html">Standards</a>, LSD-4).</li><li><strong>Content.</strong> <code>Content/</code> loads <code>Assets/data/*.json</code> into core definitions at startup and validates them; an invalid file stops the server from accepting players.</li><li><strong>UI.</strong> Razor panels bind to synced state and call endpoints. They hold no rule and no price.</li></ul>
+<h2 id="state-and-networking">State and networking</h2>
+<p>Choose the row first; the mechanism follows.</p>
+<div class="table-wrap"><table><thead><tr><th>State class</th><th>Examples</th><th>Mechanism</th></tr></thead><tbody><tr><td>Public world state</td><td>Door locked, player job, name, wanted status</td><td><code>[Sync( SyncFlags.FromHost )]</code> on a component</td></tr><tr><td>Owner-private state</td><td>Money, inventory, hunger, own warrants detail</td><td>Host sends to the owner only, as owner RPC snapshots and deltas (<code>[Rpc.Owner]</code> or <code>Rpc.FilterInclude</code>); never a <code>[Sync]</code> property, since an owner-only-visible object reaches every client on spawn <code>[V]</code> (P0-4)</td></tr><tr><td>Host-only state</td><td>Ledger handles, admin notes, anti-abuse counters, other players' inventories</td><td>Never networked</td></tr><tr><td>Client-local state</td><td>Settings, HUD layout</td><td><code>FileSystem.Data</code></td></tr><tr><td>Events</td><td>Notifications, effects, sounds</td><td>Host calls <code>[Rpc.Owner]</code> or <code>[Rpc.Broadcast]</code></td></tr></tbody></table></div>
+<p>Inventory contents are owner-private or host-only in every case. That is how the "never
+detectable" feature rule is met structurally rather than by convention.</p>
+<h2 id="persistence">Persistence</h2>
+<div class="table-wrap"><table><thead><tr><th>Topic</th><th>Design</th></tr></thead><tbody><tr><td>Authority</td><td>The API is the system of record. The game holds a working copy for the session.</td></tr><tr><td>Tradeable state (money, items, property, vehicles, clan funds)</td><td><strong>Write-through</strong>: host validates the intent, sends a transaction request with an idempotency key, applies the result only after the API commits.</td></tr><tr><td>Non-tradeable state (hunger, position, playtime, settings)</td><td><strong>Write-behind</strong>: batched every few seconds with a row version. A crash loses seconds, and nothing lost can be duplicated.</td></tr><tr><td>Ledger</td><td>Every money and item change is an append-only ledger row written in the same transaction as the balance. A scheduled job reconciles balances against the ledger and alerts on drift.</td></tr><tr><td>Sessions</td><td>Joining takes a lease on the character (<code>steamid64</code>, server, expiry, heartbeat). A second server cannot load a leased character.</td></tr><tr><td>Load failure</td><td>The join is refused with a message. Nothing is defaulted, nothing is overwritten.</td></tr><tr><td>API outage</td><td>Tradeable actions pause with a visible notice; play continues for everything else. The host never continues tradeable actions from memory.</td></tr><tr><td>Schema</td><td>New schema following <code>cityrp2/docs/database.md</code>: <code>CHAR(17)</code> SteamID64 with a check constraint, <code>int</code> money, <code>int unsigned</code> unix time, InnoDB, utf8mb4, literal table names.</td></tr><tr><td>Migrations</td><td>Plain SQL files named <code>YYYYMMDDNN_description.sql</code> (date plus a two-digit step; see 14-data-integration.md), forward-only with safe re-run, applied by the API at deploy, one applier at a time (advisory lock).</td></tr><tr><td>Economy scope</td><td>Separate from the GMod game's economy and characters (proposed ADR 0007).</td></tr></tbody></table></div>
+<h2 id="libraries">Libraries</h2>
+<div class="table-wrap"><table><thead><tr><th>Area</th><th>Choice</th><th>Reason</th></tr></thead><tbody><tr><td>Game code</td><td>Engine APIs only</td><td>Whitelist; no third-party packages in game code</td></tr><tr><td>JSON in game and core</td><td>Reflection-based <code>System.Text.Json</code> with its attributes and converters; source-generated contexts are refused <code>[V]</code> (P0-2)</td><td>One serialisation shape across game and backend</td></tr><tr><td>Core tests</td><td>xUnit, FsCheck for economy and inventory invariants</td><td>Property tests catch duplication classes unit cases miss</td></tr><tr><td>Backend web</td><td>ASP.NET Core minimal APIs (.NET 10), built-in rate limiter and validation</td><td>First-party, small surface</td></tr><tr><td>Backend data</td><td>MySqlConnector, Dapper, a small in-house migration runner (<code>backend/CityRP.Api/Infrastructure/MigrationRunner.cs</code>; DbUp dropped to avoid a second MySQL driver, <code>backend-1</code>)</td><td>Explicit parameterised SQL and literal migrations, matching Limelight's database rules</td></tr><tr><td>Backend logs and metrics</td><td>Serilog (structured), OpenTelemetry metrics</td><td>Audit and operations</td></tr><tr><td>Backend tests</td><td>xUnit against a throwaway schema on the repository-local MariaDB 12.3 (<code>tools/db/db.ps1</code>)</td><td>Real database, same version as Live, no Docker or admin rights needed</td></tr><tr><td>Static analysis</td><td>.NET analysers, <code>Microsoft.CodeAnalysis.BannedApiAnalyzers</code>, <code>dotnet format</code></td><td>Bans unsafe SQL construction and non-deterministic APIs in core</td></tr><tr><td>Extraction tools</td><td>Python 3 with <code>lupa</code> to evaluate CityRP2 definition files against stub builders</td><td>CityRP2's own tools already run plugin Lua through <code>lupa</code></td></tr><tr><td>CI</td><td>The same gate scripts run locally and on the private repository's CI</td><td>The repository is private to its owner; local gates are the baseline so nothing depends on a hosted runner</td></tr></tbody></table></div>
+<p>Adding a dependency needs an ADR. Third-party S&amp;Box packages from sbox.game are treated as untrusted code (<span class="unlinked">an internal document</span>, S11).</p>
+<h2 id="the-sandbox-fork">The Sandbox fork</h2>
+<ul><li>Import Facepunch/sandbox at a recorded commit into <code>game/Code/Sandbox/</code> and its assets.</li><li>Extend through its events (<code>ISpawnEvents</code>, <code>IToolActionEvents</code>, <code>IPhysgunEvent</code>, <code>IDamageEvents</code>) and permissions.</li><li>A patch inside <code>Code/Sandbox/</code> must be security-motivated or unavoidable. Mark it with a <code>// CITYRP:</code> comment and record it in <code>game/Code/Sandbox/UPSTREAM.md</code> with its reason and owner (<span class="unlinked">ADR 0016</span>).</li><li>Take an upstream commit on purpose, in its own PR, by the ADR's merge procedure and conflict checklist; the gate is <code>tools/dev/slice.ps1 hostile</code> on a dedicated server.</li><li><code>[U]</code> Alternative: ship CityRP as an addon to <code>facepunch.sandbox</code> (the <code>sandbox.addon</code> template sets <code>ParentPackage</code>). Check P0-7 evaluates whether an addon can own persistence and server-only rules. If it can, it removes the merge burden. P0-7 source reading (2026-11-15): addon code loads only when a player spawns its entity, so it cannot; not yet confirmed by a build.</li></ul>
+<h2 id="configuration-and-environments">Configuration and environments</h2>
+<div class="table-wrap"><table><thead><tr><th>Item</th><th>Where</th></tr></thead><tbody><tr><td>Server profile (server code, map, enabled modules, tunables)</td><td><code>game/Assets/data/profiles/&lt;code&gt;.json</code>, selected by a launch argument</td></tr><tr><td>Secrets (API credential, signing key)</td><td>Process environment or launch arguments on the server host; never in the repository or in synced state</td></tr><tr><td>Environments</td><td><code>dev</code> (local editor and local API), <code>beta</code>, <code>live</code>; each has its own database and API</td></tr><tr><td>Feature flags</td><td>Module enablement in the profile; no code branches on server names</td></tr></tbody></table></div>
+<h2 id="observability">Observability</h2>
+<div class="table-wrap"><table><thead><tr><th>Signal</th><th>Path</th></tr></thead><tbody><tr><td>Audit log (who did what to whom, amounts, server)</td><td><code>IAuditLog</code> → batched to the API → queryable by staff tools</td></tr><tr><td>Diagnostic log</td><td>Namespaced, levelled logger → server console and file</td></tr><tr><td>Metrics</td><td>Tick time, endpoint call and reject counts, API latency, queue depth → API metrics endpoint</td></tr><tr><td>Profiling</td><td><code>sbox-cli</code> <code>perf_*</code> tools in dev; engine profiler for soak runs</td></tr></tbody></table></div>
+<p>Audit and diagnostic logging stay two separate APIs, as in CityRP2.</p>
+<h2 id="proposed-decisions">Proposed decisions</h2>
+<p>Each becomes a file in <code>docs/adr/</code> when a person accepts it.</p>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>Decision</th><th>Status</th></tr></thead><tbody><tr><td>0001</td><td>Rewrite in C#; no Lua interpreter or GMod emulation layer</td><td>Proposed</td></tr><tr><td>0002</td><td>Engine-free core library, enforced by a plain .NET build</td><td>Proposed</td></tr><tr><td>0003</td><td>Fork Facepunch's Sandbox as the base game</td><td>Decided 2026-11-15 by the owner (D9, fork); no file of its own, recorded in ADR 0016</td></tr><tr><td>0004</td><td>C# backend API over MariaDB; the game has no database access</td><td>Proposed</td></tr><tr><td>0005</td><td>Host-authoritative networking: <code>FromHost</code> sync, intents through host RPC endpoints</td><td>Proposed</td></tr><tr><td>0006</td><td>Write-through ledger for tradeable state, write-behind for the rest, fail closed</td><td>Proposed</td></tr><tr><td>0007</td><td>Economy and characters separate from the GMod game; the new game starts fresh with no imported player data, roles or blacklists</td><td>Accepted 2026-11-15</td></tr><tr><td>0008</td><td>Content as JSON definitions plus named behaviours</td><td>Proposed</td></tr><tr><td>0009</td><td>Typed veto and lifecycle events replace hooks, one per action</td><td>Proposed (inherits CityRP2 ADR 0003)</td></tr><tr><td>0010</td><td>Module registry replaces the plugin loader</td><td>Proposed</td></tr><tr><td>0011</td><td>Tests are ported before code</td><td>Proposed</td></tr><tr><td>0012</td><td>Publish on the S&amp;Box platform or ship standalone</td><td>Deferred to after Phase 0</td></tr><tr><td>0013</td><td>Jobs are saved by job key</td><td>Proposed (inherits CityRP2 ADR 0005)</td></tr><tr><td>0014</td><td>A C# style standard, proposed upstream as LSD-6</td><td>Proposed; see <a href="07-standards.html">Standards</a></td></tr><tr><td>0015</td><td>Named permissions, ranked roles and audited grants replace access letters</td><td>Draft in <a href="../decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a>; needs owner acceptance</td></tr><tr><td>0016</td><td>Patching the Sandbox fork: events first; a patch is security-motivated or unavoidable, marked <code>CITYRP:</code> and recorded in <code>UPSTREAM.md</code>; upstream is taken by vendor-branch merge, gated on the hostile slice</td><td>Accepted 2026-11-15 (architect, under D9) in <span class="unlinked">an internal document</span></td></tr><tr><td>0018</td><td>The Sandbox copy is ours, pinned and untrimmed: no dependency on the Sandbox s&amp;box installs (no derive mechanism; the security gates must sit inside its code), Facepunch changes come in one at a time (<code>pick</code>) or as a deliberate whole-version merge (<code>follow</code>); reviewed 2026-12-25</td><td>Accepted 2026-11-25 by the owner in <span class="unlinked">an internal document</span></td></tr></tbody></table></div></article>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SurvivalSettings · CityRP Documentation</title>
+<meta name="description" content="Survival tunables.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#section-property">Properties (63)</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><strong>CityRP.Core.Survival</strong></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Survival</a></div>
+<div class="page-header"><h1>SurvivalSettings</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public sealed class SurvivalSettings</code></pre></div>
+<p>Survival tunables. Every default is CityRP2's value (commit <code>149bb862d</code>); the ones the owner still has to decide (survival brief Q3 to Q6) are switches here rather than code changes.</p>
+<p class="declared">Declared in <code>game/Libraries/cityrp.core/Code/Survival/SurvivalSettings.cs</code></p>
+<section class="members"><h2 id="section-property">Properties</h2>
+<div class="member" id="SurvivalSettings.HungerEnabled"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool HungerEnabled</code><a class="anchor" href="#SurvivalSettings.HungerEnabled" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether hunger runs at all (CityRP2).</p></div></div>
+<div class="member" id="SurvivalSettings.StartFood"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double StartFood</code><a class="anchor" href="#SurvivalSettings.StartFood" aria-label="Link to this member">#</a></div><div class="member-body"><p>Food after a full spawn.</p></div></div>
+<div class="member" id="SurvivalSettings.SlowDrain"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double SlowDrain</code><a class="anchor" href="#SurvivalSettings.SlowDrain" aria-label="Link to this member">#</a></div><div class="member-body"><p>Food lost per second crouching or holding walk.</p></div></div>
+<div class="member" id="SurvivalSettings.NormalDrain"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double NormalDrain</code><a class="anchor" href="#SurvivalSettings.NormalDrain" aria-label="Link to this member">#</a></div><div class="member-body"><p>Food lost per second otherwise.</p></div></div>
+<div class="member" id="SurvivalSettings.SprintDrain"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double SprintDrain</code><a class="anchor" href="#SurvivalSettings.SprintDrain" aria-label="Link to this member">#</a></div><div class="member-body"><p>Food lost per second holding sprint.</p></div></div>
+<div class="member" id="SurvivalSettings.StarveDamage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double StarveDamage</code><a class="anchor" href="#SurvivalSettings.StarveDamage" aria-label="Link to this member">#</a></div><div class="member-body"><p>Damage per second at zero food.</p></div></div>
+<div class="member" id="SurvivalSettings.StarveInjured"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool StarveInjured</code><a class="anchor" href="#SurvivalSettings.StarveInjured" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether starvation damages a fatally injured body (Q6; CityRP2 does).</p></div></div>
+<div class="member" id="SurvivalSettings.PoisonLevel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int PoisonLevel</code><a class="anchor" href="#SurvivalSettings.PoisonLevel" aria-label="Link to this member">#</a></div><div class="member-body"><p>A drink taken while the drunk level is above this kills.</p></div></div>
+<div class="member" id="SurvivalSettings.ReactToNewLevel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool ReactToNewLevel</code><a class="anchor" href="#SurvivalSettings.ReactToNewLevel" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the drink reaction reads the level after the drink (Q5; CityRP2 reads it before, bug B5).</p></div></div>
+<div class="member" id="SurvivalSettings.SuperfoodBoost"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double SuperfoodBoost</code><a class="anchor" href="#SurvivalSettings.SuperfoodBoost" aria-label="Link to this member">#</a></div><div class="member-body"><p>Run and walk multiplier while superfood lasts.</p></div></div>
+<div class="member" id="SurvivalSettings.SuperfoodTicks"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int SuperfoodTicks</code><a class="anchor" href="#SurvivalSettings.SuperfoodTicks" aria-label="Link to this member">#</a></div><div class="member-body"><p>Superfood ticks per meal; the item's value over 100 is the seconds per tick.</p></div></div>
+<div class="member" id="SurvivalSettings.JumpCost"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double JumpCost</code><a class="anchor" href="#SurvivalSettings.JumpCost" aria-label="Link to this member">#</a></div><div class="member-body"><p>Stamina one jump costs before the size multiplier (CityRP2).</p></div></div>
+<div class="member" id="SurvivalSettings.HostagedRunMultiplier"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double HostagedRunMultiplier</code><a class="anchor" href="#SurvivalSettings.HostagedRunMultiplier" aria-label="Link to this member">#</a></div><div class="member-body"><p>Run multiplier pinned on a hostaged player (CityRP2).</p></div></div>
+<div class="member" id="SurvivalSettings.InjuryTickSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double InjuryTickSeconds</code><a class="anchor" href="#SurvivalSettings.InjuryTickSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between injury ticks.</p></div></div>
+<div class="member" id="SurvivalSettings.InjuryTickDamage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double InjuryTickDamage</code><a class="anchor" href="#SurvivalSettings.InjuryTickDamage" aria-label="Link to this member">#</a></div><div class="member-body"><p>Health an injury tick takes.</p></div></div>
+<div class="member" id="SurvivalSettings.TapOutWait"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double TapOutWait</code><a class="anchor" href="#SurvivalSettings.TapOutWait" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds before an injured player may tap out.</p></div></div>
+<div class="member" id="SurvivalSettings.TapOutDeathDelay"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double TapOutDeathDelay</code><a class="anchor" href="#SurvivalSettings.TapOutDeathDelay" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between the tap-out press and death (CityRP2).</p></div></div>
+<div class="member" id="SurvivalSettings.TapOutWaitExtended"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double TapOutWaitExtended</code><a class="anchor" href="#SurvivalSettings.TapOutWaitExtended" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds before an injured player may tap out while the wait is extended for a medic.</p></div></div>
+<div class="member" id="SurvivalSettings.HeadKill"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int HeadKill</code><a class="anchor" href="#SurvivalSettings.HeadKill" aria-label="Link to this member">#</a></div><div class="member-body"><p>Percent chance each head hit kills.</p></div></div>
+<div class="member" id="SurvivalSettings.HeadKillKevlar"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int HeadKillKevlar</code><a class="anchor" href="#SurvivalSettings.HeadKillKevlar" aria-label="Link to this member">#</a></div><div class="member-body"><p>Percent chance each head hit kills through kevlar.</p></div></div>
+<div class="member" id="SurvivalSettings.ChestKill"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int ChestKill</code><a class="anchor" href="#SurvivalSettings.ChestKill" aria-label="Link to this member">#</a></div><div class="member-body"><p>Percent chance each chest hit kills.</p></div></div>
+<div class="member" id="SurvivalSettings.ChestKillKevlar"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int ChestKillKevlar</code><a class="anchor" href="#SurvivalSettings.ChestKillKevlar" aria-label="Link to this member">#</a></div><div class="member-body"><p>Percent chance each chest hit kills through kevlar.</p></div></div>
+<div class="member" id="SurvivalSettings.ReentrySeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double ReentrySeconds</code><a class="anchor" href="#SurvivalSettings.ReentrySeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>A second injury inside this many seconds of the last is ignored (only once hits are recorded).</p></div></div>
+<div class="member" id="SurvivalSettings.HealStep"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double HealStep</code><a class="anchor" href="#SurvivalSettings.HealStep" aria-label="Link to this member">#</a></div><div class="member-body"><p>Health a kit restores per use.</p></div></div>
+<div class="member" id="SurvivalSettings.UnstabilisedCap"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double UnstabilisedCap</code><a class="anchor" href="#SurvivalSettings.UnstabilisedCap" aria-label="Link to this member">#</a></div><div class="member-body"><p>Health a kit stops at on a fatally injured patient who is not stabilised.</p></div></div>
+<div class="member" id="SurvivalSettings.MaxHealth"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double MaxHealth</code><a class="anchor" href="#SurvivalSettings.MaxHealth" aria-label="Link to this member">#</a></div><div class="member-body"><p>Full health.</p></div></div>
+<div class="member" id="SurvivalSettings.ReviveGrant"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long ReviveGrant</code><a class="anchor" href="#SurvivalSettings.ReviveGrant" aria-label="Link to this member">#</a></div><div class="member-body"><p>The revive grant paid to the medic (Q3).</p></div></div>
+<div class="member" id="SurvivalSettings.GrantSelfInflicted"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool GrantSelfInflicted</code><a class="anchor" href="#SurvivalSettings.GrantSelfInflicted" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a revive from a self-inflicted injury pays the grant (CityRP2).</p></div></div>
+<div class="member" id="SurvivalSettings.StabiliseWarnSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double StabiliseWarnSeconds</code><a class="anchor" href="#SurvivalSettings.StabiliseWarnSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between "must be stabilised" warnings to one medic.</p></div></div>
+<div class="member" id="SurvivalSettings.RagdollWakeDelay"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double RagdollWakeDelay</code><a class="anchor" href="#SurvivalSettings.RagdollWakeDelay" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds after a ragdoll revive before the patient stands.</p></div></div>
+<div class="member" id="SurvivalSettings.TapOutResetAfter"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double TapOutResetAfter</code><a class="anchor" href="#SurvivalSettings.TapOutResetAfter" aria-label="Link to this member">#</a></div><div class="member-body"><p>Treating a body injured longer than this withdraws tap-out ...</p></div></div>
+<div class="member" id="SurvivalSettings.TapOutResetTo"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double TapOutResetTo</code><a class="anchor" href="#SurvivalSettings.TapOutResetTo" aria-label="Link to this member">#</a></div><div class="member-body"><p>... and backdates the injury to this many seconds ago.</p></div></div>
+<div class="member" id="SurvivalSettings.KitClip"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int KitClip</code><a class="anchor" href="#SurvivalSettings.KitClip" aria-label="Link to this member">#</a></div><div class="member-body"><p>A kit's full clip.</p></div></div>
+<div class="member" id="SurvivalSettings.CprCycle"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double CprCycle</code><a class="anchor" href="#SurvivalSettings.CprCycle" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds per CPR cycle.</p></div></div>
+<div class="member" id="SurvivalSettings.CprRangeSquared"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double CprRangeSquared</code><a class="anchor" href="#SurvivalSettings.CprRangeSquared" aria-label="Link to this member">#</a></div><div class="member-body"><p>Squared range beyond which CPR stops.</p></div></div>
+<div class="member" id="SurvivalSettings.CprRetrySeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double CprRetrySeconds</code><a class="anchor" href="#SurvivalSettings.CprRetrySeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds a player waits between CPR attempts.</p></div></div>
+<div class="member" id="SurvivalSettings.CprMessageSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double CprMessageSeconds</code><a class="anchor" href="#SurvivalSettings.CprMessageSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between "continues performing CPR" emotes.</p></div></div>
+<div class="member" id="SurvivalSettings.StabiliseChanceMedic"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int StabiliseChanceMedic</code><a class="anchor" href="#SurvivalSettings.StabiliseChanceMedic" aria-label="Link to this member">#</a></div><div class="member-body"><p>Percent chance a medic's cycle stabilises (medics on duty).</p></div></div>
+<div class="member" id="SurvivalSettings.StabiliseChanceOther"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int StabiliseChanceOther</code><a class="anchor" href="#SurvivalSettings.StabiliseChanceOther" aria-label="Link to this member">#</a></div><div class="member-body"><p>Percent chance anyone else's cycle stabilises (medics on duty).</p></div></div>
+<div class="member" id="SurvivalSettings.ReviveChance"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int ReviveChance</code><a class="anchor" href="#SurvivalSettings.ReviveChance" aria-label="Link to this member">#</a></div><div class="member-body"><p>Percent chance a cycle revives when no medic is on duty.</p></div></div>
+<div class="member" id="SurvivalSettings.RibCrackAbove"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int RibCrackAbove</code><a class="anchor" href="#SurvivalSettings.RibCrackAbove" aria-label="Link to this member">#</a></div><div class="member-body"><p>A rib cracks when <code>random(1, 100)</code> is above this (Q4: 65% as coded, bug B8).</p></div></div>
+<div class="member" id="SurvivalSettings.RibDelayMin"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int RibDelayMin</code><a class="anchor" href="#SurvivalSettings.RibDelayMin" aria-label="Link to this member">#</a></div><div class="member-body"><p>Earliest second of a cycle the rib roll lands on.</p></div></div>
+<div class="member" id="SurvivalSettings.RibDelayMax"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int RibDelayMax</code><a class="anchor" href="#SurvivalSettings.RibDelayMax" aria-label="Link to this member">#</a></div><div class="member-body"><p>Latest second of a cycle the rib roll lands on.</p></div></div>
+<div class="member" id="SurvivalSettings.RibDamage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double RibDamage</code><a class="anchor" href="#SurvivalSettings.RibDamage" aria-label="Link to this member">#</a></div><div class="member-body"><p>Health a cracked rib costs.</p></div></div>
+<div class="member" id="SurvivalSettings.StabiliseSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int StabiliseSeconds</code><a class="anchor" href="#SurvivalSettings.StabiliseSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds a stabilisation lasts, healing one point each.</p></div></div>
+<div class="member" id="SurvivalSettings.StabiliseHealCap"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double StabiliseHealCap</code><a class="anchor" href="#SurvivalSettings.StabiliseHealCap" aria-label="Link to this member">#</a></div><div class="member-body"><p>Health the stabilisation heal stops at.</p></div></div>
+<div class="member" id="SurvivalSettings.CprWakeDelay"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double CprWakeDelay</code><a class="anchor" href="#SurvivalSettings.CprWakeDelay" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds after a CPR revive before the patient stands.</p></div></div>
+<div class="member" id="SurvivalSettings.OxygenMax"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double OxygenMax</code><a class="anchor" href="#SurvivalSettings.OxygenMax" aria-label="Link to this member">#</a></div><div class="member-body"><p>Full oxygen.</p></div></div>
+<div class="member" id="SurvivalSettings.OxygenTickSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double OxygenTickSeconds</code><a class="anchor" href="#SurvivalSettings.OxygenTickSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between oxygen ticks.</p></div></div>
+<div class="member" id="SurvivalSettings.OxygenMaxCatchUp"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int OxygenMaxCatchUp</code><a class="anchor" href="#SurvivalSettings.OxygenMaxCatchUp" aria-label="Link to this member">#</a></div><div class="member-body"><p>Most oxygen ticks one call catches up; beyond it the schedule restarts from now.</p></div></div>
+<div class="member" id="SurvivalSettings.OxygenDrain"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double OxygenDrain</code><a class="anchor" href="#SurvivalSettings.OxygenDrain" aria-label="Link to this member">#</a></div><div class="member-body"><p>Oxygen lost per tick under water, before the <code>oxygen_drain</code> layer.</p></div></div>
+<div class="member" id="SurvivalSettings.OxygenRefill"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double OxygenRefill</code><a class="anchor" href="#SurvivalSettings.OxygenRefill" aria-label="Link to this member">#</a></div><div class="member-body"><p>Oxygen gained per tick at the surface, before the <code>oxygen_refill</code> layer.</p></div></div>
+<div class="member" id="SurvivalSettings.OxygenNoclipRefill"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double OxygenNoclipRefill</code><a class="anchor" href="#SurvivalSettings.OxygenNoclipRefill" aria-label="Link to this member">#</a></div><div class="member-body"><p>Oxygen gained per tick in noclip.</p></div></div>
+<div class="member" id="SurvivalSettings.DrownDamage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double DrownDamage</code><a class="anchor" href="#SurvivalSettings.DrownDamage" aria-label="Link to this member">#</a></div><div class="member-body"><p>Damage per tick out of oxygen, and per tick surfaced near empty.</p></div></div>
+<div class="member" id="SurvivalSettings.SuffocateAtOrBelow"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double SuffocateAtOrBelow</code><a class="anchor" href="#SurvivalSettings.SuffocateAtOrBelow" aria-label="Link to this member">#</a></div><div class="member-body"><p>Surfacing with oxygen at or below this suffocates.</p></div></div>
+<div class="member" id="SurvivalSettings.SuffocateInjureBelow"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double SuffocateInjureBelow</code><a class="anchor" href="#SurvivalSettings.SuffocateInjureBelow" aria-label="Link to this member">#</a></div><div class="member-body"><p>Suffocating below this health injures ...</p></div></div>
+<div class="member" id="SurvivalSettings.SuffocateInjureHealth"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double SuffocateInjureHealth</code><a class="anchor" href="#SurvivalSettings.SuffocateInjureHealth" aria-label="Link to this member">#</a></div><div class="member-body"><p>... and sets health to this.</p></div></div>
+<div class="member" id="SurvivalSettings.DriverDrownDamage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double DriverDrownDamage</code><a class="anchor" href="#SurvivalSettings.DriverDrownDamage" aria-label="Link to this member">#</a></div><div class="member-body"><p>What a drowning hit on the vehicle does to its driver (CityRP2).</p></div></div>
+<div class="member" id="SurvivalSettings.AbsorbLethal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool AbsorbLethal</code><a class="anchor" href="#SurvivalSettings.AbsorbLethal" aria-label="Link to this member">#</a></div><div class="member-body"><p>A hit leaving a standing player at 1 health or less injures them instead (CityRP2).</p></div></div>
+<div class="member" id="SurvivalSettings.AbsorbHealth"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double AbsorbHealth</code><a class="anchor" href="#SurvivalSettings.AbsorbHealth" aria-label="Link to this member">#</a></div><div class="member-body"><p>Health an absorbed lethal hit leaves before the injury.</p></div></div>
+<div class="member" id="SurvivalSettings.DrownKnockedOut"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool DrownKnockedOut</code><a class="anchor" href="#SurvivalSettings.DrownKnockedOut" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a knocked-out body under water drowns (CityRP2).</p></div></div>
+<div class="member" id="SurvivalSettings.SuffocationSelfInflicted"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool SuffocationSelfInflicted</code><a class="anchor" href="#SurvivalSettings.SuffocationSelfInflicted" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether surfacing injured names the player as their own attacker (CityRP2).</p></div></div>
+<div class="member" id="SurvivalSettings.OxygenHideDelay"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double OxygenHideDelay</code><a class="anchor" href="#SurvivalSettings.OxygenHideDelay" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds the oxygen panel stays up after it refills (CityRP2).</p></div></div>
+</section>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

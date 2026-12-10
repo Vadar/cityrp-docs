@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CityRP.Core.Staff · CityRP Documentation</title>
+<meta name="description" content="The CityRP.Core.Staff module.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#Interfaces">Interfaces</a></li>
+<li><a href="#Classes">Classes</a></li>
+<li><a href="#Records">Records</a></li>
+<li><a href="#Structs">Structs</a></li>
+<li><a href="#Enums">Enums</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><strong>CityRP.Core.Staff</strong></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Staff</h1><p class="page-meta">94 types</p></div>
+<h2 id="Interfaces">Interfaces</h2><div class="type-list">
+<a class="type-item" href="IAccessRows.html"><span class="type-name">IAccessRows</span><p>What the staff access commands (!giveaccess, !takeaccess, !blacklist, !unblacklist) run against: the backend&#x27;s per-player rows and this server&#x27;s live players.</p></a>
+<a class="type-item" href="IAccessTakeEffects.html"><span class="type-name">IAccessTakeEffects</span><p>The host&#x27;s side of a staff take on a player on this server (CityRP2): what job they hold, and each AccessTakeEffect applied at once.</p></a>
+<a class="type-item" href="IBanStore.html"><span class="type-name">IBanStore</span><p>Ban rows, through the backend.</p></a>
+<a class="type-item" href="IHackCheckFacts.html"><span class="type-name">IHackCheckFacts</span><p>The host-side facts behind !hackcheck.</p></a>
+<a class="type-item" href="IJoinQueue.html"><span class="type-name">IJoinQueue</span><p>The join queue as !pq sees it; the host&#x27;s join gate implements it.</p></a>
+<a class="type-item" href="IStaffActions.html"><span class="type-name">IStaffActions</span><p>Engine effects and world queries.</p></a>
+<a class="type-item" href="IStaffCommandSink.html"><span class="type-name">IStaffCommandSink</span><p>Posts a StaffCommandRequest to Commands, so the action reaches the server holding the target.</p></a>
+<a class="type-item" href="IStaffEffects.html"><span class="type-name">IStaffEffects</span><p>Applies staff effects in the engine.</p></a>
+<a class="type-item" href="IStaffEventRoles.html"><span class="type-name">IStaffEventRoles</span><p>The event-manager role, granted for the session only.</p></a>
+<a class="type-item" href="IStaffGrants.html"><span class="type-name">IStaffGrants</span><p>Item, money and premium grants, persisted through the backend.</p></a>
+<a class="type-item" href="IStaffJobs.html"><span class="type-name">IStaffJobs</span><p>Forced job changes, through the jobs system (never a bare team set).</p></a>
+<a class="type-item" href="IStaffLimits.html"><span class="type-name">IStaffLimits</span><p>Per-player limits from the cityrp.limits registry.</p></a>
+<a class="type-item" href="IStaffLoadouts.html"><span class="type-name">IStaffLoadouts</span><p>Disarming through the loadouts stash, so issued kit comes back on release (AGENTS footgun 16).</p></a>
+<a class="type-item" href="IStaffMembership.html"><span class="type-name">IStaffMembership</span><p>Member status by hand (CityRP2), through the backend&#x27;s audited write.</p></a>
+<a class="type-item" href="IStaffModels.html"><span class="type-name">IStaffModels</span><p>The models !setmodel may put on a player and the facts its restrictions read.</p></a>
+<a class="type-item" href="IStaffNotifier.html"><span class="type-name">IStaffNotifier</span><p>Messages out of the staff tools that arrive after a store call, and the staff channel.</p></a>
+<a class="type-item" href="IStaffPassive.html"><span class="type-name">IStaffPassive</span><p>Server-wide passive mode, run by the passive mode service on the host.</p></a>
+<a class="type-item" href="IStaffPlayerInfo.html"><span class="type-name">IStaffPlayerInfo</span><p>The facts behind !pinfo.</p></a>
+<a class="type-item" href="IStaffPlayers.html"><span class="type-name">IStaffPlayers</span><p>Players by SteamID64, online or offline.</p></a>
+<a class="type-item" href="IStaffPremiumPromos.html"><span class="type-name">IStaffPremiumPromos</span><p>Free Premium windows (CityRP2): the backend re-checks staff.freepremium, the length cap and overlaps, and records each change with its key; the host reloads its…</p></a>
+<a class="type-item" href="IStaffSaves.html"><span class="type-name">IStaffSaves</span><p>Flushes the writes the host holds back for online players (!dsave, the owner 2026-11-21).</p></a>
+<a class="type-item" href="IWarningStore.html"><span class="type-name">IWarningStore</span><p>Warning rows, through the backend.</p></a>
+</div>
+<h2 id="Classes">Classes</h2><div class="type-list">
+<a class="type-item" href="AccessTakeEffects.html"><span class="type-name">AccessTakeEffects</span><p>CityRP2&#x27;s per-letter side effects of a staff take (CityRP2).</p></a>
+<a class="type-item" href="AdminHubRules.html"><span class="type-name">AdminHubRules</span><p>Shared rules of the admin hub (!adminhub, CityRP2 core/plugins/adminhub): the bounds of its settings, how a line reads, and the wire.</p></a>
+<a class="type-item" href="AuditQuery.html"><span class="type-name">AuditQuery</span><p>A page request against the audit log.</p></a>
+<a class="type-item" href="AuditReadDecision.html"><span class="type-name">AuditReadDecision</span><p>Whether a reader may run a query, and the query the store runs.</p></a>
+<a class="type-item" href="AuditReadPolicy.html"><span class="type-name">AuditReadPolicy</span><p>Who reads which audit kinds.</p></a>
+<a class="type-item" href="BanLength.html"><span class="type-name">BanLength</span><p>A ban length after the actor&#x27;s caps.</p></a>
+<a class="type-item" href="BanOutcome.html"><span class="type-name">BanOutcome</span><p>A ban after a running ban is taken into account.</p></a>
+<a class="type-item" href="BanRecord.html"><span class="type-name">BanRecord</span><p>One ban row, as the store keeps it.</p></a>
+<a class="type-item" href="BanRules.html"><span class="type-name">BanRules</span><p>The pure ban rules: caps, extension, the join check.</p></a>
+<a class="type-item" href="BanTimeText.html"><span class="type-name">BanTimeText</span><p>A ban length in words, from CityRP2&#x27;s formattime (CityRP2).</p></a>
+<a class="type-item" href="EventCategories.html"><span class="type-name">EventCategories</span><p>!category (CityRP2): staff turn the food category off for an RP event.</p></a>
+<a class="type-item" href="HackCheckReport.html"><span class="type-name">HackCheckReport</span><p>Formats !hackcheck.</p></a>
+<a class="type-item" href="JoinVerdict.html"><span class="type-name">JoinVerdict</span><p>Whether a joining player may connect.</p></a>
+<a class="type-item" href="KnownPlayer.html"><span class="type-name">KnownPlayer</span><p>A player who has joined at least once, online or not.</p></a>
+<a class="type-item" href="ModelRestrictionRules.html"><span class="type-name">ModelRestrictionRules</span><p>!setmodel&#x27;s decisions and lines (CityRP2).</p></a>
+<a class="type-item" href="ModelRestrictionTable.html"><span class="type-name">ModelRestrictionTable</span><p>The !setmodel catalogue with CityRP2&#x27;s restrictions (CityRP2), re-keyed to the models the port ships: the job outfits.</p></a>
+<a class="type-item" href="MoneyPackRules.html"><span class="type-name">MoneyPackRules</span><p>!moneypack (CityRP2): a money pack is no entity but a direct grant of PackValue a pack.</p></a>
+<a class="type-item" href="PlayerSummaryLines.html"><span class="type-name">PlayerSummaryLines</span><p>!pinfo&#x27;s lines.</p></a>
+<a class="type-item" href="StaffActionResult.html"><span class="type-name">StaffActionResult</span><p>What the adapter did.</p></a>
+<a class="type-item" href="StaffAdminAction.html"><span class="type-name">StaffAdminAction</span><p>One action for the adapter.</p></a>
+<a class="type-item" href="StaffAdminOptions.html"><span class="type-name">StaffAdminOptions</span><p>Server settings for the full staff set.</p></a>
+<a class="type-item" href="StaffAdminReplies.html"><span class="type-name">StaffAdminReplies</span><p>What the full staff set tells the actor.</p></a>
+<a class="type-item" href="StaffAdminServices.html"><span class="type-name">StaffAdminServices</span><p>What the full staff set runs against.</p></a>
+<a class="type-item" href="StaffCommandGroups.html"><span class="type-name">StaffCommandGroups</span><p>The classification of the brief&#x27;s 108 commands.</p></a>
+<a class="type-item" href="StaffEcho.html"><span class="type-name">StaffEcho</span><p>A line for the staff channel.</p></a>
+<a class="type-item" href="StaffEffect.html"><span class="type-name">StaffEffect</span><p>One engine effect the host applies.</p></a>
+<a class="type-item" href="StaffItemMove.html"><span class="type-name">StaffItemMove</span><p>An item grant or take.</p></a>
+<a class="type-item" href="StaffLogQueries.html"><span class="type-name">StaffLogQueries</span><p>The host&#x27;s check of a staff log page request (UI4): the arguments a client sent, each bounded, become a StaffLogQueryRequest naming the caller as actor, or nothing.</p></a>
+<a class="type-item" href="StaffLookRules.html"><span class="type-name">StaffLookRules</span><p>What each viewer sees of the staff look the host publishes (!phase, !stealth, !beam, !ghosts, !elf, !playercol).</p></a>
+<a class="type-item" href="StaffLookViews.html"><span class="type-name">StaffLookViews</span><p>The host&#x27;s own record of who is phased (!phase) and who is in stealth (!stealth), and the per-viewer views built from it.</p></a>
+<a class="type-item" href="StaffModelKeys.html"><span class="type-name">StaffModelKeys</span><p>The job/outfit keys of !setmodel over the job outfit table.</p></a>
+<a class="type-item" href="StaffMoneyMove.html"><span class="type-name">StaffMoneyMove</span><p>A money grant or take through the ledger.</p></a>
+<a class="type-item" href="StaffOptions.html"><span class="type-name">StaffOptions</span><p>Server settings for the staff tools.</p></a>
+<a class="type-item" href="StaffOverlayRules.html"><span class="type-name">StaffOverlayRules</span><p>Shared rules of the staff overlay: how markers are drawn and the wire the host sends them on.</p></a>
+<a class="type-item" href="StaffPermissions.html"><span class="type-name">StaffPermissions</span><p>The permissions the staff tools declare, from Assets/data/access/permissions.json.</p></a>
+<a class="type-item" href="StaffReasons.html"><span class="type-name">StaffReasons</span><p>A command&#x27;s reason argument, from CityRP2&#x27;s ResolveReason and the ; split in DoBan2.</p></a>
+<a class="type-item" href="StaffRefusedException.html"><span class="type-name">StaffRefusedException</span><p>A definite refusal from the backend, as opposed to no answer.</p></a>
+<a class="type-item" href="StaffReplies.html"><span class="type-name">StaffReplies</span><p>What the staff tools tell the actor, the target and the staff channel.</p></a>
+<a class="type-item" href="StaffResponses.html"><span class="type-name">StaffResponses</span><p>The words of !respond, !icissue and !tr (CityRP2).</p></a>
+<a class="type-item" href="StaffRolePanel.html"><span class="type-name">StaffRolePanel</span><p>The staff role panel&#x27;s wire and its pre-send check.</p></a>
+<a class="type-item" href="StaffServices.html"><span class="type-name">StaffServices</span><p>What the staff tools run against.</p></a>
+<a class="type-item" href="SteamIds.html"><span class="type-name">SteamIds</span><p>Reads an individual SteamID in Steam2, Steam3 or SteamID64 form.</p></a>
+<a class="type-item" href="WarningRecord.html"><span class="type-name">WarningRecord</span><p>One warning.</p></a>
+</div>
+<h2 id="Records">Records</h2><div class="type-list">
+<a class="type-item" href="EspMark.html"><span class="type-name">EspMark</span><p>One marker of the staff overlay (CityRP2).</p></a>
+<a class="type-item" href="HackCheckMove.html"><span class="type-name">HackCheckMove</span><p>One refused movement report, for !hackcheck.</p></a>
+<a class="type-item" href="HubLine.html"><span class="type-name">HubLine</span><p>One admin hub line.</p></a>
+<a class="type-item" href="HubView.html"><span class="type-name">HubView</span><p>What the host sent one staff member: whether the hub is open, its look, and the lines (oldest first).</p></a>
+<a class="type-item" href="ModelRestriction.html"><span class="type-name">ModelRestriction</span><p>One model !setmodel may put on a player.</p></a>
+<a class="type-item" href="PlayerSummary.html"><span class="type-name">PlayerSummary</span><p>What !pinfo shows about one player on this server.</p></a>
+<a class="type-item" href="StaffCommandRow.html"><span class="type-name">StaffCommandRow</span><p>One of the 108 commands the brief assigns.</p></a>
+<a class="type-item" href="StaffLookView.html"><span class="type-name">StaffLookView</span><p>What one viewer is sent of the staff look: the players their scoreboard lists, and the phased and stealthed players they may know about.</p></a>
+<a class="type-item" href="StaffLookViewer.html"><span class="type-name">StaffLookViewer</span><p>A viewer of the staff look: who they are and whether they hold a staff rank.</p></a>
+<a class="type-item" href="StaffMemberChange.html"><span class="type-name">StaffMemberChange</span><p>One !member change.</p></a>
+<a class="type-item" href="StaffResponsePlan.html"><span class="type-name">StaffResponsePlan</span><p>The lines one staff response sends.</p></a>
+<a class="type-item" href="StaffRoleView.html"><span class="type-name">StaffRoleView</span><p>One answer to the staff role panel&#x27;s read: the selected player&#x27;s roles and the roles the reader may give them.</p></a>
+<a class="type-item" href="StaffRosterLine.html"><span class="type-name">StaffRosterLine</span><p>A line of the staff roster.</p></a>
+<a class="type-item" href="StaffSaveSummary.html"><span class="type-name">StaffSaveSummary</span><p>What one !dsave did.</p></a>
+<a class="type-item" href="SteamIdRange.html"><span class="type-name">SteamIdRange</span><p>An inclusive SteamID64 range for development ids; only the part inside the stored-shape dev range counts.</p></a>
+</div>
+<h2 id="Structs">Structs</h2><div class="type-list">
+<a class="type-item" href="ModelTargetFacts.html"><span class="type-name">ModelTargetFacts</span><p>What a !setmodel restriction reads about the target.</p></a>
+<a class="type-item" href="StaffRoleHeld.html"><span class="type-name">StaffRoleHeld</span><p>A role the selected player holds, as the staff role panel shows it.</p></a>
+<a class="type-item" href="StaffRoleOffer.html"><span class="type-name">StaffRoleOffer</span><p>A role the reader may hand out, as the staff role panel shows it.</p></a>
+</div>
+<h2 id="Enums">Enums</h2><div class="type-list">
+<a class="type-item" href="AccessTakeEffect.html"><span class="type-name">AccessTakeEffect</span><p>One thing the host does to a player at once when staff take a letter from them (CityRP2).</p></a>
+<a class="type-item" href="EspMarkKind.html"><span class="type-name">EspMarkKind</span><p>What one overlay marker is.</p></a>
+<a class="type-item" href="HubTone.html"><span class="type-name">HubTone</span><p>The colour role of an admin hub line (CityRP2).</p></a>
+<a class="type-item" href="ModelRestrictionKind.html"><span class="type-name">ModelRestrictionKind</span><p>CityRP2&#x27;s player-model restriction kinds (CityRP2); the values are CityRP2&#x27;s.</p></a>
+<a class="type-item" href="StaffActionKind.html"><span class="type-name">StaffActionKind</span><p>An engine effect or world query a full-set staff command asks the adapter for.</p></a>
+<a class="type-item" href="StaffCommandFate.html"><span class="type-name">StaffCommandFate</span><p>What became of a CityRP2 command in the port.</p></a>
+<a class="type-item" href="StaffCommandGroup.html"><span class="type-name">StaffCommandGroup</span><p>The groups of the full staff set ((redacted)).</p></a>
+<a class="type-item" href="StaffEffectKind.html"><span class="type-name">StaffEffectKind</span><p>What a staff command does to a player in the engine.</p></a>
+<a class="type-item" href="StaffGrantOutcome.html"><span class="type-name">StaffGrantOutcome</span><p>How a grant or take ended.</p></a>
+<a class="type-item" href="StaffRestartOrigin.html"><span class="type-name">StaffRestartOrigin</span><p>Which command started the restart countdown that is running.</p></a>
+<a class="type-item" href="StaffVisibility.html"><span class="type-name">StaffVisibility</span><p>Who sees a staff echo (CityRP2).</p></a>
+</div>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

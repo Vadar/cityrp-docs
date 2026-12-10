@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BuildToolsEndpoints · CityRP Documentation</title>
+<meta name="description" content="Server body of the align tool (CityRP2): the prop passes prop protection, every point is finite,…">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#section-constructor">Constructors (1)</a></li>
+<li><a href="#section-method">Methods (32)</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><strong>CityRP.Systems.BuildTools</strong></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.BuildTools</a></div>
+<div class="page-header"><h1>BuildToolsEndpoints</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public sealed partial class BuildToolsEndpoints</code></pre></div>
+<p>Server body of the align tool (CityRP2): the prop passes prop protection, every point is finite, every target and the prop's new place are in the toolgun's reach, and the host computes the move.</p>
+<p class="declared">Declared in <code>game/Code/CityRP/Systems/BuildTools/BuildToolsEndpoints.cs</code></p>
+<section class="members"><h2 id="section-constructor">Constructors</h2>
+<div class="member" id="BuildToolsEndpoints.BuildToolsEndpoints"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public BuildToolsEndpoints(Scene scene)</code><a class="anchor" href="#BuildToolsEndpoints.BuildToolsEndpoints" aria-label="Link to this member">#</a></div><div class="member-body"><p>Created by the engine for each scene.</p><h4>Parameters</h4><ul class="args"><li><code>scene</code><span>The scene.</span></li></ul></div></div>
+</section>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="BuildToolsEndpoints.RequestNoPickup"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestNoPickup(Guid target, bool on)</code><a class="anchor" href="#BuildToolsEndpoints.RequestNoPickup" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to mark or clear a prop's no-pickup flag (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>target</code><span>The prop.</span></li><li><code>on</code><span>Mark (left click) or clear (right click).</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestSmartWeld"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestSmartWeld(string[] props, int mode, float strength)</code><a class="anchor" href="#BuildToolsEndpoints.RequestSmartWeld" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to freeze and weld a selection of the caller's props (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>props</code><span>The selected props' object ids, as strings.</span></li><li><code>mode</code><span>1 props and world, 2 world only, 3 props only.</span></li><li><code>strength</code><span>Break force; 0 for unbreakable.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestPlaceItButton"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPlaceItButton(Vector3 position, Vector3 normal, string text, string description)</code><a class="anchor" href="#BuildToolsEndpoints.RequestPlaceItButton" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to place an /it button (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>position</code><span>The aimed point.</span></li><li><code>normal</code><span>The surface normal there.</span></li><li><code>text</code><span>The /it text, at most 300 characters.</span></li><li><code>description</code><span>The label, at most 20 characters.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestUpdateItButton"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestUpdateItButton(Guid button, string text, string description)</code><a class="anchor" href="#BuildToolsEndpoints.RequestUpdateItButton" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to change an /it button's text and label.</p><h4>Parameters</h4><ul class="args"><li><code>button</code><span>The button object.</span></li><li><code>text</code><span>The /it text.</span></li><li><code>description</code><span>The label.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestPressItButton"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPressItButton(Guid button)</code><a class="anchor" href="#BuildToolsEndpoints.RequestPressItButton" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to press an /it button: the caller says its line.</p><h4>Parameters</h4><ul class="args"><li><code>button</code><span>The button object.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestPlaceItEmitter"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPlaceItEmitter(Vector3 position, Vector3 normal, string text, float range, bool keyed)</code><a class="anchor" href="#BuildToolsEndpoints.RequestPlaceItEmitter" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to place an /it emitter (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>position</code><span>The aimed point.</span></li><li><code>normal</code><span>The surface normal there.</span></li><li><code>text</code><span>The text; the host cuts it to 100 characters.</span></li><li><code>range</code><span>The radius; the host clamps it to 150.</span></li><li><code>keyed</code><span>Send on its signal input rather than to each player walking in.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestUpdateItEmitter"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestUpdateItEmitter(Guid emitter, string text, float range)</code><a class="anchor" href="#BuildToolsEndpoints.RequestUpdateItEmitter" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to change an /it emitter's text and range.</p><h4>Parameters</h4><ul class="args"><li><code>emitter</code><span>The emitter object.</span></li><li><code>text</code><span>The text.</span></li><li><code>range</code><span>The radius.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestAlign"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestAlign(Guid prop, int count, Vector3 s0, Vector3 s1, Vector3 s2, Vector3 t0, Vector3 t1, Vector3 t2)</code><a class="anchor" href="#BuildToolsEndpoints.RequestAlign" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to move a prop so its picked points land on target points (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The prop to move.</span></li><li><code>count</code><span>Points per side, 1 to 3; unused points are ignored.</span></li><li><code>s0</code><span>First point, in the prop's local space.</span></li><li><code>s1</code><span>Second point, local.</span></li><li><code>s2</code><span>Third point, local.</span></li><li><code>t0</code><span>First target, in world space.</span></li><li><code>t1</code><span>Second target.</span></li><li><code>t2</code><span>Third target.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestBodygroup"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestBodygroup(Guid prop, int skin, string part, int choice)</code><a class="anchor" href="#BuildToolsEndpoints.RequestBodygroup" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to set a prop's skin and one bodygroup (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The prop.</span></li><li><code>skin</code><span>Material group index, or -1 to keep it.</span></li><li><code>part</code><span>Bodygroup name, or empty for none.</span></li><li><code>choice</code><span>The bodygroup choice.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestMakeElevator"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestMakeElevator(Guid prop, Vector3 offset, bool local, float speed, bool allowUse)</code><a class="anchor" href="#BuildToolsEndpoints.RequestMakeElevator" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to turn one of the caller's props into an elevator, or change its settings (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The prop.</span></li><li><code>offset</code><span>Travel from where it is: forward, left, up; the host clamps each axis to 4096.</span></li><li><code>local</code><span>Offset in the prop's own axes rather than the world's.</span></li><li><code>speed</code><span>Units per second; the host clamps it to 1..500.</span></li><li><code>allowUse</code><span>Whether a press toggles it.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestClearElevator"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestClearElevator(Guid prop)</code><a class="anchor" href="#BuildToolsEndpoints.RequestClearElevator" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to turn an elevator back into a plain prop at its start.</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The elevator.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestUseElevator"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestUseElevator(Guid prop)</code><a class="anchor" href="#BuildToolsEndpoints.RequestUseElevator" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to toggle an elevator that allows use.</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The elevator.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestLadder"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestLadder(Guid prop, bool on)</code><a class="anchor" href="#BuildToolsEndpoints.RequestLadder" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to make one of the caller's props climbable, or plain again (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The prop.</span></li><li><code>on</code><span>Make climbable, or plain.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestWaterize"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestWaterize(Guid prop, float damping, float density, float buoyancy)</code><a class="anchor" href="#BuildToolsEndpoints.RequestWaterize" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to turn one of the caller's props into water, or to change one of the caller's waters (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The prop or water.</span></li><li><code>damping</code><span>Damping, 1 to 99.</span></li><li><code>density</code><span>Density, 1 to 99.</span></li><li><code>buoyancy</code><span>Buoyancy, 0 to 1000.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestNudge"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestNudge(Guid prop, Vector3 normal, float distance)</code><a class="anchor" href="#BuildToolsEndpoints.RequestNudge" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to move a prop along a surface normal by an exact distance (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The prop.</span></li><li><code>normal</code><span>The aimed surface's normal.</span></li><li><code>distance</code><span>Units along the normal; negative pushes into the surface.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestRotate"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestRotate(Guid prop, Vector3 axis, float degrees)</code><a class="anchor" href="#BuildToolsEndpoints.RequestRotate" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to turn a prop about an axis by an exact angle (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The prop.</span></li><li><code>axis</code><span>The axis, the aimed surface's normal.</span></li><li><code>degrees</code><span>The angle.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestAdvMaterial"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestAdvMaterial(Guid prop, string material, Vector2 scale, Vector2 offset)</code><a class="anchor" href="#BuildToolsEndpoints.RequestAdvMaterial" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to give a prop a material with texture scale and offset, or clear it (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The prop.</span></li><li><code>material</code><span>A material path or package ident; empty clears.</span></li><li><code>scale</code><span>Texture scale x and y.</span></li><li><code>offset</code><span>Texture offset x and y.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestSubmaterial"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestSubmaterial(Guid prop, int slot, string material)</code><a class="anchor" href="#BuildToolsEndpoints.RequestSubmaterial" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to set or clear one material slot of a prop (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The prop.</span></li><li><code>slot</code><span>The slot, or -1 to clear every slot.</span></li><li><code>material</code><span>The material; empty clears the slot.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestRenderOverride"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestRenderOverride(Guid prop, bool on)</code><a class="anchor" href="#BuildToolsEndpoints.RequestRenderOverride" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to turn a prop's lighting off or back on (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The prop.</span></li><li><code>on</code><span>Unlit, or lit again.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestClip"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestClip(Guid prop, Vector3 point, Vector3 normal, bool clear)</code><a class="anchor" href="#BuildToolsEndpoints.RequestClip" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to clip a prop visually along a plane, or clear its clip (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The prop.</span></li><li><code>point</code><span>A point on the plane, in the prop's local space.</span></li><li><code>normal</code><span>The plane's normal, local; the side it points to is cut away.</span></li><li><code>clear</code><span>Clear the clip instead.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestFacePose"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestFacePose(Guid ragdoll, string morph, float weight)</code><a class="anchor" href="#BuildToolsEndpoints.RequestFacePose" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to set one morph of a ragdoll's face, or reset them all (GMod <code>faceposer</code>).</p><h4>Parameters</h4><ul class="args"><li><code>ragdoll</code><span>The ragdoll.</span></li><li><code>morph</code><span>The morph name; empty resets every morph.</span></li><li><code>weight</code><span>The weight, 0 to 1.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestBonePose"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestBonePose(Guid ragdoll, string bone, float scale, Vector3 angles)</code><a class="anchor" href="#BuildToolsEndpoints.RequestBonePose" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to scale and turn one bone of a ragdoll, or clear its pose (GMod <code>inflator</code> and <code>finger</code>).</p><h4>Parameters</h4><ul class="args"><li><code>ragdoll</code><span>The ragdoll.</span></li><li><code>bone</code><span>The bone name; empty clears every bone.</span></li><li><code>scale</code><span>The bone's scale.</span></li><li><code>angles</code><span>The bone's turn from its rest pose: pitch, yaw, roll.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestEyeTarget"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestEyeTarget(Guid ragdoll, Vector3 target, bool clear)</code><a class="anchor" href="#BuildToolsEndpoints.RequestEyeTarget" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to point a ragdoll's eyes at a point, or let them go (GMod <code>eyeposer</code>).</p><h4>Parameters</h4><ul class="args"><li><code>ragdoll</code><span>The ragdoll.</span></li><li><code>target</code><span>The point, in world space.</span></li><li><code>clear</code><span>Let the eyes go instead.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestBonemerge"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestBonemerge(Guid prop, Guid onto)</code><a class="anchor" href="#BuildToolsEndpoints.RequestBonemerge" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to bonemerge one prop onto another, or undo it (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The prop to merge.</span></li><li><code>onto</code><span>The model it follows; an empty id unmerges <code class="parameter">prop</code>.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestMaterialUrl"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestMaterialUrl(Guid prop, string url)</code><a class="anchor" href="#BuildToolsEndpoints.RequestMaterialUrl" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to show a web image on a prop, or clear it (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The prop.</span></li><li><code>url</code><span>The image URL; empty clears this prop.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestPurgeMaterialUrls"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPurgeMaterialUrls(Guid prop)</code><a class="anchor" href="#BuildToolsEndpoints.RequestPurgeMaterialUrls" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host (staff) to clear every web image the owner of a prop has out.</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>A prop of the owner.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestPlaceFloor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPlaceFloor(Vector3 position, Vector3 normal, int system)</code><a class="anchor" href="#BuildToolsEndpoints.RequestPlaceFloor" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to place an Easy Elevator floor panel (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>position</code><span>The aimed point.</span></li><li><code>normal</code><span>The surface normal there.</span></li><li><code>system</code><span>The caller's elevator system, 1 to 4.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestCallFloor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestCallFloor(Guid floor, bool up)</code><a class="anchor" href="#BuildToolsEndpoints.RequestCallFloor" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to send the players at a floor panel to the next floor up or down.</p><h4>Parameters</h4><ul class="args"><li><code>floor</code><span>The floor panel pressed.</span></li><li><code>up</code><span>Up, or down.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestPlaceDismount"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPlaceDismount(Vector3 position, Vector3 normal)</code><a class="anchor" href="#BuildToolsEndpoints.RequestPlaceDismount" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to place a dismount point for one of the caller's ladders (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>position</code><span>The aimed point.</span></li><li><code>normal</code><span>The surface normal there.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestDismount"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestDismount(Guid ladder)</code><a class="anchor" href="#BuildToolsEndpoints.RequestDismount" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to take the caller off a ladder at its nearest dismount point.</p><h4>Parameters</h4><ul class="args"><li><code>ladder</code><span>The ladder prop.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestSensorPlayers"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestSensorPlayers(Guid sensor, string[] players)</code><a class="anchor" href="#BuildToolsEndpoints.RequestSensorPlayers" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to replace one of the caller's sensors' player lists (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>sensor</code><span>The sensor.</span></li><li><code>players</code><span>SteamID64s; empty clears the list.</span></li></ul></div></div>
+<div class="member" id="BuildToolsEndpoints.RequestMirror"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestMirror(Guid prop, int axis)</code><a class="anchor" href="#BuildToolsEndpoints.RequestMirror" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to mirror a prop in place along one of its own axes, or unmirror it (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The prop.</span></li><li><code>axis</code><span>1 x, 2 y, 3 z; 0 unmirrors.</span></li></ul></div></div>
+</section>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

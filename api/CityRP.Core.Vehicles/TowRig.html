@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TowRig · CityRP Documentation</title>
+<meta name="description" content="The tow truck&#x27;s rig and the vehicle winch (CityRP2).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#section-property">Properties (1)</a></li>
+<li><a href="#section-method">Methods (19)</a></li>
+<li><a href="#section-const">Constants (24)</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><strong>CityRP.Core.Vehicles</strong></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Vehicles</a></div>
+<div class="page-header"><h1>TowRig</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public static class TowRig</code></pre></div>
+<p>The tow truck's rig and the vehicle winch (CityRP2). Pure rules: the host builds the hook and joints and asks these.</p>
+<p class="declared">Declared in <code>game/Libraries/cityrp.core/Code/Vehicles/TowRig.cs</code></p>
+<section class="members"><h2 id="section-property">Properties</h2>
+<div class="member" id="TowRig.Truck"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static TowRigSpec Truck</code><a class="anchor" href="#TowRig.Truck" aria-label="Link to this member">#</a></div><div class="member-body"><p>The tow truck's rig: boom tip, 5..500 rope from 25, 20 a second, a 300 kg hook and the pad on the driver's side of the bed.</p></div></div>
+</section>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="TowRig.For"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static TowRigSpec? For(string? profile)</code><a class="anchor" href="#TowRig.For" aria-label="Link to this member">#</a></div><div class="member-body"><p>The rig a vehicle item carries or can be fitted with, or null.</p><h4>Parameters</h4><ul class="args"><li><code>profile</code><span>The car's DefinitionId: its vehicle item id.</span></li></ul><h4>Returns</h4><p>The rig, or null.</p></div></div>
+<div class="member" id="TowRig.TowhookRefusal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string? TowhookRefusal(TowRigSpec? spec)</code><a class="anchor" href="#TowRig.TowhookRefusal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Why the Towhook item cannot fit a winch to a car with this rig, or null when it can.</p><h4>Parameters</h4><ul class="args"><li><code>spec</code><span>The car's rig (<a href="#TowRig.For"><code>For</code></a>).</span></li></ul><h4>Returns</h4><p>The refusal, or null.</p></div></div>
+<div class="member" id="TowRig.MayUse"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool MayUse(TowRigSpec spec, bool sandbox, bool hasAccess, double? lockpickedAt, double now, bool lawEnforcement, bool hasOwner, bool ownerWarranted)</code><a class="anchor" href="#TowRig.MayUse" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a player may work a rig (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>spec</code><span>The rig.</span></li><li><code>sandbox</code><span>No ownership in play: anyone may.</span></li><li><code>hasAccess</code><span>The player has vehicle access to the car.</span></li><li><code>lockpickedAt</code><span>When the car was last lockpicked, seconds, or null.</span></li><li><code>now</code><span>Now, seconds on the same clock.</span></li><li><code>lawEnforcement</code><span>The player is law enforcement.</span></li><li><code>hasOwner</code><span>The car has an owner in the city.</span></li><li><code>ownerWarranted</code><span>The owner has a warrant.</span></li></ul><h4>Returns</h4><p>True when the player may work it.</p></div></div>
+<div class="member" id="TowRig.ClampRope"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double ClampRope(TowRigSpec spec, double length)</code><a class="anchor" href="#TowRig.ClampRope" aria-label="Link to this member">#</a></div><div class="member-body"><p>The rope length clamped to the rig's range.</p><h4>Parameters</h4><ul class="args"><li><code>spec</code><span>The rig.</span></li><li><code>length</code><span>The length asked for.</span></li></ul><h4>Returns</h4><p>The clamped length.</p></div></div>
+<div class="member" id="TowRig.WinchStep"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double WinchStep(TowRigSpec spec, double length, int direction, double dt)</code><a class="anchor" href="#TowRig.WinchStep" aria-label="Link to this member">#</a></div><div class="member-body"><p>One winch step (<code>ENT:SetTowWinch</code>): the rope after <code class="parameter">dt</code> seconds running in <code class="parameter">direction</code>.</p><h4>Parameters</h4><ul class="args"><li><code>spec</code><span>The rig.</span></li><li><code>length</code><span>The rope now.</span></li><li><code>direction</code><span>-1 reels in, 1 pays out, 0 stops.</span></li><li><code>dt</code><span>Seconds.</span></li></ul><h4>Returns</h4><p>The new length.</p></div></div>
+<div class="member" id="TowRig.IsLost"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsLost(TowRigSpec spec, double distance)</code><a class="anchor" href="#TowRig.IsLost" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a hook this far from its anchor has come loose and wants a fresh one.</p><h4>Parameters</h4><ul class="args"><li><code>spec</code><span>The rig.</span></li><li><code>distance</code><span>Hook to anchor, inches.</span></li></ul><h4>Returns</h4><p>True when lost.</p></div></div>
+<div class="member" id="TowRig.Carry"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static TowCarry Carry(TowRigSpec spec, double rope, double distance)</code><a class="anchor" href="#TowRig.Carry" aria-label="Link to this member">#</a></div><div class="member-body"><p>A carried hook's step (<code>OnPostThink</code>): it drops at the end of the rope, else the rope pays out to it plus slack.</p><h4>Parameters</h4><ul class="args"><li><code>spec</code><span>The rig.</span></li><li><code>rope</code><span>The rope now.</span></li><li><code>distance</code><span>Hook to anchor, inches.</span></li></ul><h4>Returns</h4><p>Drop, or the new rope length.</p></div></div>
+<div class="member" id="TowRig.RopeFrequency"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double RopeFrequency(double hookMass, double heldMass)</code><a class="anchor" href="#TowRig.RopeFrequency" aria-label="Link to this member">#</a></div><div class="member-body"><p>The rope's spring frequency, Hz: CityRP2's elastic on the hook alone, stiffened by the held car's weight, as the phys_magnet makes the hook and the car one load (engine sweep T24). `[U]` S&amp;Box's spring takes its stiffness as the frequency on the joined body (the hook), so a car welded to the hook would otherwise sag the rope past everything the winch reels in.</p><h4>Parameters</h4><ul class="args"><li><code>hookMass</code><span>The hook's mass.</span></li><li><code>heldMass</code><span>The held car's mass, or 0 when none.</span></li></ul><h4>Returns</h4><p>The frequency.</p></div></div>
+<div class="member" id="TowRig.RopeDampingRatio"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double RopeDampingRatio(double hookMass)</code><a class="anchor" href="#TowRig.RopeDampingRatio" aria-label="Link to this member">#</a></div><div class="member-body"><p>The rope's damping ratio: CityRP2's damping on the hook, <code>c / (2 sqrt(k m))</code>.</p><h4>Parameters</h4><ul class="args"><li><code>hookMass</code><span>The hook's mass.</span></li></ul><h4>Returns</h4><p>The ratio.</p></div></div>
+<div class="member" id="TowRig.HeldStretch"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double HeldStretch(double hookMass, double heldMass, double gravity)</code><a class="anchor" href="#TowRig.HeldStretch" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far the rope stretches past its rest length while it lifts a held car's end, inches (<a href="#TowRig.HeldFrontShare"><code>HeldFrontShare</code></a> of its weight).</p><h4>Parameters</h4><ul class="args"><li><code>hookMass</code><span>The hook's mass.</span></li><li><code>heldMass</code><span>The held car's mass.</span></li><li><code>gravity</code><span>Gravity, inches a second squared.</span></li></ul><h4>Returns</h4><p>The stretch.</p></div></div>
+<div class="member" id="TowRig.LiftAssist"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double LiftAssist(double heldMass, double gravity)</code><a class="anchor" href="#TowRig.LiftAssist" aria-label="Link to this member">#</a></div><div class="member-body"><p>The upward pull the host adds at the hook while it holds a car, as a mass times an acceleration: the held front's weight (<a href="#TowRig.HeldFrontShare"><code>HeldFrontShare</code></a>), so the rope lifts the car whatever its mass (engine sweep T24 re-check: the spring alone lifted the 550 kg hatchback and not the 1375 kg Plainsman). CityRP2's phys_magnet is strength 100000, beyond any car's weight. `[U]` that this much unloads the front without throwing it.</p><h4>Parameters</h4><ul class="args"><li><code>heldMass</code><span>The held car's mass, kg.</span></li><li><code>gravity</code><span>Gravity pulling on the car, inches a second squared.</span></li></ul><h4>Returns</h4><p>Mass times acceleration to push upward; 0 with no car or no gravity.</p></div></div>
+<div class="member" id="TowRig.ParkedPin"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static RigVec? ParkedPin(RigVec? pin, RigVec at, bool held)</code><a class="anchor" href="#TowRig.ParkedPin" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where a held truck is pinned (engine sweep T47 re-check: zeroing the speed each step still let it creep 2.0 units a minute, as each step's slide happens inside the physics step after the hold). The pin is set where the hold begins and kept while it lasts; it goes when the hold ends, and moves to the truck when something shoved it past <a href="#TowRig.MaxPinCorrection"><code>MaxPinCorrection</code></a>.</p><h4>Parameters</h4><ul class="args"><li><code>pin</code><span>The pin so far, or null.</span></li><li><code>at</code><span>The truck's position now.</span></li><li><code>held</code><span>The truck is held this step (<code>HoldsParked</code>).</span></li></ul><h4>Returns</h4><p>The pin to keep, or null.</p></div></div>
+<div class="member" id="TowRig.PinCorrection"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static RigVec? PinCorrection(RigVec pin, RigVec at)</code><a class="anchor" href="#TowRig.PinCorrection" aria-label="Link to this member">#</a></div><div class="member-body"><p>The move across the ground that puts a held truck back on its pin, or null when it is within <a href="#TowRig.PinSlack"><code>PinSlack</code></a> (or past <a href="#TowRig.MaxPinCorrection"><code>MaxPinCorrection</code></a>, or unreadable). The height is never changed.</p><h4>Parameters</h4><ul class="args"><li><code>pin</code><span>The pin.</span></li><li><code>at</code><span>The truck's position now.</span></li></ul><h4>Returns</h4><p>The planar move, or null.</p></div></div>
+<div class="member" id="TowRig.LiftForce"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double LiftForce(double heldMass, double gravity, double below, double rising)</code><a class="anchor" href="#TowRig.LiftForce" aria-label="Link to this member">#</a></div><div class="member-body"><p>The upward pull the host applies at the hook while it holds a car, as a mass times an acceleration (engine sweep T24 night re-check: half the weight lifted the hatchback to pitch -13.1 but the Plainsman only to -3.3, and neither while the truck stood: the rope's spring is far softer than modelled, so the hook never reached the rope's end). It carries the front's weight (<a href="#TowRig.LiftAssist"><code>LiftAssist</code></a>) and draws the hook to the rope's end with a damped pull on the gap, the same acceleration for any car, as CityRP2's elastic and 100000-strength magnet set the height by the rope. Never more than <a href="#TowRig.MaxLiftShare"><code>MaxLiftShare</code></a> of the car's weight and never downward: gravity sets the car down.</p><h4>Parameters</h4><ul class="args"><li><code>heldMass</code><span>The held car's mass, kg.</span></li><li><code>gravity</code><span>Gravity pulling on the car, inches a second squared.</span></li><li><code>below</code><span>How far the hook hangs below the rope's end (anchor height minus rope), inches; negative above it.</span></li><li><code>rising</code><span>The hook's upward speed relative to the anchor, inches a second.</span></li></ul><h4>Returns</h4><p>Mass times acceleration to push upward, 0 to the cap.</p></div></div>
+<div class="member" id="TowRig.PickupRefusal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string? PickupRefusal(bool mayUse, bool holdsCar)</code><a class="anchor" href="#TowRig.PickupRefusal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Why a player may not pick up a hook:"" to refuse silently, a message, or null when they may.</p><h4>Parameters</h4><ul class="args"><li><code>mayUse</code><span>The player may work the hook's rig.</span></li><li><code>holdsCar</code><span>The hook holds a car.</span></li></ul><h4>Returns</h4><p>The refusal, or null.</p></div></div>
+<div class="member" id="TowRig.Touches"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Touches(double gap)</code><a class="anchor" href="#TowRig.Touches" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a hook this far from a car's bounds touches it.</p><h4>Parameters</h4><ul class="args"><li><code>gap</code><span>The gap, inches.</span></li></ul><h4>Returns</h4><p>True when touching.</p></div></div>
+<div class="member" id="TowRig.InReach"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool InReach(double gap)</code><a class="anchor" href="#TowRig.InReach" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a magnet that is on reaches a car this far from the hook.</p><h4>Parameters</h4><ul class="args"><li><code>gap</code><span>The gap between the hook and the car's nearest point, inches.</span></li></ul><h4>Returns</h4><p>True when within <a href="#TowRig.MagnetReach"><code>MagnetReach</code></a>; false for a negative or unreadable gap.</p></div></div>
+<div class="member" id="TowRig.SnapToCar"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static RigVec? SnapToCar(RigVec onHook, RigVec onCar)</code><a class="anchor" href="#TowRig.SnapToCar" aria-label="Link to this member">#</a></div><div class="member-body"><p>The move that puts the hook's nearest point on the car's nearest point before the weld, or null when the car is out of reach.</p><h4>Parameters</h4><ul class="args"><li><code>onHook</code><span>The hook's point nearest the car.</span></li><li><code>onCar</code><span>The car's point nearest the hook.</span></li></ul><h4>Returns</h4><p>The move, or null.</p></div></div>
+<div class="member" id="TowRig.NextTowed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static T? NextTowed&lt;T&gt;(bool magnetOn, T? current, bool currentTouches, Func&lt;T?&gt; find) where T : class</code><a class="anchor" href="#TowRig.NextTowed" aria-label="Link to this member">#</a></div><div class="member-body"><p>The towed-car sweep (<code>cityrp.vehicle.TowHookSweep</code>): magnet off holds nothing; a held car still touching stays held; otherwise the hook holds whatever car it now touches.</p><h4>Parameters</h4><ul class="args"><li><code>magnetOn</code><span>The magnet is on.</span></li><li><code>current</code><span>The car held now, or null.</span></li><li><code>currentTouches</code><span>The held car still touches the hook.</span></li><li><code>find</code><span>Finds a car (not the rig's own) the hook touches, or null.</span></li></ul><h4>Returns</h4><p>The car held after the sweep, or null.</p></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="TowRig.LockpickGraceSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double LockpickGraceSeconds</code><a class="anchor" href="#TowRig.LockpickGraceSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds after a lockpick that anyone may work a tow truck's rig (<code>TowLockpickGrace</code>).</p></div></div>
+<div class="member" id="TowRig.LostDistance"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double LostDistance</code><a class="anchor" href="#TowRig.LostDistance" aria-label="Link to this member">#</a></div><div class="member-body"><p>A hook this far past the longest rope from its anchor has come loose (<code>TowLostDistance</code>).</p></div></div>
+<div class="member" id="TowRig.CarrySlack"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double CarrySlack</code><a class="anchor" href="#TowRig.CarrySlack" aria-label="Link to this member">#</a></div><div class="member-body"><p>Rope paid out past a carried hook (<code>TowCarrySlack</code>).</p></div></div>
+<div class="member" id="TowRig.HookTouch"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double HookTouch</code><a class="anchor" href="#TowRig.HookTouch" aria-label="Link to this member">#</a></div><div class="member-body"><p>A magnetised hook holds a car whose bounds it sits within this many inches of (<code>cityrp.vehicle.TowHookTouch</code>).</p></div></div>
+<div class="member" id="TowRig.WinchStepSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double WinchStepSeconds</code><a class="anchor" href="#TowRig.WinchStepSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between winch steps (CityRP2).</p></div></div>
+<div class="member" id="TowRig.SweepSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double SweepSeconds</code><a class="anchor" href="#TowRig.SweepSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between towed-car sweeps (<code>CityRP.TowHook.Sweep</code>).</p></div></div>
+<div class="member" id="TowRig.NoFitMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NoFitMessage</code><a class="anchor" href="#TowRig.NoFitMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>What a car without a fit says to the Towhook item (<code>INVENTORY_DoVehicleWinches</code>).</p></div></div>
+<div class="member" id="TowRig.HoldsCarMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string HoldsCarMessage</code><a class="anchor" href="#TowRig.HoldsCarMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>What carrying a hook that holds a car says (CityRP2).</p></div></div>
+<div class="member" id="TowRig.NoAccessMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NoAccessMessage</code><a class="anchor" href="#TowRig.NoAccessMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>What a press by someone without rig access says (<code>PressTowPanel</code>).</p></div></div>
+<div class="member" id="TowRig.TowhookItem"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string TowhookItem</code><a class="anchor" href="#TowRig.TowhookItem" aria-label="Link to this member">#</a></div><div class="member-body"><p>The Towhook item's id (CityRP2).</p></div></div>
+<div class="member" id="TowRig.TruckProfile"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string TruckProfile</code><a class="anchor" href="#TowRig.TruckProfile" aria-label="Link to this member">#</a></div><div class="member-body"><p>The tow truck's vehicle item id (converted car <code>dodge_ram_3500_laramie_tow_truck_l2</code>): a deployed car's DefinitionId is its item id.</p></div></div>
+<div class="member" id="TowRig.RopeConstant"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double RopeConstant</code><a class="anchor" href="#TowRig.RopeConstant" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2's rope (<code>constraint.Elastic</code>) spring constant.</p></div></div>
+<div class="member" id="TowRig.RopeDampingConstant"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double RopeDampingConstant</code><a class="anchor" href="#TowRig.RopeDampingConstant" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2's rope damping constant.</p></div></div>
+<div class="member" id="TowRig.MaxRopeFrequency"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MaxRopeFrequency</code><a class="anchor" href="#TowRig.MaxRopeFrequency" aria-label="Link to this member">#</a></div><div class="member-body"><p>The stiffest the rope is made, Hz `[U]` (kept well under the physics step rate).</p></div></div>
+<div class="member" id="TowRig.HeldFrontShare"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double HeldFrontShare</code><a class="anchor" href="#TowRig.HeldFrontShare" aria-label="Link to this member">#</a></div><div class="member-body"><p>The share of a held car's weight the hook bears while it lifts one end, the other end on its wheels (an estimate).</p></div></div>
+<div class="member" id="TowRig.ParkedRestSpeed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ParkedRestSpeed</code><a class="anchor" href="#TowRig.ParkedRestSpeed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Glide's rest speed, units a second: an empty parked truck slower than this is held still.</p></div></div>
+<div class="member" id="TowRig.PinSlack"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double PinSlack</code><a class="anchor" href="#TowRig.PinSlack" aria-label="Link to this member">#</a></div><div class="member-body"><p>Drift from a held truck's pin, units, that is left alone (engine sweep T47: the creep target is under 1 unit a minute).</p></div></div>
+<div class="member" id="TowRig.MaxPinCorrection"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MaxPinCorrection</code><a class="anchor" href="#TowRig.MaxPinCorrection" aria-label="Link to this member">#</a></div><div class="member-body"><p>Drift from the pin, units, past which the truck was moved for real (a shove, a crash): it is pinned again where it stands.</p></div></div>
+<div class="member" id="TowRig.StallSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double StallSeconds</code><a class="anchor" href="#TowRig.StallSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds a seated driver presses a pedal without the truck moving before the host logs the stall (engine sweep T56 evidence).</p></div></div>
+<div class="member" id="TowRig.StallSpeed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double StallSpeed</code><a class="anchor" href="#TowRig.StallSpeed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Speed, units a second, under which a pressed pedal counts as not moving the truck.</p></div></div>
+<div class="member" id="TowRig.LiftFrequency"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double LiftFrequency</code><a class="anchor" href="#TowRig.LiftFrequency" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lift's natural frequency, Hz: how briskly the hook is drawn to the rope's end while it holds a car.</p></div></div>
+<div class="member" id="TowRig.LiftDampingRatio"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double LiftDampingRatio</code><a class="anchor" href="#TowRig.LiftDampingRatio" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lift's damping ratio (critical): the front rises to the rope's end without bouncing.</p></div></div>
+<div class="member" id="TowRig.MaxLiftShare"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MaxLiftShare</code><a class="anchor" href="#TowRig.MaxLiftShare" aria-label="Link to this member">#</a></div><div class="member-body"><p>The most of a held car's weight the lift carries, so the far end stays on its wheels and nothing is thrown.</p></div></div>
+<div class="member" id="TowRig.MagnetReach"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MagnetReach</code><a class="anchor" href="#TowRig.MagnetReach" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far, inches, a magnet that is on reaches for a car (engine sweep T24 re-check: a car reversed against the bed stopped 16 to 18 units from the port's 4 x 6 x 16 stand-in hook; CityRP2's larger <code>ram_tow_hook</code> phys_magnet sticks what it meets). [U] the value against the real hook model, once ported.</p></div></div>
+</section>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

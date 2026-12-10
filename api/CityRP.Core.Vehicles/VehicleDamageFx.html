@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VehicleDamageFx · CityRP Documentation</title>
+<meta name="description" content="What a car&#x27;s damage looks and sounds like, decided the same way on every machine: the crash feedback of Glide&#x27;s ENT:PhysicsCollide…">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#section-method">Methods (11)</a></li>
+<li><a href="#section-const">Constants (35)</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><strong>CityRP.Core.Vehicles</strong></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Vehicles</a></div>
+<div class="page-header"><h1>VehicleDamageFx</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public static class VehicleDamageFx</code></pre></div>
+<p>What a car's damage looks and sounds like, decided the same way on every machine: the crash feedback of Glide's <code>ENT:PhysicsCollide</code> (CityRP2) with its sound sets (CityRP2), the occupants' view punch (CityRP2), the damaged-engine smoke (CityRP2), the scrape loop the port adds, and the explosion's screen shake (CityRP2). The host decides which hits happen; this only shapes them. Shared: clients draw from it.</p>
+<p class="declared">Declared in <code>game/Libraries/cityrp.core/Code/Vehicles/VehicleDamageFx.cs</code></p>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="VehicleDamageFx.Impact"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static CrashFeedback Impact(double speed, bool againstPlayer, double facing, bool bike)</code><a class="anchor" href="#VehicleDamageFx.Impact" aria-label="Link to this member">#</a></div><div class="member-body"><p>The feedback of one contact.</p><h4>Parameters</h4><ul class="args"><li><code>speed</code><span>The body's velocity change, units a second.</span></li><li><code>againstPlayer</code><span>The contact is a player.</span></li><li><code>facing</code><span>How squarely the surface faces the travel: <code>normal · -direction</code>, 1 head-on, 0 along it.</span></li><li><code>bike</code><span>The vehicle is not a car (base particle size).</span></li></ul><h4>Returns</h4><p>The feedback; <a href="CrashStrength.html#CrashStrength.None"><code>None</code></a> under 30.</p></div></div>
+<div class="member" id="VehicleDamageFx.PunchDegrees"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double PunchDegrees(double punch, bool firstPerson)</code><a class="anchor" href="#VehicleDamageFx.PunchDegrees" aria-label="Link to this member">#</a></div><div class="member-body"><p>The punch as the camera takes it: doubled in first person (<code>Camera:ViewPunch</code>).</p><h4>Parameters</h4><ul class="args"><li><code>punch</code><span>The punch from <a href="#VehicleDamageFx.Impact"><code>Impact</code></a>.</span></li><li><code>firstPerson</code><span>The viewer is in first person.</span></li></ul><h4>Returns</h4><p>Degrees of pitch.</p></div></div>
+<div class="member" id="VehicleDamageFx.PunchReady"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool PunchReady(double now, double? last)</code><a class="anchor" href="#VehicleDamageFx.PunchReady" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a car may punch its occupants again.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>Seconds now.</span></li><li><code>last</code><span>When it last punched, or null.</span></li></ul><h4>Returns</h4><p>True after the cooldown.</p></div></div>
+<div class="member" id="VehicleDamageFx.Scrapes"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Scrapes(double slideSpeed, double facing)</code><a class="anchor" href="#VehicleDamageFx.Scrapes" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a held contact is a scrape: sliding fast along a surface rather than pressed into it.</p><h4>Parameters</h4><ul class="args"><li><code>slideSpeed</code><span>Speed along the contact, units a second.</span></li><li><code>facing</code><span>How squarely the surface faces the travel (see <a href="#VehicleDamageFx.Impact"><code>Impact</code></a>).</span></li></ul><h4>Returns</h4><p>True while it scrapes.</p></div></div>
+<div class="member" id="VehicleDamageFx.ScrapeVolume"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double ScrapeVolume(double slideSpeed)</code><a class="anchor" href="#VehicleDamageFx.ScrapeVolume" aria-label="Link to this member">#</a></div><div class="member-body"><p>The scrape loop's volume at a sliding speed.</p><h4>Parameters</h4><ul class="args"><li><code>slideSpeed</code><span>Units a second.</span></li></ul><h4>Returns</h4><p><a href="#VehicleDamageFx.ScrapeVolumeFloor"><code>ScrapeVolumeFloor</code></a> to 1.</p></div></div>
+<div class="member" id="VehicleDamageFx.EngineSmoke"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static EngineSmokeLook? EngineSmoke(double engine)</code><a class="anchor" href="#VehicleDamageFx.EngineSmoke" aria-label="Link to this member">#</a></div><div class="member-body"><p>The engine smoke at an engine health, or null above 60%.</p><h4>Parameters</h4><ul class="args"><li><code>engine</code><span>Engine health, 0 to 1.</span></li></ul><h4>Returns</h4><p>The look, or null.</p></div></div>
+<div class="member" id="VehicleDamageFx.SmokesAtPercent"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool SmokesAtPercent(int enginePercent)</code><a class="anchor" href="#VehicleDamageFx.SmokesAtPercent" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a car whose engine shows this whole percent smokes.</p><h4>Parameters</h4><ul class="args"><li><code>enginePercent</code><span>The published engine percent.</span></li></ul><h4>Returns</h4><p>True at 60 or under.</p></div></div>
+<div class="member" id="VehicleDamageFx.ExplosionShake"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double ExplosionShake(double distance)</code><a class="anchor" href="#VehicleDamageFx.ExplosionShake" aria-label="Link to this member">#</a></div><div class="member-body"><p>The explosion's shake amplitude at a distance: full at the blast, nothing at the radius (Source's <code>ComputeShakeAmplitude</code>).</p><h4>Parameters</h4><ul class="args"><li><code>distance</code><span>Units from the blast.</span></li></ul><h4>Returns</h4><p>The amplitude.</p></div></div>
+<div class="member" id="VehicleDamageFx.CrashHearingRange"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double CrashHearingRange(CrashStrength strength)</code><a class="anchor" href="#VehicleDamageFx.CrashHearingRange" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far a crash of this strength can be heard: the <code>Distance</code> of its loudest layer's sound event (light 2000, heavy 3500, severe 4500; the scrape's 1800 is inside each). The host sends a crash only to clients within it (security review 2026-12-10 batch 1 finding 7).</p><h4>Parameters</h4><ul class="args"><li><code>strength</code><span>The crash's strength.</span></li></ul><h4>Returns</h4><p>Units, 0 for none.</p></div></div>
+<div class="member" id="VehicleDamageFx.HearsCrash"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool HearsCrash(CrashStrength strength, double distance)</code><a class="anchor" href="#VehicleDamageFx.HearsCrash" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a client this far from a crash should be sent it.</p><h4>Parameters</h4><ul class="args"><li><code>strength</code><span>The crash's strength.</span></li><li><code>distance</code><span>Units from the client's pawn to the contact.</span></li></ul><h4>Returns</h4><p>True within <a href="#VehicleDamageFx.CrashHearingRange"><code>CrashHearingRange</code></a>.</p></div></div>
+<div class="member" id="VehicleDamageFx.CrashSound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string? CrashSound(CrashStrength strength, double sample)</code><a class="anchor" href="#VehicleDamageFx.CrashSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>One crash sound for a strength, picked from its variants by a 0-1 sample (Glide picks a random path from the set).</p><h4>Parameters</h4><ul class="args"><li><code>strength</code><span>The layer.</span></li><li><code>sample</code><span>A uniform sample, 0 to 1.</span></li></ul><h4>Returns</h4><p>The sound event's path, or null for none.</p></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="VehicleDamageFx.MinImpactSpeed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MinImpactSpeed</code><a class="anchor" href="#VehicleDamageFx.MinImpactSpeed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Velocity change, units a second, under which a contact makes no sound (CityRP2).</p></div></div>
+<div class="member" id="VehicleDamageFx.HardHitSpeed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double HardHitSpeed</code><a class="anchor" href="#VehicleDamageFx.HardHitSpeed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Velocity change over which a contact is a hard hit (CityRP2).</p></div></div>
+<div class="member" id="VehicleDamageFx.SevereHitSpeed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double SevereHitSpeed</code><a class="anchor" href="#VehicleDamageFx.SevereHitSpeed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Velocity change over which the port adds its deepest crash layer (three times a hard hit) [U] tune by ear.</p></div></div>
+<div class="member" id="VehicleDamageFx.VolumeSpeed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double VolumeSpeed</code><a class="anchor" href="#VehicleDamageFx.VolumeSpeed" aria-label="Link to this member">#</a></div><div class="member-body"><p>The speed that makes a crash sound full volume (<code>speed / 400</code>).</p></div></div>
+<div class="member" id="VehicleDamageFx.PlayerHitSpeed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double PlayerHitSpeed</code><a class="anchor" href="#VehicleDamageFx.PlayerHitSpeed" aria-label="Link to this member">#</a></div><div class="member-body"><p>A contact with a player counts as this speed, so it is never loud (CityRP2).</p></div></div>
+<div class="member" id="VehicleDamageFx.PlayerHitVolumeSpeed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double PlayerHitVolumeSpeed</code><a class="anchor" href="#VehicleDamageFx.PlayerHitVolumeSpeed" aria-label="Link to this member">#</a></div><div class="member-body"><p>A player hit's volume divisor (CityRP2).</p></div></div>
+<div class="member" id="VehicleDamageFx.SoftLevel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int SoftLevel</code><a class="anchor" href="#VehicleDamageFx.SoftLevel" aria-label="Link to this member">#</a></div><div class="member-body"><p>Sound level of a soft hit, dB.</p></div></div>
+<div class="member" id="VehicleDamageFx.HardLevel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int HardLevel</code><a class="anchor" href="#VehicleDamageFx.HardLevel" aria-label="Link to this member">#</a></div><div class="member-body"><p>Sound level of a hard hit, dB.</p></div></div>
+<div class="member" id="VehicleDamageFx.ScrapeDot"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ScrapeDot</code><a class="anchor" href="#VehicleDamageFx.ScrapeDot" aria-label="Link to this member">#</a></div><div class="member-body"><p>A soft hit whose surface faces the travel less than this scrapes (CityRP2).</p></div></div>
+<div class="member" id="VehicleDamageFx.ScrapeOneShotVolume"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ScrapeOneShotVolume</code><a class="anchor" href="#VehicleDamageFx.ScrapeOneShotVolume" aria-label="Link to this member">#</a></div><div class="member-body"><p>The one-shot scrape's volume (CityRP2).</p></div></div>
+<div class="member" id="VehicleDamageFx.EffectPerSpeed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double EffectPerSpeed</code><a class="anchor" href="#VehicleDamageFx.EffectPerSpeed" aria-label="Link to this member">#</a></div><div class="member-body"><p>The impact effect's scale per unit of speed (<code>speed * 0.02</code>).</p></div></div>
+<div class="member" id="VehicleDamageFx.EffectMax"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double EffectMax</code><a class="anchor" href="#VehicleDamageFx.EffectMax" aria-label="Link to this member">#</a></div><div class="member-body"><p>The impact effect's largest scale before the particle size (<code>math.min(..., 6)</code>).</p></div></div>
+<div class="member" id="VehicleDamageFx.CarParticleSize"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double CarParticleSize</code><a class="anchor" href="#VehicleDamageFx.CarParticleSize" aria-label="Link to this member">#</a></div><div class="member-body"><p>A car's <code>CollisionParticleSize</code> (CityRP2).</p></div></div>
+<div class="member" id="VehicleDamageFx.BaseParticleSize"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double BaseParticleSize</code><a class="anchor" href="#VehicleDamageFx.BaseParticleSize" aria-label="Link to this member">#</a></div><div class="member-body"><p>Any other Glide vehicle's, a bike's included (CityRP2).</p></div></div>
+<div class="member" id="VehicleDamageFx.PunchSpeed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double PunchSpeed</code><a class="anchor" href="#VehicleDamageFx.PunchSpeed" aria-label="Link to this member">#</a></div><div class="member-body"><p>The speed that gives the full view punch (<code>speed / 1000</code>).</p></div></div>
+<div class="member" id="VehicleDamageFx.PunchMax"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double PunchMax</code><a class="anchor" href="#VehicleDamageFx.PunchMax" aria-label="Link to this member">#</a></div><div class="member-body"><p>The largest view punch, degrees (<code>* 3</code>).</p></div></div>
+<div class="member" id="VehicleDamageFx.PunchCooldown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double PunchCooldown</code><a class="anchor" href="#VehicleDamageFx.PunchCooldown" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between two view punches from one car (<code>collisionShakeCooldown</code>).</p></div></div>
+<div class="member" id="VehicleDamageFx.ScrapeMinSpeed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ScrapeMinSpeed</code><a class="anchor" href="#VehicleDamageFx.ScrapeMinSpeed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Sliding speed along a contact, units a second, over which the scrape loop runs [U] own figure; CityRP2 had a one-shot only.</p></div></div>
+<div class="member" id="VehicleDamageFx.ScrapeVolumeFloor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ScrapeVolumeFloor</code><a class="anchor" href="#VehicleDamageFx.ScrapeVolumeFloor" aria-label="Link to this member">#</a></div><div class="member-body"><p>The scrape loop's quietest volume.</p></div></div>
+<div class="member" id="VehicleDamageFx.ScrapeFullSpeed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ScrapeFullSpeed</code><a class="anchor" href="#VehicleDamageFx.ScrapeFullSpeed" aria-label="Link to this member">#</a></div><div class="member-body"><p>The sliding speed that gives the loop full volume.</p></div></div>
+<div class="member" id="VehicleDamageFx.ScrapeHoldSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ScrapeHoldSeconds</code><a class="anchor" href="#VehicleDamageFx.ScrapeHoldSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds the scrape loop keeps running after the last sliding contact, so one bump of the wall does not stutter it.</p></div></div>
+<div class="member" id="VehicleDamageFx.SmokeAt"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double SmokeAt</code><a class="anchor" href="#VehicleDamageFx.SmokeAt" aria-label="Link to this member">#</a></div><div class="member-body"><p>Engine health at or under which the engine smokes (<code>if health &gt; 0.6 then return end</code>).</p></div></div>
+<div class="member" id="VehicleDamageFx.ExplosionShakeAmplitude"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ExplosionShakeAmplitude</code><a class="anchor" href="#VehicleDamageFx.ExplosionShakeAmplitude" aria-label="Link to this member">#</a></div><div class="member-body"><p>The explosion's shake at the blast (<code>util.ScreenShake(origin, 5, ...)</code> for a vehicle).</p></div></div>
+<div class="member" id="VehicleDamageFx.ExplosionShakeFrequency"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ExplosionShakeFrequency</code><a class="anchor" href="#VehicleDamageFx.ExplosionShakeFrequency" aria-label="Link to this member">#</a></div><div class="member-body"><p>The explosion's shake frequency, as <code>env_shake</code> reads it.</p></div></div>
+<div class="member" id="VehicleDamageFx.ExplosionShakeSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ExplosionShakeSeconds</code><a class="anchor" href="#VehicleDamageFx.ExplosionShakeSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds the explosion's shake lasts.</p></div></div>
+<div class="member" id="VehicleDamageFx.ExplosionShakeRadius"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ExplosionShakeRadius</code><a class="anchor" href="#VehicleDamageFx.ExplosionShakeRadius" aria-label="Link to this member">#</a></div><div class="member-body"><p>Distance at which the explosion's shake has died away.</p></div></div>
+<div class="member" id="VehicleDamageFx.WheelGibSpeed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double WheelGibSpeed</code><a class="anchor" href="#VehicleDamageFx.WheelGibSpeed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Speed the wheels fly off at when a car explodes, outward from it (<code>dir * 300</code> in <code>ENT:Explode</code>); clients throw them.</p></div></div>
+<div class="member" id="VehicleDamageFx.SoundFolder"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string SoundFolder</code><a class="anchor" href="#VehicleDamageFx.SoundFolder" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the port's own crash sounds live (<code>tools/audio/vehicle_damage.py</code>).</p></div></div>
+<div class="member" id="VehicleDamageFx.LightVariants"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int LightVariants</code><a class="anchor" href="#VehicleDamageFx.LightVariants" aria-label="Link to this member">#</a></div><div class="member-body"><p>The light crash variants (as <code>car_light_1-4</code>).</p></div></div>
+<div class="member" id="VehicleDamageFx.HeavyVariants"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int HeavyVariants</code><a class="anchor" href="#VehicleDamageFx.HeavyVariants" aria-label="Link to this member">#</a></div><div class="member-body"><p>The heavy crash variants.</p></div></div>
+<div class="member" id="VehicleDamageFx.SevereVariants"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int SevereVariants</code><a class="anchor" href="#VehicleDamageFx.SevereVariants" aria-label="Link to this member">#</a></div><div class="member-body"><p>The severe crunch variants.</p></div></div>
+<div class="member" id="VehicleDamageFx.ScrapeSound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ScrapeSound</code><a class="anchor" href="#VehicleDamageFx.ScrapeSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The scrape one-shot.</p></div></div>
+<div class="member" id="VehicleDamageFx.ScrapeLoopSound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ScrapeLoopSound</code><a class="anchor" href="#VehicleDamageFx.ScrapeLoopSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The scrape loop.</p></div></div>
+<div class="member" id="VehicleDamageFx.FireLoopSound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string FireLoopSound</code><a class="anchor" href="#VehicleDamageFx.FireLoopSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The engine fire's loop.</p></div></div>
+<div class="member" id="VehicleDamageFx.ExplosionSound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ExplosionSound</code><a class="anchor" href="#VehicleDamageFx.ExplosionSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The explosion.</p></div></div>
+</section>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

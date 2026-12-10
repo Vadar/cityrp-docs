@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlideBikeBalance · CityRP Documentation</title>
+<meta name="description" content="Glide&#x27;s motorcycle balance (CityRP2): UpdateSteering eases a lean target from the steering at speed, the side slip and a rest lean at a standstill;…">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#section-property">Properties (1)</a></li>
+<li><a href="#section-method">Methods (8)</a></li>
+<li><a href="#section-const">Constants (7)</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><strong>CityRP.Core.Vehicles</strong></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Vehicles</a></div>
+<div class="page-header"><h1>GlideBikeBalance</h1><p class="page-meta"><span class="badge">record</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public sealed record GlideBikeBalance(double TiltForce = 550, double KeepUprightForce = 1500, double KeepUprightDrag = -3)</code></pre></div>
+<p>Glide's motorcycle balance (CityRP2): <code>UpdateSteering</code> eases a lean target from the steering at speed, the side slip and a rest lean at a standstill; <code>OnSimulatePhysics</code> pushes the roll by the target, the bike's tilt against the world's up and its roll rate, while the bike is set to stay upright. Each push is <code>coefficient * mass</code> added to <code>PhysicsSimulate</code>'s angular force as it is (the wheels divide their impulses by the step; this does not), so Source applies it as a torque in kg m2 degrees a second per second against the body's inertia in kg m2 (GMod wiki: <code>PhysObj:ApplyTorqueCenter</code>, <code>PhysObj:GetInertia</code>). The roll it makes is <code>coefficient * mass / inertia</code> degrees a second squared: pass the body's <code>mass / roll inertia</code> per square inch to <a href="#GlideBikeBalance.RollRate"><code>RollRate</code></a>, which turns it to square metres. The lean it settles at is Glide's: <code>sin( roll ) = steerTilt * TiltForce / KeepUprightForce</code> without gravity, a little more with it (<a href="#GlideBikeBalance.SettledLeanDegrees"><code>SettledLeanDegrees</code></a>).</p>
+<p class="declared">Declared in <code>game/Libraries/cityrp.core/Code/Vehicles/GlideBikeBalance.cs</code></p>
+<section class="members"><h2 id="section-property">Properties</h2>
+<div class="member" id="GlideBikeBalance.CriticalMassOverInertia"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double CriticalMassOverInertia</code><a class="anchor" href="#GlideBikeBalance.CriticalMassOverInertia" aria-label="Link to this member">#</a></div><div class="member-body"><p>The smallest mass over roll inertia (per square inch) at which this bike's roll is critically damped: Glide's upright push and its drag make a spring of stiffness <code>KeepUprightForce * m * pi/180</code> and damping <code>-KeepUprightDrag * m</code> (m the mass over inertia in square metres), critical where <code>m = 4 * KeepUprightForce * pi/180 / KeepUprightDrag^2</code>: about 0.0075 for Glide's 1500 and -3. Below it the roll rings, and a fast S-turn's reversal of the lean target overshoots past the far lean and the bike falls.</p></div></div>
+</section>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="GlideBikeBalance.MassOverInertia"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double MassOverInertia(double mass, double rollInertia)</code><a class="anchor" href="#GlideBikeBalance.MassOverInertia" aria-label="Link to this member">#</a></div><div class="member-body"><p>Mass over roll inertia, kept to the range the push stays believable in.</p><h4>Parameters</h4><ul class="args"><li><code>mass</code><span>The body's mass.</span></li><li><code>rollInertia</code><span>The body's moment of inertia about its forward axis, in the same units as mass times inches squared; 0 or less when unknown.</span></li></ul></div></div>
+<div class="member" id="GlideBikeBalance.PushMassOverInertia"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double PushMassOverInertia(double mass, double rollInertia)</code><a class="anchor" href="#GlideBikeBalance.PushMassOverInertia" aria-label="Link to this member">#</a></div><div class="member-body"><p>The mass over roll inertia the host pushes the roll with: the body's own (<a href="#GlideBikeBalance.MassOverInertia"><code>MassOverInertia</code></a>), never under <a href="#GlideBikeBalance.CriticalMassOverInertia"><code>CriticalMassOverInertia</code></a>. A body whose collider is a box far from its mass centre (the converted S1000RR: a 98 x 39 x 33 inch box whose centre is 38 inches above the overridden mass centre) can report a roll inertia ten times a bike's, and with it the push, which the host applies to the roll rate directly, rang through an S-turn and dropped the bike. The lean it settles at does not change.</p><h4>Parameters</h4><ul class="args"><li><code>mass</code><span>The body's mass.</span></li><li><code>rollInertia</code><span>The body's roll inertia, mass times square inches; 0 or less when unknown.</span></li></ul></div></div>
+<div class="member" id="GlideBikeBalance.SteerTilt"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double SteerTilt(double steerTilt, double inputSteer, double sideSlip, double forwardSpeed, double totalSpeed, bool grounded, double dt)</code><a class="anchor" href="#GlideBikeBalance.SteerTilt" aria-label="Link to this member">#</a></div><div class="member-body"><p>The next lean target (Glide's <code>steerTilt</code>), -1 left to 1 right, give or take the slip and rest terms.</p><h4>Parameters</h4><ul class="args"><li><code>steerTilt</code><span>The current target.</span></li><li><code>inputSteer</code><span>The rider's steering, -1 to 1.</span></li><li><code>sideSlip</code><span>The wheels' average side slip, -1 to 1.</span></li><li><code>forwardSpeed</code><span>Speed along the bike, units a second.</span></li><li><code>totalSpeed</code><span>Speed, units a second.</span></li><li><code>grounded</code><span>Any wheel is on the ground.</span></li><li><code>dt</code><span>Seconds since the last step.</span></li></ul></div></div>
+<div class="member" id="GlideBikeBalance.RollAcceleration"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double RollAcceleration(double steerTilt, double upDotRight, double rollRate, bool grounded, double massOverInertia = DefaultMassOverInertia)</code><a class="anchor" href="#GlideBikeBalance.RollAcceleration" aria-label="Link to this member">#</a></div><div class="member-body"><p>The roll acceleration about the bike's forward axis, radians a second squared; positive rolls the right side down.</p><h4>Parameters</h4><ul class="args"><li><code>steerTilt</code><span>The lean target (<a href="#GlideBikeBalance.SteerTilt"><code>SteerTilt</code></a>).</span></li><li><code>upDotRight</code><span>The world's up along the bike's right: negative when the right side is down.</span></li><li><code>rollRate</code><span>The roll rate, radians a second, positive rolling the right side down.</span></li><li><code>grounded</code><span>Any wheel is on the ground.</span></li><li><code>massOverInertia</code><span>The body's mass over its roll inertia, per square inch (<a href="#GlideBikeBalance.MassOverInertia"><code>MassOverInertia</code></a>).</span></li></ul></div></div>
+<div class="member" id="GlideBikeBalance.RollRate"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double RollRate(double steerTilt, double upDotRight, double rollRate, bool grounded, double massOverInertia, double dt)</code><a class="anchor" href="#GlideBikeBalance.RollRate" aria-label="Link to this member">#</a></div><div class="member-body"><p>The roll rate after one step of the push, radians a second: the drag implicitly on the rate the body has (so a stiff body at a long step slows its roll without reversing it), then the lean and upright terms in full (so the lean it holds against gravity is not shrunk).</p><h4>Parameters</h4><ul class="args"><li><code>steerTilt</code><span>The lean target (<a href="#GlideBikeBalance.SteerTilt"><code>SteerTilt</code></a>).</span></li><li><code>upDotRight</code><span>The world's up along the bike's right: negative when the right side is down.</span></li><li><code>rollRate</code><span>The roll rate now, radians a second, positive rolling the right side down.</span></li><li><code>grounded</code><span>Any wheel is on the ground.</span></li><li><code>massOverInertia</code><span>The body's mass over its roll inertia, per square inch (<a href="#GlideBikeBalance.MassOverInertia"><code>MassOverInertia</code></a>).</span></li><li><code>dt</code><span>The step, seconds.</span></li></ul></div></div>
+<div class="member" id="GlideBikeBalance.LeanDegrees"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double LeanDegrees(double steerTilt, GlideBikeBalance bike)</code><a class="anchor" href="#GlideBikeBalance.LeanDegrees" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lean the push settles at for a target, degrees, positive to the right, without gravity.</p><h4>Parameters</h4><ul class="args"><li><code>steerTilt</code><span>The lean target.</span></li><li><code>bike</code><span>The bike's numbers.</span></li></ul></div></div>
+<div class="member" id="GlideBikeBalance.SettledLeanDegrees"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double SettledLeanDegrees(double steerTilt, double gravity, double centreHeight)</code><a class="anchor" href="#GlideBikeBalance.SettledLeanDegrees" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lean the push holds a grounded bike at for a target, degrees, positive to the right; -90 or 90 when gravity beats the upright push. Gravity topples the bike about its tyres' contact line by <code>g h sin( lean )</code> per unit mass, which the push meets with <code>KeepUprightForce sin( lean )</code> in degrees: <code>sin( lean ) = steerTilt * TiltForce / (KeepUprightForce - g h)</code>, g h in m2/s2 taken to degrees. A parked bike (<a href="#GlideBikeBalance.RestTilt"><code>RestTilt</code></a>) stands at this on its stand side, as Glide's does.</p><h4>Parameters</h4><ul class="args"><li><code>steerTilt</code><span>The lean target.</span></li><li><code>gravity</code><span>Gravity, units (inches) a second squared; 0 for the push alone.</span></li><li><code>centreHeight</code><span>The mass centre's height above the tyres' contact line, inches.</span></li></ul></div></div>
+<div class="member" id="GlideBikeBalance.StayUpright"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool StayUpright(bool current, bool hasDriver, double speed)</code><a class="anchor" href="#GlideBikeBalance.StayUpright" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the bike holds itself up (Glide's <code>stayUpright</code>): set while a rider sits on it, cleared when it is left moving faster than 100 units a second (the rider thrown or jumping off), otherwise unchanged. CityRP2 sets it when it spawns a bike (<code>cityrp.vehicle.KeepBikeUpright</code>), so a placed bike starts with it set.</p><h4>Parameters</h4><ul class="args"><li><code>current</code><span>The current setting.</span></li><li><code>hasDriver</code><span>A rider is seated.</span></li><li><code>speed</code><span>Speed, units a second.</span></li></ul></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="GlideBikeBalance.SquareInchesPerSquareMetre"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double SquareInchesPerSquareMetre</code><a class="anchor" href="#GlideBikeBalance.SquareInchesPerSquareMetre" aria-label="Link to this member">#</a></div><div class="member-body"><p>Square inches in a square metre: Source's inertia is in kg m2, the body's here in mass times square inches.</p></div></div>
+<div class="member" id="GlideBikeBalance.DefaultMassOverInertia"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double DefaultMassOverInertia</code><a class="anchor" href="#GlideBikeBalance.DefaultMassOverInertia" aria-label="Link to this member">#</a></div><div class="member-body"><p>Mass over roll inertia (1 per square inch) of a 300 kg box 25 inches wide and 40 tall: used when the body's inertia is not known.</p></div></div>
+<div class="member" id="GlideBikeBalance.MinMassOverInertia"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MinMassOverInertia</code><a class="anchor" href="#GlideBikeBalance.MinMassOverInertia" aria-label="Link to this member">#</a></div><div class="member-body"><p>The smallest mass over inertia used (a radius of gyration of about 45 inches): a very large inertia still lets the push act.</p></div></div>
+<div class="member" id="GlideBikeBalance.MaxMassOverInertia"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MaxMassOverInertia</code><a class="anchor" href="#GlideBikeBalance.MaxMassOverInertia" aria-label="Link to this member">#</a></div><div class="member-body"><p>The largest mass over inertia used (a radius of gyration of about 4.5 inches): a body reporting less inertia is not believed.</p></div></div>
+<div class="member" id="GlideBikeBalance.RestTilt"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double RestTilt</code><a class="anchor" href="#GlideBikeBalance.RestTilt" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lean target a standing bike eases to (Glide's <code>tilt - 0.3</code> under 20 units a second): to the left, the stand side.</p></div></div>
+<div class="member" id="GlideBikeBalance.RollDrag"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double RollDrag</code><a class="anchor" href="#GlideBikeBalance.RollDrag" aria-label="Link to this member">#</a></div><div class="member-body"><p>The bike's own roll drag, a second: Glide's motorcycle <code>AngularDrag</code> is <code>Vector( 0, -2, -6 )</code> (roll, pitch, yaw), so a bike takes no generic roll drag; the upright push's <code>KeepUprightDrag</code> damps the roll.</p></div></div>
+<div class="member" id="GlideBikeBalance.AirTiltShare"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double AirTiltShare</code><a class="anchor" href="#GlideBikeBalance.AirTiltShare" aria-label="Link to this member">#</a></div><div class="member-body"><p>The share of the lean push left while no wheel is on the ground.</p></div></div>
+</section>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CityRP.Core.Community · CityRP Documentation</title>
+<meta name="description" content="The CityRP.Core.Community module.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#Interfaces">Interfaces</a></li>
+<li><a href="#Classes">Classes</a></li>
+<li><a href="#Records">Records</a></li>
+<li><a href="#Enums">Enums</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><strong>CityRP.Core.Community</strong></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Community</h1><p class="page-meta">63 types</p></div>
+<h2 id="Interfaces">Interfaces</h2><div class="type-list">
+<a class="type-item" href="ICommunityOutbox.html"><span class="type-name">ICommunityOutbox</span><p>The only way community sends anything out of the game.</p></a>
+<a class="type-item" href="ICommunityRandom.html"><span class="type-name">ICommunityRandom</span><p>Randomness for community, in CityRP2&#x27;s math.random(min, max) form.</p></a>
+<a class="type-item" href="ICommunityRewards.html"><span class="type-name">ICommunityRewards</span><p>Applies grants that are not tied to a claim row (collectable prizes): all or none, once per key.</p></a>
+<a class="type-item" href="ILoginRewardStore.html"><span class="type-name">ILoginRewardStore</span><p>The login calendar&#x27;s store, on the backend.</p></a>
+<a class="type-item" href="IWebsiteRewardStore.html"><span class="type-name">IWebsiteRewardStore</span><p>The website reward&#x27;s store, on the backend, keyed on the account (bug C6).</p></a>
+</div>
+<h2 id="Classes">Classes</h2><div class="type-list">
+<a class="type-item" href="AchievementDisplay.html"><span class="type-name">AchievementDisplay</span><p>Display data for achievements.</p></a>
+<a class="type-item" href="CollectablePrizes.html"><span class="type-name">CollectablePrizes</span><p>Weighted prize draws (rules 25, 26).</p></a>
+<a class="type-item" href="CollectableService.html"><span class="type-name">CollectableService</span><p>Per-player collectable pacing and pickups.</p></a>
+<a class="type-item" href="CollectableSpawnLog.html"><span class="type-name">CollectableSpawnLog</span><p>Where each player&#x27;s newest collectable spawned (CityRP2), for staff&#x27;s !gotocol &lt;player&gt;.</p></a>
+<a class="type-item" href="CommunityCommands.html"><span class="type-name">CommunityCommands</span><p>The player commands that act only on the caller&#x27;s own machine: /tag (CityRP2), /steamgroup (CityRP2), /map (CityRP2) and the player /settings…</p></a>
+<a class="type-item" href="CommunityData.html"><span class="type-name">CommunityData</span><p>Parses the extracted community data under Assets/data/community.</p></a>
+<a class="type-item" href="CommunityTime.html"><span class="type-name">CommunityTime</span><p>UTC civil dates from unix seconds, without DateOnly or the system clock.</p></a>
+<a class="type-item" href="CommunityTopics.html"><span class="type-name">CommunityTopics</span><p>Outbox topics community writes (brief target design).</p></a>
+<a class="type-item" href="DiscordRelayConfig.html"><span class="type-name">DiscordRelayConfig</span><p>The operator&#x27;s Discord configuration: a bot token and a channel, read from the API&#x27;s environment (never committed, synced or logged).</p></a>
+<a class="type-item" href="DiscordRelayText.html"><span class="type-name">DiscordRelayText</span><p>Shapes outbox notices into Discord messages (CityRP2), neutralising whatever players wrote.</p></a>
+<a class="type-item" href="LoginCalendar.html"><span class="type-name">LoginCalendar</span><p>The login calendar&#x27;s pure rules (CityRP2).</p></a>
+<a class="type-item" href="LoginRewardAdmin.html"><span class="type-name">LoginRewardAdmin</span><p>The developer tools of the login calendar: !loginrewardset &lt;player&gt; &lt;streak_day&gt; [now|ready|expired|unix] and !loginrewardspin &lt;player&gt; &lt;pending_spins&gt; (CityRP2).</p></a>
+<a class="type-item" href="LoginRewardService.html"><span class="type-name">LoginRewardService</span><p>Runs login claims.</p></a>
+<a class="type-item" href="ReferralCommandGate.html"><span class="type-name">ReferralCommandGate</span><p>CityRP2&#x27;s 10-second gate per player and command (_nospaminv, _nospamtokens, and _nospamc shared by /accept and /deny).</p></a>
+<a class="type-item" href="ReferralRedemption.html"><span class="type-name">ReferralRedemption</span><p>In-game redemption of referral tokens (port design for CityRP2&#x27;s out-of-game redemption, owner 2026-12-05).</p></a>
+<a class="type-item" href="ReferralRules.html"><span class="type-name">ReferralRules</span><p>Referral rules from data (brief rules 14-22).</p></a>
+<a class="type-item" href="ReferralText.html"><span class="type-name">ReferralText</span><p>The referral lines players see, as CityRP2 words them (CityRP2).</p></a>
+<a class="type-item" href="SeasonalCalendar.html"><span class="type-name">SeasonalCalendar</span><p>Seasonal event windows (rule 23), in UTC.</p></a>
+<a class="type-item" href="WebsiteRewardService.html"><span class="type-name">WebsiteRewardService</span><p>Runs /claim (rules 11, 12).</p></a>
+<a class="type-item" href="WebsiteRewardText.html"><span class="type-name">WebsiteRewardText</span><p>The website reward&#x27;s player lines, as CityRP2 words them (CityRP2).</p></a>
+</div>
+<h2 id="Records">Records</h2><div class="type-list">
+<a class="type-item" href="AchievementDisplayRow.html"><span class="type-name">AchievementDisplayRow</span><p>One achievement as the F1 menu&#x27;s profile tab shows it (architect decision Q8).</p></a>
+<a class="type-item" href="CollectablePacing.html"><span class="type-name">CollectablePacing</span><p>Collectable spawn pacing (CityRP2).</p></a>
+<a class="type-item" href="CommunityGrant.html"><span class="type-name">CommunityGrant</span><p>One grant.</p></a>
+<a class="type-item" href="DiscordOutbound.html"><span class="type-name">DiscordOutbound</span><p>One message ready for the transport: the content and the only roles it may mention.</p></a>
+<a class="type-item" href="DiscordRelaySettings.html"><span class="type-name">DiscordRelaySettings</span><p>The Discord relay&#x27;s shaping and rate settings (community/discord_relay.json): CityRP2&#x27;s announcement templates (CityRP2) without the connect link, port-chosen chat…</p></a>
+<a class="type-item" href="EventPrize.html"><span class="type-name">EventPrize</span><p>One weighted prize of an event.</p></a>
+<a class="type-item" href="LoginClaimRequest.html"><span class="type-name">LoginClaimRequest</span><p>A claim the backend applies in one transaction: the row&#x27;s compare-and-set and every grant (bug C2, C3).</p></a>
+<a class="type-item" href="LoginClaimResult.html"><span class="type-name">LoginClaimResult</span><p>What a claim did.</p></a>
+<a class="type-item" href="LoginLadder.html"><span class="type-name">LoginLadder</span><p>The login calendar&#x27;s configuration.</p></a>
+<a class="type-item" href="LoginRewardEntry.html"><span class="type-name">LoginRewardEntry</span><p>One entry of a ladder day.</p></a>
+<a class="type-item" href="OutboxNotice.html"><span class="type-name">OutboxNotice</span><p>An outbound notice for Discord or the website, delivered by the backend outbox worker.</p></a>
+<a class="type-item" href="PickupResult.html"><span class="type-name">PickupResult</span><p>What a pickup did.</p></a>
+<a class="type-item" href="ReferralInviteDecision.html"><span class="type-name">ReferralInviteDecision</span><p>The result of DecideInvite.</p></a>
+<a class="type-item" href="ReferralInviteFacts.html"><span class="type-name">ReferralInviteFacts</span><p>What the backend knows when /invite runs.</p></a>
+<a class="type-item" href="ReferralLink.html"><span class="type-name">ReferralLink</span><p>One line of the /referals window.</p></a>
+<a class="type-item" href="ReferralRedeemDecision.html"><span class="type-name">ReferralRedeemDecision</span><p>The result of Decide.</p></a>
+<a class="type-item" href="ReferralRedeemSettings.html"><span class="type-name">ReferralRedeemSettings</span><p>What a referral token pays when redeemed in game (community/referrals.json redeem).</p></a>
+<a class="type-item" href="ReferralRow.html"><span class="type-name">ReferralRow</span><p>One referral row the decision reads.</p></a>
+<a class="type-item" href="ReferralSettings.html"><span class="type-name">ReferralSettings</span><p>Referral constants (community/referrals.json; on as CityRP2, the owner 2026-11-21).</p></a>
+<a class="type-item" href="ReferralTokenLedger.html"><span class="type-name">ReferralTokenLedger</span><p>A player&#x27;s token row: earned (CityRP2) and redeemed in game.</p></a>
+<a class="type-item" href="SeasonalEvent.html"><span class="type-name">SeasonalEvent</span><p>A date-gated seasonal collectable event.</p></a>
+<a class="type-item" href="WebsiteClaimResult.html"><span class="type-name">WebsiteClaimResult</span><p>What a website claim did.</p></a>
+<a class="type-item" href="WebsiteRewardSettings.html"><span class="type-name">WebsiteRewardSettings</span><p>The website link reward.</p></a>
+</div>
+<h2 id="Enums">Enums</h2><div class="type-list">
+<a class="type-item" href="CommunityGrantKind.html"><span class="type-name">CommunityGrantKind</span><p>What a community grant hands out.</p></a>
+<a class="type-item" href="LoginClaimOutcome.html"><span class="type-name">LoginClaimOutcome</span><p>Result of a login claim.</p></a>
+<a class="type-item" href="LoginRewardKind.html"><span class="type-name">LoginRewardKind</span><p>What a login ladder entry hands out (CityRP2).</p></a>
+<a class="type-item" href="PickupOutcome.html"><span class="type-name">PickupOutcome</span><p>Result of a pickup.</p></a>
+<a class="type-item" href="PrizeKind.html"><span class="type-name">PrizeKind</span><p>What a seasonal prize pays.</p></a>
+<a class="type-item" href="ReferralAction.html"><span class="type-name">ReferralAction</span><p>What happens to a referral request.</p></a>
+<a class="type-item" href="ReferralBindOutcome.html"><span class="type-name">ReferralBindOutcome</span><p>What naming a referrer did.</p></a>
+<a class="type-item" href="ReferralInviteOutcome.html"><span class="type-name">ReferralInviteOutcome</span><p>What /invite decided (CityRP2), in CityRP2&#x27;s order.</p></a>
+<a class="type-item" href="ReferralJoinResult.html"><span class="type-name">ReferralJoinResult</span><p>What a target&#x27;s join does to one open request (CityRP2).</p></a>
+<a class="type-item" href="ReferralLinkState.html"><span class="type-name">ReferralLinkState</span><p>How a referral link shows in a player&#x27;s /referals window (CityRP2).</p></a>
+<a class="type-item" href="ReferralRedeemOutcome.html"><span class="type-name">ReferralRedeemOutcome</span><p>What a redemption decided.</p></a>
+<a class="type-item" href="ReferralStatus.html"><span class="type-name">ReferralStatus</span><p>Referral request status, CityRP2&#x27;s numbers without the &quot;bugged&quot; catch-all 4 (bug C9: at most one pending row per target is a constraint).</p></a>
+<a class="type-item" href="ReferralType.html"><span class="type-name">ReferralType</span><p>CityRP2&#x27;s referral request types (CityRP2).</p></a>
+<a class="type-item" href="WebsiteClaimOutcome.html"><span class="type-name">WebsiteClaimOutcome</span><p>Result of a website claim.</p></a>
+<a class="type-item" href="WebsiteClaimState.html"><span class="type-name">WebsiteClaimState</span><p>The website link reward&#x27;s state (CityRP2).</p></a>
+</div>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

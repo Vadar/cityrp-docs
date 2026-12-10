@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CityRP.Core.Weapons · CityRP Documentation</title>
+<meta name="description" content="The CityRP.Core.Weapons module.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#Interfaces">Interfaces</a></li>
+<li><a href="#Classes">Classes</a></li>
+<li><a href="#Records">Records</a></li>
+<li><a href="#Structs">Structs</a></li>
+<li><a href="#Enums">Enums</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><strong>CityRP.Core.Weapons</strong></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Weapons</h1><p class="page-meta">76 types</p></div>
+<h2 id="Interfaces">Interfaces</h2><div class="type-list">
+<a class="type-item" href="IWeaponInventory.html"><span class="type-name">IWeaponInventory</span><p>The inventory as the weapon verbs see it; the adapter implements it over Core.Inventory.</p></a>
+</div>
+<h2 id="Classes">Classes</h2><div class="type-list">
+<a class="type-item" href="ArmourItems.html"><span class="type-name">ArmourItems</span><p>Which items are armour.</p></a>
+<a class="type-item" href="ArmourRules.html"><span class="type-name">ArmourRules</span><p>Kevlar and the law-enforcement default (CityRP2).</p></a>
+<a class="type-item" href="AttachmentChat.html"><span class="type-name">AttachmentChat</span><p>CityRP2 CityRP2: the single combined /me a player emotes when they finish customising a gun, e.g.</p></a>
+<a class="type-item" href="AttachmentChatSession.html"><span class="type-name">AttachmentChatSession</span><p>One customisation session on one gun (CityRP2): per slot, what was fitted when the session first touched it and what is fitted now, in the order the slots were first touched.</p></a>
+<a class="type-item" href="AttachmentMenu.html"><span class="type-name">AttachmentMenu</span><p>The attachment menu the host sends a gun&#x27;s owner (CW&#x27;s customisation menu, behaviour only): every slot, each with the attachments the player has for it.</p></a>
+<a class="type-item" href="AttachmentRules.html"><span class="type-name">AttachmentRules</span><p>Re-fitting attachments to a weapon handed back.</p></a>
+<a class="type-item" href="BackWeaponLayout.html"><span class="type-name">BackWeaponLayout</span><p>One player&#x27;s choice of what is worn where (CityRP2), with the assign rules of bwep.assignSlot and autoFillLongSlots.</p></a>
+<a class="type-item" href="BackWeaponMenu.html"><span class="type-name">BackWeaponMenu</span><p>The /weppos menu (CityRP2): every held gun on CityRP2&#x27;s list with its slot, built by the host from its own record and sent to the…</p></a>
+<a class="type-item" href="BackWeapons.html"><span class="type-name">BackWeapons</span><p>The CityRP2 back-weapon table: classes, slots and offsets (CityRP2).</p></a>
+<a class="type-item" href="DamageRules.html"><span class="type-name">DamageRules</span><p>Damage scaling over hit group, weapon and armour.</p></a>
+<a class="type-item" href="DisarmRules.html"><span class="type-name">DisarmRules</span><p>The player&#x27;s own /disarm (CityRP2): a stand-still wait of Disarm Waiting Time seconds, then WeaponService.Disarm if the player has not moved and CanBeDisarmed…</p></a>
+<a class="type-item" href="DrawRules.html"><span class="type-name">DrawRules</span><p>The draw refusals in CityRP2&#x27;s order (UseWeapon).</p></a>
+<a class="type-item" href="FireControl.html"><span class="type-name">FireControl</span><p>The trigger state of one drawn gun.</p></a>
+<a class="type-item" href="FireModeRules.html"><span class="type-name">FireModeRules</span><p>Fire mode selection.</p></a>
+<a class="type-item" href="HandsRules.html"><span class="type-name">HandsRules</span><p>The hands (CityRP2), every player&#x27;s baseline tool.</p></a>
+<a class="type-item" href="HitGroupRules.html"><span class="type-name">HitGroupRules</span><p>Body-part resolution for a hit whose model reports no hit group (CityRP2).</p></a>
+<a class="type-item" href="OpticsRules.html"><span class="type-name">OpticsRules</span><p>The rules of the two optical tools (CityRP2).</p></a>
+<a class="type-item" href="PendingBox.html"><span class="type-name">PendingBox</span><p>A draw waiting for its ammo box to leave the inventory (security review 2026-11-19, H1): the box&#x27;s rounds are credited, and the weapon given, only once the removal is saved.</p></a>
+<a class="type-item" href="PhysgunColourBook.html"><span class="type-name">PhysgunColourBook</span><p>Each player&#x27;s saved physgun colour name, keyed by 17-digit Steam id (CityRP2).</p></a>
+<a class="type-item" href="PhysgunColours.html"><span class="type-name">PhysgunColours</span><p>The physgun colour palette and the /colour rules (CityRP2).</p></a>
+<a class="type-item" href="PlayerArmour.html"><span class="type-name">PlayerArmour</span><p>A player&#x27;s armour (CityRP2).</p></a>
+<a class="type-item" href="PlayerHit.html"><span class="type-name">PlayerHit</span><p>A hit on a standing player, as plain facts the adapter reads from the engine.</p></a>
+<a class="type-item" href="RubberHit.html"><span class="type-name">RubberHit</span><p>One rubber round landing on a player, as the host sees it.</p></a>
+<a class="type-item" href="RubberPity.html"><span class="type-name">RubberPity</span><p>A target&#x27;s banked misses (CityRP2), pooled across shooters.</p></a>
+<a class="type-item" href="RubberRounds.html"><span class="type-name">RubberRounds</span><p>CityRP2 less_lethals (CityRP2): a rubber round that lands on a player disorients them and rolls for a knockout.</p></a>
+<a class="type-item" href="TriggerGate.html"><span class="type-name">TriggerGate</span><p>The shooter&#x27;s client mirror of CW&#x27;s trigger (WD12).</p></a>
+<a class="type-item" href="VisibleKevlar.html"><span class="type-name">VisibleKevlar</span><p>The visible kevlar vest (CityRP2).</p></a>
+<a class="type-item" href="WeaponCatalog.html"><span class="type-name">WeaponCatalog</span><p>Every weapon, weapon item, ammo type, fire mode and damage tunable, from weapons.json.</p></a>
+<a class="type-item" href="WeaponModelMap.html"><span class="type-name">WeaponModelMap</span><p>The hand-written data/content/weapon-models.json: the visual of every CityRP2 weapon class.</p></a>
+<a class="type-item" href="WeaponPlayer.html"><span class="type-name">WeaponPlayer</span><p>The weapon-relevant part of a player, as plain host-side state.</p></a>
+<a class="type-item" href="WeaponSettings.html"><span class="type-name">WeaponSettings</span><p>Weapon timings and switches.</p></a>
+</div>
+<h2 id="Records">Records</h2><div class="type-list">
+<a class="type-item" href="AmmoDefinition.html"><span class="type-name">AmmoDefinition</span><p>One ammo type and all its spellings.</p></a>
+<a class="type-item" href="ArmourChange.html"><span class="type-name">ArmourChange</span><p>An armour verb&#x27;s result.</p></a>
+<a class="type-item" href="AttachmentDefinition.html"><span class="type-name">AttachmentDefinition</span><p>An attachment&#x27;s definition, from weapons.json (CW&#x27;s attachment data).</p></a>
+<a class="type-item" href="AttachmentMenuSlot.html"><span class="type-name">AttachmentMenuSlot</span><p>One slot of the drawn gun, as the menu lists it.</p></a>
+<a class="type-item" href="AttachmentOption.html"><span class="type-name">AttachmentOption</span><p>One attachment the menu offers.</p></a>
+<a class="type-item" href="AttachmentSlot.html"><span class="type-name">AttachmentSlot</span><p>One attachment slot of a gun.</p></a>
+<a class="type-item" href="AttachResult.html"><span class="type-name">AttachResult</span><p>A fit&#x27;s result.</p></a>
+<a class="type-item" href="BackMenuGun.html"><span class="type-name">BackMenuGun</span><p>One held gun in the /weppos menu: its class, its name and the slot it is in (0 for none).</p></a>
+<a class="type-item" href="BackSlotPose.html"><span class="type-name">BackSlotPose</span><p>One slot&#x27;s pose (CityRP2), in the player-aligned frame of the chest or the pelvis.</p></a>
+<a class="type-item" href="BackWeaponLook.html"><span class="type-name">BackWeaponLook</span><p>What a class shows on the body: its world model and the look the held gun carries.</p></a>
+<a class="type-item" href="BackWeaponView.html"><span class="type-name">BackWeaponView</span><p>A slot to draw on a player, as the host synced it.</p></a>
+<a class="type-item" href="DamageSettings.html"><span class="type-name">DamageSettings</span><p>The damage tunables.</p></a>
+<a class="type-item" href="DrawCheck.html"><span class="type-name">DrawCheck</span><p>A draw decision.</p></a>
+<a class="type-item" href="FireModeDefinition.html"><span class="type-name">FireModeDefinition</span><p>A registered fire mode.</p></a>
+<a class="type-item" href="HitResult.html"><span class="type-name">HitResult</span><p>A resolved hit.</p></a>
+<a class="type-item" href="InventoryChange.html"><span class="type-name">InventoryChange</span><p>The result of an inventory change.</p></a>
+<a class="type-item" href="PendingDraw.html"><span class="type-name">PendingDraw</span><p>A draw in flight.</p></a>
+<a class="type-item" href="PendingDrop.html"><span class="type-name">PendingDrop</span><p>A /drop in flight.</p></a>
+<a class="type-item" href="PendingHolster.html"><span class="type-name">PendingHolster</span><p>A /holster in flight.</p></a>
+<a class="type-item" href="PhysgunColourReply.html"><span class="type-name">PhysgunColourReply</span><p>The outcome of one /colour call.</p></a>
+<a class="type-item" href="PunchInput.html"><span class="type-name">PunchInput</span><p>The facts of one punch, read by the host.</p></a>
+<a class="type-item" href="ToolCarrier.html"><span class="type-name">ToolCarrier</span><p>A tool or utility class held through the one generic carrier: the native prop it shows and what an original model would still add.</p></a>
+<a class="type-item" href="WeaponDefinition.html"><span class="type-name">WeaponDefinition</span><p>A weapon&#x27;s definition, from weapons.json.</p></a>
+<a class="type-item" href="WeaponEvent.html"><span class="type-name">WeaponEvent</span><p>One event.</p></a>
+<a class="type-item" href="WeaponItemRule.html"><span class="type-name">WeaponItemRule</span><p>A weapon item&#x27;s draw facts, from weapons.json.</p></a>
+<a class="type-item" href="WeaponStats.html"><span class="type-name">WeaponStats</span><p>A gun&#x27;s stats after its attachments.</p></a>
+<a class="type-item" href="WeaponTemplate.html"><span class="type-name">WeaponTemplate</span><p>One engine weapon template: the prefab that is spawned, and the native model it shows.</p></a>
+<a class="type-item" href="WeaponVisual.html"><span class="type-name">WeaponVisual</span><p>A CityRP2 weapon class&#x27;s visual: which template it uses, how close the match is, and the tint the model should carry.</p></a>
+</div>
+<h2 id="Structs">Structs</h2><div class="type-list">
+<a class="type-item" href="BinocularProfile.html"><span class="type-name">BinocularProfile</span><p>The zoom numbers of one binoculars class (CityRP2).</p></a>
+<a class="type-item" href="PunchResult.html"><span class="type-name">PunchResult</span><p>What a punch does: its kind, damage, knock-out length and stamina cost.</p></a>
+<a class="type-item" href="RubberResult.html"><span class="type-name">RubberResult</span><p>What one rubber round did.</p></a>
+<a class="type-item" href="TriggerHold.html"><span class="type-name">TriggerHold</span><p>What the shooter&#x27;s client does with its trigger this frame.</p></a>
+</div>
+<h2 id="Enums">Enums</h2><div class="type-list">
+<a class="type-item" href="AttachmentKind.html"><span class="type-name">AttachmentKind</span><p>What an attachment is.</p></a>
+<a class="type-item" href="AttachRefusal.html"><span class="type-name">AttachRefusal</span><p>Why an attachment would not fit.</p></a>
+<a class="type-item" href="BackAssign.html"><span class="type-name">BackAssign</span><p>The outcome of choosing a slot.</p></a>
+<a class="type-item" href="BackSlotKind.html"><span class="type-name">BackSlotKind</span><p>Where a back slot is worn: shoulders and back take long guns, the hips take pistols.</p></a>
+<a class="type-item" href="DrawOutcome.html"><span class="type-name">DrawOutcome</span><p>Why a draw was refused, or that it may go ahead.</p></a>
+<a class="type-item" href="FireDecision.html"><span class="type-name">FireDecision</span><p>What pressing the trigger did.</p></a>
+<a class="type-item" href="HitGroup.html"><span class="type-name">HitGroup</span><p>A body part a bullet hit (the engine&#x27;s hit groups).</p></a>
+<a class="type-item" href="HitOutcome.html"><span class="type-name">HitOutcome</span><p>What became of a hit on a player.</p></a>
+<a class="type-item" href="JobFlags.html"><span class="type-name">JobFlags</span><p>The job facts an item&#x27;s own use rule reads.</p></a>
+<a class="type-item" href="PhysgunColourKind.html"><span class="type-name">PhysgunColourKind</span><p>What Choose decided.</p></a>
+<a class="type-item" href="PunchKind.html"><span class="type-name">PunchKind</span><p>What a punch did.</p></a>
+<a class="type-item" href="WeaponEventKind.html"><span class="type-name">WeaponEventKind</span><p>What the adapter must show or do.</p></a>
+</div>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

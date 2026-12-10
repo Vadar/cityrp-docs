@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Porting method · CityRP Documentation</title>
+<meta name="description" content="How one CityRP2 system becomes one S&amp;Box system.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#three-treatments">Three treatments</a></li>
+<li><a href="#concept-mapping">Concept mapping</a></li>
+<li><a href="#procedure-for-porting-one-system">Procedure for porting one system</a></li>
+<li><a href="#golden-vectors">Golden vectors</a></li>
+<li><a href="#porting-the-tests">Porting the tests</a></li>
+<li><a href="#data-extraction">Data extraction</a></li>
+<li><a href="#what-is-left-behind">What is left behind</a></li>
+<li><a href="#keeping-the-two-games-aligned">Keeping the two games aligned</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details open><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><strong>Porting method</strong></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › <a href="index.html">Design</a></div><div class="page-header"><h1>Porting method</h1><p class="page-meta"><span class="badge">Design</span> Last updated <time datetime="2026-11-15">15 November 2026</time></p></div><article class="prose"><p>How one CityRP2 system becomes one S&amp;Box system. Follow the procedure; use the mapping tables when
+a GMod concept needs a home.</p>
+<h2 id="three-treatments">Three treatments</h2>
+<p>Pick one per system from its class in <span class="unlinked">an internal document</span>.</p>
+<div class="table-wrap"><table><thead><tr><th>Treatment</th><th>For classes</th><th>What happens</th></tr></thead><tbody><tr><td><strong>Re-express</strong></td><td>A, and the rule half of B</td><td>The behaviour is kept exactly. Tests and golden vectors prove parity. Structure follows C# idiom, not the Lua file layout.</td></tr><tr><td><strong>Re-fit</strong></td><td>The engine half of B, and C</td><td>The player-facing behaviour is kept; the mechanism is rebuilt on S&amp;Box (components, physics, Razor). Parity is proven by an in-engine test plan.</td></tr><tr><td><strong>Redesign</strong></td><td>E</td><td>The goal is kept; the approach changes because the GMod mechanism has no place here. Needs a short design note and a human decision before code.</td></tr></tbody></table></div>
+<p>Class D systems are configured on top of the Sandbox fork, not ported. Class O waits for its track.</p>
+<p>Never transliterate Lua line by line. The Lua carries a decade of GMod workarounds; the tests and
+the design docs carry the intent.</p>
+<h2 id="concept-mapping">Concept mapping</h2>
+<div class="table-wrap"><table><thead><tr><th>CityRP2 / GMod</th><th>Here</th></tr></thead><tbody><tr><td>Plugin folder with <code>sv_</code>/<code>cl_</code>/<code>sh_</code> files and CityRP2</td><td>Module: <code>Core.&lt;Area&gt;</code> namespace plus <code>Systems/&lt;Key&gt;/</code> folder, declared in the module manifest</td></tr><tr><td><code>PLUGIN.Dependencies</code>, <code>cityrp.plugin.IsAvailable</code></td><td>Module dependencies, <code>Modules.IsAvailable( key )</code></td></tr><tr><td><code>servers</code>/<code>not_servers</code>/<code>maps</code> conditions</td><td>Server profile module lists</td></tr><tr><td><code>hook.Add</code> / <code>hook.Run</code> on a gamemode event</td><td>Typed event interface; engine events through the adapter</td></tr><tr><td><code>GM:Can&lt;Verb&gt;&lt;Object&gt;</code> default rule with overriding hooks</td><td>Veto event whose default rule is in core; guards run first</td></tr><tr><td><code>net.Start</code>/<code>net.Receive</code> client → server</td><td>Endpoint (<code>Request&lt;Verb&gt;</code> host RPC) with the guard</td></tr><tr><td><code>net.Send(ply)</code> server → one client</td><td>Owner RPC</td></tr><tr><td><code>net.Broadcast</code> event</td><td>Broadcast RPC from the host</td></tr><tr><td><code>cityrp.network</code> var, entity scope</td><td><code>[Sync( SyncFlags.FromHost )]</code> property on a component</td></tr><tr><td><code>cityrp.network</code> var, LocalPlayer scope; <code>setLocalPlayerVariable</code></td><td>Owner-private state</td></tr><tr><td><code>SetNSVar</code> / <code>GetNSVar</code></td><td>Public synced property on the player's state component</td></tr><tr><td><code>:Filter()</code>, <code>:SendPVS()</code> recipients</td><td>Network visibility on the object</td></tr><tr><td>SENT (<code>ENT</code>)</td><td>Prefab with components</td></tr><tr><td>SWEP</td><td>Weapon component on an item prefab, following the Sandbox weapon bases</td></tr><tr><td><code>ITEM:New(...)</code> chain</td><td>JSON definition; <code>ITEM</code> callbacks become a named behaviour class</td></tr><tr><td><code>cityrp.item.register</code> legacy bases</td><td>Same JSON definitions; base items are abstract and cannot be obtained</td></tr><tr><td><code>cityrp.team.add</code></td><td>JSON job definition, saved by job key</td></tr><tr><td>Access string of tag letters</td><td>Named permissions; the old letter is kept as an alias in data for traceability</td></tr><tr><td><code>cityrp.command.add</code> / <code>cityrp.acommands.AddCommand</code></td><td><code>Core.Commands</code> registration with the same mandatory metadata</td></tr><tr><td><code>cityrp.layers</code>, <code>cityrp.limits</code></td><td><code>Core.Layers</code>, <code>Core.Limits</code>, same design</td></tr><tr><td><code>cityrp.timedAction</code></td><td><code>Core.TimedActions</code> plus a HUD ring</td></tr><tr><td><code>cityrp.logs.add</code> (audit) / <code>cityrp.logging</code> (diagnostic)</td><td><code>IAuditLog</code> / <code>IDiagnostics</code></td></tr><tr><td><code>DB_MAIN:Run</code>, <code>QueryParams</code></td><td>A backend call through <code>IPersistence</code>; SQL exists only in the backend</td></tr><tr><td><code>timer.Simple</code>, <code>timer.Create</code></td><td>Host-clock scheduling through <code>IClock</code>; engine timers only in the adapter</td></tr><tr><td><code>IsValid(ent)</code> re-check in async callbacks</td><td>Re-validate after every <code>await</code> on the host; the same rule, enforced by review and tests</td></tr><tr><td><code>ply:Notify</code>, <code>cityrp.player.notifyAll</code></td><td><code>INotifier</code> → owner or broadcast RPC</td></tr><tr><td>Derma panel, <code>Paint</code></td><td>Razor panel with SCSS from the kit</td></tr><tr><td><code>cityrp.ui.Scale</code>, scaled fonts</td><td>SCSS units and one scale variable driven by the player setting</td></tr><tr><td><code>cam.Start3D2D</code> world UI</td><td>World panel</td></tr><tr><td><code>util.TraceLine</code></td><td>Scene trace in the adapter; core receives the result as plain data</td></tr><tr><td>ConVars, <code>sbox_max*</code></td><td>Server settings and the limits registry</td></tr><tr><td><code>ENV:Get</code></td><td>Server environment read in host services</td></tr><tr><td>Sandbox spawn menu, toolgun, tool addons</td><td>The Sandbox fork</td></tr><tr><td>Simple Prop Protection, CPPI</td><td>A CityRP prop-protection system on Sandbox's <code>Ownable</code> and tool events</td></tr><tr><td>Glide, Photon</td><td>Vehicle track on Sandbox's vehicle base</td></tr><tr><td><code>antihack</code>, <code>screengrab</code></td><td>Host-side detection (<span class="unlinked">an internal document</span>)</td></tr><tr><td>tmysql4, mysqloo, cryptopp, zlib_b64</td><td>Backend and .NET base library</td></tr></tbody></table></div>
+<h2 id="procedure-for-porting-one-system">Procedure for porting one system</h2>
+<p>One ticket, one session per numbered step where the step is large. Each step ends on a checkable
+criterion; stop there and hand off.</p>
+<ol><li><strong>Brief.</strong> Read or write <code>(redacted)&lt;system&gt;.md</code> from the template.
+<em>Done when</em> every section of the template is filled from the Lua source and its docs, and every
+entry point has a <code>file:line</code>.</li><li><strong>Decisions.</strong> List behaviours that will deliberately differ (GMod workarounds, dead features, known bugs) in the brief's divergence table.
+<em>Done when</em> each divergence has a reason, and each class E item has a human decision recorded.</li><li><strong>Data.</strong> Run or extend the extractors so the system's definitions exist in <code>Assets/data/</code> and validate against their schema.
+<em>Done when</em> the extracted count matches the count in the brief and validation passes.</li><li><strong>Tests red.</strong> Port the system's CityRP2 unit tests to xUnit against the intended core API; add golden vectors for pure functions; add property tests for any conservation rule.
+<em>Done when</em> the tests compile and fail for the right reason.</li><li><strong>Core green.</strong> Implement in <code>CityRP.Core</code> until the tests pass.
+<em>Done when</em> <code>dotnet test</code> is green and no test was weakened to get there.</li><li><strong>Backend.</strong> Add contracts, routes, SQL and a migration if the system persists; integration tests against MariaDB.
+<em>Done when</em> integration tests pass, including replay and concurrency cases.</li><li><strong>Adapter.</strong> Add the system, components, endpoints and events; wire content loading.
+<em>Done when</em> the project compiles in the editor (<code>LastCompileSucceeded</code>), endpoints pass their hostile-client tests, and the in-engine smoke check for the system passes.</li><li><strong>UI.</strong> Build the panels from the UX note in the brief, using the kit.
+<em>Done when</em> <code>ui_screenshot</code> output matches the brief's layout at three scales and no panel holds a rule.</li><li><strong>Review.</strong> Standards pass, spec pass against the brief, security pass (<span class="unlinked">an internal document</span>).
+<em>Done when</em> every finding is fixed or recorded as accepted with a reason.</li><li><strong>Close.</strong> Update the brief's status table, the symbol index, and <span class="unlinked">an internal document</span> for anything left unverified. Write the in-engine test plan for a human playtester.
+<em>Done when</em> the PR description lists what could not be tested without people.</li></ol>
+<p>A class A system usually stops needing the engine after step 6 until step 7 is short. A class C
+system spends most of its effort in steps 7 and 8.</p>
+<h2 id="golden-vectors">Golden vectors</h2>
+<p>For pure functions the Lua implementation itself is the oracle.</p>
+<ol><li>A tool under <code>tools/extract/</code> loads the Lua function through <code>lupa</code> with stubbed globals, as CityRP2's own test tooling does.</li><li>It runs the function over recorded and generated inputs and writes input and output pairs as JSON.</li><li>An xUnit theory replays every pair against the C# implementation.</li></ol>
+<p>Good candidates: item meta encode and decode, stack matching, layer combine rules, limit resolution,
+weight and space, money parsing, access decomposition, name sanitising, plate formats, price and
+salary formulas, MESKA progression curves.</p>
+<p>A golden vector that encodes a known CityRP2 bug is moved to the divergence table and inverted.</p>
+<h2 id="porting-the-tests">Porting the tests</h2>
+<div class="table-wrap"><table><thead><tr><th>CityRP2 suite</th><th>Becomes</th></tr></thead><tbody><tr><td><code>lua/tests/cityrp2</code> (unit, 195 files)</td><td>xUnit cases in <code>core/CityRP.Core.Tests</code>, one class per original file, original case names kept in a trait</td></tr><tr><td><code>lua/tests/cityrp2_integration</code> (43 files)</td><td>Backend integration tests for database behaviour; in-engine checks for the rest</td></tr><tr><td><code>lua/tests/cityrp2_client</code> (36 files)</td><td>UI checks through <code>sbox-cli</code> <code>ui_*</code> tools, or dropped where they test Derma mechanics</td></tr><tr><td>Fixtures that fake entities</td><td>Plain data passed to core; the need for fake engine objects is the sign a rule sits in the wrong layer</td></tr></tbody></table></div>
+<p>Record for each original test file: ported, replaced (by what), or dropped (why). The brief holds that table.</p>
+<h2 id="data-extraction">Data extraction</h2>
+<div class="table-wrap"><table><thead><tr><th>Extractor</th><th>Reads</th><th>Writes</th></tr></thead><tbody><tr><td>Items</td><td><code>core/items/**</code> through a stub <code>ITEM</code> builder and stub legacy register</td><td><code>items.json</code>, plus a list of items whose callbacks need a behaviour class</td></tr><tr><td>Jobs</td><td><code>cityrp.team.add</code> calls in CityRP2</td><td><code>jobs.json</code></td></tr><tr><td>Loadouts</td><td>CityRP2</td><td><code>loadouts.json</code></td></tr><tr><td>Commands</td><td>Both registration APIs</td><td><code>commands.json</code> (name, prefix, access, syntax, tip, category, source file)</td></tr><tr><td>Access</td><td><code>cityrp.accessnames</code>, default access string</td><td><code>permissions.json</code></td></tr><tr><td>Limits</td><td><code>cityrp.limits</code> registrations and <code>docs/limits.md</code></td><td><code>limits.json</code></td></tr><tr><td>Configuration</td><td>CityRP2, server profile files</td><td><code>profiles/*.json</code></td></tr><tr><td>UI tokens</td><td>CityRP2 colours, <code>docs/ui-style.md</code></td><td><code>_tokens.scss</code></td></tr></tbody></table></div>
+<p>Extractors are rerunnable and deterministic. Their output is reviewed once, then becomes the source
+of truth; later CityRP2 changes are pulled by re-running and diffing.</p>
+<h2 id="what-is-left-behind">What is left behind</h2>
+<ul><li>Superseded code: scoreboard versions no server selects (five exist, chosen per server), the unused antihack file check, backup and copy tables.</li><li>GMod workarounds: realm guards, hook-order defences, <code>IsValid</code> storms around engine quirks, C-style operator clean-ups.</li><li>Vendored addon internals. Their player-facing function is listed in the brief and rebuilt only where players rely on it.</li><li>Dev tooling tied to GLua (glualint, LuaLS doc pipeline, GLuaTest).</li></ul>
+<h2 id="keeping-the-two-games-aligned">Keeping the two games aligned</h2>
+<p>CityRP2 stays live and keeps changing. Until a cut-over decision:</p>
+<ul><li>Record the CityRP2 commit each brief was written against.</li><li>Before a system's port closes, diff CityRP2 from that commit for the system's files and fold in behaviour changes.</li><li>A monthly pass re-runs the extractors and reports data drift.</li><li>Player data is not migrated by default (separate economy). Any carry-over of entitlements such as membership or playtime is a product decision listed in <span class="unlinked">an internal document</span>.</li></ul></article>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

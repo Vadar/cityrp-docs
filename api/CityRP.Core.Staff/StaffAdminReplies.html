@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StaffAdminReplies · CityRP Documentation</title>
+<meta name="description" content="What the full staff set tells the actor.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#section-method">Methods (22)</a></li>
+<li><a href="#section-const">Constants (52)</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><strong>CityRP.Core.Staff</strong></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Staff</a></div>
+<div class="page-header"><h1>StaffAdminReplies</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public static class StaffAdminReplies</code></pre></div>
+<p>What the full staff set tells the actor.</p>
+<p class="declared">Declared in <code>game/Libraries/cityrp.core/Code/Staff/StaffAdminReplies.cs</code></p>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="StaffAdminReplies.FakeLeave"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string FakeLeave(string name, string steamId)</code><a class="anchor" href="#StaffAdminReplies.FakeLeave" aria-label="Link to this member">#</a></div><div class="member-body"><p>The line <code>!fdisc</code> shows everyone (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>name</code><span>The actor's name.</span></li><li><code>steamId</code><span>The actor's Steam ID.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.FakeLeave-2"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string FakeLeave(string name, string steamId, string word)</code><a class="anchor" href="#StaffAdminReplies.FakeLeave-2" aria-label="Link to this member">#</a></div><div class="member-body"><p>The line <code>!fdisc</code> shows for a reason word (CityRP2): <code>timeout</code>, <code>steam</code>, <code>error</code>, or the default; <code>join</code> is <a href="#StaffAdminReplies.FakeJoin"><code>FakeJoin</code></a>.</p><h4>Parameters</h4><ul class="args"><li><code>name</code><span>The actor's name.</span></li><li><code>steamId</code><span>The actor's Steam ID.</span></li><li><code>word</code><span>The word typed, lower case; anything unknown is the default reason.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.FakeJoin"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string FakeJoin(string name, string steamId)</code><a class="anchor" href="#StaffAdminReplies.FakeJoin" aria-label="Link to this member">#</a></div><div class="member-body"><p>The line <code>!fdisc join</code> shows (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>name</code><span>The actor's name.</span></li><li><code>steamId</code><span>The actor's Steam ID.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.NoBillboards"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string NoBillboards(string name)</code><a class="anchor" href="#StaffAdminReplies.NoBillboards" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!clearbillboards</code> on a player with none (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>name</code><span>The player.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.SizeSet"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string SizeSet(string size)</code><a class="anchor" href="#StaffAdminReplies.SizeSet" aria-label="Link to this member">#</a></div><div class="member-body"><p>The target's line after <code>!elf</code> (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>size</code><span>The size word.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.MemberEcho"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string MemberEcho(string actor, bool grant, string target)</code><a class="anchor" href="#StaffAdminReplies.MemberEcho" aria-label="Link to this member">#</a></div><div class="member-body"><p>The echo of <code>!member</code> (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>Who acted.</span></li><li><code>grant</code><span>Granted or revoked.</span></li><li><code>target</code><span>The player.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.NotAllSaved"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string NotAllSaved(int failed, int players)</code><a class="anchor" href="#StaffAdminReplies.NotAllSaved" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!dsave</code> when the backend did not confirm some writes.</p><h4>Parameters</h4><ul class="args"><li><code>failed</code><span>How many players failed.</span></li><li><code>players</code><span>How many were online.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.QueuePriority"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string QueuePriority(string id)</code><a class="anchor" href="#StaffAdminReplies.QueuePriority" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!pq</code> done (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The SteamID.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.NoRoom"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string NoRoom(string name)</code><a class="anchor" href="#StaffAdminReplies.NoRoom" aria-label="Link to this member">#</a></div><div class="member-body"><p>A grant the target has no room for.</p><h4>Parameters</h4><ul class="args"><li><code>name</code><span>The target.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.CannotSetLimit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string CannotSetLimit(string type)</code><a class="anchor" href="#StaffAdminReplies.CannotSetLimit" aria-label="Link to this member">#</a></div><div class="member-body"><p>A limit type the actor may not adjust.</p><h4>Parameters</h4><ul class="args"><li><code>type</code><span>The type.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.AlreadyOn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string AlreadyOn(string what)</code><a class="anchor" href="#StaffAdminReplies.AlreadyOn" aria-label="Link to this member">#</a></div><div class="member-body"><p>A state already set.</p><h4>Parameters</h4><ul class="args"><li><code>what</code><span>The state, such as <code>Stealth</code>.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.AlreadyOff"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string AlreadyOff(string what)</code><a class="anchor" href="#StaffAdminReplies.AlreadyOff" aria-label="Link to this member">#</a></div><div class="member-body"><p>A state already clear.</p><h4>Parameters</h4><ul class="args"><li><code>what</code><span>The state.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.BadHealth"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string BadHealth(int max)</code><a class="anchor" href="#StaffAdminReplies.BadHealth" aria-label="Link to this member">#</a></div><div class="member-body"><p>A health value out of range.</p><h4>Parameters</h4><ul class="args"><li><code>max</code><span>The highest allowed.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.BadVehicleHealth"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string BadVehicleHealth(int max)</code><a class="anchor" href="#StaffAdminReplies.BadVehicleHealth" aria-label="Link to this member">#</a></div><div class="member-body"><p>A vehicle health value out of range.</p><h4>Parameters</h4><ul class="args"><li><code>max</code><span>The highest allowed.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.NotANumber"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string NotANumber(string arg)</code><a class="anchor" href="#StaffAdminReplies.NotANumber" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!carhp</code> with an argument that is not a number (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>arg</code><span>The argument as typed.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.NotAPercent"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string NotAPercent(string arg)</code><a class="anchor" href="#StaffAdminReplies.NotAPercent" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!carfuel</code> with an argument that is not a percent (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>arg</code><span>The argument as typed.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.PromoOverlaps"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string PromoOverlaps(long id)</code><a class="anchor" href="#StaffAdminReplies.PromoOverlaps" aria-label="Link to this member">#</a></div><div class="member-body"><p>A window that overlaps another (<code>:411</code>).</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The window overlapped.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.PromoAdded"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string PromoAdded(long id, long starts, long ends, System.TimeSpan offset)</code><a class="anchor" href="#StaffAdminReplies.PromoAdded" aria-label="Link to this member">#</a></div><div class="member-body"><p>A window saved (<code>:429</code>).</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>Its id.</span></li><li><code>starts</code><span>Unix start.</span></li><li><code>ends</code><span>Unix end.</span></li><li><code>offset</code><span>The server's UTC offset.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.PromoStopped"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string PromoStopped(long id)</code><a class="anchor" href="#StaffAdminReplies.PromoStopped" aria-label="Link to this member">#</a></div><div class="member-body"><p>The running window ended by <code>stop</code>; CityRP2 says nothing here and the end broadcast follows.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The window.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.PromoCancelled"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string PromoCancelled(long id)</code><a class="anchor" href="#StaffAdminReplies.PromoCancelled" aria-label="Link to this member">#</a></div><div class="member-body"><p>A cancel answered (<code>:476</code>).</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The window.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.PromoRefused"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string PromoRefused(CityRP.Core.Contracts.PremiumPromoResponse r)</code><a class="anchor" href="#StaffAdminReplies.PromoRefused" aria-label="Link to this member">#</a></div><div class="member-body"><p>A refused or unanswered promo write.</p><h4>Parameters</h4><ul class="args"><li><code>r</code><span>The answer, or null.</span></li></ul></div></div>
+<div class="member" id="StaffAdminReplies.OneMap"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string OneMap(string map)</code><a class="anchor" href="#StaffAdminReplies.OneMap" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!map</code> naming another map: the port's servers run one map, so CityRP2's change of level has nothing to change to.</p><h4>Parameters</h4><ul class="args"><li><code>map</code><span>The running map.</span></li></ul></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="StaffAdminReplies.UnknownItem"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string UnknownItem</code><a class="anchor" href="#StaffAdminReplies.UnknownItem" aria-label="Link to this member">#</a></div><div class="member-body"><p>An item id not in the catalogue.</p></div></div>
+<div class="member" id="StaffAdminReplies.NotLookingAtBillboard"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NotLookingAtBillboard</code><a class="anchor" href="#StaffAdminReplies.NotLookingAtBillboard" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!clearbillboard</code> with no billboard under the crosshair (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.BadContraCount"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BadContraCount</code><a class="anchor" href="#StaffAdminReplies.BadContraCount" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!contra</code> with a count that is not a whole number from 0 to 10000, or with nothing to give.</p></div></div>
+<div class="member" id="StaffAdminReplies.TakeRefused"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string TakeRefused</code><a class="anchor" href="#StaffAdminReplies.TakeRefused" aria-label="Link to this member">#</a></div><div class="member-body"><p>A take the target could not cover. Says nothing about what they hold (feature rule 1).</p></div></div>
+<div class="member" id="StaffAdminReplies.BadMoney"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BadMoney</code><a class="anchor" href="#StaffAdminReplies.BadMoney" aria-label="Link to this member">#</a></div><div class="member-body"><p>A money amount that is not a whole number above zero.</p></div></div>
+<div class="member" id="StaffAdminReplies.MoneyRefused"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string MoneyRefused</code><a class="anchor" href="#StaffAdminReplies.MoneyRefused" aria-label="Link to this member">#</a></div><div class="member-body"><p>The ledger refused a money move (a take below zero, or a balance at its ceiling).</p></div></div>
+<div class="member" id="StaffAdminReplies.Offline"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Offline</code><a class="anchor" href="#StaffAdminReplies.Offline" aria-label="Link to this member">#</a></div><div class="member-body"><p>A target not on this server.</p></div></div>
+<div class="member" id="StaffAdminReplies.UnknownLimit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string UnknownLimit</code><a class="anchor" href="#StaffAdminReplies.UnknownLimit" aria-label="Link to this member">#</a></div><div class="member-body"><p>An unregistered limit type.</p></div></div>
+<div class="member" id="StaffAdminReplies.OnOff"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string OnOff</code><a class="anchor" href="#StaffAdminReplies.OnOff" aria-label="Link to this member">#</a></div><div class="member-body"><p>An argument that is not on or off.</p></div></div>
+<div class="member" id="StaffAdminReplies.EnableDisable"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string EnableDisable</code><a class="anchor" href="#StaffAdminReplies.EnableDisable" aria-label="Link to this member">#</a></div><div class="member-body"><p>An argument that is not enable or disable.</p></div></div>
+<div class="member" id="StaffAdminReplies.EventServerOnly"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string EventServerOnly</code><a class="anchor" href="#StaffAdminReplies.EventServerOnly" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!eventnotify</code> away from the event server.</p></div></div>
+<div class="member" id="StaffAdminReplies.UnknownJob"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string UnknownJob</code><a class="anchor" href="#StaffAdminReplies.UnknownJob" aria-label="Link to this member">#</a></div><div class="member-body"><p>A job that does not resolve.</p></div></div>
+<div class="member" id="StaffAdminReplies.BadName"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BadName</code><a class="anchor" href="#StaffAdminReplies.BadName" aria-label="Link to this member">#</a></div><div class="member-body"><p>A name that is blank or over 32 characters.</p></div></div>
+<div class="member" id="StaffAdminReplies.NameSeparators"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NameSeparators</code><a class="anchor" href="#StaffAdminReplies.NameSeparators" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!rpname</code> with a semicolon or line break (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.BadRpName"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BadRpName</code><a class="anchor" href="#StaffAdminReplies.BadRpName" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!rpname</code> with a name the character name rule refuses; the reply the player's own rename gives.</p></div></div>
+<div class="member" id="StaffAdminReplies.FakeNameTooLong"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string FakeNameTooLong</code><a class="anchor" href="#StaffAdminReplies.FakeNameTooLong" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!fakename</code> over 32 characters (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.LeaderDemoteReason"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string LeaderDemoteReason</code><a class="anchor" href="#StaffAdminReplies.LeaderDemoteReason" aria-label="Link to this member">#</a></div><div class="member-body"><p>A leader's <code>/demote</code> without a reason (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.NoTargetFound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NoTargetFound</code><a class="anchor" href="#StaffAdminReplies.NoTargetFound" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!gotov</code> when the target has no vehicle out (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.NoWeedPotsFound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NoWeedPotsFound</code><a class="anchor" href="#StaffAdminReplies.NoWeedPotsFound" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2 <code>!gotowp</code> when the target owns no weed pots.</p></div></div>
+<div class="member" id="StaffAdminReplies.NoContrabandFound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NoContrabandFound</code><a class="anchor" href="#StaffAdminReplies.NoContrabandFound" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2 <code>!gotoc</code> when the target owns none.</p></div></div>
+<div class="member" id="StaffAdminReplies.NotInVehicle"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NotInVehicle</code><a class="anchor" href="#StaffAdminReplies.NotInVehicle" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!carfuel</code> or <code>!carhp</code> outside a vehicle (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.BotsOnly"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BotsOnly</code><a class="anchor" href="#StaffAdminReplies.BotsOnly" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!forcesay</code> or <code>!forceemote</code> on a human.</p></div></div>
+<div class="member" id="StaffAdminReplies.NeedPhase"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NeedPhase</code><a class="anchor" href="#StaffAdminReplies.NeedPhase" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!beam</code> while not phased.</p></div></div>
+<div class="member" id="StaffAdminReplies.OnOffToggle"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string OnOffToggle</code><a class="anchor" href="#StaffAdminReplies.OnOffToggle" aria-label="Link to this member">#</a></div><div class="member-body"><p>A <code>!stealth</code> argument that is not on, off or toggle.</p></div></div>
+<div class="member" id="StaffAdminReplies.StealthOn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string StealthOn</code><a class="anchor" href="#StaffAdminReplies.StealthOn" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!stealth on</code> (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.StealthOff"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string StealthOff</code><a class="anchor" href="#StaffAdminReplies.StealthOff" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!stealth off</code> (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.BeamHidden"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BeamHidden</code><a class="anchor" href="#StaffAdminReplies.BeamHidden" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!beam</code> hiding the beam (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.BeamShown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BeamShown</code><a class="anchor" href="#StaffAdminReplies.BeamShown" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!beam</code> showing it again (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.GhostsHidden"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string GhostsHidden</code><a class="anchor" href="#StaffAdminReplies.GhostsHidden" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!ghosts</code> hiding them (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.GhostsShown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string GhostsShown</code><a class="anchor" href="#StaffAdminReplies.GhostsShown" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!ghosts</code> showing them (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.NoStaffOnline"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NoStaffOnline</code><a class="anchor" href="#StaffAdminReplies.NoStaffOnline" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!admins</code> with no staff online.</p></div></div>
+<div class="member" id="StaffAdminReplies.MemberGranted"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string MemberGranted</code><a class="anchor" href="#StaffAdminReplies.MemberGranted" aria-label="Link to this member">#</a></div><div class="member-body"><p>The target's line after <code>!member</code> grants (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.MemberRevoked"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string MemberRevoked</code><a class="anchor" href="#StaffAdminReplies.MemberRevoked" aria-label="Link to this member">#</a></div><div class="member-body"><p>The target's line after <code>!member</code> revokes (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.AllSaved"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string AllSaved</code><a class="anchor" href="#StaffAdminReplies.AllSaved" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!dsave</code> once every online player's writes are confirmed.</p></div></div>
+<div class="member" id="StaffAdminReplies.BadColour"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BadColour</code><a class="anchor" href="#StaffAdminReplies.BadColour" aria-label="Link to this member">#</a></div><div class="member-body"><p>A colour that is not three numbers from 0 to 255.</p></div></div>
+<div class="member" id="StaffAdminReplies.BadSize"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BadSize</code><a class="anchor" href="#StaffAdminReplies.BadSize" aria-label="Link to this member">#</a></div><div class="member-body"><p>A size that is not normal, small or smaller.</p></div></div>
+<div class="member" id="StaffAdminReplies.BadFuel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BadFuel</code><a class="anchor" href="#StaffAdminReplies.BadFuel" aria-label="Link to this member">#</a></div><div class="member-body"><p>A fuel value out of range.</p></div></div>
+<div class="member" id="StaffAdminReplies.BadScoreboard"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BadScoreboard</code><a class="anchor" href="#StaffAdminReplies.BadScoreboard" aria-label="Link to this member">#</a></div><div class="member-body"><p>An unknown scoreboard version.</p></div></div>
+<div class="member" id="StaffAdminReplies.NoJoinQueue"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NoJoinQueue</code><a class="anchor" href="#StaffAdminReplies.NoJoinQueue" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!pq</code> on a server with no join queue.</p></div></div>
+<div class="member" id="StaffAdminReplies.BadHubOpacity"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BadHubOpacity</code><a class="anchor" href="#StaffAdminReplies.BadHubOpacity" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!adminhub opacity</code> without a number (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.BadHubRows"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BadHubRows</code><a class="anchor" href="#StaffAdminReplies.BadHubRows" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!adminhub rows</code> without a number (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.EspOn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string EspOn</code><a class="anchor" href="#StaffAdminReplies.EspOn" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!esp</code> turning help on (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.EspOff"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string EspOff</code><a class="anchor" href="#StaffAdminReplies.EspOff" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!esp</code> turning help off (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.EspNlrOn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string EspNlrOn</code><a class="anchor" href="#StaffAdminReplies.EspNlrOn" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!esp nlr</code> turning the markers on (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.EspNlrOff"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string EspNlrOff</code><a class="anchor" href="#StaffAdminReplies.EspNlrOff" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!esp nlr</code> turning the markers off (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.OpenClose"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string OpenClose</code><a class="anchor" href="#StaffAdminReplies.OpenClose" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!adminhub</code> with neither open nor close.</p></div></div>
+<div class="member" id="StaffAdminReplies.ActivateDeactivate"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ActivateDeactivate</code><a class="anchor" href="#StaffAdminReplies.ActivateDeactivate" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!passivemode</code> with neither activate nor deactivate.</p></div></div>
+<div class="member" id="StaffAdminReplies.PromoOver"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string PromoOver</code><a class="anchor" href="#StaffAdminReplies.PromoOver" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!freepremium</code> with a window that ends before now (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.PromoNoneRunning"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string PromoNoneRunning</code><a class="anchor" href="#StaffAdminReplies.PromoNoneRunning" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!freepremium stop</code> with nothing running (<code>:457</code>).</p></div></div>
+<div class="member" id="StaffAdminReplies.NotRestarting"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NotRestarting</code><a class="anchor" href="#StaffAdminReplies.NotRestarting" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!cancelrestart</code> with no auto-restart counting down (CityRP2).</p></div></div>
+<div class="member" id="StaffAdminReplies.RestartAlreadyPending"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string RestartAlreadyPending</code><a class="anchor" href="#StaffAdminReplies.RestartAlreadyPending" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!serverrestart</code> or <code>!map</code> while a restart counts down. CityRP2 restarted the 20 minutes from the top; here the running countdown stands (one clock for every player's warnings), and the command that stops it is named.</p></div></div>
+<div class="member" id="StaffAdminReplies.MapReloadPending"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string MapReloadPending</code><a class="anchor" href="#StaffAdminReplies.MapReloadPending" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!serverrestart</code> while a <code>!map</code> reload is pending.</p></div></div>
+</section>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

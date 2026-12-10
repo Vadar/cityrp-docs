@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CityRP.Core.Law · CityRP Documentation</title>
+<meta name="description" content="The CityRP.Core.Law module.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#Interfaces">Interfaces</a></li>
+<li><a href="#Classes">Classes</a></li>
+<li><a href="#Records">Records</a></li>
+<li><a href="#Enums">Enums</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><strong>CityRP.Core.Law</strong></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Law</h1><p class="page-meta">85 types</p></div>
+<h2 id="Interfaces">Interfaces</h2><div class="type-list">
+<a class="type-item" href="IFleetDirectory.html"><span class="type-name">IFleetDirectory</span><p>The spawned vehicles.</p></a>
+<a class="type-item" href="ILawRandom.html"><span class="type-name">ILawRandom</span><p>Randomness for the law rules (the cell pick).</p></a>
+<a class="type-item" href="IPropertyDirectory.html"><span class="type-name">IPropertyDirectory</span><p>The properties the address list searches.</p></a>
+<a class="type-item" href="ISearchCatalog.html"><span class="type-name">ISearchCatalog</span><p>What the search reads about the weapon classes it lists.</p></a>
+<a class="type-item" href="IStatuteStore.html"><span class="type-name">IStatuteStore</span><p>Named law lists a player saved (replaces CityRP2&#x27;s client-side files, L8).</p></a>
+<a class="type-item" href="ISuspectDirectory.html"><span class="type-name">ISuspectDirectory</span><p>Resolves the character a lookup names.</p></a>
+<a class="type-item" href="IWarrantHistory.html"><span class="type-name">IWarrantHistory</span><p>The persisted warrant history (the warrants table).</p></a>
+</div>
+<h2 id="Classes">Classes</h2><div class="type-list">
+<a class="type-item" href="AnprCar.html"><span class="type-name">AnprCar</span><p>A car the plate reader may read.</p></a>
+<a class="type-item" href="AnprScanner.html"><span class="type-name">AnprScanner</span><p>One officer&#x27;s plate reader, run by the host each second (CityRP2).</p></a>
+<a class="type-item" href="ArrestResult.html"><span class="type-name">ArrestResult</span><p>The outcome of an arrest; the adapter applies the engine half.</p></a>
+<a class="type-item" href="BreathalyserRules.html"><span class="type-name">BreathalyserRules</span><p>The texts and numbers of CityRP2&#x27;s cityrp_breathalyser SWEP.</p></a>
+<a class="type-item" href="BreathalyserService.html"><span class="type-name">BreathalyserService</span><p>The host&#x27;s breathalyser: per-officer cooldowns, the tests waiting for their reading, and every player&#x27;s history.</p></a>
+<a class="type-item" href="ConfiscationPlan.html"><span class="type-name">ConfiscationPlan</span><p>What an arrest confiscates, and the lines it writes.</p></a>
+<a class="type-item" href="ConfiscationRules.html"><span class="type-name">ConfiscationRules</span><p>CityRP2 ConfiscateMarkedWeapons over the on-player holster only.</p></a>
+<a class="type-item" href="DelegationAction.html"><span class="type-name">DelegationAction</span><p>One action the server offers at the terminal.</p></a>
+<a class="type-item" href="DelegationRequest.html"><span class="type-name">DelegationRequest</span><p>A delegation request awaiting the delegate&#x27;s answer.</p></a>
+<a class="type-item" href="DelegationTerminalState.html"><span class="type-name">DelegationTerminalState</span><p>What one player&#x27;s terminal sidebar shows.</p></a>
+<a class="type-item" href="EvidenceReports.html"><span class="type-name">EvidenceReports</span><p>Evidence clipboard reports: stored on the host, sent only to the player who opens one (L12).</p></a>
+<a class="type-item" href="FleetVehicle.html"><span class="type-name">FleetVehicle</span><p>One spawned vehicle, as the fleet tracker reads it.</p></a>
+<a class="type-item" href="GovernmentDesk.html"><span class="type-name">GovernmentDesk</span><p>The government&#x27;s server-wide commands and the state they keep: /broadcast, /lockdown, /unlockdown and /tax (CityRP2).</p></a>
+<a class="type-item" href="JailAlarmFile.html"><span class="type-name">JailAlarmFile</span><p>Reads the alarm block of a map&#x27;s jail.json.</p></a>
+<a class="type-item" href="JailAlarmRules.html"><span class="type-name">JailAlarmRules</span><p>When the jail alarm sounds, and who may reach its button.</p></a>
+<a class="type-item" href="JailAlarmState.html"><span class="type-name">JailAlarmState</span><p>The host&#x27;s alarm: sounding until a time on the host clock (seconds), or silent.</p></a>
+<a class="type-item" href="JailCellFile.html"><span class="type-name">JailCellFile</span><p>Reads data/world/&lt;map&gt;/jail.json ({ &quot;cells&quot;: [ { &quot;id&quot;, &quot;position&quot;: { &quot;x&quot;, &quot;y&quot;, &quot;z&quot; } } ] }).</p></a>
+<a class="type-item" href="LawJobs.html"><span class="type-name">LawJobs</span><p>The job predicates the law rules use (IsGovernment, IsLawenforcement and the rest), over the job groups.</p></a>
+<a class="type-item" href="LawNotice.html"><span class="type-name">LawNotice</span><p>One output of the law rules, in order.</p></a>
+<a class="type-item" href="LawPlayer.html"><span class="type-name">LawPlayer</span><p>What the law rules read and write about one online player.</p></a>
+<a class="type-item" href="LawRoster.html"><span class="type-name">LawRoster</span><p>The online players in join order; the first player of a job is its leader, as team.GetPlayers.</p></a>
+<a class="type-item" href="LawSettings.html"><span class="type-name">LawSettings</span><p>Tunables for warrants, arrest and delegation.</p></a>
+<a class="type-item" href="LawToolsSettings.html"><span class="type-name">LawToolsSettings</span><p>Tunables and data for the law-enforcement tools.</p></a>
+<a class="type-item" href="MarkResult.html"><span class="type-name">MarkResult</span><p>What a mark toggle did.</p></a>
+<a class="type-item" href="MemoryStatuteStore.html"><span class="type-name">MemoryStatuteStore</span><p>Saved law sets kept in memory for the session (a host with no backend route for them yet).</p></a>
+<a class="type-item" href="PassKinds.html"><span class="type-name">PassKinds</span><p>The access passes (CityRP2).</p></a>
+<a class="type-item" href="PlateFlags.html"><span class="type-name">PlateFlags</span><p>Wanted and plate flags: the owner-wanted flag, the plate reader and /wanted.</p></a>
+<a class="type-item" href="PoliceDbAccess.html"><span class="type-name">PoliceDbAccess</span><p>Who may use the police computer, and where (CityRP2).</p></a>
+<a class="type-item" href="PoliceDbRequester.html"><span class="type-name">PoliceDbRequester</span><p>What the police computer gate reads about the player using it.</p></a>
+<a class="type-item" href="PoliceDbWire.html"><span class="type-name">PoliceDbWire</span><p>Text wire of the police computer&#x27;s answers (one RPC string each).</p></a>
+<a class="type-item" href="PursuitRadar.html"><span class="type-name">PursuitRadar</span><p>The police car radar (CityRP2).</p></a>
+<a class="type-item" href="PursuitReporter.html"><span class="type-name">PursuitReporter</span><p>When the host re-records an officer&#x27;s radar lock (reportPursuitScan): on a new car, or every ResendSeconds.</p></a>
+<a class="type-item" href="ReleaseResult.html"><span class="type-name">ReleaseResult</span><p>The outcome of a release; the adapter applies the engine half.</p></a>
+<a class="type-item" href="SearchAction.html"><span class="type-name">SearchAction</span><p>A search in progress.</p></a>
+<a class="type-item" href="SearchOfficer.html"><span class="type-name">SearchOfficer</span><p>The officer searching.</p></a>
+<a class="type-item" href="SearchStart.html"><span class="type-name">SearchStart</span><p>What starting a search did.</p></a>
+<a class="type-item" href="SearchStep.html"><span class="type-name">SearchStep</span><p>What a search step did.</p></a>
+<a class="type-item" href="SearchSubject.html"><span class="type-name">SearchSubject</span><p>A search target.</p></a>
+<a class="type-item" href="SearchView.html"><span class="type-name">SearchView</span><p>The search menu, sent to the searching officer only.</p></a>
+<a class="type-item" href="Sentence.html"><span class="type-name">Sentence</span><p>Sentence length rules: the /warrant parse, the clamp and the member halving.</p></a>
+<a class="type-item" href="SuspectFacts.html"><span class="type-name">SuspectFacts</span><p>A character as the police computer sees them.</p></a>
+<a class="type-item" href="VehicleTrackerRules.html"><span class="type-name">VehicleTrackerRules</span><p>CityRP2&#x27;s vehicle tracker (plugins/tracking, the cityrp_tracker SWEP in the Detective Kit): reach, the press rate and the radar needle&#x27;s bearing.</p></a>
+<a class="type-item" href="VehicleTrackers.html"><span class="type-name">VehicleTrackers</span><p>Every officer&#x27;s vehicle tracker (CityRP2): one per officer, fitted to a vehicle by its id; fitting another moves it; a vehicle that is gone takes…</p></a>
+<a class="type-item" href="WarrantApproval.html"><span class="type-name">WarrantApproval</span><p>Who approves a requester&#x27;s warrant, and whether the requester may skip the request.</p></a>
+<a class="type-item" href="WarrantClasses.html"><span class="type-name">WarrantClasses</span><p>Conversions between warrant classes and the words /warrant takes.</p></a>
+<a class="type-item" href="WarrantRequest.html"><span class="type-name">WarrantRequest</span><p>A warrant request awaiting an approver (B4: a record, never stored on the target).</p></a>
+</div>
+<h2 id="Records">Records</h2><div class="type-list">
+<a class="type-item" href="BreathalyserReading.html"><span class="type-name">BreathalyserReading</span><p>A reading: the environment lines to show around the officer, in order, and whether anything was found (the alarm sounds).</p></a>
+<a class="type-item" href="BreathalyserStart.html"><span class="type-name">BreathalyserStart</span><p>The outcome of a press.</p></a>
+<a class="type-item" href="BreathTest.html"><span class="type-name">BreathTest</span><p>A test whose reading is due.</p></a>
+<a class="type-item" href="ConfiscatedWeapon.html"><span class="type-name">ConfiscatedWeapon</span><p>One weapon an arrest takes from the holster.</p></a>
+<a class="type-item" href="EvidenceDelivery.html"><span class="type-name">EvidenceDelivery</span><p>A report text sent to one player.</p></a>
+<a class="type-item" href="GovernmentNotice.html"><span class="type-name">GovernmentNotice</span><p>One line a government command produces: a notification to one player, or a server-wide broadcast from a speaker.</p></a>
+<a class="type-item" href="JailAlarmPlan.html"><span class="type-name">JailAlarmPlan</span><p>A map&#x27;s jail alarm from the alarm block of data/world/&lt;map&gt;/jail.json: the control panel button&#x27;s box, the speakers and the red lights (Evocity: the BSP&#x27;s alarm_trigger func_button, five alarms…</p></a>
+<a class="type-item" href="JailCellPoint.html"><span class="type-name">JailCellPoint</span><p>One jail cell from a map&#x27;s jail.json: where a prisoner stands, in map units.</p></a>
+<a class="type-item" href="LawToolNotice.html"><span class="type-name">LawToolNotice</span><p>One output of the law tools, in order.</p></a>
+<a class="type-item" href="MapPoint.html"><span class="type-name">MapPoint</span><p>A point in map units.</p></a>
+<a class="type-item" href="PoliceDbActiveRow.html"><span class="type-name">PoliceDbActiveRow</span><p>One line of the active warrants overview.</p></a>
+<a class="type-item" href="PoliceDbDecision.html"><span class="type-name">PoliceDbDecision</span><p>The gate&#x27;s answer.</p></a>
+<a class="type-item" href="PoliceDbFleetRow.html"><span class="type-name">PoliceDbFleetRow</span><p>One line of the fleet tracker.</p></a>
+<a class="type-item" href="PoliceDbSuspectView.html"><span class="type-name">PoliceDbSuspectView</span><p>A suspect screen, already worded: the client only draws it.</p></a>
+<a class="type-item" href="PoliceDbVehicle.html"><span class="type-name">PoliceDbVehicle</span><p>The vehicle a player sits in, as the police computer gate reads it.</p></a>
+<a class="type-item" href="PoliceDbWarrantRow.html"><span class="type-name">PoliceDbWarrantRow</span><p>One warrant history row as the panel shows it.</p></a>
+<a class="type-item" href="PropertyFacts.html"><span class="type-name">PropertyFacts</span><p>One property, as the address list reads it.</p></a>
+<a class="type-item" href="RadarCar.html"><span class="type-name">RadarCar</span><p>A car as the police car radar sees it.</p></a>
+<a class="type-item" href="SearchAmmo.html"><span class="type-name">SearchAmmo</span><p>Rounds loaded in the listed weapons, by ammo type (never reserve ammo).</p></a>
+<a class="type-item" href="SearchAttachments.html"><span class="type-name">SearchAttachments</span><p>Attachments fitted to one listed weapon.</p></a>
+<a class="type-item" href="SearchSession.html"><span class="type-name">SearchSession</span><p>An open search: the officer, the target and when marks stop being accepted (L14).</p></a>
+<a class="type-item" href="SearchWeapon.html"><span class="type-name">SearchWeapon</span><p>One weapon row of the search menu.</p></a>
+<a class="type-item" href="WarrantRecord.html"><span class="type-name">WarrantRecord</span><p>One persisted warrant row.</p></a>
+</div>
+<h2 id="Enums">Enums</h2><div class="type-list">
+<a class="type-item" href="ArrestRefusal.html"><span class="type-name">ArrestRefusal</span><p>Why an arrest did not happen.</p></a>
+<a class="type-item" href="BreathalyserStartKind.html"><span class="type-name">BreathalyserStartKind</span><p>What a breathalyser press led to.</p></a>
+<a class="type-item" href="DelegationActionId.html"><span class="type-name">DelegationActionId</span><p>Terminal sidebar actions; the numbers are CityRP2&#x27;s PLUGIN.ACTION.</p></a>
+<a class="type-item" href="DelegationActionStyle.html"><span class="type-name">DelegationActionStyle</span><p>Button look of an offered action; the numbers are CityRP2&#x27;s PLUGIN.STYLE.</p></a>
+<a class="type-item" href="LawNoticeKind.html"><span class="type-name">LawNoticeKind</span><p>What a law notice is.</p></a>
+<a class="type-item" href="LawToolNoticeKind.html"><span class="type-name">LawToolNoticeKind</span><p>What a law-tool output is.</p></a>
+<a class="type-item" href="PoliceDbRefusal.html"><span class="type-name">PoliceDbRefusal</span><p>Why the police computer refused.</p></a>
+<a class="type-item" href="ReleaseReason.html"><span class="type-name">ReleaseReason</span><p>How an arrest ended.</p></a>
+<a class="type-item" href="WarrantClass.html"><span class="type-name">WarrantClass</span><p>The warrant a player holds.</p></a>
+</div>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

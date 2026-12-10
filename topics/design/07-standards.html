@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Standards · CityRP Documentation</title>
+<meta name="description" content="The rules for code style, file paths, interactions, UI look and commits.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#how-each-standard-applies">How each standard applies</a></li>
+<li><a href="#c-style-proposed-lsd-6">C# style (proposed LSD-6)</a></li>
+<li><a href="#resource-paths-lsd-3">Resource paths (LSD-3)</a></li>
+<li><a href="#interactions-lsd-4">Interactions (LSD-4)</a></li>
+<li><a href="#ui-lsd-5-with-cityrp2s-ui-style">UI (LSD-5 with CityRP2&#x27;s UI style)</a></li>
+<li><a href="#commands">Commands</a></li>
+<li><a href="#commits-branches-and-pull-requests">Commits, branches and pull requests</a></li>
+<li><a href="#gates-that-enforce-this-document">Gates that enforce this document</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details open><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><strong>Standards</strong></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › <a href="index.html">Design</a></div><div class="page-header"><h1>Standards</h1><p class="page-meta"><span class="badge">Design</span> Last updated <time datetime="2026-12-10">10 December 2026</time></p></div><article class="prose"><p>The rules for code style, file paths, interactions, UI look and commits. They apply the Limelight
+Standards Documents (<code>github.com/limelight-development/standards</code>, read at <code>dd2e1d8</code>) to a C# and
+S&amp;Box project. Keywords MUST, SHOULD and MAY follow RFC 2119, as in the standards themselves.</p>
+<h2 id="how-each-standard-applies">How each standard applies</h2>
+<div class="table-wrap"><table><thead><tr><th>Standard</th><th>Subject</th><th>Applies here as</th></tr></thead><tbody><tr><td>LSD-1</td><td>Lua style</td><td>No Lua is written. Its language-neutral rules carry into the C# rules below.</td></tr><tr><td>LSD-2</td><td>PHP style</td><td>Applies unchanged to any PHP touched on the website side. Its shared rules (tabs, UTF-8, naming discipline) match the C# rules below.</td></tr><tr><td>LSD-3</td><td>Resource file paths</td><td>Applies to every asset in <code>game/Assets</code>.</td></tr><tr><td>LSD-4</td><td>In-game interactive elements</td><td>Applies to every usable object.</td></tr><tr><td>LSD-5</td><td>UI elements</td><td>Applies to all UI, refined by CityRP2's <code>docs/ui-style.md</code>.</td></tr></tbody></table></div>
+<p>There is no Limelight standard for C#. The rules in the next section are proposed as **LSD-6: C#
+Style Guide**. Under the standards repository's process a new document is written on a branch,
+raised as a pull request and approved by the development team; until then these rules are this
+project's house style (proposed ADR 0014).</p>
+<h2 id="c-style-proposed-lsd-6">C# style (proposed LSD-6)</h2>
+<p>Carried over from LSD-1 and LSD-2:</p>
+<ul><li>Code MUST indent with tabs. (S&amp;Box's own templates use tabs, so engine and house style agree.)</li><li>Files MUST be UTF-8 without BOM.</li><li>Lines SHOULD stay within 150 characters and MUST stay within 250.</li><li>Empty lines MUST NOT contain whitespace. Top-level members MUST be separated by one blank line.</li><li>A single space MUST surround assignment, comparison and arithmetic operators.</li><li>Names SHOULD be short and self-descriptive. Single letters are for loop counters and coordinates.</li><li>Every method, property and type MUST carry a documentation comment whose description ends with a full stop. This is LSD-1's "all functions MUST include a function documentation comment" in C# form: XML <code>///</code> comments. Private and internal members are covered too; a summary says what and why, and names a frame cadence only when the body does not throttle. What the compiler enforces is under "Gates that enforce this document".</li><li>Comments MUST start with a capital letter unless the first word is an identifier, and sit on or directly above the code they describe.</li><li>Each file MUST start with a header naming the short description, author, copyright and release, as LSD-1 requires of Lua files.</li><li>Strings use double quotes (the language default).</li></ul>
+<p>C#-specific:</p>
+<div class="table-wrap"><table><thead><tr><th>Topic</th><th>Rule</th></tr></thead><tbody><tr><td>Naming</td><td>Types, methods, properties, constants and enum members in <code>PascalCase</code>; locals and parameters in <code>camelCase</code>; private fields <code>_camelCase</code>; interfaces prefixed <code>I</code>. LSD-1's <code>CAPITALIZED_WITH_UNDERSCORES</code> for enumerations is a Lua convention and is replaced by .NET naming.</td></tr><tr><td>Engine formatting</td><td>Follow the <code>.editorconfig</code> shipped with S&amp;Box templates, including spaces inside parentheses (<code>Method( argument )</code>), so project code matches engine and Sandbox code.</td></tr><tr><td>Namespaces</td><td><code>CityRP.Core.&lt;Area&gt;</code> in the core library; <code>CityRP.&lt;Area&gt;</code> in the adapter; file-scoped namespaces.</td></tr><tr><td>Nullability</td><td>Nullable reference types enabled in core and backend; warnings are errors there.</td></tr><tr><td>Async</td><td>Async methods end in <code>Async</code>. After every <code>await</code> on the host, re-validate players and objects before using them.</td></tr><tr><td>Determinism in core</td><td>Time through <code>IClock</code>, randomness through <code>IRandom</code>. <code>DateTime.Now</code>, <code>Random.Shared</code> and static mutable state are banned in core by analyser.</td></tr><tr><td>Endpoints</td><td>Client-callable methods are named <code>Request&lt;Verb&gt;</code> and follow the endpoint shape in <span class="unlinked">an internal document</span>.</td></tr><tr><td>Sync</td><td>Every synced property states <code>SyncFlags.FromHost</code> or carries a comment saying why it is display-only.</td></tr><tr><td>Comments</td><td>Comment where a reader would be surprised. Leave what the code already says uncommented.</td></tr><tr><td>Helpers</td><td>Check the engine and the core library for an existing helper before writing one.</td></tr></tbody></table></div>
+<p>File header form:</p>
+<pre><code class="language-csharp">// Door ownership and purchase rules.
+// @author &lt;name&gt;
+// @copyright 2026 Limelight Gaming
+// @release CityRP S&amp;Box</code></pre>
+<h2 id="resource-paths-lsd-3">Resource paths (LSD-3)</h2>
+<ul><li>Asset paths MUST be lowercase and MUST NOT contain spaces.</li><li>File names MUST be specific: <code>vehicle_tracker.vmdl</code>, not <code>model1.vmdl</code>.</li><li>Paths MUST contain an author name: <code>models/limelight/…</code>, <code>models/&lt;author&gt;/…</code> for licensed third-party work.</li><li>Paths SHOULD contain an update or feature name unless the asset is self-descriptive: <code>models/limelight/vehicle_update/tahoe.vmdl</code>.</li><li>The same rules apply to materials, sounds, prefabs and UI images.</li><li>Data files live under <code>Assets/data/</code> and are named for their content: <code>items.json</code>, <code>jobs.json</code>.</li><li>Vehicle brands (our own, fictional): kit <code>(redacted)&lt;brand&gt;/</code>, game textures <code>textures/limelight/brands/&lt;brand&gt;/</code>,
+data <code>data/vehicles/brands.json</code>; all generated by <code>tools/assets/brands/</code> (<span class="unlinked">brands README</span>).</li></ul>
+<h2 id="interactions-lsd-4">Interactions (LSD-4)</h2>
+<div class="table-wrap"><table><thead><tr><th>Input</th><th>Action</th><th>Meaning</th></tr></thead><tbody><tr><td>E</td><td>Primary use</td><td>The object's main action</td></tr><tr><td>Shift + E</td><td>Secondary use</td><td>Settings or the alternative action</td></tr><tr><td>R</td><td>Recover</td><td>Return the item to inventory</td></tr></tbody></table></div>
+<ul><li>Secondary use SHOULD fall back to primary when no secondary exists, and primary to secondary when no primary exists.</li><li>Recover SHOULD send a chat error when the object cannot be recovered.</li><li>Every usable object implements the one interaction contract, so these keys behave the same everywhere. Input actions are bound in project settings, not read as raw keys.</li></ul>
+<h2 id="ui-lsd-5-with-cityrp2s-ui-style">UI (LSD-5 with CityRP2's UI style)</h2>
+<p>LSD-5 is the baseline. CityRP2's <code>docs/ui-style.md</code> is newer and more specific; where they differ
+the UI style guide is followed and the difference is listed here so it can be raised upstream.</p>
+<div class="table-wrap"><table><thead><tr><th>Topic</th><th>Rule</th><th>Source</th></tr></thead><tbody><tr><td>Role colours</td><td>Danger <code>rgb(179, 74, 78)</code> for close and attention buttons (MUST); success <code>rgb(89, 127, 88)</code> for save and confirm; default <code>rgb(112, 145, 187)</code> or brand <code>rgb(66, 165, 245)</code>; warning <code>rgb(212, 172, 58)</code></td><td>LSD-5; UI style adds warning and names brand as the single accent</td></tr><tr><td>Panel surfaces</td><td>Opaque charcoal set from the UI style guide (frame <code>28,28,31</code>, body <code>38,38,42</code>, card <code>32,32,36</code>)</td><td>UI style; LSD-5 lists translucent <code>rgba(41,41,41,0.9)</code>, which the UI style keeps for HUD chips</td></tr><tr><td>Progress bars</td><td>Base colours <code>rgb(89,127,88)</code>, <code>rgb(179,74,78)</code>, <code>rgb(179,95,74)</code>, <code>rgb(112,145,187)</code></td><td>LSD-5</td></tr><tr><td>Outer containers</td><td>Border radius 3–5px; 3px translucent bottom border <code>rgba(0,0,0,0.2)</code></td><td>LSD-5</td></tr><tr><td>HUD and titles typeface</td><td>Saira, weight 400–500</td><td>LSD-5 and UI style</td></tr><tr><td>Panel body typeface</td><td>Roboto</td><td>UI style. LSD-5 names Segoe UI, a Microsoft font that cannot be redistributed with a game; Roboto is openly licensed</td></tr><tr><td>Icons</td><td>Material Icons first; Font Awesome or custom only where neither fits</td><td>LSD-5</td></tr><tr><td>States</td><td>Hover, pressed and disabled shades are derived from the base colour, never authored</td><td>UI style</td></tr><tr><td>Scaling</td><td>One scale variable driven by the player's HUD scale setting; no fixed pixel layouts</td><td>UI style and <code>ui-scaling.md</code></td></tr></tbody></table></div>
+<p>All of these live once, as tokens in <code>game/Code/CityRP/UI/_tokens.scss</code>. Panels use tokens; a raw
+colour in a panel stylesheet is a review finding.</p>
+<p>Data palettes (job, rank and chat-channel colours) and diegetic surfaces (a keypad screen, a card
+table) are outside the palette, as in the UI style guide.</p>
+<h2 id="commands">Commands</h2>
+<ul><li>Player tools are <code>/</code> commands; anything needing staff privilege, including RP Assistant, is a <code>!</code> command.</li><li>Every command declares category, syntax and tip.</li><li>Code invokes commands through the router with pre-split arguments, never by synthesising chat text.</li></ul>
+<h2 id="commits-branches-and-pull-requests">Commits, branches and pull requests</h2>
+<p>Following CityRP2's conventions so both repositories read alike.</p>
+<div class="table-wrap"><table><thead><tr><th>Topic</th><th>Rule</th></tr></thead><tbody><tr><td>Commits</td><td>Conventional Commits, lowercase type: <code>feat:</code>, <code>fix:</code>, <code>chore:</code>, <code>docs:</code>, <code>refactor:</code>, <code>tests:</code>, <code>ci:</code></td></tr><tr><td>Player-facing changelog</td><td>The shipped feed is built from commit subjects: <code>tools/ops/make-updates.ps1</code> (run by <code>release-test.ps1 prepare</code>) writes <code>game/Assets/data/ui/updates.json</code>, and <a href="../reference/changelog.html">Changelog</a> is generated from it. Write the subject as a sentence a player can read (it drops merge subjects, ticket numbers and web addresses). The first plan's <code>public=</code> line on the merge commit was never used</td></tr><tr><td>Branches</td><td><code>main</code> is always green. Work happens on short-lived branches, one per ticket, merged into <code>main</code> with <code>tools/dev/merge-branch.ps1</code> (which deletes the branch and its worktree). Agents work in worktrees on <code>worktree-agent-&lt;id&gt;</code> branches; a branch a person opens is named <code>&lt;area&gt;/&lt;slug&gt;</code> (for example <code>core/inventory-stacks</code>). CityRP2's <code>dev/</code> prefix exists to trigger its deploys and is not used here</td></tr><tr><td>Pull requests</td><td>One ticket per PR; description lists test evidence and what could not be tested without people</td></tr><tr><td>Repository</td><td>Private, owned by the owner alone: a local git repository with one private remote under his own account. No Limelight organisation remote and no mirror</td></tr><tr><td>CityRP2</td><td>Read-only. Nothing is written, committed, pushed or filed there; a hook blocks edits under its folder</td></tr></tbody></table></div>
+<h2 id="gates-that-enforce-this-document">Gates that enforce this document</h2>
+<div class="table-wrap"><table><thead><tr><th>Rule family</th><th>Enforced by</th></tr></thead><tbody><tr><td>Formatting</td><td><code>pwsh tools/dev/format.ps1 -Verify</code> (<code>dotnet format whitespace --folder</code> with the repository <code>.editorconfig</code>; gate row in <span class="unlinked">an internal document</span>). A source-text test that matches layout can break when code is reformatted, so assert members separately, as <code>PropertyEditorTests</code> now does <code>[V]</code></td></tr><tr><td>Missing documentation comments, public members</td><td>CS1591 as an error in core (<code>core/CityRP.Core.csproj</code>, warnings as errors) and backend (<code>backend/CityRP.Api/CityRP.Api.csproj</code>, <code>WarningsAsErrors</code> CS1591) <code>[V]</code></td></tr><tr><td>Missing documentation comments, private and internal members</td><td>Not enforced: CS1591 checks publicly visible members only, and almost every backend type is <code>internal</code>. Covered by review sweeps (<code>(redacted)</code>); a script gate is open in <span class="unlinked">an internal document</span></td></tr><tr><td>Banned APIs (non-determinism in core, string-built SQL)</td><td>Banned-API analyser</td></tr><tr><td>Asset path rules</td><td>A path lint in <code>tools/</code></td></tr><tr><td>Raw colours in panel SCSS, endpoints not named <code>Request…</code>, sync without a flag</td><td>A diff-scoped standards script, as CityRP2's <code>standards-diff.py</code> does</td></tr><tr><td>Secrets</td><td>Secret scan on every diff</td></tr></tbody></table></div></article>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

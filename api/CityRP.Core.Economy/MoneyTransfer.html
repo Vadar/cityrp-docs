@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoneyTransfer · CityRP Documentation</title>
+<meta name="description" content="A conserving move of money between two characters.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#section-value">Values (22)</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><strong>CityRP.Core.Economy</strong></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Economy</a></div>
+<div class="page-header"><h1>MoneyTransfer</h1><p class="page-meta"><span class="badge">enum</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public enum MoneyTransfer</code></pre></div>
+<p>A conserving move of money between two characters.</p>
+<p class="declared">Declared in <code>game/Libraries/cityrp.core/Code/Economy/MoneyKinds.cs</code></p>
+<section class="members"><h2 id="section-value">Values</h2>
+<div class="member" id="MoneyTransfer.PlayerPay"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">PlayerPay</code><a class="anchor" href="#MoneyTransfer.PlayerPay" aria-label="Link to this member">#</a></div><div class="member-body"><p>The <code>/pay</code> command.</p></div></div>
+<div class="member" id="MoneyTransfer.ContextPay"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">ContextPay</code><a class="anchor" href="#MoneyTransfer.ContextPay" aria-label="Link to this member">#</a></div><div class="member-body"><p>The context-menu pay.</p></div></div>
+<div class="member" id="MoneyTransfer.EmployeeSalary"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">EmployeeSalary</code><a class="anchor" href="#MoneyTransfer.EmployeeSalary" aria-label="Link to this member">#</a></div><div class="member-body"><p>An employee salary.</p></div></div>
+<div class="member" id="MoneyTransfer.KeypadShare"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">KeypadShare</code><a class="anchor" href="#MoneyTransfer.KeypadShare" aria-label="Link to this member">#</a></div><div class="member-body"><p>A keypad's owner share.</p></div></div>
+<div class="member" id="MoneyTransfer.ChargerOwner"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">ChargerOwner</code><a class="anchor" href="#MoneyTransfer.ChargerOwner" aria-label="Link to this member">#</a></div><div class="member-body"><p>A charger's owner share.</p></div></div>
+<div class="member" id="MoneyTransfer.BillboardRent"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">BillboardRent</code><a class="anchor" href="#MoneyTransfer.BillboardRent" aria-label="Link to this member">#</a></div><div class="member-body"><p>Billboard rent.</p></div></div>
+<div class="member" id="MoneyTransfer.Trade"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Trade</code><a class="anchor" href="#MoneyTransfer.Trade" aria-label="Link to this member">#</a></div><div class="member-body"><p>A trade between players.</p></div></div>
+<div class="member" id="MoneyTransfer.CasinoStake"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">CasinoStake</code><a class="anchor" href="#MoneyTransfer.CasinoStake" aria-label="Link to this member">#</a></div><div class="member-body"><p>Casino: a stake, player to the house.</p></div></div>
+<div class="member" id="MoneyTransfer.CasinoWin"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">CasinoWin</code><a class="anchor" href="#MoneyTransfer.CasinoWin" aria-label="Link to this member">#</a></div><div class="member-body"><p>Casino: a cash win, house to player.</p></div></div>
+<div class="member" id="MoneyTransfer.CasinoJackpotShare"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">CasinoJackpotShare</code><a class="anchor" href="#MoneyTransfer.CasinoJackpotShare" aria-label="Link to this member">#</a></div><div class="member-body"><p>Casino: a stake's jackpot share, house to the machine's pot.</p></div></div>
+<div class="member" id="MoneyTransfer.CasinoJackpotWin"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">CasinoJackpotWin</code><a class="anchor" href="#MoneyTransfer.CasinoJackpotWin" aria-label="Link to this member">#</a></div><div class="member-body"><p>Casino: a jackpot win, pot to player.</p></div></div>
+<div class="member" id="MoneyTransfer.PokerBuyIn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">PokerBuyIn</code><a class="anchor" href="#MoneyTransfer.PokerBuyIn" aria-label="Link to this member">#</a></div><div class="member-body"><p>Casino: a Hold'em buy-in, player to the table's escrow.</p></div></div>
+<div class="member" id="MoneyTransfer.PokerCashOut"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">PokerCashOut</code><a class="anchor" href="#MoneyTransfer.PokerCashOut" aria-label="Link to this member">#</a></div><div class="member-body"><p>Casino: a Hold'em cash-out, table escrow to player.</p></div></div>
+<div class="member" id="MoneyTransfer.FuelSale"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">FuelSale</code><a class="anchor" href="#MoneyTransfer.FuelSale" aria-label="Link to this member">#</a></div><div class="member-body"><p>A sale at an owned fuel station, buyer to the station's owner; the fuel tax rides on the same operation to the treasury (<code>FuelSale</code>, owner decision 2026-11-19).</p></div></div>
+<div class="member" id="MoneyTransfer.MechanicFee"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">MechanicFee</code><a class="anchor" href="#MoneyTransfer.MechanicFee" aria-label="Link to this member">#</a></div><div class="member-body"><p>A mechanic's fee for a fit the car's owner accepted (CityRP2), owner to mechanic, in the transaction that pays the parts and saves the fit.</p></div></div>
+<div class="member" id="MoneyTransfer.PhoneTransfer"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">PhoneTransfer</code><a class="anchor" href="#MoneyTransfer.PhoneTransfer" aria-label="Link to this member">#</a></div><div class="member-body"><p>The phone's bank app: payer to the holder of a number (phone v2), only through <code>/v1/phone/bank/transfer</code>, which fences the payer, applies the app's caps and names both numbers in the reference (<code>PhoneBankReference</code>). The recipient may be on any server or none, so it is the one character-to-character transfer without the recipient's lease; the generic ledger route refuses it.</p></div></div>
+<div class="member" id="MoneyTransfer.TaxiFare"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">TaxiFare</code><a class="anchor" href="#MoneyTransfer.TaxiFare" aria-label="Link to this member">#</a></div><div class="member-body"><p>Public transport: a taxi fare, passenger to driver, one transfer fenced on both leases (reference <code>taxi:&lt;ride&gt;</code>).</p></div></div>
+<div class="member" id="MoneyTransfer.BusFare"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">BusFare</code><a class="anchor" href="#MoneyTransfer.BusFare" aria-label="Link to this member">#</a></div><div class="member-body"><p>Public transport: a bus fare, passenger to driver (reference <code>bus:&lt;service&gt;</code>).</p></div></div>
+<div class="member" id="MoneyTransfer.CharacterTransfer"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">CharacterTransfer</code><a class="anchor" href="#MoneyTransfer.CharacterTransfer" aria-label="Link to this member">#</a></div><div class="member-body"><p>Between two characters of one account (per-character data, phase 6), only through <code>/v1/characters/transfer</code>, which fences the sender, checks both characters share the SteamID and applies the daily limits. The receiver is offline by definition, so it has no lease; the generic ledger route refuses this reason.</p></div></div>
+<div class="member" id="MoneyTransfer.ClanDeposit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">ClanDeposit</code><a class="anchor" href="#MoneyTransfer.ClanDeposit" aria-label="Link to this member">#</a></div><div class="member-body"><p>A clan member's deposit, character to the clan's bank account (<a href="LedgerAccounts.html#LedgerAccounts.ClanBankPrefix"><code>ClanBankPrefix</code></a>; owner decision 2026-12-02).</p></div></div>
+<div class="member" id="MoneyTransfer.ClanWithdrawal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">ClanWithdrawal</code><a class="anchor" href="#MoneyTransfer.ClanWithdrawal" aria-label="Link to this member">#</a></div><div class="member-body"><p>A withdrawal by a permitted clan rank, the clan's bank account to the member's character.</p></div></div>
+<div class="member" id="MoneyTransfer.DarknetTransfer"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">DarknetTransfer</code><a class="anchor" href="#MoneyTransfer.DarknetTransfer" aria-label="Link to this member">#</a></div><div class="member-body"><p>The phone's Darknet app (owner 2026-12-10): a buyer to a Black Market Dealer, only through <code>/v1/phone/darknet/pay</code>, fenced on both leases on the calling server and audited with both real identities; the reference is <code>darknet:&lt;thread&gt;</code>, never a name or a number. The generic ledger route refuses this reason.</p></div></div>
+</section>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

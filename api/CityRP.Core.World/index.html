@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CityRP.Core.World · CityRP Documentation</title>
+<meta name="description" content="The CityRP.Core.World module.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#Interfaces">Interfaces</a></li>
+<li><a href="#Classes">Classes</a></li>
+<li><a href="#Records">Records</a></li>
+<li><a href="#Structs">Structs</a></li>
+<li><a href="#Enums">Enums</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><strong>CityRP.Core.World</strong></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.World</h1><p class="page-meta">141 types</p></div>
+<h2 id="Interfaces">Interfaces</h2><div class="type-list">
+<a class="type-item" href="IPermanentEntitySpawner.html"><span class="type-name">IPermanentEntitySpawner</span><p>Creates one entity in the scene; the adapter implements it.</p></a>
+<a class="type-item" href="IWorldEvents.html"><span class="type-name">IWorldEvents</span> <span class="badge badge-hook">Hook</span><p>Lifecycle events the world raises.</p></a>
+<a class="type-item" href="IWorldMapStore.html"><span class="type-name">IWorldMapStore</span><p>The backend store of per-map world data.</p></a>
+<a class="type-item" href="IWorldRandom.html"><span class="type-name">IWorldRandom</span><p>Randomness for the weather scheduler and spawn selection, injected so tests and golden vectors are exact.</p></a>
+</div>
+<h2 id="Classes">Classes</h2><div class="type-list">
+<a class="type-item" href="ActiveWaypoint.html"><span class="type-name">ActiveWaypoint</span><p>A player&#x27;s active waypoint.</p></a>
+<a class="type-item" href="AreaDefinition.html"><span class="type-name">AreaDefinition</span><p>A named box area (brief rule 19).</p></a>
+<a class="type-item" href="AreaLocation.html"><span class="type-name">AreaLocation</span><p>The location text a request names (CityRP2): the last named area the player stood in, a fixed phrase before they have entered one, and hidden…</p></a>
+<a class="type-item" href="AreaSet.html"><span class="type-name">AreaSet</span><p>A map&#x27;s areas: point lookup with priority (brief rules 19 to 22).</p></a>
+<a class="type-item" href="AreaTracker.html"><span class="type-name">AreaTracker</span><p>Per-player area state.</p></a>
+<a class="type-item" href="AreaWire.html"><span class="type-name">AreaWire</span><p>The area table as CityRP2&#x27;s GetAreas sent it (CityRP2) to the staff member who asked, packed as text for the client&#x27;s overlay (CityRP2).</p></a>
+<a class="type-item" href="Atmosphere.html"><span class="type-name">Atmosphere</span><p>Fog by time of day and area, and how the weather&#x27;s fog combines with it (art round 17, (redacted) R10: a slightly warm horizon by day, golden at 17:30, blue by night with a…</p></a>
+<a class="type-item" href="BusStopPlacement.html"><span class="type-name">BusStopPlacement</span><p>Where a bus stop&#x27;s shelter stands and which way it faces, from the road polygons.</p></a>
+<a class="type-item" href="CarSnowBox.html"><span class="type-name">CarSnowBox</span><p>The floor of the box that keeps the snow layer off a car (sweep T25).</p></a>
+<a class="type-item" href="CitySky.html"><span class="type-name">CitySky</span><p>The city sky by hour and weather (feat-night-sky; art critique 2026-11-21 item 7): clear blue by day, golden and mauve at dusk, and at night a warm sodium skyglow low down fading to deep navy…</p></a>
+<a class="type-item" href="ClockSettings.html"><span class="type-name">ClockSettings</span><p>Clock settings.</p></a>
+<a class="type-item" href="ClockText.html"><span class="type-name">ClockText</span><p>Clock text for /time and !settime (brief rule 7).</p></a>
+<a class="type-item" href="DoorPressVolume.html"><span class="type-name">DoorPressVolume</span><p>A client-side press volume for thin door leaves.</p></a>
+<a class="type-item" href="FoliageAreas.html"><span class="type-name">FoliageAreas</span><p>The per-area tuning table of the ground foliage (Assets/data/world/&lt;map&gt;/foliage.json).</p></a>
+<a class="type-item" href="FoliageClearance.html"><span class="type-name">FoliageClearance</span><p>A set of points with a keep-out radius, bucketed so a lookup touches a handful of points (safe to read from several threads once built).</p></a>
+<a class="type-item" href="FoliageHash.html"><span class="type-name">FoliageHash</span><p>A hash of a point, the same on every machine, for thinning decisions that must not depend on streaming order.</p></a>
+<a class="type-item" href="FoliageRules.html"><span class="type-name">FoliageRules</span><p>Rules of the ground foliage that need no engine type: how a mask&#x27;s edge thins or favours a species, which spots stay clear (spawn points, doors, NPCs, bus stops, any placed entity), and the per-area…</p></a>
+<a class="type-item" href="IdTerminalRules.html"><span class="type-name">IdTerminalRules</span><p>The identity terminal&#x27;s rules: a viewer&#x27;s mode from their job, then which players that mode lists.</p></a>
+<a class="type-item" href="JobSpawnFile.html"><span class="type-name">JobSpawnFile</span><p>A map&#x27;s per-job spawn points (data/world/&lt;map&gt;/job-spawns.json), as CityRP2&#x27;s spawnpoints plugin keeps them (CityRP2): points by team with a shared DefaultKey set.</p></a>
+<a class="type-item" href="LiftPath.html"><span class="type-name">LiftPath</span><p>A map lift&#x27;s path as Source&#x27;s func_tracktrain runs it on a path_track chain: a cab sent from the stop it rests at to another reaches every corner in between, in path order, and each corner fires its…</p></a>
+<a class="type-item" href="LightningBolt.html"><span class="type-name">LightningBolt</span><p>The lightning bolt of CityRP2: a jagged main channel climbing from the strike point in 50 to 150 unit steps with 30 units of jitter and a seeded lean, and recursive branches (one in…</p></a>
+<a class="type-item" href="LoadedWorldMap.html"><span class="type-name">LoadedWorldMap</span><p>A loaded, validated map.</p></a>
+<a class="type-item" href="LookCard.html"><span class="type-name">LookCard</span><p>The look-at card CityRP2 draws under the crosshair (CityRP2): rows top to bottom, each in its colour role, keys drawn as caps between ␂ and ␃ (GM:DrawInformation,…</p></a>
+<a class="type-item" href="MapButtonWait.html"><span class="type-name">MapButtonWait</span><p>A map func_button&#x27;s wait, as Source runs it: once pressed, the button ignores presses until its wait has passed (Evocity&#x27;s lift buttons wait 3 s).</p></a>
+<a class="type-item" href="MapCatalog.html"><span class="type-name">MapCatalog</span><p>Reads the extracted world/maps.json into map definitions.</p></a>
+<a class="type-item" href="MapCleanup.html"><span class="type-name">MapCleanup</span><p>What CityRP2 does to a map&#x27;s own entities at load (CityRP2): it removes every physics prop the map ships with, and on Evocity replaces the Nexus garage door&#x27;s…</p></a>
+<a class="type-item" href="MapCulling.html"><span class="type-name">MapCulling</span><p>The client&#x27;s distance and visibility decisions for the converted map beyond its chunks and props: the map&#x27;s lights stop past a distance, and a water body stops drawing while none of the map objects…</p></a>
+<a class="type-item" href="MapDefinition.html"><span class="type-name">MapDefinition</span><p>A map&#x27;s image and bounds for the F1 map and minimap (brief rules 31, 32).</p></a>
+<a class="type-item" href="MapRegistration.html"><span class="type-name">MapRegistration</span><p>/getentreg and /getdooreg (CityRP2): the registration line for what the caller looks at, for the caller&#x27;s clipboard.</p></a>
+<a class="type-item" href="MapVisibility.html"><span class="type-name">MapVisibility</span><p>A converted map&#x27;s visibility.json: the BSP&#x27;s own potentially visible set reduced to one row per camera cell (tools/mapconvert/mapconvert/vis.py).</p></a>
+<a class="type-item" href="NoteRules.html"><span class="type-name">NoteRules</span><p>/note and /editnote (CityRP2): a note is up to 150 bytes of public text lying where its writer aimed, within 256 units; a player has a limited number; only its…</p></a>
+<a class="type-item" href="NpcLook.html"><span class="type-name">NpcLook</span><p>What one NPC wears: the body model, the clothing resource paths and the hair tint.</p></a>
+<a class="type-item" href="NpcLooks.html"><span class="type-name">NpcLooks</span><p>NPC looks by role.</p></a>
+<a class="type-item" href="NullWorldEvents.html"><span class="type-name">NullWorldEvents</span><p>An IWorldEvents that drops every event.</p></a>
+<a class="type-item" href="Openness.html"><span class="type-name">Openness</span><p>How open the camera&#x27;s spot is, for the weather sound (CityRP2).</p></a>
+<a class="type-item" href="PermanentEntityLoader.html"><span class="type-name">PermanentEntityLoader</span><p>Spawns permanent entities once each; a failure does not stop the rest.</p></a>
+<a class="type-item" href="PermanentEntityRecord.html"><span class="type-name">PermanentEntityRecord</span><p>One permanent gameplay entity placed on a map (brief rule 37), as a data record (P1).</p></a>
+<a class="type-item" href="PermanentSpawnReport.html"><span class="type-name">PermanentSpawnReport</span><p>What spawning a map&#x27;s permanent entities did.</p></a>
+<a class="type-item" href="PropertyDoorBinder.html"><span class="type-name">PropertyDoorBinder</span><p>Binds properties to the doors a scene has.</p></a>
+<a class="type-item" href="Puddles.html"><span class="type-name">Puddles</span><p>Puddles on soaked ground [E] (owner 2026-11-21; CityRP2 had none).</p></a>
+<a class="type-item" href="PvsTracker.html"><span class="type-name">PvsTracker</span><p>When the client&#x27;s culling has to re-apply the visible set: only when the camera&#x27;s row changes, culling is turned on or off, or the file changes.</p></a>
+<a class="type-item" href="RainGlass.html"><span class="type-name">RainGlass</span><p>Rain on car glass [E] (owner 2026-11-21; CityRP2 had none): beads and runs on the windows while the car stands in the rain, drying under cover.</p></a>
+<a class="type-item" href="RainLens.html"><span class="type-name">RainLens</span><p>Raindrops on the screen that refract the scene behind them.</p></a>
+<a class="type-item" href="RainSurfaces.html"><span class="type-name">RainSurfaces</span><p>How hard it is raining, 0 to 1, for the surfaces rain touches: the screen (RainLens), car glass (RainGlass) and puddles (Puddles).</p></a>
+<a class="type-item" href="RoadGraph.html"><span class="type-name">RoadGraph</span><p>Road polygons and the grid built from them: on-road test, nearest nodes and A* routes (CityRP2).</p></a>
+<a class="type-item" href="RoadRoute.html"><span class="type-name">RoadRoute</span><p>A road route: points from start to destination, and whether the leg into each point is off road.</p></a>
+<a class="type-item" href="RouteSmoothing.html"><span class="type-name">RouteSmoothing</span><p>Rounds the bends of a route polyline for drawing without ever leaving the road: each bend gets one tangent circular arc, straight runs stay exactly as routed.</p></a>
+<a class="type-item" href="Seasons.html"><span class="type-name">Seasons</span><p>The shared season calendar: the plates&#x27; seasonal style (CityRP2) and the weather&#x27;s winter window read the host&#x27;s real-world date (UTC) through here, so a forced season moves both.</p></a>
+<a class="type-item" href="SnowCover.html"><span class="type-name">SnowCover</span><p>[E] Snow lying on the ground (owner, 2026-11-22): 0 bare to 1 fully covered.</p></a>
+<a class="type-item" href="SpawnBoxes.html"><span class="type-name">SpawnBoxes</span><p>CityRP2 CityRP2 registering the spawns builder point kind: every spawn point boxed in red for builders, so nobody builds over the freshly spawned.</p></a>
+<a class="type-item" href="SpawnPoint.html"><span class="type-name">SpawnPoint</span><p>A saved spawn point (brief rule 34).</p></a>
+<a class="type-item" href="SpawnSelector.html"><span class="type-name">SpawnSelector</span><p>Picks spawn points (rules 33 to 36; S1, S2).</p></a>
+<a class="type-item" href="SpawnSets.html"><span class="type-name">SpawnSets</span><p>A map&#x27;s spawn points by team key (brief rules 33 to 36).</p></a>
+<a class="type-item" href="SunMoon.html"><span class="type-name">SunMoon</span><p>Sun, moon and light level from the hour (brief rules 8 to 10).</p></a>
+<a class="type-item" href="TrafficJunctions.html"><span class="type-name">TrafficJunctions</span><p>Which junction each signal lamp belongs to, and when that junction&#x27;s cycle starts.</p></a>
+<a class="type-item" href="TrafficSignalCycle.html"><span class="type-name">TrafficSignalCycle</span><p>A map&#x27;s traffic signal cycle.</p></a>
+<a class="type-item" href="UseAim.html"><span class="type-name">UseAim</span><p>The ray that &quot;use&quot; traces.</p></a>
+<a class="type-item" href="WaterLook.html"><span class="type-name">WaterLook</span><p>Water colour by time of day (fix-night-water).</p></a>
+<a class="type-item" href="WaypointCommands.html"><span class="type-name">WaypointCommands</span><p>Shared waypoint helpers: command parsing, the Nearest destinations and the distance label.</p></a>
+<a class="type-item" href="WaypointDestination.html"><span class="type-name">WaypointDestination</span><p>A static destination on a map (brief rule 25).</p></a>
+<a class="type-item" href="WaypointExtras.html"><span class="type-name">WaypointExtras</span><p>Source-keyed extra waypoint markers (CityRP2).</p></a>
+<a class="type-item" href="WaypointRules.html"><span class="type-name">WaypointRules</span><p>Waypoint sanitisers, colours, shapes and visibility (CityRP2).</p></a>
+<a class="type-item" href="WaypointTracker.html"><span class="type-name">WaypointTracker</span><p>One active waypoint per player (rules 27 and 28).</p></a>
+<a class="type-item" href="WeatherCatalog.html"><span class="type-name">WeatherCatalog</span><p>The registered weathers.</p></a>
+<a class="type-item" href="WeatherDefinition.html"><span class="type-name">WeatherDefinition</span><p>One registered weather type (brief rule 11).</p></a>
+<a class="type-item" href="WeatherForecast.html"><span class="type-name">WeatherForecast</span><p>Words for public weather state (the synced weather id, the season and the hour), for the phone&#x27;s status bar and Weather app.</p></a>
+<a class="type-item" href="WeatherGrip.html"><span class="type-name">WeatherGrip</span><p>How much tyre grip the weather leaves a vehicle.</p></a>
+<a class="type-item" href="WeatherHazards.html"><span class="type-name">WeatherHazards</span><p>The host&#x27;s weather hazards: cosmetic lightning and the blizzard&#x27;s cold cough (CityRP2).</p></a>
+<a class="type-item" href="WeatherLook.html"><span class="type-name">WeatherLook</span><p>The look of each weather beyond CityRP2&#x27;s fog and sky presets: precipitation volume, wet ground, screen grade, screen raindrops.</p></a>
+<a class="type-item" href="WeatherParticles.html"><span class="type-name">WeatherParticles</span><p>The weather particle kinds and their caps.</p></a>
+<a class="type-item" href="WeatherScheduler.html"><span class="type-name">WeatherScheduler</span><p>The weather auto-cycle (brief rules 12 to 15).</p></a>
+<a class="type-item" href="WeatherSettings.html"><span class="type-name">WeatherSettings</span><p>Scheduler settings; defaults are CityRP2&#x27;s (CityRP2).</p></a>
+<a class="type-item" href="WeatherVisuals.html"><span class="type-name">WeatherVisuals</span><p>How a weather looks, as numbers.</p></a>
+<a class="type-item" href="WorldClock.html"><span class="type-name">WorldClock</span><p>The authoritative in-game clock (brief rules 1 to 6).</p></a>
+<a class="type-item" href="WorldEntityPlan.html"><span class="type-name">WorldEntityPlan</span><p>Which entity classes from CityRP2&#x27;s perma_ents are spawned, marked or skipped.</p></a>
+<a class="type-item" href="WorldMapData.html"><span class="type-name">WorldMapData</span><p>A map&#x27;s world data, keyed by map id in the backend (brief Q3; STATUS: per-map data lives in the backend).</p></a>
+<a class="type-item" href="WorldMapFiles.html"><span class="type-name">WorldMapFiles</span><p>Readers for the per-map files under data/world/&lt;map&gt;/ written by tools/extract/extract_evocity_world.py.</p></a>
+<a class="type-item" href="WorldMapIdResolver.html"><span class="type-name">WorldMapIdResolver</span><p>Picks which map&#x27;s world data a scene uses.</p></a>
+<a class="type-item" href="WorldMapLoader.html"><span class="type-name">WorldMapLoader</span><p>Loads a map&#x27;s world data through the port and validates it; fails closed with a reason (A4).</p></a>
+<a class="type-item" href="WorldMapOverrides.html"><span class="type-name">WorldMapOverrides</span><p>The owner&#x27;s decisions over a map&#x27;s extracted world files, read from data/world/&lt;map&gt;/overrides.json (hand-written; the extractor never writes it, so a re-extract keeps it).</p></a>
+<a class="type-item" href="WorldPropModels.html"><span class="type-name">WorldPropModels</span><p>Which first-party S&amp;Box model draws a placed street prop, chosen the same way on every start and for every client: the host picks, the choice is a pure function of the record&#x27;s position (never of…</p></a>
+<a class="type-item" href="WorldScreenGeometry.html"><span class="type-name">WorldScreenGeometry</span><p>The geometry of an in-world screen (lane EV2: the Lodestar post&#x27;s screen, an ATM next).</p></a>
+<a class="type-item" href="WorldSignRules.html"><span class="type-name">WorldSignRules</span><p>The values editable world signs accept (playtest 2026-11-19b W5 and W10).</p></a>
+</div>
+<h2 id="Records">Records</h2><div class="type-list">
+<a class="type-item" href="BusStopEntry.html"><span class="type-name">BusStopEntry</span><p>One bus stop in a map&#x27;s extracted bus_stops.json (the owner&#x27;s taxi branch, perma_ents map file).</p></a>
+<a class="type-item" href="ExtraMarker.html"><span class="type-name">ExtraMarker</span><p>One extra marker a system shows beside the player&#x27;s own pin.</p></a>
+<a class="type-item" href="NoteResult.html"><span class="type-name">NoteResult</span><p>What a note command decided.</p></a>
+<a class="type-item" href="Precipitation.html"><span class="type-name">Precipitation</span><p>How one weather&#x27;s precipitation is drawn near the camera.</p></a>
+<a class="type-item" href="PropertyDoorBinding.html"><span class="type-name">PropertyDoorBinding</span><p>One property&#x27;s doors against the scene.</p></a>
+<a class="type-item" href="SignalSpan.html"><span class="type-name">SignalSpan</span><p>One lit interval of a lamp within the cycle, in seconds from the cycle&#x27;s start.</p></a>
+<a class="type-item" href="SpawnBox.html"><span class="type-name">SpawnBox</span><p>One spawn point as builders see it: where it stands, its facing and which jobs spawn there.</p></a>
+<a class="type-item" href="WaypointCategory.html"><span class="type-name">WaypointCategory</span><p>One waypoint category (CityRP2).</p></a>
+<a class="type-item" href="WaypointLocation.html"><span class="type-name">WaypointLocation</span><p>One row of the map&#x27;s location list as a player sees it (CityRP2).</p></a>
+<a class="type-item" href="WaypointPlayerCommand.html"><span class="type-name">WaypointPlayerCommand</span><p>What /waypoint asked for.</p></a>
+<a class="type-item" href="WeatherFog.html"><span class="type-name">WeatherFog</span><p>A weather&#x27;s fog (CityRP2): start and end in units, density as the most the fog covers, 0 to 1.</p></a>
+<a class="type-item" href="WeatherParticle.html"><span class="type-name">WeatherParticle</span><p>One particle kind&#x27;s burst near the camera (CityRP2).</p></a>
+<a class="type-item" href="WeatherSky.html"><span class="type-name">WeatherSky</span><p>A weather&#x27;s sky preset (CityRP2), tuned for full daylight.</p></a>
+<a class="type-item" href="WorldPropertyEntry.html"><span class="type-name">WorldPropertyEntry</span><p>One property in a map&#x27;s extracted properties.json: scene door ids are Hammer ids, the first is the main door.</p></a>
+</div>
+<h2 id="Structs">Structs</h2><div class="type-list">
+<a class="type-item" href="AreaUpdate.html"><span class="type-name">AreaUpdate</span><p>A player&#x27;s area after a position update.</p></a>
+<a class="type-item" href="ClockAnchor.html"><span class="type-name">ClockAnchor</span><p>The synced anchor clients extrapolate from: one value set on the world component.</p></a>
+<a class="type-item" href="ClockTick.html"><span class="type-name">ClockTick</span><p>What one host tick did.</p></a>
+<a class="type-item" href="SpawnPick.html"><span class="type-name">SpawnPick</span><p>The result of a spawn pick.</p></a>
+<a class="type-item" href="WorldPoint.html"><span class="type-name">WorldPoint</span><p>A world position in map units (Source and S&amp;Box both use inches).</p></a>
+<a class="type-item" href="BoltSegment.html"><span class="type-name">BoltSegment</span><p>One straight piece of a lightning bolt.</p></a>
+<a class="type-item" href="BoltTrace.html"><span class="type-name">BoltTrace</span><p>A trace the bolt builder asks the engine for.</p></a>
+<a class="type-item" href="BusStopPlacement.Spot.html"><span class="type-name">BusStopPlacement.Spot</span><p>A stop&#x27;s shelter position and yaw.</p></a>
+<a class="type-item" href="DropFrame.html"><span class="type-name">DropFrame</span><p>A screen raindrop at one moment.</p></a>
+<a class="type-item" href="FogColour.html"><span class="type-name">FogColour</span><p>A fog colour, red, green and blue from 0 to 1 (linear).</p></a>
+<a class="type-item" href="FogLook.html"><span class="type-name">FogLook</span><p>One fog setting: the clear and full ends of the distance ramp in units, the most it covers (0 to 1) and its colour.</p></a>
+<a class="type-item" href="LookRow.html"><span class="type-name">LookRow</span><p>One row of a look-at card.</p></a>
+<a class="type-item" href="LookSegment.html"><span class="type-name">LookSegment</span><p>A run of a row: plain text, or a key drawn as a key cap.</p></a>
+<a class="type-item" href="NoteCreateFacts.html"><span class="type-name">NoteCreateFacts</span><p>What /note needs to know.</p></a>
+<a class="type-item" href="NoteEditFacts.html"><span class="type-name">NoteEditFacts</span><p>What /editnote needs to know.</p></a>
+<a class="type-item" href="ProbeDirection.html"><span class="type-name">ProbeDirection</span><p>A probe direction (not normalised; the caller normalises).</p></a>
+<a class="type-item" href="ProbeHit.html"><span class="type-name">ProbeHit</span><p>One probe&#x27;s result.</p></a>
+<a class="type-item" href="PuddleLook.html"><span class="type-name">PuddleLook</span><p>How a puddle shows at a puddle level.</p></a>
+<a class="type-item" href="PuddleSpot.html"><span class="type-name">PuddleSpot</span><p>One puddle site in a cell of the puddle grid.</p></a>
+<a class="type-item" href="Rgb.html"><span class="type-name">Rgb</span><p>A colour, red, green and blue from 0 to 1 (CityRP2).</p></a>
+<a class="type-item" href="ScreenCursor.html"><span class="type-name">ScreenCursor</span><p>Where a look ray lands on a world screen: 0 to 1 across from the left edge and down from the top edge.</p></a>
+<a class="type-item" href="ScreenDrop.html"><span class="type-name">ScreenDrop</span><p>One raindrop on the screen: where it landed (0 to 1 across and down), its size in pixels at 1080 lines, whether it runs, its life.</p></a>
+<a class="type-item" href="SignalSite.html"><span class="type-name">SignalSite</span><p>Where one signal lamp stands, in map units.</p></a>
+<a class="type-item" href="SkyLook.html"><span class="type-name">SkyLook</span><p>One frame of the city sky, everything the sky shader (shaders/city_sky.shader) draws: a gradient from Horizon (the fog colour, so the ground meets the sky without a seam) to Zenith, a warm skyglow…</p></a>
+<a class="type-item" href="UseRay.html"><span class="type-name">UseRay</span><p>A use ray: where it starts, its unit direction, and how far it reaches.</p></a>
+<a class="type-item" href="WaterColours.html"><span class="type-name">WaterColours</span><p>The colours a water surface draws with: its lit surface colour and the fog seen through it (linear).</p></a>
+<a class="type-item" href="WeatherGrade.html"><span class="type-name">WeatherGrade</span><p>A colour grade for the whole screen (a ColorAdjustments post process): 1 is neutral for each.</p></a>
+<a class="type-item" href="WeatherOutlook.html"><span class="type-name">WeatherOutlook</span><p>The outlook the phone&#x27;s Weather app shows: the scheduler&#x27;s likely next step, its words and its icon.</p></a>
+</div>
+<h2 id="Enums">Enums</h2><div class="type-list">
+<a class="type-item" href="DayPeriod.html"><span class="type-name">DayPeriod</span><p>A named part of the in-game day.</p></a>
+<a class="type-item" href="FogArea.html"><span class="type-name">FogArea</span><p>The map areas with their own fog (the converter writes one fog volume per area, tools/mapconvert/mapconvert/areafog.py).</p></a>
+<a class="type-item" href="IdTarget.html"><span class="type-name">IdTarget</span><p>Who an identity terminal shows to a viewer, as CityRP2&#x27;s IDTARGET_* bits (CityRP2).</p></a>
+<a class="type-item" href="LookTone.html"><span class="type-name">LookTone</span><p>The colour role of a look-at card row, as CityRP2&#x27;s DrawInformation calls pass it (CityRP2).</p></a>
+<a class="type-item" href="ProbeKind.html"><span class="type-name">ProbeKind</span><p>What one openness probe hit.</p></a>
+<a class="type-item" href="RoadLoadResult.html"><span class="type-name">RoadLoadResult</span><p>Why road data did not load.</p></a>
+<a class="type-item" href="Season.html"><span class="type-name">Season</span><p>A season of the real-world calendar.</p></a>
+<a class="type-item" href="SignKind.html"><span class="type-name">SignKind</span><p>What an editable world sign shows.</p></a>
+<a class="type-item" href="SpawnSource.html"><span class="type-name">SpawnSource</span><p>Where a spawn put the player.</p></a>
+<a class="type-item" href="TrafficSignalMode.html"><span class="type-name">TrafficSignalMode</span><p>How the traffic signals run.</p></a>
+<a class="type-item" href="WaypointEnd.html"><span class="type-name">WaypointEnd</span><p>Why a waypoint ended.</p></a>
+<a class="type-item" href="WorldEntityDisposition.html"><span class="type-name">WorldEntityDisposition</span><p>What happens to one entity class from a map&#x27;s entities.json.</p></a>
+</div>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

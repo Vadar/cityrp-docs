@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlateRules · CityRP Documentation</title>
+<meta name="description" content="Plate text and look rules (CityRP2): the random AAA-123 plate, the custom plate gate, the themes and their REP and membership requirements, and the seasonal…">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#section-method">Methods (13)</a></li>
+<li><a href="#section-const">Constants (12)</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><strong>CityRP.Core.Vehicles</strong></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Vehicles</a></div>
+<div class="page-header"><h1>PlateRules</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public static class PlateRules</code></pre></div>
+<p>Plate text and look rules (CityRP2): the random <code>AAA-123</code> plate, the custom plate gate, the themes and their REP and membership requirements, and the seasonal default plate.</p>
+<p class="declared">Declared in <code>game/Libraries/cityrp.core/Code/Vehicles/PlateRules.cs</code></p>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="PlateRules.Generate"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Generate(IPlateRandom random)</code><a class="anchor" href="#PlateRules.Generate" aria-label="Link to this member">#</a></div><div class="member-body"><p>A random plate: three letters A to Z, a dash, three digits (<code>generatePlateSerial</code>), drawn in that order.</p><h4>Parameters</h4><ul class="args"><li><code>random</code><span>The randomness.</span></li></ul><h4>Returns</h4><p>The plate.</p></div></div>
+<div class="member" id="PlateRules.IsGenerated"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsGenerated(string plate)</code><a class="anchor" href="#PlateRules.IsGenerated" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a plate has the generated shape <code>AAA-123</code>.</p><h4>Parameters</h4><ul class="args"><li><code>plate</code><span>The plate.</span></li></ul><h4>Returns</h4><p>True for the shape.</p></div></div>
+<div class="member" id="PlateRules.NormalizeCustom"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string NormalizeCustom(string text)</code><a class="anchor" href="#PlateRules.NormalizeCustom" aria-label="Link to this member">#</a></div><div class="member-body"><p>A typed custom plate as the host stores it: trimmed (GMod <code>string.Trim</code>) and upper-cased, so <code>abc</code> and <code>ABC</code> are one plate.</p><h4>Parameters</h4><ul class="args"><li><code>text</code><span>The typed text, or null.</span></li></ul><h4>Returns</h4><p>The plate; empty for null.</p></div></div>
+<div class="member" id="PlateRules.ValidateCustom"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string ValidateCustom(string plate)</code><a class="anchor" href="#PlateRules.ValidateCustom" aria-label="Link to this member">#</a></div><div class="member-body"><p>Why a normalised custom plate is refused, or null when it is valid: 1 to <a href="#PlateRules.MaxLength"><code>MaxLength</code></a> characters of ASCII letters, digits, dash and at most one space (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>plate</code><span>The plate from <a href="#PlateRules.NormalizeCustom"><code>NormalizeCustom</code></a>.</span></li></ul><h4>Returns</h4><p><a href="#PlateRules.InvalidNotify"><code>InvalidNotify</code></a>, or null.</p></div></div>
+<div class="member" id="PlateRules.CheckTheme"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static PlateThemeCheck CheckTheme(string requested, int rep, bool member)</code><a class="anchor" href="#PlateRules.CheckTheme" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a player may set a theme (CityRP2): silver needs REP 3, gold REP 9, the two premium themes a membership.</p><h4>Parameters</h4><ul class="args"><li><code>requested</code><span>The typed theme.</span></li><li><code>rep</code><span>The player's REP.</span></li><li><code>member</code><span>Whether the player has a membership.</span></li></ul><h4>Returns</h4><p>The answer.</p></div></div>
+<div class="member" id="PlateRules.Season"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static PlateStyle Season(int month, int day)</code><a class="anchor" href="#PlateRules.Season" aria-label="Link to this member">#</a></div><div class="member-body"><p>The default plate for a calendar day (<code>getPlateBySeason</code>).</p><h4>Parameters</h4><ul class="args"><li><code>month</code><span>The month, 1 to 12.</span></li><li><code>day</code><span>The day of the month.</span></li></ul><h4>Returns</h4><p>The seasonal style.</p></div></div>
+<div class="member" id="PlateRules.Style"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static PlateStyle Style(CityRP.Core.World.Season season)</code><a class="anchor" href="#PlateRules.Style" aria-label="Link to this member">#</a></div><div class="member-body"><p>The seasonal plate of a season from the shared calendar (<a href="../CityRP.Core.World/Seasons.html"><code>Seasons</code></a>).</p><h4>Parameters</h4><ul class="args"><li><code>season</code><span>The season.</span></li></ul><h4>Returns</h4><p>The seasonal style.</p></div></div>
+<div class="member" id="PlateRules.Style-2"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static PlateStyle Style(string theme, int ownerRep, bool ownerMember, bool government, int month, int day)</code><a class="anchor" href="#PlateRules.Style-2" aria-label="Link to this member">#</a></div><div class="member-body"><p>The plate a car is drawn with (CityRP2): a government car's exempt plate; else the stored theme while the owner still meets its requirement (a gold theme under REP 9 but at REP 3 or more draws silver); else the seasonal plate.</p><h4>Parameters</h4><ul class="args"><li><code>theme</code><span>The stored theme, or null.</span></li><li><code>ownerRep</code><span>The owner's REP; 0 when the owner is not on the server.</span></li><li><code>ownerMember</code><span>Whether the owner has a membership.</span></li><li><code>government</code><span>Whether the car is a government car.</span></li><li><code>month</code><span>Today's month.</span></li><li><code>day</code><span>Today's day of the month.</span></li></ul><h4>Returns</h4><p>The style.</p></div></div>
+<div class="member" id="PlateRules.Style-3"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static PlateStyle Style(string theme, int ownerRep, bool ownerMember, bool government, CityRP.Core.World.Season season)</code><a class="anchor" href="#PlateRules.Style-3" aria-label="Link to this member">#</a></div><div class="member-body"><p>The plate a car is drawn with, for a season already read from the shared calendar (or forced by staff).</p><h4>Parameters</h4><ul class="args"><li><code>theme</code><span>The stored theme, or null.</span></li><li><code>ownerRep</code><span>The owner's REP; 0 when the owner is not on the server.</span></li><li><code>ownerMember</code><span>Whether the owner has a membership.</span></li><li><code>government</code><span>Whether the car is a government car.</span></li><li><code>season</code><span>The season.</span></li></ul><h4>Returns</h4><p>The style.</p></div></div>
+<div class="member" id="PlateRules.Texture"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Texture(PlateStyle style)</code><a class="anchor" href="#PlateRules.Texture" aria-label="Link to this member">#</a></div><div class="member-body"><p>The texture name of a style, as in CityRP2's <code>materials/plates/vadar/</code>.</p><h4>Parameters</h4><ul class="args"><li><code>style</code><span>The style.</span></li></ul><h4>Returns</h4><p>The file name without extension.</p></div></div>
+<div class="member" id="PlateRules.TextColour"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (int R, int G, int B) TextColour(PlateStyle style)</code><a class="anchor" href="#PlateRules.TextColour" aria-label="Link to this member">#</a></div><div class="member-body"><p>The text colour of a style (<code>plateColors</code>): dark grey on the rep and membership plates, white on the seasonal plates, red on exempt.</p><h4>Parameters</h4><ul class="args"><li><code>style</code><span>The style.</span></li></ul><h4>Returns</h4><p>Red, green and blue, 0 to 255.</p></div></div>
+<div class="member" id="PlateRules.Of"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Of(MetaSchema schema, string meta)</code><a class="anchor" href="#PlateRules.Of" aria-label="Link to this member">#</a></div><div class="member-body"><p>The plate stored in a stack's meta, or null when none.</p><h4>Parameters</h4><ul class="args"><li><code>schema</code><span>The item's schema, or null.</span></li><li><code>meta</code><span>The stack's meta key.</span></li></ul><h4>Returns</h4><p>The plate, or null.</p></div></div>
+<div class="member" id="PlateRules.WithPlate"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string WithPlate(MetaSchema schema, string meta, string plate)</code><a class="anchor" href="#PlateRules.WithPlate" aria-label="Link to this member">#</a></div><div class="member-body"><p>A stack's meta key with only the plate changed (<code>PLUGIN:CommitPlate</code>), so the VIN, mods and fuel are kept.</p><h4>Parameters</h4><ul class="args"><li><code>schema</code><span>The item's schema, or null.</span></li><li><code>meta</code><span>The stack's meta key.</span></li><li><code>plate</code><span>The new plate.</span></li></ul><h4>Returns</h4><p>The normalised key.</p></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="PlateRules.Field"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Field</code><a class="anchor" href="#PlateRules.Field" aria-label="Link to this member">#</a></div><div class="member-body"><p>The stack meta field that holds the plate, on cars and on the <code>license_plate</code> item.</p></div></div>
+<div class="member" id="PlateRules.PlateItem"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string PlateItem</code><a class="anchor" href="#PlateRules.PlateItem" aria-label="Link to this member">#</a></div><div class="member-body"><p>The item a detached custom plate becomes (CityRP2).</p></div></div>
+<div class="member" id="PlateRules.MaxLength"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxLength</code><a class="anchor" href="#PlateRules.MaxLength" aria-label="Link to this member">#</a></div><div class="member-body"><p>The longest custom plate.</p></div></div>
+<div class="member" id="PlateRules.SilverRep"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int SilverRep</code><a class="anchor" href="#PlateRules.SilverRep" aria-label="Link to this member">#</a></div><div class="member-body"><p>The REP a silver plate needs.</p></div></div>
+<div class="member" id="PlateRules.GoldRep"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int GoldRep</code><a class="anchor" href="#PlateRules.GoldRep" aria-label="Link to this member">#</a></div><div class="member-body"><p>The REP a gold plate needs.</p></div></div>
+<div class="member" id="PlateRules.ThemeDefault"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ThemeDefault</code><a class="anchor" href="#PlateRules.ThemeDefault" aria-label="Link to this member">#</a></div><div class="member-body"><p>The default theme key.</p></div></div>
+<div class="member" id="PlateRules.ThemeSilver"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ThemeSilver</code><a class="anchor" href="#PlateRules.ThemeSilver" aria-label="Link to this member">#</a></div><div class="member-body"><p>The silver theme key.</p></div></div>
+<div class="member" id="PlateRules.ThemeGold"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ThemeGold</code><a class="anchor" href="#PlateRules.ThemeGold" aria-label="Link to this member">#</a></div><div class="member-body"><p>The gold theme key.</p></div></div>
+<div class="member" id="PlateRules.ThemeMember1"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ThemeMember1</code><a class="anchor" href="#PlateRules.ThemeMember1" aria-label="Link to this member">#</a></div><div class="member-body"><p>The first membership theme key (players type <code>premium1</code>).</p></div></div>
+<div class="member" id="PlateRules.ThemeMember2"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ThemeMember2</code><a class="anchor" href="#PlateRules.ThemeMember2" aria-label="Link to this member">#</a></div><div class="member-body"><p>The second membership theme key (players type <code>premium2</code>).</p></div></div>
+<div class="member" id="PlateRules.InvalidNotify"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string InvalidNotify</code><a class="anchor" href="#PlateRules.InvalidNotify" aria-label="Link to this member">#</a></div><div class="member-body"><p>The refusal of a malformed custom plate (CityRP2).</p></div></div>
+<div class="member" id="PlateRules.ThemeUsage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ThemeUsage</code><a class="anchor" href="#PlateRules.ThemeUsage" aria-label="Link to this member">#</a></div><div class="member-body"><p>The usage line of <code>/plate</code>.</p></div></div>
+</section>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

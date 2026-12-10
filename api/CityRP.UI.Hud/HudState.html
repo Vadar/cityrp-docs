@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HudState · CityRP Documentation</title>
+<meta name="description" content="Everything the HUD shows, gathered once per frame by CityHud and read by its parts.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.731a37ced8.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#section-property">Properties (29)</a></li>
+<li><a href="#section-method">Methods (6)</a></li>
+<li><a href="#section-field">Fields (47)</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><strong>CityRP.UI.Hud</strong></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.UI.Hud</a></div>
+<div class="page-header"><h1>HudState</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public static class HudState</code></pre></div>
+<p>Everything the HUD shows, gathered once per frame by <code>CityHud</code> and read by its parts. Parts hash these fields, so a part rebuilds only when one changed. Nothing here allocates per frame: strings are rebuilt only when the number behind them changes.</p>
+<p class="declared">Declared in <code>game/Code/CityRP/UI/Hud/HudState.cs</code></p>
+<section class="members"><h2 id="section-property">Properties</h2>
+<div class="member" id="HudState.WorldPromptsHidden"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool WorldPromptsHidden</code><a class="anchor" href="#HudState.WorldPromptsHidden" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the world's hover text (use prompts, prop owner tags, the look-at target card) hides this frame: core <a href="../CityRP.Core.Menu/WorldPrompts.html#WorldPrompts.Hidden"><code>Hidden</code></a> over the listed panels and <a href="#HudState.WindowOpen"><code>WindowOpen</code></a> (owner 2026-12-05: hover text drew over the boosting network and menus). Worked out once a frame.</p></div></div>
+<div class="member" id="HudState.WindowOpen"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool WindowOpen</code><a class="anchor" href="#HudState.WindowOpen" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether any screen window has the mouse cursor: a screen (not world) root panel whose visible children want mouse input, which is when the engine shows the cursor. [U] checked in the engine: covers every panel without listing it.</p></div></div>
+<div class="member" id="HudState.Pin"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Pin</code><a class="anchor" href="#HudState.Pin" aria-label="Link to this member">#</a></div><div class="member-body"><p>Show everything all the time instead of contextually.</p></div></div>
+<div class="member" id="HudState.ViewSetting"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int ViewSetting</code><a class="anchor" href="#HudState.ViewSetting" aria-label="Link to this member">#</a></div><div class="member-body"><p>The saved HUD view (CityRP2): 0 full, 1 hidden, 2 chat only.</p></div></div>
+<div class="member" id="HudState.StatsOverlay"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool StatsOverlay</code><a class="anchor" href="#HudState.StatsOverlay" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2 <code>cl_llhud_stats</code> (<code>/hud stats</code>): bar numbers always show instead of only when a bar matters. Off by default.</p></div></div>
+<div class="member" id="HudState.TipsShown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool TipsShown</code><a class="anchor" href="#HudState.TipsShown" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2 <code>cl_llhud_tophints</code> (<code>/hud tophints</code>): the top-centre tips. On by default.</p></div></div>
+<div class="member" id="HudState.ClockShown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool ClockShown</code><a class="anchor" href="#HudState.ClockShown" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2 <code>cl_llhud_timeweather_clock</code> (<code>/hud daynightclock</code>): the day/night clock chip. On by default.</p></div></div>
+<div class="member" id="HudState.View"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static CityRP.Core.Menu.HudView View</code><a class="anchor" href="#HudState.View" aria-label="Link to this member">#</a></div><div class="member-body"><p>The HUD view the player chose.</p></div></div>
+<div class="member" id="HudState.Scale"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float Scale</code><a class="anchor" href="#HudState.Scale" aria-label="Link to this member">#</a></div><div class="member-body"><p>The saved local scale, shared with the Sandbox HUD controls.</p></div></div>
+<div class="member" id="HudState.CardLeft"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float CardLeft</code><a class="anchor" href="#HudState.CardLeft" aria-label="Link to this member">#</a></div><div class="member-body"><p>Left edge of the bottom-left card in screen pixels; 0 until it has been laid out. Written by HudVitals, read by the chat box.</p></div></div>
+<div class="member" id="HudState.CardTopFromBottom"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float CardTopFromBottom</code><a class="anchor" href="#HudState.CardTopFromBottom" aria-label="Link to this member">#</a></div><div class="member-body"><p>Distance from the screen bottom to the top of the bottom-left card in screen pixels; 0 until it has been laid out.</p></div></div>
+<div class="member" id="HudState.ReadoutWidth"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float ReadoutWidth</code><a class="anchor" href="#HudState.ReadoutWidth" aria-label="Link to this member">#</a></div><div class="member-body"><p>On-screen width of the bottom-right weapon or vehicle readout in screen pixels; 0 while none shows. Written by CityHud, read by the phone.</p></div></div>
+<div class="member" id="HudState.ReadoutRight"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float ReadoutRight</code><a class="anchor" href="#HudState.ReadoutRight" aria-label="Link to this member">#</a></div><div class="member-body"><p>Right edge of the bottom-right readout in screen pixels, valid while <a href="#HudState.ReadoutWidth"><code>ReadoutWidth</code></a> is above 0.</p></div></div>
+<div class="member" id="HudState.TopLeftBottom"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float TopLeftBottom</code><a class="anchor" href="#HudState.TopLeftBottom" aria-label="Link to this member">#</a></div><div class="member-body"><p>On-screen bottom of the top-left section (clock chip, objective, props) in screen pixels; 0 while the HUD is hidden. Written by CityHud, read by the tool panel.</p></div></div>
+<div class="member" id="HudState.RightBoxesBottom"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float RightBoxesBottom</code><a class="anchor" href="#HudState.RightBoxesBottom" aria-label="Link to this member">#</a></div><div class="member-body"><p>On-screen bottom of the right-side boxes (minimap, compass, maintenance jobs, boosting) in screen pixels; 0 while the HUD is hidden. Written by CityHud, read by the toast stack so toasts stay below them (sweep T22).</p></div></div>
+<div class="member" id="HudState.RightBoxesWidth"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float RightBoxesWidth</code><a class="anchor" href="#HudState.RightBoxesWidth" aria-label="Link to this member">#</a></div><div class="member-body"><p>Layout width of the widest right-side box (the boosting box is 390 px, the minimap 300), 0 while the HUD is hidden. Written by CityHud, read by the toast stack (re-check T22).</p></div></div>
+<div class="member" id="HudState.Shown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Shown</code><a class="anchor" href="#HudState.Shown" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the HUD is drawn this frame (alive, full view, no F1 menu, scoreboard or tablet over it). Written by CityHud; the phone's peek follows it.</p></div></div>
+<div class="member" id="HudState.Player"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static Player Player</code><a class="anchor" href="#HudState.Player" aria-label="Link to this member">#</a></div><div class="member-body"><p>The local player, if spawned.</p></div></div>
+<div class="member" id="HudState.Name"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Name</code><a class="anchor" href="#HudState.Name" aria-label="Link to this member">#</a></div><div class="member-body"><p>Character RP name (not the Steam name) and job key.</p></div></div>
+<div class="member" id="HudState.Job"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Job</code><a class="anchor" href="#HudState.Job" aria-label="Link to this member">#</a></div><div class="member-body"><p>The job's display name, or its key when the catalog has none.</p></div></div>
+<div class="member" id="HudState.Money"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Money</code><a class="anchor" href="#HudState.Money" aria-label="Link to this member">#</a></div><div class="member-body"><p>The balance text, empty until the owner has been sent it.</p></div></div>
+<div class="member" id="HudState.SalaryText"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string SalaryText</code><a class="anchor" href="#HudState.SalaryText" aria-label="Link to this member">#</a></div><div class="member-body"><p>The salary text, empty when no source.</p></div></div>
+<div class="member" id="HudState.Frozen"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Frozen</code><a class="anchor" href="#HudState.Frozen" aria-label="Link to this member">#</a></div><div class="member-body"><p>A host-applied staff freeze or restraint is preventing movement.</p></div></div>
+<div class="member" id="HudState.Minimap"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static MinimapSource Minimap</code><a class="anchor" href="#HudState.Minimap" aria-label="Link to this member">#</a></div><div class="member-body"><p>The scene's minimap, or null for the plain glass ground.</p></div></div>
+<div class="member" id="HudState.Mode"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static HudMode Mode</code><a class="anchor" href="#HudState.Mode" aria-label="Link to this member">#</a></div><div class="member-body"><p>What the local player is doing, which decides how much UI shows. Computed from the owner stores and the local pawn only.</p></div></div>
+<div class="member" id="HudState.CanTapOut"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool CanTapOut</code><a class="anchor" href="#HudState.CanTapOut" aria-label="Link to this member">#</a></div><div class="member-body"><p>Injured: the host offers tap-out (hold Jump).</p></div></div>
+<div class="member" id="HudState.RespawnSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int RespawnSeconds</code><a class="anchor" href="#HudState.RespawnSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Dead: whole seconds before the player may spawn, 0 once they may (CityRP2).</p></div></div>
+<div class="member" id="HudState.Stabilised"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Stabilised</code><a class="anchor" href="#HudState.Stabilised" aria-label="Link to this member">#</a></div><div class="member-body"><p>Injured: CPR has stabilised the player.</p></div></div>
+<div class="member" id="HudState.MoneyFull"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string MoneyFull</code><a class="anchor" href="#HudState.MoneyFull" aria-label="Link to this member">#</a></div><div class="member-body"><p>The balance in full ("$72,712,010"), for a tooltip when <a href="#HudState.Money"><code>Money</code></a> is compacted.</p></div></div>
+</section>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="HudState.ToggleOption"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void ToggleOption(CityRP.Core.Menu.HudOption option)</code><a class="anchor" href="#HudState.ToggleOption" aria-label="Link to this member">#</a></div><div class="member-body"><p>Flips one <code>/hud</code> part on this machine, saves it and shows CityRP2's notice.</p><h4>Parameters</h4><ul class="args"><li><code>option</code><span>The part.</span></li></ul></div></div>
+<div class="member" id="HudState.ApplyView"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void ApplyView(CityRP.Core.Menu.HudViewRequest request)</code><a class="anchor" href="#HudState.ApplyView" aria-label="Link to this member">#</a></div><div class="member-body"><p>Applies a <code>/hud</code> toggle or set on this machine, saves it and shows CityRP2's notice.</p><h4>Parameters</h4><ul class="args"><li><code>request</code><span>A toggle or set request from <a href="../CityRP.Core.Menu/HudViewCommand.html"><code>HudViewCommand</code></a>.</span></li></ul></div></div>
+<div class="member" id="HudState.SetView"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void SetView(CityRP.Core.Menu.HudView view)</code><a class="anchor" href="#HudState.SetView" aria-label="Link to this member">#</a></div><div class="member-body"><p>Sets and saves the HUD view and shows CityRP2's notice for it.</p><h4>Parameters</h4><ul class="args"><li><code>view</code><span>The view.</span></li></ul></div></div>
+<div class="member" id="HudState.ResetJoin"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void ResetJoin()</code><a class="anchor" href="#HudState.ResetJoin" aria-label="Link to this member">#</a></div><div class="member-body"><p>Starts the join wait again; called when the screens are created for a new connection.</p></div></div>
+<div class="member" id="HudState.Update"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void Update()</code><a class="anchor" href="#HudState.Update" aria-label="Link to this member">#</a></div><div class="member-body"><p>Called once per frame by the HUD root.</p></div></div>
+<div class="member" id="HudState.FormatMoney"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string FormatMoney(long amount, string prefix)</code><a class="anchor" href="#HudState.FormatMoney" aria-label="Link to this member">#</a></div><div class="member-body"><p>Formats an amount with thousands separators, or as 1 decimal K/M/B/T (truncated, never rounded up a unit) when it is very large.</p></div></div>
+</section>
+<section class="members"><h2 id="section-field">Fields</h2>
+<div class="member" id="HudState.Health"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int Health</code><a class="anchor" href="#HudState.Health" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
+<div class="member" id="HudState.MaxHealth"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int MaxHealth</code><a class="anchor" href="#HudState.MaxHealth" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
+<div class="member" id="HudState.Armor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int Armor</code><a class="anchor" href="#HudState.Armor" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
+<div class="member" id="HudState.MaxArmor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int MaxArmor</code><a class="anchor" href="#HudState.MaxArmor" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
+<div class="member" id="HudState.Hunger"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float? Hunger</code><a class="anchor" href="#HudState.Hunger" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
+<div class="member" id="HudState.Stamina"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float? Stamina</code><a class="anchor" href="#HudState.Stamina" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
+<div class="member" id="HudState.Oxygen"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float? Oxygen</code><a class="anchor" href="#HudState.Oxygen" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
+<div class="member" id="HudState.Flashlight"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float? Flashlight</code><a class="anchor" href="#HudState.Flashlight" aria-label="Link to this member">#</a></div><div class="member-body"><p>Flashlight panel: the battery, 0 to 100, while it matters; null hides the panel.</p></div></div>
+<div class="member" id="HudState.FlashlightText"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string FlashlightText</code><a class="anchor" href="#HudState.FlashlightText" aria-label="Link to this member">#</a></div><div class="member-body"><p>The flashlight's battery as CityRP2 prints it, rounded up with a percent sign ("64%"); a light that never runs out reads "100%" (CityRP2).</p></div></div>
+<div class="member" id="HudState.HealthExpanded"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool HealthExpanded</code><a class="anchor" href="#HudState.HealthExpanded" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
+<div class="member" id="HudState.ArmorExpanded"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool ArmorExpanded</code><a class="anchor" href="#HudState.ArmorExpanded" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
+<div class="member" id="HudState.HungerExpanded"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool HungerExpanded</code><a class="anchor" href="#HudState.HungerExpanded" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
+<div class="member" id="HudState.StaminaExpanded"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool StaminaExpanded</code><a class="anchor" href="#HudState.StaminaExpanded" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
+<div class="member" id="HudState.Swimming"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Swimming</code><a class="anchor" href="#HudState.Swimming" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
+<div class="member" id="HudState.WeaponShown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool WeaponShown</code><a class="anchor" href="#HudState.WeaponShown" aria-label="Link to this member">#</a></div><div class="member-body"><p>Weapon panel: shown while a firearm is drawn, or always when pinned.</p></div></div>
+<div class="member" id="HudState.WeaponName"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string WeaponName</code><a class="anchor" href="#HudState.WeaponName" aria-label="Link to this member">#</a></div><div class="member-body"><p>The drawn weapon's name.</p></div></div>
+<div class="member" id="HudState.FireMode"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string FireMode</code><a class="anchor" href="#HudState.FireMode" aria-label="Link to this member">#</a></div><div class="member-body"><p>The drawn CityRP weapon's fire mode (<code>Safe</code>, <code>Semi-auto</code>...); empty for a template weapon.</p></div></div>
+<div class="member" id="HudState.Clip"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int Clip</code><a class="anchor" href="#HudState.Clip" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
+<div class="member" id="HudState.Reserve"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int Reserve</code><a class="anchor" href="#HudState.Reserve" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
+<div class="member" id="HudState.ClipMax"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int ClipMax</code><a class="anchor" href="#HudState.ClipMax" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
+<div class="member" id="HudState.UsesClips"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool UsesClips</code><a class="anchor" href="#HudState.UsesClips" aria-label="Link to this member">#</a></div><div class="member-body"><p>The drawn weapon loads from clips.</p></div></div>
+<div class="member" id="HudState.HasAmmo"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool HasAmmo</code><a class="anchor" href="#HudState.HasAmmo" aria-label="Link to this member">#</a></div><div class="member-body"><p>The drawn item counts rounds. Fists, melee and tools do not, so the pinned panel shows their name with no count.</p></div></div>
+<div class="member" id="HudState.InVehicle"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool InVehicle</code><a class="anchor" href="#HudState.InVehicle" aria-label="Link to this member">#</a></div><div class="member-body"><p>Vehicle panel: the player is in a vehicle's seat (not a chair).</p></div></div>
+<div class="member" id="HudState.InElsCar"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool InElsCar</code><a class="anchor" href="#HudState.InElsCar" aria-label="Link to this member">#</a></div><div class="member-body"><p>The car the player is in has an emergency-light kit, and whether the kit has a siren (key help rows).</p></div></div>
+<div class="member" id="HudState.InElsSiren"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool InElsSiren</code><a class="anchor" href="#HudState.InElsSiren" aria-label="Link to this member">#</a></div><div class="member-body"><p>The car the player is in has an emergency-light kit, and whether the kit has a siren (key help rows).</p></div></div>
+<div class="member" id="HudState.SpeedMph"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int SpeedMph</code><a class="anchor" href="#HudState.SpeedMph" aria-label="Link to this member">#</a></div><div class="member-body"><p>The vehicle's speed in miles per hour.</p></div></div>
+<div class="member" id="HudState.VehicleInfo"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static VehicleExtras? VehicleInfo</code><a class="anchor" href="#HudState.VehicleInfo" aria-label="Link to this member">#</a></div><div class="member-body"><p>The vehicle's extra readouts, or null when it has none.</p></div></div>
+<div class="member" id="HudState.RadioOn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool RadioOn</code><a class="anchor" href="#HudState.RadioOn" aria-label="Link to this member">#</a></div><div class="member-body"><p>Radio pill: on the radio.</p></div></div>
+<div class="member" id="HudState.Talking"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Talking</code><a class="anchor" href="#HudState.Talking" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the local microphone is sending now.</p></div></div>
+<div class="member" id="HudState.RadioText"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string RadioText</code><a class="anchor" href="#HudState.RadioText" aria-label="Link to this member">#</a></div><div class="member-body"><p>What the radio pill shows.</p></div></div>
+<div class="member" id="HudState.RestraintText"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string RestraintText</code><a class="anchor" href="#HudState.RestraintText" aria-label="Link to this member">#</a></div><div class="member-body"><p>Detention chips in the vitals row: what the player wears ("Cuffed") and the sentence left ("4:59"), each empty when not so.</p></div></div>
+<div class="member" id="HudState.ArrestText"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string ArrestText</code><a class="anchor" href="#HudState.ArrestText" aria-label="Link to this member">#</a></div><div class="member-body"><p>Detention chips in the vitals row: what the player wears ("Cuffed") and the sentence left ("4:59"), each empty when not so.</p></div></div>
+<div class="member" id="HudState.Blackout"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float Blackout</code><a class="anchor" href="#HudState.Blackout" aria-label="Link to this member">#</a></div><div class="member-body"><p>Knockout black screen opacity, 0 to 1.</p></div></div>
+<div class="member" id="HudState.TimeText"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string TimeText</code><a class="anchor" href="#HudState.TimeText" aria-label="Link to this member">#</a></div><div class="member-body"><p>The world clock as HH:mm, empty without a clock.</p></div></div>
+<div class="member" id="HudState.PropsCount"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int PropsCount</code><a class="anchor" href="#HudState.PropsCount" aria-label="Link to this member">#</a></div><div class="member-body"><p>Inventory space used and capacity in tenths (owner store); MaxTenths 0 hides the readout.</p></div></div>
+<div class="member" id="HudState.PropsLimit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int PropsLimit</code><a class="anchor" href="#HudState.PropsLimit" aria-label="Link to this member">#</a></div><div class="member-body"><p>Inventory space used and capacity in tenths (owner store); MaxTenths 0 hides the readout.</p></div></div>
+<div class="member" id="HudState.PropsShown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool PropsShown</code><a class="anchor" href="#HudState.PropsShown" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the props bar is up.</p></div></div>
+<div class="member" id="HudState.NewLifeSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int NewLifeSeconds</code><a class="anchor" href="#HudState.NewLifeSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds of New Life Rule left; 0 hides the bar.</p></div></div>
+<div class="member" id="HudState.WeatherIcon"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string WeatherIcon</code><a class="anchor" href="#HudState.WeatherIcon" aria-label="Link to this member">#</a></div><div class="member-body"><p>The weather pill's icon, text and the area name, each empty when unknown.</p></div></div>
+<div class="member" id="HudState.WeatherText"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string WeatherText</code><a class="anchor" href="#HudState.WeatherText" aria-label="Link to this member">#</a></div><div class="member-body"><p>The weather pill's icon, text and the area name, each empty when unknown.</p></div></div>
+<div class="member" id="HudState.Area"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Area</code><a class="anchor" href="#HudState.Area" aria-label="Link to this member">#</a></div><div class="member-body"><p>The weather pill's icon, text and the area name, each empty when unknown.</p></div></div>
+<div class="member" id="HudState.MapX"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int MapX</code><a class="anchor" href="#HudState.MapX" aria-label="Link to this member">#</a></div><div class="member-body"><p>Minimap marker: position in tenths of a percent across the map, and yaw in whole degrees.</p></div></div>
+<div class="member" id="HudState.MapY"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int MapY</code><a class="anchor" href="#HudState.MapY" aria-label="Link to this member">#</a></div><div class="member-body"><p>Minimap marker: position in tenths of a percent across the map, and yaw in whole degrees.</p></div></div>
+<div class="member" id="HudState.MapYaw"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int MapYaw</code><a class="anchor" href="#HudState.MapYaw" aria-label="Link to this member">#</a></div><div class="member-body"><p>Minimap marker: position in tenths of a percent across the map, and yaw in whole degrees.</p></div></div>
+<div class="member" id="HudState.EyeYaw"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float EyeYaw</code><a class="anchor" href="#HudState.EyeYaw" aria-label="Link to this member">#</a></div><div class="member-body"><p>The player's eye yaw in degrees, unrounded and in 0 to 360, for the compass to turn smoothly (<a href="#HudState.MapYaw"><code>MapYaw</code></a> is the same, rounded).</p></div></div>
+<div class="member" id="HudState.MapPosition"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static Vector2 MapPosition</code><a class="anchor" href="#HudState.MapPosition" aria-label="Link to this member">#</a></div><div class="member-body"><p>The player's position on the map image as fractions (0,0 top-left), unclamped, for the panning view.</p></div></div>
+<div class="member" id="HudState.MinimapWhole"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool MinimapWhole</code><a class="anchor" href="#HudState.MinimapWhole" aria-label="Link to this member">#</a></div><div class="member-body"><p>Shows the whole map instead of the player-centred view for the minimap preview.</p></div></div>
+</section>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>
