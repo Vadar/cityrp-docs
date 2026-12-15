@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VaultDoorComponent · CityRP Documentation</title>
-<meta name="description" content="Client half of the vault door: while the host says someone is cutting, a shower of sparks at the cut point (the fire system&#x27;s spark sprites, as the maintenance sparks draw them)…">
+<meta name="description" content="Client half of the vault door.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.731a37ced8.js">
+<body data-root="../../" data-search="search.0d1746d684.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (12)</a></li>
-<li><a href="#section-const">Constants (5)</a></li>
+<li><a href="#section-property">Properties (24)</a></li>
+<li><a href="#section-const">Constants (8)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -66,15 +66,17 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">29</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
 <li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+<li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">69</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
@@ -100,6 +102,7 @@
 <li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Lockpick/index.html">CityRP.Core.Crime.Lockpick</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
 <li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
@@ -142,7 +145,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">74</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -171,6 +174,8 @@
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
+<li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
 <li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
 <li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
@@ -187,6 +192,7 @@
 <li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
 <li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
 <li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Lockpick/index.html">CityRP.Systems.Lockpick</a></li>
 <li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
 <li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
 <li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
@@ -215,13 +221,13 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-15 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Heist</a></div>
 <div class="page-header"><h1>VaultDoorComponent</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed partial class VaultDoorComponent</code></pre></div>
-<p>Client half of the vault door: while the host says someone is cutting, a shower of sparks at the cut point (the fire system's spark sprites, as the maintenance sparks draw them) and the grinder's whine, replayed whenever it ends. Nothing here is gameplay; a dedicated server draws nothing.</p>
+<p>Client half of the vault door. While the host says someone is cutting: a shower of sparks at the cut point (the fire system's spark sprites) and the grinder's whine. The door's moving parts (lane VH): the wheel and one model per locking bolt, local children of the leaf (<code>Never</code>, as the alarm light is), posed each frame the sequence moves: the wheel turns about the leaf's +X axis through <a href="#VaultDoorComponent.WheelPivot"><code>WheelPivot</code></a>, each bolt sits at its place round <a href="#VaultDoorComponent.BoltPivot"><code>BoltPivot</code></a> and draws back toward it. A part whose model does not load is not drawn (the leaf of an older map build still carries it). Each stage entered plays its sound (original, <code>tools/audio/vault_door.py</code>), except when the door snapped to the host's state. Nothing here is gameplay; a dedicated server draws nothing.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Heist/VaultDoorComponent.Client.cs</code>, <code>game/Code/CityRP/Systems/Heist/VaultDoorComponent.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="VaultDoorComponent.VaultId"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string VaultId</code><a class="anchor" href="#VaultDoorComponent.VaultId" aria-label="Link to this member">#</a></div><div class="member-body"><p>The vault id.</p></div></div>
@@ -231,20 +237,35 @@
 <div class="member" id="VaultDoorComponent.AlarmSounding"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool AlarmSounding</code><a class="anchor" href="#VaultDoorComponent.AlarmSounding" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the vault alarm sounds.</p></div></div>
 <div class="member" id="VaultDoorComponent.ClosedYaw"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float ClosedYaw</code><a class="anchor" href="#VaultDoorComponent.ClosedYaw" aria-label="Link to this member">#</a></div><div class="member-body"><p>The closed yaw.</p></div></div>
 <div class="member" id="VaultDoorComponent.OpenAngle"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float OpenAngle</code><a class="anchor" href="#VaultDoorComponent.OpenAngle" aria-label="Link to this member">#</a></div><div class="member-body"><p>Degrees it swings open.</p></div></div>
-<div class="member" id="VaultDoorComponent.CutPoint"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Vector3 CutPoint</code><a class="anchor" href="#VaultDoorComponent.CutPoint" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the grinder cuts (world space).</p></div></div>
+<div class="member" id="VaultDoorComponent.CutPoint"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Vector3 CutPoint</code><a class="anchor" href="#VaultDoorComponent.CutPoint" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the grinder cuts and the time lock is worked (world space).</p></div></div>
 <div class="member" id="VaultDoorComponent.LootTotal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int LootTotal</code><a class="anchor" href="#VaultDoorComponent.LootTotal" aria-label="Link to this member">#</a></div><div class="member-body"><p>How many loot spots the vault has (for <a href="VaultStockComponent.html"><code>VaultStockComponent</code></a>; zero until the host has synced).</p></div></div>
 <div class="member" id="VaultDoorComponent.LootRemaining"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int LootRemaining</code><a class="anchor" href="#VaultDoorComponent.LootRemaining" aria-label="Link to this member">#</a></div><div class="member-body"><p>How many loot spots still hold loot: none while the vault cools down, all again after the reset.</p></div></div>
+<div class="member" id="VaultDoorComponent.DoorOpen"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool DoorOpen</code><a class="anchor" href="#VaultDoorComponent.DoorOpen" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the host wants the door open (the sequence's target).</p></div></div>
+<div class="member" id="VaultDoorComponent.DoorProgress"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float DoorProgress</code><a class="anchor" href="#VaultDoorComponent.DoorProgress" aria-label="Link to this member">#</a></div><div class="member-body"><p>The host's sequence progress, 0 shut to 1 open (rounded, sent on change).</p></div></div>
+<div class="member" id="VaultDoorComponent.MotionWheel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Vector3 MotionWheel</code><a class="anchor" href="#VaultDoorComponent.MotionWheel" aria-label="Link to this member">#</a></div><div class="member-body"><p>The door's timings: wheel seconds, wheel turns, bolt seconds, pause seconds, swing seconds (the map's <code>door.motion</code>).</p></div></div>
+<div class="member" id="VaultDoorComponent.MotionLeaf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Vector3 MotionLeaf</code><a class="anchor" href="#VaultDoorComponent.MotionLeaf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The pause and swing seconds (x, y) of the door's timings.</p></div></div>
+<div class="member" id="VaultDoorComponent.WheelModel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string WheelModel</code><a class="anchor" href="#VaultDoorComponent.WheelModel" aria-label="Link to this member">#</a></div><div class="member-body"><p>The wheel model drawn apart from the leaf, or empty.</p></div></div>
+<div class="member" id="VaultDoorComponent.WheelPivot"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Vector3 WheelPivot</code><a class="anchor" href="#VaultDoorComponent.WheelPivot" aria-label="Link to this member">#</a></div><div class="member-body"><p>A point on the wheel's axis (+X), in the leaf's space.</p></div></div>
+<div class="member" id="VaultDoorComponent.BoltModel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string BoltModel</code><a class="anchor" href="#VaultDoorComponent.BoltModel" aria-label="Link to this member">#</a></div><div class="member-body"><p>The one locking bolt's model drawn round the ring, or empty.</p></div></div>
+<div class="member" id="VaultDoorComponent.BoltPivot"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Vector3 BoltPivot</code><a class="anchor" href="#VaultDoorComponent.BoltPivot" aria-label="Link to this member">#</a></div><div class="member-body"><p>A point on the bolt ring's axis (+X), in the leaf's space.</p></div></div>
+<div class="member" id="VaultDoorComponent.BoltCount"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int BoltCount</code><a class="anchor" href="#VaultDoorComponent.BoltCount" aria-label="Link to this member">#</a></div><div class="member-body"><p>Bolts round the ring.</p></div></div>
+<div class="member" id="VaultDoorComponent.BoltTravel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float BoltTravel</code><a class="anchor" href="#VaultDoorComponent.BoltTravel" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far each bolt draws back.</p></div></div>
 <div class="member" id="VaultDoorComponent.State"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public HeistState State</code><a class="anchor" href="#VaultDoorComponent.State" aria-label="Link to this member">#</a></div><div class="member-body"><p>The state.</p></div></div>
-<div class="member" id="VaultDoorComponent.IsOpen"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool IsOpen</code><a class="anchor" href="#VaultDoorComponent.IsOpen" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the door stands open.</p></div></div>
+<div class="member" id="VaultDoorComponent.IsOpen"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool IsOpen</code><a class="anchor" href="#VaultDoorComponent.IsOpen" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the door stands open (or is opening).</p></div></div>
+<div class="member" id="VaultDoorComponent.LocalProgress"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double LocalProgress</code><a class="anchor" href="#VaultDoorComponent.LocalProgress" aria-label="Link to this member">#</a></div><div class="member-body"><p>This peer's sequence progress, which the leaf, wheel and bolts are posed from.</p></div></div>
+<div class="member" id="VaultDoorComponent.Timings"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public VaultDoorTimings Timings</code><a class="anchor" href="#VaultDoorComponent.Timings" aria-label="Link to this member">#</a></div><div class="member-body"><p>The door's timings as the host synced them.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="VaultDoorComponent.GrinderSound"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const string GrinderSound</code><a class="anchor" href="#VaultDoorComponent.GrinderSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The grinder sound (original, drawn by <code>tools/audio/angle_grinder.py</code>).</p></div></div>
+<div class="member" id="VaultDoorComponent.WheelSound"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const string WheelSound</code><a class="anchor" href="#VaultDoorComponent.WheelSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The wheel's ratchet as it spins.</p></div></div>
+<div class="member" id="VaultDoorComponent.BoltsSound"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const string BoltsSound</code><a class="anchor" href="#VaultDoorComponent.BoltsSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The bolts sliding back or home.</p></div></div>
+<div class="member" id="VaultDoorComponent.SwingSound"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const string SwingSound</code><a class="anchor" href="#VaultDoorComponent.SwingSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The leaf's heavy swing.</p></div></div>
+<div class="member" id="VaultDoorComponent.ShutSound"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const string ShutSound</code><a class="anchor" href="#VaultDoorComponent.ShutSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The leaf landing in its frame.</p></div></div>
 <div class="member" id="VaultDoorComponent.SparkEverySeconds"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const float SparkEverySeconds</code><a class="anchor" href="#VaultDoorComponent.SparkEverySeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between spark bursts while cutting.</p></div></div>
 <div class="member" id="VaultDoorComponent.SparkRate"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const float SparkRate</code><a class="anchor" href="#VaultDoorComponent.SparkRate" aria-label="Link to this member">#</a></div><div class="member-body"><p>Sparks a second from the pooled emitter (the old bursts were 14 every <a href="#VaultDoorComponent.SparkEverySeconds"><code>SparkEverySeconds</code></a>).</p></div></div>
 <div class="member" id="VaultDoorComponent.TickSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float TickSeconds</code><a class="anchor" href="#VaultDoorComponent.TickSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between grind ticks while use is held (5 a second is the Keys rate; this is 4).</p></div></div>
-<div class="member" id="VaultDoorComponent.SwingSpeed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float SwingSpeed</code><a class="anchor" href="#VaultDoorComponent.SwingSpeed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Degrees a second the leaf swings.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-15.</footer>
 </main>
 </div>
 <script src="../../site.72a159c4b9.js"></script>

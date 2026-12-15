@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.731a37ced8.js">
+<body data-root="../../" data-search="search.0d1746d684.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -23,6 +23,7 @@
 <li><a href="#Interfaces">Interfaces</a></li>
 <li><a href="#Classes">Classes</a></li>
 <li><a href="#Records">Records</a></li>
+<li><a href="#Structs">Structs</a></li>
 <li><a href="#Enums">Enums</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -68,15 +69,17 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">29</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
 <li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+<li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">69</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
@@ -102,6 +105,7 @@
 <li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Lockpick/index.html">CityRP.Core.Crime.Lockpick</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
 <li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
@@ -144,7 +148,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">74</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -173,6 +177,8 @@
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
+<li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
 <li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
 <li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
@@ -189,6 +195,7 @@
 <li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
 <li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
 <li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Lockpick/index.html">CityRP.Systems.Lockpick</a></li>
 <li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
 <li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
 <li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
@@ -217,14 +224,15 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-15 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Clans</h1><p class="page-meta">38 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Clans</h1><p class="page-meta">48 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IClanDirectory.html"><span class="type-name">IClanDirectory</span><p>The read port other modules use for clan checks: door and keypad clan access, vehicle clan access, teamaccess&#x27;s InClanOf, clan wars and the chat tag.</p></a>
 <a class="type-item" href="IClanEvents.html"><span class="type-name">IClanEvents</span> <span class="badge badge-hook">Hook</span><p>Where the clan service reports events and notices for players other than the caller.</p></a>
+<a class="type-item" href="IClanHoldingsStore.html"><span class="type-name">IClanHoldingsStore</span><p>Clan holdings rows, through the backend (ledger account clan_bank:&lt;id&gt;, tables clan_stash, clan_stash_ledger and clan_ranks.perms).</p></a>
 <a class="type-item" href="IClanPlayers.html"><span class="type-name">IClanPlayers</span><p>Known players, online or not (the players rows).</p></a>
 <a class="type-item" href="IClanRandom.html"><span class="type-name">IClanRandom</span><p>Randomness for the delete code, in CityRP2&#x27;s math.random(min, max) form.</p></a>
 <a class="type-item" href="IClanStore.html"><span class="type-name">IClanStore</span><p>Clan rows, through the backend (tables clans, clan_members, clan_ranks, clan_invites).</p></a>
@@ -233,8 +241,10 @@
 <a class="type-item" href="ClanActivity.html"><span class="type-name">ClanActivity</span><p>CityRP2 caw (CityRP2): a row each time a clan member working their clan&#x27;s job dies, is arrested, is tied up as a hostage, gives money or drops money.</p></a>
 <a class="type-item" href="ClanCommand.html"><span class="type-name">ClanCommand</span><p>CityRP2&#x27;s /clan command (CityRP2): the first argument picks the subcommand, case-insensitively; a create joins the rest into the name.</p></a>
 <a class="type-item" href="ClanDefaults.html"><span class="type-name">ClanDefaults</span><p>CityRP2&#x27;s default ranks (cityrp.clans.defaultranks).</p></a>
+<a class="type-item" href="ClanDeleteWire.html"><span class="type-name">ClanDeleteWire</span><p>Builds the backend&#x27;s delete record from a host ClanDeleteRequest.</p></a>
 <a class="type-item" href="ClanDirectory.html"><span class="type-name">ClanDirectory</span><p>The host&#x27;s clan directory behind IClanDirectory: memberships and clans loaded from IClanStore, kept current by the clan service&#x27;s writes.</p></a>
 <a class="type-item" href="ClanHoldingRules.html"><span class="type-name">ClanHoldingRules</span><p>Pure clan holding rules.</p></a>
+<a class="type-item" href="ClanPermRules.html"><span class="type-name">ClanPermRules</span><p>Per-rank permissions (owner answers 2026-12-11; (redacted)).</p></a>
 <a class="type-item" href="ClanRules.html"><span class="type-name">ClanRules</span><p>Pure clan rules.</p></a>
 <a class="type-item" href="ClanSettings.html"><span class="type-name">ClanSettings</span><p>Clan tunables.</p></a>
 </div>
@@ -247,6 +257,8 @@
 <a class="type-item" href="ClanDeleteRequest.html"><span class="type-name">ClanDeleteRequest</span><p>A delete, as one transaction: the refund, then the clan, its members, ranks and invites.</p></a>
 <a class="type-item" href="ClanDeleteWrite.html"><span class="type-name">ClanDeleteWrite</span><p>The outcome of a delete.</p></a>
 <a class="type-item" href="ClanEvent.html"><span class="type-name">ClanEvent</span><p>One clan event.</p></a>
+<a class="type-item" href="ClanHoldingsSnapshot.html"><span class="type-name">ClanHoldingsSnapshot</span><p>A clan&#x27;s holdings as stored.</p></a>
+<a class="type-item" href="ClanHoldingsView.html"><span class="type-name">ClanHoldingsView</span><p>What a member&#x27;s holdings panel shows, with what their rank may do.</p></a>
 <a class="type-item" href="ClanHoldingWrite.html"><span class="type-name">ClanHoldingWrite</span><p>The outcome of a holding write.</p></a>
 <a class="type-item" href="ClanIdentity.html"><span class="type-name">ClanIdentity</span><p>What a player&#x27;s synced clan identity shows.</p></a>
 <a class="type-item" href="ClanInvite.html"><span class="type-name">ClanInvite</span><p>An open invite.</p></a>
@@ -256,19 +268,26 @@
 <a class="type-item" href="ClanOutcome.html"><span class="type-name">ClanOutcome</span><p>The outcome of a clan request: the result and the text the caller reads.</p></a>
 <a class="type-item" href="ClanPlayerFacts.html"><span class="type-name">ClanPlayerFacts</span><p>A known player (one with a character), online or not.</p></a>
 <a class="type-item" href="ClanRank.html"><span class="type-name">ClanRank</span><p>One rank of a clan.</p></a>
+<a class="type-item" href="ClanRankEdit.html"><span class="type-name">ClanRankEdit</span><p>A Leader&#x27;s edit of one rank: its holding permissions, and CityRP2&#x27;s invite, kick and set-rank switched on or off.</p></a>
 <a class="type-item" href="ClanRecord.html"><span class="type-name">ClanRecord</span><p>A clan.</p></a>
+<a class="type-item" href="ClanStaffPreview.html"><span class="type-name">ClanStaffPreview</span><p>What a staff delete shows before staff choose where the holdings go.</p></a>
 <a class="type-item" href="ClanTarget.html"><span class="type-name">ClanTarget</span><p>The member a kick names: a SteamID, a character id from the member list, or steamid:slot.</p></a>
+</div>
+<h2 id="Structs">Structs</h2><div class="type-list">
+<a class="type-item" href="ClanHolder.html"><span class="type-name">ClanHolder</span><p>A player&#x27;s loaded character and lease on this host, as a clan write carries them.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="ClanCommandVerb.html"><span class="type-name">ClanCommandVerb</span><p>A /clan subcommand.</p></a>
 <a class="type-item" href="ClanDeleteKind.html"><span class="type-name">ClanDeleteKind</span><p>How a clan is removed, which picks the refund.</p></a>
 <a class="type-item" href="ClanEventKind.html"><span class="type-name">ClanEventKind</span><p>Clan lifecycle events.</p></a>
+<a class="type-item" href="ClanHoldingsDisposal.html"><span class="type-name">ClanHoldingsDisposal</span><p>What a delete does with the clan&#x27;s bank and stash (owner answers 2026-12-11; (redacted)).</p></a>
+<a class="type-item" href="ClanPerm.html"><span class="type-name">ClanPerm</span><p>A clan rank&#x27;s holding permissions, stored as clan_ranks.perms (owner answers 2026-12-11; (redacted)).</p></a>
 <a class="type-item" href="ClanRefusal.html"><span class="type-name">ClanRefusal</span><p>Why the host&#x27;s endpoint guard or argument check refused a clan request before the clan service ran.</p></a>
 <a class="type-item" href="ClanResult.html"><span class="type-name">ClanResult</span><p>Why a clan request was refused, or that it was applied.</p></a>
 <a class="type-item" href="ClanTargetKind.html"><span class="type-name">ClanTargetKind</span><p>How a clan request names the member it acts on.</p></a>
 <a class="type-item" href="ClanWrite.html"><span class="type-name">ClanWrite</span><p>What a store write did.</p></a>
 </div>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-15.</footer>
 </main>
 </div>
 <script src="../../site.72a159c4b9.js"></script>

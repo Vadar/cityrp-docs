@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LockpickRules · CityRP Documentation</title>
+<meta name="description" content="Numbers and words of CityRP2&#x27;s cityrp_lockpick SWEP, verbatim.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.0d1746d684.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#section-method">Methods (15)</a></li>
+<li><a href="#section-const">Constants (32)</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">29</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+<li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">69</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><strong>CityRP.Core.Crime.Lockpick</strong></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">74</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
+<li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Lockpick/index.html">CityRP.Systems.Lockpick</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-15 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Crime.Lockpick</a></div>
+<div class="page-header"><h1>LockpickRules</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public static class LockpickRules</code></pre></div>
+<p>Numbers and words of CityRP2's <code>cityrp_lockpick</code> SWEP, verbatim.</p>
+<p class="declared">Declared in <code>game/Code/Core/Crime/Lockpick/LockpickRules.cs</code></p>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="LockpickRules.BreakScrap"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int BreakScrap(bool pickRemoved)</code><a class="anchor" href="#LockpickRules.BreakScrap" aria-label="Link to this member">#</a></div><div class="member-body"><p>Scrap a broken pick leaves: one, only when the pick was taken from the inventory. A pick moved out while the loot was written leaves none (security audit 7.4 A1).</p><h4>Parameters</h4><ul class="args"><li><code>pickRemoved</code><span>Whether the inventory removed the broken pick.</span></li></ul><h4>Returns</h4><p>The scrap to grant.</p></div></div>
+<div class="member" id="LockpickRules.ProfileFor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static LockpickProfile ProfileFor(LockpickTargetKind kind)</code><a class="anchor" href="#LockpickRules.ProfileFor" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lock's profile: doors and cars are standard (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>kind</code><span>The target.</span></li></ul><h4>Returns</h4><p>The profile.</p></div></div>
+<div class="member" id="LockpickRules.AlarmChance"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double AlarmChance(LockpickProfile profile, int snaps)</code><a class="anchor" href="#LockpickRules.AlarmChance" aria-label="Link to this member">#</a></div><div class="member-body"><p>Chance a snap sounds the car alarm (<code>attemptVehicleAlarm</code>): the profile's plus 0.2 per earlier snap, 0 to 1.</p><h4>Parameters</h4><ul class="args"><li><code>profile</code><span>The lock.</span></li><li><code>snaps</code><span>Snaps on this car including this one.</span></li></ul><h4>Returns</h4><p>The chance.</p></div></div>
+<div class="member" id="LockpickRules.Refusal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Refusal(LockpickTarget t, bool jammed)</code><a class="anchor" href="#LockpickRules.Refusal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Why an attempt may not begin (<code>CanBeginLockpick</code>), in CityRP2's order: null when it may; empty when refused without a word (out of reach, an unlocked car); else the line to show.</p><h4>Parameters</h4><ul class="args"><li><code>t</code><span>The lock.</span></li><li><code>jammed</code><span>The lock is jammed now.</span></li></ul><h4>Returns</h4><p>The refusal.</p></div></div>
+<div class="member" id="LockpickRules.Heading"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Heading(LockpickTarget t)</code><a class="anchor" href="#LockpickRules.Heading" aria-label="Link to this member">#</a></div><div class="member-body"><p>The minigame heading (<code>getTargetName</code>).</p><h4>Parameters</h4><ul class="args"><li><code>t</code><span>The lock.</span></li></ul><h4>Returns</h4><p>The heading.</p></div></div>
+<div class="member" id="LockpickRules.SnapMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string SnapMessage(long remaining)</code><a class="anchor" href="#LockpickRules.SnapMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>The line after a snap (<code>SnapLockpick</code>).</p><h4>Parameters</h4><ul class="args"><li><code>remaining</code><span>Picks left after this one.</span></li></ul><h4>Returns</h4><p>The line.</p></div></div>
+<div class="member" id="LockpickRules.Word"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Word(LockpickTargetKind kind)</code><a class="anchor" href="#LockpickRules.Word" aria-label="Link to this member">#</a></div><div class="member-body"><p>The word a log names the target by.</p><h4>Parameters</h4><ul class="args"><li><code>kind</code><span>The target.</span></li></ul><h4>Returns</h4><p><code>vehicle</code> or <code>door</code>.</p></div></div>
+<div class="member" id="LockpickRules.SuccessLine"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string SuccessLine(string actor, string owner, LockpickTargetKind kind)</code><a class="anchor" href="#LockpickRules.SuccessLine" aria-label="Link to this member">#</a></div><div class="member-body"><p>The admin hub line of a success (<code>Succeed</code>): "X lockpicked Y's door" or "X lockpicked an unowned vehicle".</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The picker's name.</span></li><li><code>owner</code><span>The owner's name, or null when unowned or offline.</span></li><li><code>kind</code><span>The target.</span></li></ul><h4>Returns</h4><p>The line.</p></div></div>
+<div class="member" id="LockpickRules.StealLine"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string StealLine(string actor, string owner, bool locker)</code><a class="anchor" href="#LockpickRules.StealLine" aria-label="Link to this member">#</a></div><div class="member-body"><p>The admin hub line of a finished loot (<code>SucceedStealing</code>); null for an unowned car, which CityRP2 did not log.</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The picker's name.</span></li><li><code>owner</code><span>The car owner's name, or null.</span></li><li><code>locker</code><span>A locker.</span></li></ul><h4>Returns</h4><p>The line, or null.</p></div></div>
+<div class="member" id="LockpickRules.StealRefusal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string StealRefusal(StealTarget t, double? lastSteal, double now)</code><a class="anchor" href="#LockpickRules.StealRefusal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Why the secondary may not loot, in CityRP2's order (<code>SecondaryAttack</code> then <code>StealCheck</code>): null when it may; empty when nothing is said.</p><h4>Parameters</h4><ul class="args"><li><code>t</code><span>The target.</span></li><li><code>lastSteal</code><span>When this cooldown key was last looted, or null.</span></li><li><code>now</code><span>Game time.</span></li></ul><h4>Returns</h4><p>The refusal.</p></div></div>
+<div class="member" id="LockpickRules.StealCheck"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string StealCheck(StealTarget t, double? lastSteal, double now)</code><a class="anchor" href="#LockpickRules.StealCheck" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2 <code>StealCheck</code>, also run again when the loot finishes.</p><h4>Parameters</h4><ul class="args"><li><code>t</code><span>The target.</span></li><li><code>lastSteal</code><span>When this cooldown key was last looted, or null.</span></li><li><code>now</code><span>Game time.</span></li></ul><h4>Returns</h4><p>The refusal, or null.</p></div></div>
+<div class="member" id="LockpickRules.LockerMaxRolls"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int LockerMaxRolls(int lawEnforcement)</code><a class="anchor" href="#LockpickRules.LockerMaxRolls" aria-label="Link to this member">#</a></div><div class="member-body"><p>The most rolls a locker loot makes: 1 plus one per three law enforcement online, at most 3 (<code>ActionLoot</code>).</p><h4>Parameters</h4><ul class="args"><li><code>lawEnforcement</code><span>Online.</span></li></ul><h4>Returns</h4><p>The top of the 1 to n roll.</p></div></div>
+<div class="member" id="LockpickRules.LootMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string LootMessage(IReadOnlyList&lt;string&gt; found, bool broke, long remaining)</code><a class="anchor" href="#LockpickRules.LootMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>The line after a loot (<code>ActionLoot</code>).</p><h4>Parameters</h4><ul class="args"><li><code>found</code><span>What was found, each described.</span></li><li><code>broke</code><span>The pick broke.</span></li><li><code>remaining</code><span>Picks left after a break.</span></li></ul><h4>Returns</h4><p>The line.</p></div></div>
+<div class="member" id="LockpickRules.FormatList"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string FormatList(IReadOnlyList&lt;string&gt; items)</code><a class="anchor" href="#LockpickRules.FormatList" aria-label="Link to this member">#</a></div><div class="member-body"><p>"a", "a and b", "a, b and c" (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>items</code><span>The parts.</span></li></ul><h4>Returns</h4><p>The list.</p></div></div>
+<div class="member" id="LockpickRules.DescribeLoot"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string DescribeLoot(string name, string plural, long amount)</code><a class="anchor" href="#LockpickRules.DescribeLoot" aria-label="Link to this member">#</a></div><div class="member-body"><p>One find described: "1 Donut", "3 Donuts" (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>name</code><span>The item's name.</span></li><li><code>plural</code><span>Its plural, or null.</span></li><li><code>amount</code><span>How many.</span></li></ul><h4>Returns</h4><p>The words.</p></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="LockpickRules.ItemId"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ItemId</code><a class="anchor" href="#LockpickRules.ItemId" aria-label="Link to this member">#</a></div><div class="member-body"><p>The item and weapon class.</p></div></div>
+<div class="member" id="LockpickRules.Range"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double Range</code><a class="anchor" href="#LockpickRules.Range" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>MAXIMUM_RANGE</code>.</p></div></div>
+<div class="member" id="LockpickRules.VehicleMoveLimit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double VehicleMoveLimit</code><a class="anchor" href="#LockpickRules.VehicleMoveLimit" aria-label="Link to this member">#</a></div><div class="member-body"><p>A car moved further than this during an attempt ends it (<code>validateSession</code>).</p></div></div>
+<div class="member" id="LockpickRules.AlarmCooldownSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double AlarmCooldownSeconds</code><a class="anchor" href="#LockpickRules.AlarmCooldownSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>VEHICLE_ALARM_COOLDOWN</code>, seconds.</p></div></div>
+<div class="member" id="LockpickRules.JamSnaps"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int JamSnaps</code><a class="anchor" href="#LockpickRules.JamSnaps" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>LOCK_JAM_SNAPS</code>.</p></div></div>
+<div class="member" id="LockpickRules.JamSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double JamSeconds</code><a class="anchor" href="#LockpickRules.JamSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>LOCK_JAM_DURATION</code>, seconds.</p></div></div>
+<div class="member" id="LockpickRules.AlarmStepPerSnap"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double AlarmStepPerSnap</code><a class="anchor" href="#LockpickRules.AlarmStepPerSnap" aria-label="Link to this member">#</a></div><div class="member-body"><p>Alarm chance added per earlier snap on the same car.</p></div></div>
+<div class="member" id="LockpickRules.StealSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double StealSeconds</code><a class="anchor" href="#LockpickRules.StealSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>SWEP.StealingTime</code>, seconds.</p></div></div>
+<div class="member" id="LockpickRules.StealCooldownSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double StealCooldownSeconds</code><a class="anchor" href="#LockpickRules.StealCooldownSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>SWEP.StealTime</code>: seconds before the same owner's cars may be looted again.</p></div></div>
+<div class="member" id="LockpickRules.LockerStealCooldownSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double LockerStealCooldownSeconds</code><a class="anchor" href="#LockpickRules.LockerStealCooldownSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>SWEP.LockerStealTime</code>.</p></div></div>
+<div class="member" id="LockpickRules.ReleaseSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ReleaseSeconds</code><a class="anchor" href="#LockpickRules.ReleaseSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>SWEP.ReleaseSeconds</code>: picking cuffs (restraint's own timer runs it).</p></div></div>
+<div class="member" id="LockpickRules.LootBreakChance"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double LootBreakChance</code><a class="anchor" href="#LockpickRules.LootBreakChance" aria-label="Link to this member">#</a></div><div class="member-body"><p>Chance a loot breaks the pick (<code>ActionLoot</code>).</p></div></div>
+<div class="member" id="LockpickRules.BreakScrapItem"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BreakScrapItem</code><a class="anchor" href="#LockpickRules.BreakScrapItem" aria-label="Link to this member">#</a></div><div class="member-body"><p>The item a broken pick leaves behind (<code>ActionLoot</code>).</p></div></div>
+<div class="member" id="LockpickRules.StealAlarmOneIn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int StealAlarmOneIn</code><a class="anchor" href="#LockpickRules.StealAlarmOneIn" aria-label="Link to this member">#</a></div><div class="member-body"><p>A finished car loot sounds the alarm one time in this many.</p></div></div>
+<div class="member" id="LockpickRules.Unownable"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Unownable</code><a class="anchor" href="#LockpickRules.Unownable" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.Armoured"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Armoured</code><a class="anchor" href="#LockpickRules.Armoured" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.Jammed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Jammed</code><a class="anchor" href="#LockpickRules.Jammed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.Cancelled"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Cancelled</code><a class="anchor" href="#LockpickRules.Cancelled" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.Unable"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Unable</code><a class="anchor" href="#LockpickRules.Unable" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.PutAway"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string PutAway</code><a class="anchor" href="#LockpickRules.PutAway" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.Gone"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Gone</code><a class="anchor" href="#LockpickRules.Gone" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.TooFar"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string TooFar</code><a class="anchor" href="#LockpickRules.TooFar" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.Moved"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Moved</code><a class="anchor" href="#LockpickRules.Moved" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.TimedOut"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string TimedOut</code><a class="anchor" href="#LockpickRules.TimedOut" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.Opened"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Opened</code><a class="anchor" href="#LockpickRules.Opened" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.OwnVehicle"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string OwnVehicle</code><a class="anchor" href="#LockpickRules.OwnVehicle" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.GovernmentRefused"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string GovernmentRefused</code><a class="anchor" href="#LockpickRules.GovernmentRefused" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.Tampered"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Tampered</code><a class="anchor" href="#LockpickRules.Tampered" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.RecentlyLooted"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string RecentlyLooted</code><a class="anchor" href="#LockpickRules.RecentlyLooted" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.NotRestocked"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NotRestocked</code><a class="anchor" href="#LockpickRules.NotRestocked" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.Burning"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Burning</code><a class="anchor" href="#LockpickRules.Burning" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+<div class="member" id="LockpickRules.CannotSteal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string CannotSteal</code><a class="anchor" href="#LockpickRules.CannotSteal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages.</p></div></div>
+</section>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-15.</footer>
+</main>
+</div>
+<script src="../../site.72a159c4b9.js"></script>
+</body>
+</html>

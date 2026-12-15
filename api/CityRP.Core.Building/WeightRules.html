@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WeightRules · CityRP Documentation</title>
-<meta name="description" content="Weight tool limits (CityRP2).">
+<meta name="description" content="Weight tool limits and kg/lb conversion (CityRP2).">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.731a37ced8.js">
+<body data-root="../../" data-search="search.0d1746d684.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (1)</a></li>
-<li><a href="#section-const">Constants (2)</a></li>
+<li><a href="#section-method">Methods (11)</a></li>
+<li><a href="#section-const">Constants (10)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -66,15 +66,17 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">29</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
 <li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+<li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">69</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
@@ -100,6 +102,7 @@
 <li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Lockpick/index.html">CityRP.Core.Crime.Lockpick</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
 <li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
@@ -142,7 +145,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">74</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -171,6 +174,8 @@
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
+<li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
 <li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
 <li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
@@ -187,6 +192,7 @@
 <li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
 <li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
 <li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Lockpick/index.html">CityRP.Systems.Lockpick</a></li>
 <li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
 <li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
 <li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
@@ -215,22 +221,40 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-15 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Building</a></div>
 <div class="page-header"><h1>WeightRules</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public static class WeightRules</code></pre></div>
-<p>Weight tool limits (CityRP2).</p>
-<p class="declared">Declared in <code>game/Libraries/cityrp.core/Code/Building/BuildToolRules.cs</code></p>
+<p>Weight tool limits and kg/lb conversion (CityRP2). Physics mass is kilograms; a pound is exactly 0.45359237 kg.</p>
+<p class="declared">Declared in <code>game/Code/Core/Building/Weight.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="WeightRules.Prune"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int Prune&lt;TKey, TValue&gt;(IDictionary&lt;TKey, TValue&gt; map, Func&lt;TKey, bool&gt; keep)</code><a class="anchor" href="#WeightRules.Prune" aria-label="Link to this member">#</a></div><div class="member-body"><p>Removes every entry whose key is not kept: the weight tool's per-prop originals once the prop no longer resolves, and per-player refusal times once expired or the player has left (security audit 7.4 W1). The keys are read first, so <code class="parameter">keep</code> may read the map.</p><h4>Parameters</h4><ul class="args"><li><code>map</code><span>The map, changed in place.</span></li><li><code>keep</code><span>Whether a key stays.</span></li></ul><h4>Returns</h4><p>How many entries were removed.</p></div></div>
 <div class="member" id="WeightRules.Mass"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double? Mass(double kilograms)</code><a class="anchor" href="#WeightRules.Mass" aria-label="Link to this member">#</a></div><div class="member-body"><p>A mass capped at <a href="#WeightRules.MaxMass"><code>MaxMass</code></a>, or null when it is not finite or below <a href="#WeightRules.MinMass"><code>MinMass</code></a> (refused, as CityRP2's <code>SetTotalMass</code>).</p><h4>Parameters</h4><ul class="args"><li><code>kilograms</code><span>The requested mass.</span></li></ul></div></div>
+<div class="member" id="WeightRules.SavedMass"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double? SavedMass(double kilograms)</code><a class="anchor" href="#WeightRules.SavedMass" aria-label="Link to this member">#</a></div><div class="member-body"><p>A saved weight carried in a pasted dupe (CityRP2): within the limits, allowing <a href="#WeightRules.LimitTolerance"><code>LimitTolerance</code></a> for float32 and JSON rounding, it is clamped and applied; anything else (not finite, zero, negative, too light, too heavy) applies nothing and the prop keeps its own mass. Dupe data can be anything: a save file is edited, and a hostile client chooses what it pastes.</p><h4>Parameters</h4><ul class="args"><li><code>kilograms</code><span>The saved mass.</span></li></ul><h4>Returns</h4><p>The mass to apply, or null to apply none.</p></div></div>
+<div class="member" id="WeightRules.KgToLb"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double KgToLb(double kilograms)</code><a class="anchor" href="#WeightRules.KgToLb" aria-label="Link to this member">#</a></div><div class="member-body"><p>Kilograms to pounds.</p><h4>Parameters</h4><ul class="args"><li><code>kilograms</code><span>The mass in kilograms.</span></li></ul></div></div>
+<div class="member" id="WeightRules.LbToKg"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double LbToKg(double pounds)</code><a class="anchor" href="#WeightRules.LbToKg" aria-label="Link to this member">#</a></div><div class="member-body"><p>Pounds to kilograms.</p><h4>Parameters</h4><ul class="args"><li><code>pounds</code><span>The mass in pounds.</span></li></ul></div></div>
+<div class="member" id="WeightRules.ToKilograms"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double ToKilograms(double amount, WeightUnit unit)</code><a class="anchor" href="#WeightRules.ToKilograms" aria-label="Link to this member">#</a></div><div class="member-body"><p>An amount in a unit, in kilograms.</p><h4>Parameters</h4><ul class="args"><li><code>amount</code><span>The amount.</span></li><li><code>unit</code><span>Its unit.</span></li></ul></div></div>
+<div class="member" id="WeightRules.Unit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static WeightUnit Unit(int unit)</code><a class="anchor" href="#WeightRules.Unit" aria-label="Link to this member">#</a></div><div class="member-body"><p>A client's unit setting: 1 is pounds, anything else kilograms.</p><h4>Parameters</h4><ul class="args"><li><code>unit</code><span>The raw value.</span></li></ul></div></div>
+<div class="member" id="WeightRules.Decimals"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int Decimals(int decimals)</code><a class="anchor" href="#WeightRules.Decimals" aria-label="Link to this member">#</a></div><div class="member-body"><p>A client's decimal places setting, clamped to 0 to <a href="#WeightRules.MaxDecimals"><code>MaxDecimals</code></a>.</p><h4>Parameters</h4><ul class="args"><li><code>decimals</code><span>The raw value.</span></li></ul></div></div>
+<div class="member" id="WeightRules.IsMassInLimits"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsMassInLimits(double kilograms)</code><a class="anchor" href="#WeightRules.IsMassInLimits" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a mass is finite and within the limits, allowing <a href="#WeightRules.LimitTolerance"><code>LimitTolerance</code></a> either side.</p><h4>Parameters</h4><ul class="args"><li><code>kilograms</code><span>The mass.</span></li></ul></div></div>
+<div class="member" id="WeightRules.ClampMass"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double ClampMass(double kilograms)</code><a class="anchor" href="#WeightRules.ClampMass" aria-label="Link to this member">#</a></div><div class="member-body"><p>A mass clamped to the limits; <a href="#WeightRules.MinMass"><code>MinMass</code></a> for NaN.</p><h4>Parameters</h4><ul class="args"><li><code>kilograms</code><span>The mass.</span></li></ul></div></div>
+<div class="member" id="WeightRules.PlanTotal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static WeightPlan PlanTotal(IReadOnlyList&lt;double&gt; originals, double total)</code><a class="anchor" href="#WeightRules.PlanTotal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Plans setting an object's total mass (CityRP2): one part takes the total as given; several share it in proportion to their original masses. A total below the minimum, infinite, or (for one part) above the maximum is refused with the range; a multi-part total may pass 50,000 kg as long as no part does. Either every part changes or none does.</p><h4>Parameters</h4><ul class="args"><li><code>originals</code><span>Each part's original mass in kilograms; null or empty when the object has no physics.</span></li><li><code>total</code><span>The requested total in kilograms.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="WeightRules.MinMass"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MinMass</code><a class="anchor" href="#WeightRules.MinMass" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lightest a part may be, in kilograms.</p></div></div>
 <div class="member" id="WeightRules.MaxMass"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MaxMass</code><a class="anchor" href="#WeightRules.MaxMass" aria-label="Link to this member">#</a></div><div class="member-body"><p>The heaviest a part may be, in kilograms.</p></div></div>
+<div class="member" id="WeightRules.KgPerLb"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double KgPerLb</code><a class="anchor" href="#WeightRules.KgPerLb" aria-label="Link to this member">#</a></div><div class="member-body"><p>Kilograms in one pound, by definition.</p></div></div>
+<div class="member" id="WeightRules.MinMassLb"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MinMassLb</code><a class="anchor" href="#WeightRules.MinMassLb" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lightest mass in pounds, exactly (0.22 lb when shown).</p></div></div>
+<div class="member" id="WeightRules.MaxMassLb"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MaxMassLb</code><a class="anchor" href="#WeightRules.MaxMassLb" aria-label="Link to this member">#</a></div><div class="member-body"><p>The heaviest mass in pounds, exactly (110,231.13 lb when shown).</p></div></div>
+<div class="member" id="WeightRules.LimitTolerance"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double LimitTolerance</code><a class="anchor" href="#WeightRules.LimitTolerance" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far past a limit, as a fraction of it, a mass may be and still count as at the limit (float32 read-back error).</p></div></div>
+<div class="member" id="WeightRules.DefaultDecimals"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int DefaultDecimals</code><a class="anchor" href="#WeightRules.DefaultDecimals" aria-label="Link to this member">#</a></div><div class="member-body"><p>Decimal places when none are given, the tool's <code>_decimals</code> default.</p></div></div>
+<div class="member" id="WeightRules.MaxDecimals"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxDecimals</code><a class="anchor" href="#WeightRules.MaxDecimals" aria-label="Link to this member">#</a></div><div class="member-body"><p>The most decimal places shown, the decimals slider's maximum.</p></div></div>
+<div class="member" id="WeightRules.FullPrecisionDigits"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int FullPrecisionDigits</code><a class="anchor" href="#WeightRules.FullPrecisionDigits" aria-label="Link to this member">#</a></div><div class="member-body"><p>Significant digits shown with rounding off: as many as float32 holds reliably.</p></div></div>
+<div class="member" id="WeightRules.RefusalCooldownSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double RefusalCooldownSeconds</code><a class="anchor" href="#WeightRules.RefusalCooldownSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between two refusal notices to one player (CityRP2).</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-15.</footer>
 </main>
 </div>
 <script src="../../site.72a159c4b9.js"></script>

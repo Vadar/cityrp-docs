@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.731a37ced8.js">
+<body data-root="../../" data-search="search.0d1746d684.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,6 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#Interfaces">Interfaces</a></li>
 <li><a href="#Classes">Classes</a></li>
 <li><a href="#Records">Records</a></li>
 <li><a href="#Structs">Structs</a></li>
@@ -68,15 +69,17 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">28</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">29</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
 <li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+<li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">67</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">69</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
@@ -102,6 +105,7 @@
 <li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Lockpick/index.html">CityRP.Core.Crime.Lockpick</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
 <li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
@@ -144,7 +148,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">74</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -173,6 +177,8 @@
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
+<li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
 <li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
 <li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
@@ -189,6 +195,7 @@
 <li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
 <li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
 <li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Lockpick/index.html">CityRP.Systems.Lockpick</a></li>
 <li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
 <li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
 <li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
@@ -217,16 +224,20 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-10 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-15 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Characters</h1><p class="page-meta">53 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Characters</h1><p class="page-meta">58 types</p></div>
+<h2 id="Interfaces">Interfaces</h2><div class="type-list">
+<a class="type-item" href="IMoneyTransferSender.html"><span class="type-name">IMoneyTransferSender</span><p>The sender&#x27;s spend state the money transfer gate reads and sets (the host&#x27;s character session).</p></a>
+</div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="CharacterAppearance.html"><span class="type-name">CharacterAppearance</span><p>A character&#x27;s saved look: worn clothing (skin, hair, outfit) and height, as one small JSON text ({&quot;v&quot;:1,&quot;height&quot;:0.5,&quot;items&quot;:[{&quot;id&quot;:&quot;...&quot;,&quot;tint&quot;:0.5}]}).</p></a>
 <a class="type-item" href="CharacterCommands.html"><span class="type-name">CharacterCommands</span><p>/igname and /gender (CityRP2): argument checks and their wording.</p></a>
 <a class="type-item" href="CharacterGenders.html"><span class="type-name">CharacterGenders</span><p>A character&#x27;s gender, as CityRP2&#x27;s _Gender (&quot;Male&quot; or &quot;Female&quot;).</p></a>
 <a class="type-item" href="CharacterMenu.html"><span class="type-name">CharacterMenu</span><p>The F1 Characters tab and first-join creation (per-character data, (redacted) &quot;Slots&quot; and &quot;Switching characters&quot;): the host builds the rows from the backend&#x27;s list and its…</p></a>
+<a class="type-item" href="CharacterMoneyTransfer.html"><span class="type-name">CharacterMoneyTransfer</span><p>Money from the played character to another character of the same account ((redacted) &quot;Transfer between characters&quot;; ADR 0017 Q4): /transfermoney &lt;slot&gt; &lt;amount&gt; and the F1…</p></a>
 <a class="type-item" href="CharacterRules.html"><span class="type-name">CharacterRules</span><p>Character creation rules.</p></a>
 <a class="type-item" href="CharacterSlotChoice.html"><span class="type-name">CharacterSlotChoice</span><p>Which slot a join plays (per-character data, phase 4, (redacted) &quot;Slots&quot;).</p></a>
 <a class="type-item" href="CharacterStaffCommands.html"><span class="type-name">CharacterStaffCommands</span><p>The arguments and replies of !chardelete, !charrestore and !chartransfers (ADR 0017 Q3: staff delete a character, never a player; (redacted) &quot;Staff tools&quot;).</p></a>
@@ -254,6 +265,7 @@
 <a class="type-item" href="CharacterCommandResult.html"><span class="type-name">CharacterCommandResult</span><p>What /igname or /gender decided: a refusal line, or the value to apply.</p></a>
 <a class="type-item" href="CharacterJoinChoice.html"><span class="type-name">CharacterJoinChoice</span><p>What a join does: load the character in Slot, or create one there when Create.</p></a>
 <a class="type-item" href="CharacterMenuRow.html"><span class="type-name">CharacterMenuRow</span><p>One slot of the F1 Characters tab, as the host decided it.</p></a>
+<a class="type-item" href="CharacterMoneyTransferParse.html"><span class="type-name">CharacterMoneyTransferParse</span><p>What a money transfer&#x27;s arguments came to: a refusal to tell, or the receiving slot and the amount.</p></a>
 <a class="type-item" href="CharacterStaffParse.html"><span class="type-name">CharacterStaffParse</span><p>What a staff character command&#x27;s arguments came to: a refusal to tell, or the character, the typed name and the reason.</p></a>
 <a class="type-item" href="CharacterSwitchState.html"><span class="type-name">CharacterSwitchState</span><p>Everything the switch gates read, as plain values.</p></a>
 <a class="type-item" href="CharacterTransferParse.html"><span class="type-name">CharacterTransferParse</span><p>What /transferitem&#x27;s arguments came to: a refusal to tell, or the receiving slot, the item and how many.</p></a>
@@ -266,6 +278,7 @@
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
 <a class="type-item" href="CharacterTarget.html"><span class="type-name">CharacterTarget</span><p>The target of an economic or RP staff command, and of a grant to one of the actor&#x27;s own characters ((redacted) &quot;Staff tools&quot;; ADR 0017): &lt;steamid&gt; names the account,…</p></a>
+<a class="type-item" href="MoneyTransferConditions.html"><span class="type-name">MoneyTransferConditions</span><p>What the host knows about the sender when a money transfer is asked for.</p></a>
 <a class="type-item" href="PawnChange.html"><span class="type-name">PawnChange</span><p>One pawn that joined or left the index.</p></a>
 <a class="type-item" href="ScoreboardHideResult.html"><span class="type-name">ScoreboardHideResult</span><p>What /scoreboard decided.</p></a>
 <a class="type-item" href="ScoreboardJob.html"><span class="type-name">ScoreboardJob</span><p>A job as the scoreboard, the look-at card and the HUD show it: everything about a player&#x27;s job that is published.</p></a>
@@ -276,6 +289,7 @@
 <a class="type-item" href="CharacterSlotAction.html"><span class="type-name">CharacterSlotAction</span><p>What a slot&#x27;s button does in the F1 Characters tab.</p></a>
 <a class="type-item" href="CharacterSwitchRefusal.html"><span class="type-name">CharacterSwitchRefusal</span><p>Why an in-session character switch is refused.</p></a>
 <a class="type-item" href="CharacterTextError.html"><span class="type-name">CharacterTextError</span><p>Why a character name or description was refused.</p></a>
+<a class="type-item" href="MoneyTransferOutcome.html"><span class="type-name">MoneyTransferOutcome</span><p>How a money transfer ended, for its reply.</p></a>
 <a class="type-item" href="OwnedKind.html"><span class="type-name">OwnedKind</span><p>A kind of thing a character owns in the world, counted for the switch warning and released when the character leaves play.</p></a>
 <a class="type-item" href="OwnedReleaseReason.html"><span class="type-name">OwnedReleaseReason</span><p>Why a character leaves play.</p></a>
 <a class="type-item" href="OwnedReleaseTiming.html"><span class="type-name">OwnedReleaseTiming</span><p>When a kind is released.</p></a>
@@ -283,7 +297,7 @@
 <a class="type-item" href="SwitchConfirmResult.html"><span class="type-name">SwitchConfirmResult</span><p>The outcome of checking a switch&#x27;s confirmation against the host&#x27;s last warning.</p></a>
 <a class="type-item" href="TargetTone.html"><span class="type-name">TargetTone</span><p>How a look-at line is coloured; the UI maps each to a token.</p></a>
 </div>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-10.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-15.</footer>
 </main>
 </div>
 <script src="../../site.72a159c4b9.js"></script>
