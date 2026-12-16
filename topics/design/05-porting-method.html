@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.10ca47ec30.js">
+<body data-root="../../" data-search="search.1dd93b291b.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,6 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#three-treatments">Three treatments</a></li>
+<li><a href="#cityrp2-is-the-default-owner-2026-12-16">CityRP2 is the default (owner 2026-12-16)</a></li>
 <li><a href="#concept-mapping">Concept mapping</a></li>
 <li><a href="#procedure-for-porting-one-system">Procedure for porting one system</a></li>
 <li><a href="#golden-vectors">Golden vectors</a></li>
@@ -230,12 +231,18 @@
 <div class="sidebar-footer"><p>Generated 2026-12-16 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
-<div class="breadcrumbs"><a href="../../index.html">Home</a> › <a href="index.html">Design</a></div><div class="page-header"><h1>Porting method</h1><p class="page-meta"><span class="badge">Design</span> Last updated <time datetime="2026-11-15">15 November 2026</time></p></div><article class="prose"><p>How one CityRP2 system becomes one S&amp;Box system. Follow the procedure; use the mapping tables when
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › <a href="index.html">Design</a></div><div class="page-header"><h1>Porting method</h1><p class="page-meta"><span class="badge">Design</span> Last updated <time datetime="2026-12-16">16 December 2026</time></p></div><article class="prose"><p>How one CityRP2 system becomes one S&amp;Box system. Follow the procedure; use the mapping tables when
 a GMod concept needs a home.</p>
 <h2 id="three-treatments">Three treatments</h2>
 <p>Pick one per system from its class in <span class="unlinked">an internal document</span>.</p>
 <div class="table-wrap"><table><thead><tr><th>Treatment</th><th>For classes</th><th>What happens</th></tr></thead><tbody><tr><td><strong>Re-express</strong></td><td>A, and the rule half of B</td><td>The behaviour is kept exactly. Tests and golden vectors prove parity. Structure follows C# idiom, not the Lua file layout.</td></tr><tr><td><strong>Re-fit</strong></td><td>The engine half of B, and C</td><td>The player-facing behaviour is kept; the mechanism is rebuilt on S&amp;Box (components, physics, Razor). Parity is proven by an in-engine test plan.</td></tr><tr><td><strong>Redesign</strong></td><td>E</td><td>The goal is kept; the approach changes because the GMod mechanism has no place here. Needs a short design note and a human decision before code.</td></tr></tbody></table></div>
 <p>Class D systems are configured on top of the Sandbox fork, not ported. Class O waits for its track.</p>
+<h2 id="cityrp2-is-the-default-owner-2026-12-16">CityRP2 is the default (owner 2026-12-16)</h2>
+<p>Match CityRP2's behaviour, numbers, timings, messages and feel unless one of these applies:</p>
+<ol><li>The owner decided otherwise (owner answers, a ticket, a design note).</li><li>A hard rule forbids it (security, no real-money value, privacy, licences, no links to other communities).</li><li>S&amp;Box has no way to do it: re-fit for the same player-facing result.</li><li>The CityRP2 behaviour is a clear bug or exploit.</li></ol>
+<p>Query the owner only for case 4, or when matching CityRP2 would noticeably change the economy, balance or a player's data.
+Record every deviation in the ticket with its reason. Art and items are the 2026-12-11 exception: nothing ports 1:1, each
+is adjusted or made new.</p>
 <p>Never transliterate Lua line by line. The Lua carries a decade of GMod workarounds; the tests and
 the design docs carry the intent.</p>
 <h2 id="concept-mapping">Concept mapping</h2>
