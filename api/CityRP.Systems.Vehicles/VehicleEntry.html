@@ -217,7 +217,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-15 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-16 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Vehicles</a></div>
@@ -225,7 +225,7 @@
 <div class="sig"><pre><code>public sealed class VehicleEntry : Component, Component.IPressable</code></pre></div>
 <p>The whole car as the press target for getting in (playtest 2026-11-19c VA5: entering took 4 or 5 tries). It sits on the car's root, so a press anywhere on the body finds it (the engine walks up from what the use ray hit). It picks the free seat nearest where the aim meets the car, as CityRP2's <code>cityrp.glide.EntrySeat</code> (core <a href="../CityRP.Core.Vehicles/VehicleEntrySeat.html"><code>VehicleEntrySeat</code></a>), and presses that <a href="VehicleChair.html"><code>VehicleChair</code></a>, so the engine's own <code>EnterChair</code> runs on the host with every check in <a href="VehicleChair.html#VehicleChair.CanEnter"><code>CanEnter</code></a> (lock, reach, already seated). A picture and an intent only: it decides nothing the host does not check again.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Vehicles/VehicleEntry.cs</code></p>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-15.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-16.</footer>
 </main>
 </div>
 <script src="../../site.72a159c4b9.js"></script>
