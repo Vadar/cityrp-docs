@@ -221,7 +221,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-16 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-17 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Staff</a></div>
@@ -238,7 +238,7 @@
 <div class="member" id="StaffEndpoints.RequestRecords"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestRecords(string search)</code><a class="anchor" href="#StaffEndpoints.RequestRecords" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host for staff records (the staff menu's Records page, CityRP2 <code>!acp</code>'s search): a SteamID reads that player's, other text searches the stored names, nothing reads the latest. The host checks <code>staff.acp</code>, the backend checks it again and filters notes by the caller's note level; the answer comes back to the caller alone (<a href="StaffSystem.html#StaffSystem.LocalRecords"><code>LocalRecords</code></a>).</p><h4>Parameters</h4><ul class="args"><li><code>search</code><span>A SteamID in any form, a name fragment, or empty.</span></li></ul></div></div>
 <div class="member" id="StaffEndpoints.RequestAddNote"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestAddNote(string target, int level, int type, string expiry, string text)</code><a class="anchor" href="#StaffEndpoints.RequestAddNote" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to add a staff note (CityRP2). The host checks <code>staff.acp</code> and core <code>StaffRecordRules.CheckNote</code> (level not above the caller's, type, expiry, text); the backend checks the permissions again. The player's records come back with the Notes tab open, or the refusal as the page's message.</p><h4>Parameters</h4><ul class="args"><li><code>target</code><span>An online player's name or a SteamID.</span></li><li><code>level</code><span>The note level: 10, 12, 20 or 21.</span></li><li><code>type</code><span>0 normal, 1 disallow, 2 allow.</span></li><li><code>expiry</code><span>A CityRP2 time (<code>1d2h</code>), or empty for never.</span></li><li><code>text</code><span>The note.</span></li></ul></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-16.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-17.</footer>
 </main>
 </div>
 <script src="../../site.72a159c4b9.js"></script>

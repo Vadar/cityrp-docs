@@ -220,7 +220,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-16 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-17 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Economy</a></div>
@@ -232,7 +232,7 @@
 <div class="member" id="PaydayCalculator.PresidentIntake"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static long PresidentIntake(IReadOnlyList&lt;long&gt; salaries, int taxPercent, int presidents, bool hasMembership, EconomySettings settings = null)</code><a class="anchor" href="#PaydayCalculator.PresidentIntake" aria-label="Link to this member">#</a></div><div class="member-body"><p>The President's intake: the sum of every salary times the tax rate, divided by presidents times 2.5, rounded half up and clamped (500 to 3000; 1000 to 5000 for a member only when <a href="EconomySettings.html#EconomySettings.MemberIntakeRange"><code>MemberIntakeRange</code></a> is on, which it is not by default, feature rule 3). 0 when no President or Vice President is online.</p><h4>Parameters</h4><ul class="args"><li><code>salaries</code><span>Every online player's salary.</span></li><li><code>taxPercent</code><span>The tax percent.</span></li><li><code>presidents</code><span>President plus Vice President players online.</span></li><li><code>hasMembership</code><span>Whether the recipient is a member.</span></li><li><code>settings</code><span>The economy settings; null means <a href="EconomySettings.html#EconomySettings.Default"><code>Default</code></a>.</span></li></ul><h4>Returns</h4><p>The intake.</p></div></div>
 <div class="member" id="PaydayCalculator.Payday"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static PaydayResult Payday(PaydayInputs inputs)</code><a class="anchor" href="#PaydayCalculator.Payday" aria-label="Link to this member">#</a></div><div class="member-body"><p>One payday tick. Skips in the order build server, arrested, no salary, AFK. A President receives the intake. Anyone else receives the salary less tax, where tax is the salary times the rate rounded half up, and the rate is 0 with no President online.</p><h4>Parameters</h4><ul class="args"><li><code>inputs</code><span>The inputs.</span></li></ul><h4>Returns</h4><p>The result.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-16.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-17.</footer>
 </main>
 </div>
 <script src="../../site.72a159c4b9.js"></script>

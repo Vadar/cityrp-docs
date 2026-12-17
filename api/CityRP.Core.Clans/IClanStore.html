@@ -220,7 +220,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-16 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-17 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Clans</a></div>
@@ -243,7 +243,7 @@
 <div class="member" id="IClanStore.SwapLeaderAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Task&lt;ClanWrite&gt; SwapLeaderAsync(int clanId, string leaderId, string targetId, string idempotencyKey, long targetCharacterId = 0)</code><a class="anchor" href="#IClanStore.SwapLeaderAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>Swaps the Leader in one write (K5): the Leader, still rank 1, drops to <a href="ClanDefaults.html#ClanDefaults.FormerLeaderRank"><code>FormerLeaderRank</code></a> and the target, still a member, becomes rank 1.</p><h4>Parameters</h4><ul class="args"><li><code>clanId</code><span>The clan.</span></li><li><code>leaderId</code><span>The current Leader.</span></li><li><code>targetId</code><span>The new Leader.</span></li><li><code>idempotencyKey</code><span>The request's key.</span></li><li><code>targetCharacterId</code><span>The new Leader's character, from the member list; 0 for the account's bound (or only) character. A row of another account is not found.</span></li></ul></div></div>
 <div class="member" id="IClanStore.DeleteAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Task&lt;ClanDeleteWrite&gt; DeleteAsync(ClanDeleteRequest request, string idempotencyKey)</code><a class="anchor" href="#IClanStore.DeleteAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>Pays the refund, then deletes the clan, its members, ranks and invites; a refused refund deletes nothing (K13).</p><h4>Parameters</h4><ul class="args"><li><code>request</code><span>The delete.</span></li><li><code>idempotencyKey</code><span>The request's key.</span></li></ul></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-16.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-17.</footer>
 </main>
 </div>
 <script src="../../site.72a159c4b9.js"></script>
