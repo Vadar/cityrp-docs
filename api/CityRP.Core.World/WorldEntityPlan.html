@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.518296eac6.js">
+<body data-root="../../" data-search="search.8994b8be74.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (2)</a></li>
+<li><a href="#section-method">Methods (4)</a></li>
 <li><a href="#section-field">Fields (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -232,6 +232,8 @@
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="WorldEntityPlan.Of"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static WorldEntityDisposition Of(string cls, IReadOnlyCollection&lt;string&gt; implemented)</code><a class="anchor" href="#WorldEntityPlan.Of" aria-label="Link to this member">#</a></div><div class="member-body"><p>The disposition of a class: spawn when implemented, skip when listed in <a href="#WorldEntityPlan.Skipped"><code>Skipped</code></a>, else a placeholder.</p><h4>Parameters</h4><ul class="args"><li><code>cls</code><span>The entity class.</span></li><li><code>implemented</code><span>Classes the game has a component or prefab for.</span></li></ul></div></div>
 <div class="member" id="WorldEntityPlan.LabelOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string LabelOf(string cls)</code><a class="anchor" href="#WorldEntityPlan.LabelOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The marker label for a class: its readable name, or the class itself.</p><h4>Parameters</h4><ul class="args"><li><code>cls</code><span>The entity class.</span></li></ul></div></div>
+<div class="member" id="WorldEntityPlan.IsWallMounted"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsWallMounted(double pitch, double roll)</code><a class="anchor" href="#WorldEntityPlan.IsWallMounted" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a placed record lies on a wall (pitch or roll beyond 45 degrees), as CityRP2's ID terminal tablets do.</p><h4>Parameters</h4><ul class="args"><li><code>pitch</code><span>Source pitch in degrees.</span></li><li><code>roll</code><span>Source roll in degrees.</span></li></ul></div></div>
+<div class="member" id="WorldEntityPlan.WallFacingYaw"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double WallFacingYaw(double pitch, double yaw, double roll)</code><a class="anchor" href="#WorldEntityPlan.WallFacingYaw" aria-label="Link to this member">#</a></div><div class="member-body"><p>The yaw, in degrees, of the horizontal part of a record's up vector (Source <code>AngleVectors</code>): the way a model laid face-up and then turned onto a wall faces, out of that wall. A model that stands upright and faces its +X takes this yaw to face the same way.</p><h4>Parameters</h4><ul class="args"><li><code>pitch</code><span>Source pitch in degrees.</span></li><li><code>yaw</code><span>Source yaw in degrees.</span></li><li><code>roll</code><span>Source roll in degrees.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-field">Fields</h2>
 <div class="member" id="WorldEntityPlan.Skipped"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlyCollection&lt;string&gt; Skipped</code><a class="anchor" href="#WorldEntityPlan.Skipped" aria-label="Link to this member">#</a></div><div class="member-body"><p>Classes never placed: billboards (their image URLs were dropped by the extractor, G3/Q4) and the stray map prop.</p></div></div>

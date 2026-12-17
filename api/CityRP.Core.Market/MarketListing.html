@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.518296eac6.js">
+<body data-root="../../" data-search="search.8994b8be74.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (19)</a></li>
-<li><a href="#section-method">Methods (1)</a></li>
+<li><a href="#section-method">Methods (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -236,7 +236,7 @@
 <div class="member" id="MarketListing.Category"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Category</code><a class="anchor" href="#MarketListing.Category" aria-label="Link to this member">#</a></div><div class="member-body"><p>The raw category, such as <code>Vehicles - Sports</code>.</p></div></div>
 <div class="member" id="MarketListing.Cost"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long Cost</code><a class="anchor" href="#MarketListing.Cost" aria-label="Link to this member">#</a></div><div class="member-body"><p>Price of one unit.</p></div></div>
 <div class="member" id="MarketListing.Batch"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int Batch</code><a class="anchor" href="#MarketListing.Batch" aria-label="Link to this member">#</a></div><div class="member-body"><p>Units one purchase makes (CityRP2).</p></div></div>
-<div class="member" id="MarketListing.Price"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long Price</code><a class="anchor" href="#MarketListing.Price" aria-label="Link to this member">#</a></div><div class="member-body"><p>Price of one purchase: cost times batch.</p></div></div>
+<div class="member" id="MarketListing.Price"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long Price</code><a class="anchor" href="#MarketListing.Price" aria-label="Link to this member">#</a></div><div class="member-body"><p>Price of one purchase: cost times batch; <code>long.MaxValue</code>, which nobody can afford, if that would not fit.</p></div></div>
 <div class="member" id="MarketListing.Reps"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int Reps</code><a class="anchor" href="#MarketListing.Reps" aria-label="Link to this member">#</a></div><div class="member-body"><p>REP needed, 0 for none.</p></div></div>
 <div class="member" id="MarketListing.MembershipLevel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int MembershipLevel</code><a class="anchor" href="#MarketListing.MembershipLevel" aria-label="Link to this member">#</a></div><div class="member-body"><p>Premium level needed, 0 for none.</p></div></div>
 <div class="member" id="MarketListing.NoMembership"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool NoMembership</code><a class="anchor" href="#MarketListing.NoMembership" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether clothing is sold to non-members.</p></div></div>
@@ -252,6 +252,7 @@
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="MarketListing.Pick"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public MarketPick Pick(string colour)</code><a class="anchor" href="#MarketListing.Pick" aria-label="Link to this member">#</a></div><div class="member-body"><p>The sale of one batch in a picked colour (CityRP2): only a colour from the item's own variants is taken, and none picked (null or empty) is the first; the charge is that colour's own price, else the item's cost, times the batch (<code>GetCost</code>). Null for a colour the item is not sold in, or any colour for an item sold in one look: the port refuses it (rule S3), where CityRP2's console fell back to the first.</p><h4>Parameters</h4><ul class="args"><li><code>colour</code><span>The colour the client named, or null.</span></li></ul><h4>Returns</h4><p>The pick, or null when refused.</p></div></div>
+<div class="member" id="MarketListing.BatchPrice"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static long? BatchPrice(long unit, int batch)</code><a class="anchor" href="#MarketListing.BatchPrice" aria-label="Link to this member">#</a></div><div class="member-body"><p>Unit cost times batch, or null when either is negative or the product would not fit a <code>long</code> (security review 2026-12-17: checked, never wrapped). The catalogue refuses a cost above <a href="../CityRP.Core.Items/ItemPriceLimits.html#ItemPriceLimits.MaxCost"><code>MaxCost</code></a>, so a loaded listing never reaches the null.</p><h4>Parameters</h4><ul class="args"><li><code>unit</code><span>The unit cost.</span></li><li><code>batch</code><span>The batch.</span></li></ul><h4>Returns</h4><p>The batch price, or null.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-17.</footer>
 </main>

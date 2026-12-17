@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.518296eac6.js">
+<body data-root="../../" data-search="search.8994b8be74.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -229,7 +229,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">162 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">165 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPlayerPresence.html"><span class="type-name">IPlayerPresence</span><p>Who is online, as prop protection needs it.</p></a>
 </div>
@@ -255,6 +255,7 @@
 <a class="type-item" href="DupeIntake.html"><span class="type-name">DupeIntake</span><p>The dupe intake rule ((redacted) S3, S10, S11): every package a player hands the host, uploaded or copied, passes this before it is kept.</p></a>
 <a class="type-item" href="DupeKeys.html"><span class="type-name">DupeKeys</span><p>The engine&#x27;s reserved keys in a pasted dupe (security audit 7.4 D1).</p></a>
 <a class="type-item" href="DupeLimits.html"><span class="type-name">DupeLimits</span><p>Every number the dupe system uses ((redacted) Q1, Q6, Q8, Q9).</p></a>
+<a class="type-item" href="DupeModels.html"><span class="type-name">DupeModels</span><p>Reads every model a pasted object names, for the paste gate (security review 2026-12-17, S3).</p></a>
 <a class="type-item" href="DupeNames.html"><span class="type-name">DupeNames</span><p>Dupe names (CityRP2).</p></a>
 <a class="type-item" href="DupeOffsets.html"><span class="type-name">DupeOffsets</span><p>The paste ghost&#x27;s offset fields (CityRP2).</p></a>
 <a class="type-item" href="DupeOrigin.html"><span class="type-name">DupeOrigin</span><p>The original position a dupe carries, checked before an original-position paste uses it.</p></a>
@@ -336,6 +337,7 @@
 <a class="type-item" href="DupeCopyTarget.html"><span class="type-name">DupeCopyTarget</span><p>One object a copy would take, as the adapter describes it.</p></a>
 <a class="type-item" href="DupeEntity.html"><span class="type-name">DupeEntity</span><p>One entity a duplicator paste would create.</p></a>
 <a class="type-item" href="DupeIntakeResult.html"><span class="type-name">DupeIntakeResult</span><p>An intake decision.</p></a>
+<a class="type-item" href="DupeObjectModels.html"><span class="type-name">DupeObjectModels</span><p>The models one pasted object names, at every depth (Read).</p></a>
 <a class="type-item" href="DupePasteResult.html"><span class="type-name">DupePasteResult</span><p>A paste decision.</p></a>
 <a class="type-item" href="DupePasteSorted.html"><span class="type-name">DupePasteSorted</span><p>A sorted paste (Sort).</p></a>
 <a class="type-item" href="DupeReadoutResult.html"><span class="type-name">DupeReadoutResult</span><p>What the dupe library shows for one dupe before it is uploaded.</p></a>
@@ -376,6 +378,7 @@
 <a class="type-item" href="DupeCopyOutcome.html"><span class="type-name">DupeCopyOutcome</span><p>Why an object may or may not be copied.</p></a>
 <a class="type-item" href="DupeFreezeMode.html"><span class="type-name">DupeFreezeMode</span><p>What a paste leaves its bodies as (CityRP2).</p></a>
 <a class="type-item" href="DupeIntakeOutcome.html"><span class="type-name">DupeIntakeOutcome</span><p>Why a package was taken or refused.</p></a>
+<a class="type-item" href="DupeModelRole.html"><span class="type-name">DupeModelRole</span><p>What a pasted component&#x27;s model means to the paste gate: a prop&#x27;s model, a renderer&#x27;s, or another component&#x27;s.</p></a>
 <a class="type-item" href="DupePackageSource.html"><span class="type-name">DupePackageSource</span><p>Where a stored package came from.</p></a>
 <a class="type-item" href="DupePasteIntentOutcome.html"><span class="type-name">DupePasteIntentOutcome</span><p>Why a paste&#x27;s intent was decided as it was.</p></a>
 <a class="type-item" href="DupePasteMode.html"><span class="type-name">DupePasteMode</span><p>Where a paste goes (CityRP2).</p></a>

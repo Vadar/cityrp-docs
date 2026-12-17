@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.518296eac6.js">
+<body data-root="../../" data-search="search.8994b8be74.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -228,7 +228,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.World</h1><p class="page-meta">141 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.World</h1><p class="page-meta">146 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPermanentEntitySpawner.html"><span class="type-name">IPermanentEntitySpawner</span><p>Creates one entity in the scene; the adapter implements it.</p></a>
 <a class="type-item" href="IWorldEvents.html"><span class="type-name">IWorldEvents</span> <span class="badge badge-hook">Hook</span><p>Lifecycle events the world raises.</p></a>
@@ -249,6 +249,9 @@
 <a class="type-item" href="ClockSettings.html"><span class="type-name">ClockSettings</span><p>Clock settings.</p></a>
 <a class="type-item" href="ClockText.html"><span class="type-name">ClockText</span><p>Clock text for /time and !settime (brief rule 7).</p></a>
 <a class="type-item" href="DoorPressVolume.html"><span class="type-name">DoorPressVolume</span><p>A client-side press volume for thin door leaves.</p></a>
+<a class="type-item" href="DriveThrough.html"><span class="type-name">DriveThrough</span><p>The Patty Shack drive-through, ported from CityRP2 CityRP2: a $500 meal worth 50 food, sold to a living player in a vehicle inside the counter box, once per hold of R, never while a Chef…</p></a>
+<a class="type-item" href="DriveThroughHold.html"><span class="type-name">DriveThroughHold</span><p>A player&#x27;s once-per-hold flag (CityRP2): set on a sale, cleared by the first check with R up.</p></a>
+<a class="type-item" href="DriveThroughInput.html"><span class="type-name">DriveThroughInput</span><p>The host&#x27;s facts about one player at one check.</p></a>
 <a class="type-item" href="FoliageAreas.html"><span class="type-name">FoliageAreas</span><p>The per-area tuning table of the ground foliage (Assets/data/world/&lt;map&gt;/foliage.json).</p></a>
 <a class="type-item" href="FoliageClearance.html"><span class="type-name">FoliageClearance</span><p>A set of points with a keep-out radius, bucketed so a lookup touches a handful of points (safe to read from several threads once built).</p></a>
 <a class="type-item" href="FoliageHash.html"><span class="type-name">FoliageHash</span><p>A hash of a point, the same on every machine, for thinning decisions that must not depend on streaming order.</p></a>
@@ -345,6 +348,7 @@
 <a class="type-item" href="BoltSegment.html"><span class="type-name">BoltSegment</span><p>One straight piece of a lightning bolt.</p></a>
 <a class="type-item" href="BoltTrace.html"><span class="type-name">BoltTrace</span><p>A trace the bolt builder asks the engine for.</p></a>
 <a class="type-item" href="BusStopPlacement.Spot.html"><span class="type-name">BusStopPlacement.Spot</span><p>A stop&#x27;s shelter position and yaw.</p></a>
+<a class="type-item" href="DriveThroughResult.html"><span class="type-name">DriveThroughResult</span><p>The outcome of a check.</p></a>
 <a class="type-item" href="DropFrame.html"><span class="type-name">DropFrame</span><p>A screen raindrop at one moment.</p></a>
 <a class="type-item" href="FogColour.html"><span class="type-name">FogColour</span><p>A fog colour, red, green and blue from 0 to 1 (linear).</p></a>
 <a class="type-item" href="FogLook.html"><span class="type-name">FogLook</span><p>One fog setting: the clear and full ends of the distance ramp in units, the most it covers (0 to 1) and its colour.</p></a>
@@ -368,6 +372,7 @@
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="DayPeriod.html"><span class="type-name">DayPeriod</span><p>A named part of the in-game day.</p></a>
+<a class="type-item" href="DriveThroughKind.html"><span class="type-name">DriveThroughKind</span><p>What one drive-through check decided.</p></a>
 <a class="type-item" href="FogArea.html"><span class="type-name">FogArea</span><p>The map areas with their own fog (the converter writes one fog volume per area, tools/mapconvert/mapconvert/areafog.py).</p></a>
 <a class="type-item" href="IdTarget.html"><span class="type-name">IdTarget</span><p>Who an identity terminal shows to a viewer, as CityRP2&#x27;s IDTARGET_* bits (CityRP2).</p></a>
 <a class="type-item" href="LookTone.html"><span class="type-name">LookTone</span><p>The colour role of a look-at card row, as CityRP2&#x27;s DrawInformation calls pass it (CityRP2).</p></a>
