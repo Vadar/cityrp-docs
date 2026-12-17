@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.0e15d5e7df.js">
+<body data-root="../../" data-search="search.4fe6d729a4.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (18)</a></li>
+<li><a href="#section-property">Properties (19)</a></li>
+<li><a href="#section-method">Methods (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -245,8 +246,12 @@
 <div class="member" id="MarketListing.Speed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double Speed</code><a class="anchor" href="#MarketListing.Speed" aria-label="Link to this member">#</a></div><div class="member-body"><p>A vehicle's speed stat, 0 when it has none.</p></div></div>
 <div class="member" id="MarketListing.GlideProfile"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string GlideProfile</code><a class="anchor" href="#MarketListing.GlideProfile" aria-label="Link to this member">#</a></div><div class="member-body"><p>A car's Glide profile (<code>glideProfile</code>), or null for a retired jeep car or a non-vehicle.</p></div></div>
 <div class="member" id="MarketListing.Brand"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Brand</code><a class="anchor" href="#MarketListing.Brand" aria-label="Link to this member">#</a></div><div class="member-body"><p>A car's brand slug (<code>brand</code>), or null for anything else.</p></div></div>
+<div class="member" id="MarketListing.Variants"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;Items.ItemVariantPrice&gt; Variants</code><a class="anchor" href="#MarketListing.Variants" aria-label="Link to this member">#</a></div><div class="member-body"><p>The colours or styles the item is sold in, first the default (<code>skinVariants</code>); empty for an item sold in one look.</p></div></div>
 <div class="member" id="MarketListing.Parent"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Parent</code><a class="anchor" href="#MarketListing.Parent" aria-label="Link to this member">#</a></div><div class="member-body"><p>The parent of <a href="#MarketListing.Category"><code>Category</code></a>.</p></div></div>
 <div class="member" id="MarketListing.IsVehicle"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool IsVehicle</code><a class="anchor" href="#MarketListing.IsVehicle" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether this is a car (its parent category is <code>Vehicles</code>).</p></div></div>
+</section>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="MarketListing.Pick"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public MarketPick Pick(string colour)</code><a class="anchor" href="#MarketListing.Pick" aria-label="Link to this member">#</a></div><div class="member-body"><p>The sale of one batch in a picked colour (CityRP2): only a colour from the item's own variants is taken, and none picked (null or empty) is the first; the charge is that colour's own price, else the item's cost, times the batch (<code>GetCost</code>). Null for a colour the item is not sold in, or any colour for an item sold in one look: the port refuses it (rule S3), where CityRP2's console fell back to the first.</p><h4>Parameters</h4><ul class="args"><li><code>colour</code><span>The colour the client named, or null.</span></li></ul><h4>Returns</h4><p>The pick, or null when refused.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-17.</footer>
 </main>

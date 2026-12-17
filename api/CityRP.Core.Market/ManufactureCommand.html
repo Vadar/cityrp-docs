@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.0e15d5e7df.js">
+<body data-root="../../" data-search="search.4fe6d729a4.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (2)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -227,10 +227,11 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Market</a></div>
 <div class="page-header"><h1>ManufactureCommand</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public static class ManufactureCommand</code></pre></div>
-<p><code>/manufacture &lt;item&gt;</code> (CityRP2), the chat form of the F4 Market's buy: the build and event servers refuse it, then the item id must have the market endpoint's shape. The market then runs its own checks (<a href="MarketRules.html"><code>MarketRules</code></a>) and the backend charges. [U] CityRP2's <code>floor</code>, <code>use</code> and <code>meta:</code> flags are not read; the item goes to the inventory as the F4 Market's buy does.</p>
+<p><code>/manufacture &lt;item&gt;</code> (CityRP2), the chat form of the F4 Market's buy: the build and event servers refuse it, then the item id must have the market endpoint's shape. The market then runs its own checks (<a href="MarketRules.html"><code>MarketRules</code></a>) and the backend charges. The <code>meta:colour=&lt;name&gt;</code> flag picks the colour (<a href="../CityRP.Systems.Market/MarketSystem.Colour.html"><code>Colour</code></a>); a colour the item is not sold in takes its first, as in CityRP2. [U] CityRP2's <code>floor</code>, <code>use</code> and other <code>meta:</code> flags are not read; the item goes to the inventory as the F4 Market's buy does.</p>
 <p class="declared">Declared in <code>game/Code/Core/Market/ManufactureCommand.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="ManufactureCommand.IsItemId"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsItemId(string id)</code><a class="anchor" href="#ManufactureCommand.IsItemId" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether an id has the market endpoint's shape: 1 to <a href="MarketCatalog.html#MarketCatalog.MaxIdLength"><code>MaxIdLength</code></a> ASCII letters, digits, <code>_ . : -</code>.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The id as typed.</span></li></ul><h4>Returns</h4><p>True when it may name an item.</p></div></div>
+<div class="member" id="ManufactureCommand.Colour"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Colour(System.Collections.Generic.IReadOnlyList&lt;string&gt; args)</code><a class="anchor" href="#ManufactureCommand.Colour" aria-label="Link to this member">#</a></div><div class="member-body"><p>The colour the arguments pick: the first <code>meta:colour=&lt;name&gt;</code> after the item (CityRP2), or null for none.</p><h4>Parameters</h4><ul class="args"><li><code>args</code><span>The command's arguments, the item first.</span></li></ul><h4>Returns</h4><p>The colour named, or null.</p></div></div>
 <div class="member" id="ManufactureCommand.Check"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Check(ServerType server, string id)</code><a class="anchor" href="#ManufactureCommand.Check" aria-label="Link to this member">#</a></div><div class="member-body"><p>The command's own checks, in CityRP2's order. Null when the market may take the buy.</p><h4>Parameters</h4><ul class="args"><li><code>server</code><span>This server's type.</span></li><li><code>id</code><span>The item id as typed.</span></li></ul><h4>Returns</h4><p>The refusal, or null.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
