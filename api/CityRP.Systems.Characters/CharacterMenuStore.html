@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.1dd93b291b.js">
+<body data-root="../../" data-search="search.1cd12e9675.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (9)</a></li>
+<li><a href="#section-property">Properties (10)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -235,6 +235,7 @@
 <div class="member" id="CharacterMenuStore.Warning"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static SwitchWarningView Warning</code><a class="anchor" href="#CharacterMenuStore.Warning" aria-label="Link to this member">#</a></div><div class="member-body"><p>The host's last switch warning (owner 2026-12-07): the slot, what this character owns and the token to confirm with; null when none.</p></div></div>
 <div class="member" id="CharacterMenuStore.ChannelEnds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static RealTimeUntil ChannelEnds</code><a class="anchor" href="#CharacterMenuStore.ChannelEnds" aria-label="Link to this member">#</a></div><div class="member-body"><p>When the switch channel ends; unset when none runs.</p></div></div>
 <div class="member" id="CharacterMenuStore.ChannelSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int ChannelSeconds</code><a class="anchor" href="#CharacterMenuStore.ChannelSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>The channel's whole length in seconds, 0 when none runs.</p></div></div>
+<div class="member" id="CharacterMenuStore.TransferWaitSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int TransferWaitSeconds</code><a class="anchor" href="#CharacterMenuStore.TransferWaitSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whole seconds left of the account's money transfer cooldown as the host last sent it (owner 2026-12-16), counting down here; 0 when a transfer may be sent. Display only: the host refuses inside the cooldown whatever the client shows.</p></div></div>
 <div class="member" id="CharacterMenuStore.Version"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int Version</code><a class="anchor" href="#CharacterMenuStore.Version" aria-label="Link to this member">#</a></div><div class="member-body"><p>Bumped on every message, so a panel's build hash sees a change.</p></div></div>
 <div class="member" id="CharacterMenuStore.Channelling"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Channelling</code><a class="anchor" href="#CharacterMenuStore.Channelling" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a switch channel is running now.</p></div></div>
 <div class="member" id="CharacterMenuStore.ChannelFraction"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float ChannelFraction</code><a class="anchor" href="#CharacterMenuStore.ChannelFraction" aria-label="Link to this member">#</a></div><div class="member-body"><p>The channel's progress from 0 to 1.</p></div></div>
