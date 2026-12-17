@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EconomySettings · CityRP Documentation</title>
-<meta name="description" content="Economy switches that differ from CityRP2.">
+<meta name="description" content="The membership money switches.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.1cd12e9675.js">
+<body data-root="../../" data-search="search.d7de030605.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -226,13 +226,13 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Economy</a></div>
 <div class="page-header"><h1>EconomySettings</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class EconomySettings</code></pre></div>
-<p>Economy switches that differ from CityRP2. The membership money bonuses default off: feature rule 3 says Premium unlocks things and never pays out in-game money, directly or through a membership perk. the owner decides whether they stay off.</p>
+<p>The membership money switches. The defaults are CityRP2's: a member's salary doubles and a member President's intake uses the member range (owner 2026-12-17: match CityRP2; hard rule 5 allows paid membership's modest perks, incl. salary, the owner 2026-11-20; D5 in docs/plan/10-risks.md).</p>
 <p class="declared">Declared in <code>game/Code/Core/Economy/EconomySettings.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
-<div class="member" id="EconomySettings.Default"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static EconomySettings Default</code><a class="anchor" href="#EconomySettings.Default" aria-label="Link to this member">#</a></div><div class="member-body"><p>The defaults: a member's salary is not multiplied and a member President's intake uses the normal range.</p></div></div>
-<div class="member" id="EconomySettings.CityRP2"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static EconomySettings CityRP2</code><a class="anchor" href="#EconomySettings.CityRP2" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2's values: a member's salary doubles and a member President's intake is clamped to 1000 to 5000. Parity tests only.</p></div></div>
+<div class="member" id="EconomySettings.Default"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static EconomySettings Default</code><a class="anchor" href="#EconomySettings.Default" aria-label="Link to this member">#</a></div><div class="member-body"><p>The defaults, which are CityRP2's: a member's salary doubles and a member President's intake is clamped to 1000 to 5000.</p></div></div>
+<div class="member" id="EconomySettings.CityRP2"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static EconomySettings CityRP2</code><a class="anchor" href="#EconomySettings.CityRP2" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2's values, the same as <a href="#EconomySettings.Default"><code>Default</code></a>; kept so parity tests name their oracle.</p></div></div>
 <div class="member" id="EconomySettings.MembershipSalaryMultiplier"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double MembershipSalaryMultiplier</code><a class="anchor" href="#EconomySettings.MembershipSalaryMultiplier" aria-label="Link to this member">#</a></div><div class="member-body"><p>Multiplier on a member's salary, applied where CityRP2 doubles it (CityRP2). 1 means no bonus.</p></div></div>
-<div class="member" id="EconomySettings.MemberIntakeRange"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool MemberIntakeRange</code><a class="anchor" href="#EconomySettings.MemberIntakeRange" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a member President's intake is clamped to <a href="EconomyConstants.html#EconomyConstants.IntakeMinMember"><code>IntakeMinMember</code></a> to <a href="EconomyConstants.html#EconomyConstants.IntakeMaxMember"><code>IntakeMaxMember</code></a> rather than <a href="EconomyConstants.html#EconomyConstants.IntakeMin"><code>IntakeMin</code></a> to <a href="EconomyConstants.html#EconomyConstants.IntakeMax"><code>IntakeMax</code></a>.</p></div></div>
+<div class="member" id="EconomySettings.MemberIntakeRange"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool MemberIntakeRange</code><a class="anchor" href="#EconomySettings.MemberIntakeRange" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a member President's intake is clamped to <a href="EconomyConstants.html#EconomyConstants.IntakeMinMember"><code>IntakeMinMember</code></a> to <a href="EconomyConstants.html#EconomyConstants.IntakeMaxMember"><code>IntakeMaxMember</code></a> rather than <a href="EconomyConstants.html#EconomyConstants.IntakeMin"><code>IntakeMin</code></a> to <a href="EconomyConstants.html#EconomyConstants.IntakeMax"><code>IntakeMax</code></a> (CityRP2).</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-17.</footer>
 </main>
