@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PlateRenderer · CityRP Documentation</title>
-<meta name="description" content="One number plate on a car: the plate face (the owner&#x27;s CityRP2 texture for the look, Texture) as a SpriteRenderer and the plate text in &quot;Plat Nomor&quot; as a TextRenderer, both unlit…">
+<meta name="description" content="One number plate on a car: the plate face (the owner&#x27;s CityRP2 texture for the look, Texture) as a SpriteRenderer and the plate text in Font as a TextRenderer, both unlit and…">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.d7de030605.js">
+<body data-root="../../" data-search="search.53d94d1449.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -228,7 +228,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Vehicles.Plates</a></div>
 <div class="page-header"><h1>PlateRenderer</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class PlateRenderer : Component</code></pre></div>
-<p>One number plate on a car: the plate face (the owner's CityRP2 texture for the look, <a href="../CityRP.Core.Vehicles/PlateRules.html#PlateRules.Texture"><code>Texture</code></a>) as a <code>SpriteRenderer</code> and the plate text in "Plat Nomor" as a <code>TextRenderer</code>, both unlit and facing out of the car (CityRP2). Both are sprite-batched, cheaper than a <code>WorldPanel</code> per plate. Placed in the car's frame by <a href="../CityRP.Core.Vehicles/PlateFrame.html"><code>PlateFrame</code></a>: the object looks into the plate, as the tool gun's world text does.</p>
+<p>One number plate on a car: the plate face (the owner's CityRP2 texture for the look, <a href="../CityRP.Core.Vehicles/PlateRules.html#PlateRules.Texture"><code>Texture</code></a>) as a <code>SpriteRenderer</code> and the plate text in <a href="../CityRP.Core.Vehicles/PlateFrame.html#PlateFrame.Font"><code>Font</code></a> as a <code>TextRenderer</code>, both unlit and facing out of the car (CityRP2). Both are sprite-batched, cheaper than a <code>WorldPanel</code> per plate. Placed in the car's frame by <a href="../CityRP.Core.Vehicles/PlateFrame.html"><code>PlateFrame</code></a>: the object looks into the plate, as the tool gun's world text does.</p>
 <h4>Remarks</h4><p>[U] engine check: that a <code>SpriteRenderer</code> with no billboard faces the same way as the text (back along the object's forward), and that the car prefab's root uses the layout file's frame (+x forward, inches). If the face shows from the wrong side, turn <a href="#PlateRenderer.FaceTurn"><code>FaceTurn</code></a>.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Vehicles/Plates/PlateRenderer.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>

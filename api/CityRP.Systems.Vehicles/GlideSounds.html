@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.d7de030605.js">
+<body data-root="../../" data-search="search.53d94d1449.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -232,7 +232,7 @@
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Vehicles/GlideSounds.Client.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="GlideSounds.UseClearSet"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static bool UseClearSet</code><a class="anchor" href="#GlideSounds.UseClearSet" aria-label="Link to this member">#</a></div><div class="member-body"><p>Owner 2026-11-20: the current (private) car recordings stay the default while the licence issue is accepted for now; 1 plays the clear synthesised set instead so the two can be compared. Set on the host; replicated to clients.</p></div></div>
-<div class="member" id="GlideSounds.Root"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static string Root</code><a class="anchor" href="#GlideSounds.Root" aria-label="Link to this member">#</a></div><div class="member-body"><p>The root in use now: <a href="#GlideSounds.ClearRoot"><code>ClearRoot</code></a> when <a href="#GlideSounds.UseClearSet"><code>UseClearSet</code></a> is on, else <a href="#GlideSounds.PrivateRoot"><code>PrivateRoot</code></a>.</p></div></div>
+<div class="member" id="GlideSounds.Root"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static string Root</code><a class="anchor" href="#GlideSounds.Root" aria-label="Link to this member">#</a></div><div class="member-body"><p>The root in use now: <a href="#GlideSounds.ClearRoot"><code>ClearRoot</code></a> when <a href="#GlideSounds.UseClearSet"><code>UseClearSet</code></a> is on or the private recordings are not mounted (a public package leaves them out: licence audit item 1, <code>stage-test-package.ps1 -Public</code>), else <a href="#GlideSounds.PrivateRoot"><code>PrivateRoot</code></a>.</p></div></div>
 <div class="member" id="GlideSounds.SetsFile"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static string SetsFile</code><a class="anchor" href="#GlideSounds.SetsFile" aria-label="Link to this member">#</a></div><div class="member-body"><p>The sound sets: id to paths and pitch range.</p></div></div>
 <div class="member" id="GlideSounds.StreamsFile"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static string StreamsFile</code><a class="anchor" href="#GlideSounds.StreamsFile" aria-label="Link to this member">#</a></div><div class="member-body"><p>The fleet's engine streams: car id to Glide stream JSON.</p></div></div>
 </section>
