@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.53d94d1449.js">
+<body data-root="../../" data-search="search.0e15d5e7df.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (24)</a></li>
+<li><a href="#section-property">Properties (25)</a></li>
+<li><a href="#section-method">Methods (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -248,11 +249,15 @@
 <div class="member" id="ItemDefinition.ReplacedBy"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string ReplacedBy</code><a class="anchor" href="#ItemDefinition.ReplacedBy" aria-label="Link to this member">#</a></div><div class="member-body"><p>The item that replaces this retired one, or null.</p></div></div>
 <div class="member" id="ItemDefinition.ReplacedMeta"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string ReplacedMeta</code><a class="anchor" href="#ItemDefinition.ReplacedMeta" aria-label="Link to this member">#</a></div><div class="member-body"><p>The meta the replacement takes, or null to keep the stack's own.</p></div></div>
 <div class="member" id="ItemDefinition.Cost"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long Cost</code><a class="anchor" href="#ItemDefinition.Cost" aria-label="Link to this member">#</a></div><div class="member-body"><p>The item's <code>cost</code> in dollars (CityRP2); zero when the data has none or an unresolved expression.</p></div></div>
+<div class="member" id="ItemDefinition.Variants"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public System.Collections.Generic.IReadOnlyList&lt;ItemVariantPrice&gt; Variants</code><a class="anchor" href="#ItemDefinition.Variants" aria-label="Link to this member">#</a></div><div class="member-body"><p>The colours or styles the item is sold in, first the default (<code>SetSkinVariants</code>); empty for an item sold in one look. Only the name and own price are kept.</p></div></div>
 <div class="member" id="ItemDefinition.Outdated"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Outdated</code><a class="anchor" href="#ItemDefinition.Outdated" aria-label="Link to this member">#</a></div><div class="member-body"><p>True for an <code>outdated</code> item, which refunds in full (CityRP2).</p></div></div>
 <div class="member" id="ItemDefinition.FullSell"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool FullSell</code><a class="anchor" href="#ItemDefinition.FullSell" aria-label="Link to this member">#</a></div><div class="member-body"><p>True for a <code>fullsell</code> item, which sells for its whole cost (CityRP2).</p></div></div>
 <div class="member" id="ItemDefinition.CanSell"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool CanSell</code><a class="anchor" href="#ItemDefinition.CanSell" aria-label="Link to this member">#</a></div><div class="member-body"><p>True when the item has an <code>onSell</code> function, the only items <code>cityrp.item.sell</code> accepts: money, outdated items and cars (<code>base_vehicle</code>) that do not set <code>onSell</code> false.</p></div></div>
 <div class="member" id="ItemDefinition.IsBase"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool IsBase</code><a class="anchor" href="#ItemDefinition.IsBase" aria-label="Link to this member">#</a></div><div class="member-body"><p>True for an abstract base, which is never obtainable.</p></div></div>
 <div class="member" id="ItemDefinition.Source"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Source</code><a class="anchor" href="#ItemDefinition.Source" aria-label="Link to this member">#</a></div><div class="member-body"><p>The source Lua file the definition was extracted from.</p></div></div>
+</section>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="ItemDefinition.UnitCost"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long UnitCost(string metaKey)</code><a class="anchor" href="#ItemDefinition.UnitCost" aria-label="Link to this member">#</a></div><div class="member-body"><p>The price of one item in a stack: the stack's <code>colour</code> variant's own price when it has one, else <a href="#ItemDefinition.Cost"><code>Cost</code></a> (CityRP2). A colour the item is not sold in takes the first variant.</p><h4>Parameters</h4><ul class="args"><li><code>metaKey</code><span>The stack's normalised meta key.</span></li></ul><h4>Returns</h4><p>The unit cost in dollars.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-17.</footer>
 </main>
