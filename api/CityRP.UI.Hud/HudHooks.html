@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.12d9a89327.js">
+<body data-root="../../" data-search="search.c065c9b2b9.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (21)</a></li>
+<li><a href="#section-property">Properties (24)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -251,6 +251,9 @@
 <div class="member" id="HudHooks.Restraint"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static Func&lt;string&gt; Restraint</code><a class="anchor" href="#HudHooks.Restraint" aria-label="Link to this member">#</a></div><div class="member-body"><p>What the local player wears ("Handcuffed"), or null when free (restraint, owner store).</p></div></div>
 <div class="member" id="HudHooks.ArrestSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static Func&lt;int?&gt; ArrestSeconds</code><a class="anchor" href="#HudHooks.ArrestSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds left of the local player's sentence, or null when not arrested (law, owner store).</p></div></div>
 <div class="member" id="HudHooks.Blackout"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static Func&lt;float&gt; Blackout</code><a class="anchor" href="#HudHooks.Blackout" aria-label="Link to this member">#</a></div><div class="member-body"><p>The knockout black screen's opacity, 0 to 1 (knockout, owner store).</p></div></div>
+<div class="member" id="HudHooks.Flash"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static Func&lt;float&gt; Flash</code><a class="anchor" href="#HudHooks.Flash" aria-label="Link to this member">#</a></div><div class="member-body"><p>The flashbang's white screen, 0 to 1 (weapons, owner store).</p></div></div>
+<div class="member" id="HudHooks.Darken"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static Func&lt;float&gt; Darken</code><a class="anchor" href="#HudHooks.Darken" aria-label="Link to this member">#</a></div><div class="member-body"><p>The concussion grenade's darkening, 0 to 1 (weapons, owner store).</p></div></div>
+<div class="member" id="HudHooks.Smoke"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static Func&lt;float&gt; Smoke</code><a class="anchor" href="#HudHooks.Smoke" aria-label="Link to this member">#</a></div><div class="member-body"><p>The smoke screen around the local player, 0 to 1 (weapons; smoke grenades and paint bombs near the camera).</p></div></div>
 <div class="member" id="HudHooks.KnockedOut"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static Func&lt;bool&gt; KnockedOut</code><a class="anchor" href="#HudHooks.KnockedOut" aria-label="Link to this member">#</a></div><div class="member-body"><p>Knockout: the host says the local player is knocked out or asleep (owner store).</p></div></div>
 <div class="member" id="HudHooks.Injury"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static Func&lt;(bool CanTapOut, bool Stabilised)?&gt; Injury</code><a class="anchor" href="#HudHooks.Injury" aria-label="Link to this member">#</a></div><div class="member-body"><p>Injury: whether tap-out is offered and whether CPR has stabilised the player, or null while not fatally injured (owner store).</p></div></div>
 </section>

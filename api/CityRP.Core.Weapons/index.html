@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.12d9a89327.js">
+<body data-root="../../" data-search="search.c065c9b2b9.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -231,7 +231,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Weapons</h1><p class="page-meta">80 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Weapons</h1><p class="page-meta">105 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IWeaponInventory.html"><span class="type-name">IWeaponInventory</span><p>The inventory as the weapon verbs see it; the adapter implements it over Core.Inventory.</p></a>
 </div>
@@ -248,9 +248,13 @@
 <a class="type-item" href="DamageRules.html"><span class="type-name">DamageRules</span><p>Damage scaling over hit group, weapon and armour.</p></a>
 <a class="type-item" href="DisarmRules.html"><span class="type-name">DisarmRules</span><p>The player&#x27;s own /disarm (CityRP2): a stand-still wait of Disarm Waiting Time seconds, then WeaponService.Disarm if the player has not moved and CanBeDisarmed…</p></a>
 <a class="type-item" href="DrawRules.html"><span class="type-name">DrawRules</span><p>The draw refusals in CityRP2&#x27;s order (UseWeapon).</p></a>
+<a class="type-item" href="FireAxeRules.html"><span class="type-name">FireAxeRules</span><p>Fire axe rules from CityRP2 cityrp_fireaxe, read from throwables.json.</p></a>
 <a class="type-item" href="FireControl.html"><span class="type-name">FireControl</span><p>The trigger state of one drawn gun.</p></a>
 <a class="type-item" href="FireModeRules.html"><span class="type-name">FireModeRules</span><p>Fire mode selection.</p></a>
 <a class="type-item" href="HandsRules.html"><span class="type-name">HandsRules</span><p>The hands (CityRP2), every player&#x27;s baseline tool.</p></a>
+<a class="type-item" href="HeldThrowRules.html"><span class="type-name">HeldThrowRules</span><p>The checks a throw passes again after its inventory save (security review 2026-12-18 M3, M4).</p></a>
+<a class="type-item" href="HeldUseGate.html"><span class="type-name">HeldUseGate</span><p>Per-player press cooldowns, host side.</p></a>
+<a class="type-item" href="HeldUseRules.html"><span class="type-name">HeldUseRules</span><p>The press table of the held throwables and tools, with cooldowns and throw forces from throwables.json.</p></a>
 <a class="type-item" href="HitGroupRules.html"><span class="type-name">HitGroupRules</span><p>Body-part resolution for a hit whose model reports no hit group (CityRP2).</p></a>
 <a class="type-item" href="OpticsRules.html"><span class="type-name">OpticsRules</span><p>The rules of the two optical tools (CityRP2).</p></a>
 <a class="type-item" href="PendingBox.html"><span class="type-name">PendingBox</span><p>A draw waiting for its ammo box to leave the inventory (security review 2026-11-19, H1): the box&#x27;s rounds are credited, and the weapon given, only once the removal is saved.</p></a>
@@ -258,9 +262,13 @@
 <a class="type-item" href="PhysgunColours.html"><span class="type-name">PhysgunColours</span><p>The physgun colour palette and the /colour rules (CityRP2).</p></a>
 <a class="type-item" href="PlayerArmour.html"><span class="type-name">PlayerArmour</span><p>A player&#x27;s armour (CityRP2).</p></a>
 <a class="type-item" href="PlayerHit.html"><span class="type-name">PlayerHit</span><p>A hit on a standing player, as plain facts the adapter reads from the engine.</p></a>
+<a class="type-item" href="ProjectileRules.html"><span class="type-name">ProjectileRules</span><p>Flare gun and knife numbers from CityRP2 weapon_mad_flare, ent_mad_flare and weapon_mad_knife, read from throwables.json.</p></a>
 <a class="type-item" href="RubberHit.html"><span class="type-name">RubberHit</span><p>One rubber round landing on a player, as the host sees it.</p></a>
 <a class="type-item" href="RubberPity.html"><span class="type-name">RubberPity</span><p>A target&#x27;s banked misses (CityRP2), pooled across shooters.</p></a>
 <a class="type-item" href="RubberRounds.html"><span class="type-name">RubberRounds</span><p>CityRP2 less_lethals (CityRP2): a rubber round that lands on a player disorients them and rolls for a knockout.</p></a>
+<a class="type-item" href="ShieldRules.html"><span class="type-name">ShieldRules</span><p>Riot and ballistic shield numbers from CityRP2 cityrp_riot and cityrp_ballistic, read from throwables.json.</p></a>
+<a class="type-item" href="ThrowableRules.html"><span class="type-name">ThrowableRules</span><p>Grenade numbers and curves from CityRP2 ent_flashbang, concussion_nade, ent_smokebomb and weapon_paintbomb, read from game/Assets/data/throwables.json.</p></a>
+<a class="type-item" href="TranqRules.html"><span class="type-name">TranqRules</span><p>Tranquilliser sniper rules from CityRP2 weapon_mad_tranq, read from throwables.json.</p></a>
 <a class="type-item" href="TriggerGate.html"><span class="type-name">TriggerGate</span><p>The shooter&#x27;s client mirror of CW&#x27;s trigger (WD12).</p></a>
 <a class="type-item" href="VisibleKevlar.html"><span class="type-name">VisibleKevlar</span><p>The visible kevlar vest (CityRP2).</p></a>
 <a class="type-item" href="WeaponCatalog.html"><span class="type-name">WeaponCatalog</span><p>Every weapon, weapon item, ammo type, fire mode and damage tunable, from weapons.json.</p></a>
@@ -300,14 +308,27 @@
 <a class="type-item" href="WeaponVisual.html"><span class="type-name">WeaponVisual</span><p>A CityRP2 weapon class&#x27;s visual: which template it uses, how close the match is, and the tint the model should carry.</p></a>
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
+<a class="type-item" href="AxeSwing.html"><span class="type-name">AxeSwing</span><p>The outcome of one swing.</p></a>
+<a class="type-item" href="AxeVehicleStep.html"><span class="type-name">AxeVehicleStep</span><p>One step of the vehicle sequence.</p></a>
 <a class="type-item" href="BinocularProfile.html"><span class="type-name">BinocularProfile</span><p>The zoom numbers of one binoculars class (CityRP2).</p></a>
+<a class="type-item" href="FlashEffect.html"><span class="type-name">FlashEffect</span><p>What a flashbang does to one player.</p></a>
 <a class="type-item" href="PunchResult.html"><span class="type-name">PunchResult</span><p>What a punch does: its kind, damage, knock-out length and stamina cost.</p></a>
 <a class="type-item" href="RubberResult.html"><span class="type-name">RubberResult</span><p>What one rubber round did.</p></a>
+<a class="type-item" href="ShieldBlock.html"><span class="type-name">ShieldBlock</span><p>Whether a held shield stopped a shot, and the stamina it cost the holder.</p></a>
+<a class="type-item" href="ShieldBulletResult.html"><span class="type-name">ShieldBulletResult</span><p>A ballistic shield after taking a bullet.</p></a>
+<a class="type-item" href="Shove.html"><span class="type-name">Shove</span><p>The push a riot-shield bash gives.</p></a>
+<a class="type-item" href="SmokeShape.html"><span class="type-name">SmokeShape</span><p>A smoke screen&#x27;s times and distances (CityRP2).</p></a>
+<a class="type-item" href="ThrowRecheck.html"><span class="type-name">ThrowRecheck</span><p>What the host found when it looked again after a throw&#x27;s inventory save.</p></a>
+<a class="type-item" href="TranqFinish.html"><span class="type-name">TranqFinish</span><p>What the host does when the drowsy delay ends.</p></a>
+<a class="type-item" href="TranqHit.html"><span class="type-name">TranqHit</span><p>What the host does for one dart hit.</p></a>
 <a class="type-item" href="TriggerHold.html"><span class="type-name">TriggerHold</span><p>What the shooter&#x27;s client does with its trigger this frame.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
+<a class="type-item" href="AfterTake.html"><span class="type-name">AfterTake</span><p>What happens to a throw after its item was taken.</p></a>
 <a class="type-item" href="AttachmentKind.html"><span class="type-name">AttachmentKind</span><p>What an attachment is.</p></a>
 <a class="type-item" href="AttachRefusal.html"><span class="type-name">AttachRefusal</span><p>Why an attachment would not fit.</p></a>
+<a class="type-item" href="AxeResult.html"><span class="type-name">AxeResult</span><p>What a swing does.</p></a>
+<a class="type-item" href="AxeTarget.html"><span class="type-name">AxeTarget</span><p>What the fire axe is aimed at.</p></a>
 <a class="type-item" href="BackAssign.html"><span class="type-name">BackAssign</span><p>The outcome of choosing a slot.</p></a>
 <a class="type-item" href="BackBodyVariant.html"><span class="type-name">BackBodyVariant</span><p>The human body variant; the rig has a male and a female body.</p></a>
 <a class="type-item" href="BackHoldKind.html"><span class="type-name">BackHoldKind</span><p>Which pose set a back slot uses, chosen from the held weapon (CityRP2).</p></a>
@@ -315,11 +336,15 @@
 <a class="type-item" href="BackStance.html"><span class="type-name">BackStance</span><p>The body&#x27;s stance, which moves the front slot while crouching (CityRP2).</p></a>
 <a class="type-item" href="DrawOutcome.html"><span class="type-name">DrawOutcome</span><p>Why a draw was refused, or that it may go ahead.</p></a>
 <a class="type-item" href="FireDecision.html"><span class="type-name">FireDecision</span><p>What pressing the trigger did.</p></a>
+<a class="type-item" href="GasKind.html"><span class="type-name">GasKind</span><p>Which cost a gas cuts.</p></a>
+<a class="type-item" href="HeldUse.html"><span class="type-name">HeldUse</span><p>What a press does with a held class (CityRP2).</p></a>
 <a class="type-item" href="HitGroup.html"><span class="type-name">HitGroup</span><p>A body part a bullet hit (the engine&#x27;s hit groups).</p></a>
 <a class="type-item" href="HitOutcome.html"><span class="type-name">HitOutcome</span><p>What became of a hit on a player.</p></a>
 <a class="type-item" href="JobFlags.html"><span class="type-name">JobFlags</span><p>The job facts an item&#x27;s own use rule reads.</p></a>
+<a class="type-item" href="KnifeHit.html"><span class="type-name">KnifeHit</span><p>Which knife hit landed (CityRP2).</p></a>
 <a class="type-item" href="PhysgunColourKind.html"><span class="type-name">PhysgunColourKind</span><p>What Choose decided.</p></a>
 <a class="type-item" href="PunchKind.html"><span class="type-name">PunchKind</span><p>What a punch did.</p></a>
+<a class="type-item" href="TranqOutcome.html"><span class="type-name">TranqOutcome</span><p>How a tranquilliser dart hit ended.</p></a>
 <a class="type-item" href="WeaponEventKind.html"><span class="type-name">WeaponEventKind</span><p>What the adapter must show or do.</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-18.</footer>
