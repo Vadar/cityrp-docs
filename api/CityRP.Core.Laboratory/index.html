@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.b893683b17.js">
+<body data-root="../../" data-search="search.ccabeb4a76.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -229,24 +229,27 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Laboratory</h1><p class="page-meta">21 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Laboratory</h1><p class="page-meta">24 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="LaboratoryClientView.html"><span class="type-name">LaboratoryClientView</span><p>What a client&#x27;s laboratory panel needs from data/laboratory.json: each recipe&#x27;s id, inputs, outputs, run time and whether it is volatile, in menu order.</p></a>
 <a class="type-item" href="LaboratoryLabels.html"><span class="type-name">LaboratoryLabels</span><p>Text and range rules for the client&#x27;s laboratory panel (no engine type): item display names with a fallback, &quot;5 Saline&quot; quantity lines, and whether the player is still close enough to keep the panel…</p></a>
 <a class="type-item" href="LaboratoryPickups.html"><span class="type-name">LaboratoryPickups</span><p>Rules of the three ingredient pickups (CityRP2): item use places a 50-health prop at the aim point within 400 units,…</p></a>
 <a class="type-item" href="LaboratoryRules.html"><span class="type-name">LaboratoryRules</span><p>Stateless checks the host runs before it acts on an intent.</p></a>
 <a class="type-item" href="LaboratorySettings.html"><span class="type-name">LaboratorySettings</span><p>The laboratory&#x27;s tunables and recipes, read from data/laboratory.json (no number is in code).</p></a>
+<a class="type-item" href="LaboratorySounds.html"><span class="type-name">LaboratorySounds</span><p>Which laboratory loops play, worked out on each client from the synced recipe, stage and sparking state (CityRP2).</p></a>
 <a class="type-item" href="LaboratoryState.html"><span class="type-name">LaboratoryState</span><p>One laboratory&#x27;s host state: buffer, one running batch, pressure, output (CityRP2).</p></a>
 <a class="type-item" href="LaboratoryWrites.html"><span class="type-name">LaboratoryWrites</span><p>Rules for the laboratory&#x27;s backend writes (2026-12-18 security reviews).</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="CollectOutcome.html"><span class="type-name">CollectOutcome</span><p>What a collect handed over.</p></a>
+<a class="type-item" href="LaboratoryPanelView.html"><span class="type-name">LaboratoryPanelView</span><p>The laboratory panel&#x27;s rows and the display names of the items they use, read from one served text.</p></a>
 <a class="type-item" href="LaboratoryRecipe.html"><span class="type-name">LaboratoryRecipe</span><p>One laboratory recipe (CityRP2).</p></a>
 <a class="type-item" href="LoadOutcome.html"><span class="type-name">LoadOutcome</span><p>What a load took from the player.</p></a>
 <a class="type-item" href="VentOutcome.html"><span class="type-name">VentOutcome</span><p>What a vent did.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="CollectResult.html"><span class="type-name">CollectResult</span><p>Result of collecting the output.</p></a>
+<a class="type-item" href="LabCue.html"><span class="type-name">LabCue</span><p>A one-shot laboratory sound the host sends to clients in hearing range.</p></a>
 <a class="type-item" href="LabEvent.html"><span class="type-name">LabEvent</span><p>Things a step of the laboratory reports to the host.</p></a>
 <a class="type-item" href="LabStage.html"><span class="type-name">LabStage</span><p>Pressure band of a running laboratory (CityRP2).</p></a>
 <a class="type-item" href="LoadResult.html"><span class="type-name">LoadResult</span><p>Result of loading ingredients.</p></a>

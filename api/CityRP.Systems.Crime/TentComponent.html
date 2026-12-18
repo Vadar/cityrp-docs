@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TentComponent · CityRP Documentation</title>
-<meta name="description" content="A grow tent: the socket a pot grows in (one pot per tent, brief rule 1) and the UV lamp mounted in it.">
+<meta name="description" content="Client half: the mounted UV lamp&#x27;s sounds, from the host&#x27;s synced HasLamp, LampOn and LampRisk (CityRP2).">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.b893683b17.js">
+<body data-root="../../" data-search="search.ccabeb4a76.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (3)</a></li>
+<li><a href="#section-property">Properties (4)</a></li>
+<li><a href="#section-const">Constants (6)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -228,13 +229,22 @@
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Crime</a></div>
 <div class="page-header"><h1>TentComponent</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
-<div class="sig"><pre><code>public sealed class TentComponent : Component, Component.IPressable, Component.IDamageable</code></pre></div>
-<p>A grow tent: the socket a pot grows in (one pot per tent, brief rule 1) and the UV lamp mounted in it. Public state only; the owner is on the host. Pressing switches the lamp (the owner only; the host decides).</p>
-<p class="declared">Declared in <code>game/Code/CityRP/Systems/Crime/TentComponent.cs</code></p>
+<div class="sig"><pre><code>public sealed partial class TentComponent</code></pre></div>
+<p>Client half: the mounted UV lamp's sounds, from the host's synced <a href="#TentComponent.HasLamp"><code>HasLamp</code></a>, <a href="#TentComponent.LampOn"><code>LampOn</code></a> and <a href="#TentComponent.LampRisk"><code>LampRisk</code></a> (CityRP2). While on it hums (CityRP2) and each switch clicks (CityRP2); while warming an electric buzz climbs in volume and pitch, and from half way hot it sparks, faster as it heats (CityRP2). Purely local presentation: nothing here is sent anywhere.</p>
+<p class="declared">Declared in <code>game/Code/CityRP/Systems/Crime/TentComponent.Client.cs</code>, <code>game/Code/CityRP/Systems/Crime/TentComponent.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="TentComponent.HasPot"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool HasPot</code><a class="anchor" href="#TentComponent.HasPot" aria-label="Link to this member">#</a></div><div class="member-body"><p>A pot sits in the socket.</p></div></div>
 <div class="member" id="TentComponent.HasLamp"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool HasLamp</code><a class="anchor" href="#TentComponent.HasLamp" aria-label="Link to this member">#</a></div><div class="member-body"><p>A UV lamp is mounted.</p></div></div>
 <div class="member" id="TentComponent.LampOn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LampOn</code><a class="anchor" href="#TentComponent.LampOn" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lamp is on.</p></div></div>
+<div class="member" id="TentComponent.LampRisk"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int LampRisk</code><a class="anchor" href="#TentComponent.LampRisk" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lamp's fire risk, 0 to 1000, written only by the host's heat tick (<code>CrimeSystem.Weed.Server.cs</code>). Public, as CityRP2 networked it (CityRP2) so every client hears the buzz and sees the sparks as it nears ignition (<code>TentComponent.Client.cs</code>).</p></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="TentComponent.HumSound"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const string HumSound</code><a class="anchor" href="#TentComponent.HumSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lamp's running hum (CityRP2).</p></div></div>
+<div class="member" id="TentComponent.BuzzSound"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const string BuzzSound</code><a class="anchor" href="#TentComponent.BuzzSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The warning buzz (CityRP2).</p></div></div>
+<div class="member" id="TentComponent.SparkSound"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const string SparkSound</code><a class="anchor" href="#TentComponent.SparkSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The spark crackle (CityRP2).</p></div></div>
+<div class="member" id="TentComponent.SwitchSound"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const string SwitchSound</code><a class="anchor" href="#TentComponent.SwitchSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The switch click (CityRP2).</p></div></div>
+<div class="member" id="TentComponent.HumVolume"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const float HumVolume</code><a class="anchor" href="#TentComponent.HumVolume" aria-label="Link to this member">#</a></div><div class="member-body"><p>The hum's volume (CityRP2).</p></div></div>
+<div class="member" id="TentComponent.BuzzRampSeconds"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const float BuzzRampSeconds</code><a class="anchor" href="#TentComponent.BuzzRampSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds the buzz takes to reach a new volume or pitch (CityRP2).</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-18.</footer>
 </main>
