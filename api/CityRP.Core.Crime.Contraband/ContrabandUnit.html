@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.a063621cc1.js">
+<body data-root="../../" data-search="search.b893683b17.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (10)</a></li>
+<li><a href="#section-property">Properties (11)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -246,6 +246,7 @@
 <div class="member" id="ContrabandUnit.DeleteCount"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int DeleteCount</code><a class="anchor" href="#ContrabandUnit.DeleteCount" aria-label="Link to this member">#</a></div><div class="member-body"><p>Ticks counted without an owner.</p></div></div>
 <div class="member" id="ContrabandUnit.Removed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Removed</code><a class="anchor" href="#ContrabandUnit.Removed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether it has been removed.</p></div></div>
 <div class="member" id="ContrabandUnit.Rewarded"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Rewarded</code><a class="anchor" href="#ContrabandUnit.Rewarded" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a destroy bonus has been paid for it (C1: once per entity).</p></div></div>
+<div class="member" id="ContrabandUnit.OwnerActive"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool OwnerActive</code><a class="anchor" href="#ContrabandUnit.OwnerActive" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the owner was present and not AFK at the last contraband tick (true when placed). Latched by <a href="ContrabandRules.html#ContrabandRules.Tick"><code>Tick</code></a> only, so the running state never follows the owner live (CityRP2).</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-18.</footer>
 </main>

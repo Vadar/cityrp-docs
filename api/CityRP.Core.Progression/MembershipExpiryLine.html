@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.a063621cc1.js">
+<body data-root="../../" data-search="search.b893683b17.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -232,7 +232,7 @@
 <p>CityRP2 CityRP2: the membership line at login. Texts are CityRP2's; shows only the caller's own data.</p>
 <p class="declared">Declared in <code>game/Code/Core/Progression/MembershipExpiryLine.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
-<div class="member" id="MembershipExpiryLine.Login"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static MembershipLoginLine Login(bool isStaff, bool hasMembershipRow, long? expiresUnix, long now, bool promoOn)</code><a class="anchor" href="#MembershipExpiryLine.Login" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p><h4>Parameters</h4><ul class="args"><li><code>isStaff</code><span>Staff never expire.</span></li><li><code>hasMembershipRow</code><span>The player has a membership row (current or lapsed).</span></li><li><code>expiresUnix</code><span>When it ends, or null.</span></li><li><code>now</code><span>Unix seconds now.</span></li><li><code>promoOn</code><span>The premium promo is on.</span></li></ul><h4>Returns</h4><p>The line, or null when there is nothing to say.</p></div></div>
+<div class="member" id="MembershipExpiryLine.Login"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static MembershipLoginLine Login(bool isStaff, bool hasMembershipRow, long? expiresUnix, long now, bool promoOn)</code><a class="anchor" href="#MembershipExpiryLine.Login" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p><h4>Parameters</h4><ul class="args"><li><code>isStaff</code><span>A CityRP2 <code>IsModerator</code> rank: told it never expires.</span></li><li><code>hasMembershipRow</code><span>The player has a membership row (current or lapsed).</span></li><li><code>expiresUnix</code><span>When it ends, or null.</span></li><li><code>now</code><span>Unix seconds now.</span></li><li><code>promoOn</code><span>The premium promo is on.</span></li></ul><h4>Returns</h4><p>The line, or null when there is nothing to say.</p><h4>Remarks</h4><p>A lapsed membership says nothing, as in CityRP2: its line-60 guard <code>HasMembership()</code> (CityRP2) holds only while the time runs or the promo is on, which is the line-62 condition, so its "Your Membership has expired!" branch (CityRP2) never runs.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-18.</footer>
 </main>
