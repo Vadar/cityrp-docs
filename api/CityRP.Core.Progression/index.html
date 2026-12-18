@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.70177c3e4e.js">
+<body data-root="../../" data-search="search.c9485e85b2.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -231,7 +231,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Progression</h1><p class="page-meta">73 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Progression</h1><p class="page-meta">75 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IAchievementStore.html"><span class="type-name">IAchievementStore</span><p>Where a player&#x27;s unlock marks live (per character or per account: owner input, E-achievements unknowns).</p></a>
 <a class="type-item" href="IProgressionRandom.html"><span class="type-name">IProgressionRandom</span><p>Randomness for progression, in CityRP2&#x27;s math.random(min, max) form.</p></a>
@@ -252,6 +252,7 @@
 <a class="type-item" href="ExpCalculator.html"><span class="type-name">ExpCalculator</span><p>The exp one track awards (MESKA metrics.track), with the bonuses applied in CityRP2&#x27;s order.</p></a>
 <a class="type-item" href="MajorAnnouncementQueue.html"><span class="type-name">MajorAnnouncementQueue</span><p>Major achievements are queued and one is announced to everyone every 480 s (CityRP2).</p></a>
 <a class="type-item" href="MemberPerks.html"><span class="type-name">MemberPerks</span><p>Who gets the member perks (owner, 2026-11-20; new design, CityRP2&#x27;s IsMember has no staff clause): a current paid membership, or any staff-track role the player holds now.</p></a>
+<a class="type-item" href="MembershipExpiryLine.html"><span class="type-name">MembershipExpiryLine</span><p>CityRP2 CityRP2: the membership line at login.</p></a>
 <a class="type-item" href="MembershipRules.html"><span class="type-name">MembershipRules</span><p>Membership rules (CityRP2) and the perk table.</p></a>
 <a class="type-item" href="PlaytimeRules.html"><span class="type-name">PlaytimeRules</span><p>The playtime rules.</p></a>
 <a class="type-item" href="PlaytimeSession.html"><span class="type-name">PlaytimeSession</span><p>One player&#x27;s playtime session.</p></a>
@@ -279,6 +280,7 @@
 <a class="type-item" href="AchievementReward.html"><span class="type-name">AchievementReward</span><p>A reward of an achievement: an item with a quantity, or money.</p></a>
 <a class="type-item" href="DailyBonus.html"><span class="type-name">DailyBonus</span><p>A percent exp bonus for one skill on one day.</p></a>
 <a class="type-item" href="LevelCurve.html"><span class="type-name">LevelCurve</span><p>MESKA&#x27;s level curve: level floor(cuberoot(exp) / 1.4), and (1.4 L)^3 exp to reach level L.</p></a>
+<a class="type-item" href="MembershipLoginLine.html"><span class="type-name">MembershipLoginLine</span><p>What the login shows about membership time.</p></a>
 <a class="type-item" href="MembershipPerk.html"><span class="type-name">MembershipPerk</span><p>One membership perk.</p></a>
 <a class="type-item" href="MembershipSubscription.html"><span class="type-name">MembershipSubscription</span><p>A subscription row the website writes; the game only reads it.</p></a>
 <a class="type-item" href="PremiumPromoIntent.html"><span class="type-name">PremiumPromoIntent</span><p>A parsed !freepremium line.</p></a>

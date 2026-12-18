@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.70177c3e4e.js">
+<body data-root="../../" data-search="search.c9485e85b2.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (2)</a></li>
-<li><a href="#section-method">Methods (5)</a></li>
+<li><a href="#section-property">Properties (3)</a></li>
+<li><a href="#section-method">Methods (6)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -235,12 +235,14 @@
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="RoadGraph.GridSize"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double GridSize</code><a class="anchor" href="#RoadGraph.GridSize" aria-label="Link to this member">#</a></div><div class="member-body"><p>Grid size in world units.</p></div></div>
 <div class="member" id="RoadGraph.NodeCount"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int NodeCount</code><a class="anchor" href="#RoadGraph.NodeCount" aria-label="Link to this member">#</a></div><div class="member-body"><p>Number of grid nodes on road.</p></div></div>
+<div class="member" id="RoadGraph.CentreLines"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public RoadCentreLines CentreLines</code><a class="anchor" href="#RoadGraph.CentreLines" aria-label="Link to this member">#</a></div><div class="member-body"><p>The road surface's centre lines, built on first use (a few tens of milliseconds for Evocity).</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="RoadGraph.TryLoad"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static RoadLoadResult TryLoad(MapDefinition definition, string json, out RoadGraph graph)</code><a class="anchor" href="#RoadGraph.TryLoad" aria-label="Link to this member">#</a></div><div class="member-body"><p>Loads a road document (the CityRP2 <code>_roads.json</code> shape) for a map definition.</p><h4>Parameters</h4><ul class="args"><li><code>definition</code><span>The map, or null.</span></li><li><code>json</code><span>The document text, or null when absent.</span></li><li><code>graph</code><span>The graph when loaded.</span></li></ul></div></div>
 <div class="member" id="RoadGraph.IsOnRoad"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool IsOnRoad(WorldPoint position)</code><a class="anchor" href="#RoadGraph.IsOnRoad" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a point is on road; height is ignored.</p><h4>Parameters</h4><ul class="args"><li><code>position</code><span>The position.</span></li></ul></div></div>
 <div class="member" id="RoadGraph.NearestNodes"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;WorldPoint&gt; NearestNodes(WorldPoint position, int count = 1)</code><a class="anchor" href="#RoadGraph.NearestNodes" aria-label="Link to this member">#</a></div><div class="member-body"><p>The nearest grid nodes, nearest first, ties in grid order, at the height asked for.</p><h4>Parameters</h4><ul class="args"><li><code>position</code><span>The position.</span></li><li><code>count</code><span>How many; at least 1.</span></li></ul></div></div>
 <div class="member" id="RoadGraph.BuildRoute"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public RoadRoute BuildRoute(WorldPoint start, WorldPoint destination)</code><a class="anchor" href="#RoadGraph.BuildRoute" aria-label="Link to this member">#</a></div><div class="member-body"><p>A road-following route from start to destination.</p><h4>Parameters</h4><ul class="args"><li><code>start</code><span>Start.</span></li><li><code>destination</code><span>Destination.</span></li></ul></div></div>
+<div class="member" id="RoadGraph.BuildCentredRoute"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public RoadRoute BuildCentredRoute(WorldPoint start, WorldPoint destination)</code><a class="anchor" href="#RoadGraph.BuildCentredRoute" aria-label="Link to this member">#</a></div><div class="member-body"><p>The sat-nav route: from the start square onto the nearest main road's centre line, along the centre lines (turning at junction centres), then square off the centre line to the destination; carries the road's half-width at each point. Falls back to <a href="#RoadGraph.BuildRoute"><code>BuildRoute</code></a> when the centre lines do not connect the two.</p><h4>Parameters</h4><ul class="args"><li><code>start</code><span>Start.</span></li><li><code>destination</code><span>Destination.</span></li></ul></div></div>
 <div class="member" id="RoadGraph.Direct"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static RoadRoute Direct(WorldPoint destination)</code><a class="anchor" href="#RoadGraph.Direct" aria-label="Link to this member">#</a></div><div class="member-body"><p>The route without a graph: straight to the destination, off road.</p><h4>Parameters</h4><ul class="args"><li><code>destination</code><span>Destination.</span></li></ul></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-18.</footer>

@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.70177c3e4e.js">
+<body data-root="../../" data-search="search.c9485e85b2.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -230,7 +230,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Menu</h1><p class="page-meta">28 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Menu</h1><p class="page-meta">30 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="HudViewCommand.html"><span class="type-name">HudViewCommand</span><p>CityRP2&#x27;s /hud (CityRP2): no argument or toggle cycles full, hidden, chat only; mode &lt;full|hidden|chatonly&gt; sets one.</p></a>
 <a class="type-item" href="ItemBinds.html"><span class="type-name">ItemBinds</span><p>The player&#x27;s item binds, kept on their own machine.</p></a>
@@ -240,6 +240,7 @@
 <a class="type-item" href="MenuMusicCommand.html"><span class="type-name">MenuMusicCommand</span><p>!menumusic on|off: new in CityRP, admin rank and above.</p></a>
 <a class="type-item" href="MenuMusicSetting.html"><span class="type-name">MenuMusicSetting</span><p>The host&#x27;s saved music switch.</p></a>
 <a class="type-item" href="MusicController.html"><span class="type-name">MusicController</span><p>The menu music&#x27;s playlist state machine: a shuffled order (every track once before any repeats, never the last-played track first), a history for Previous, the player&#x27;s wanted play state, and the…</p></a>
+<a class="type-item" href="StreamHud.html"><span class="type-name">StreamHud</span><p>CityRP2&#x27;s !stream HUD side (CityRP2): turning it on saves the view and sets chat only; turning it off puts the saved view back only if the HUD is still chat only, so a manual /hud…</p></a>
 <a class="type-item" href="UpdatesFeed.html"><span class="type-name">UpdatesFeed</span><p>Reads data/ui/updates.json, written at release time by tools/ops/make-updates.ps1 from commit subjects, or the same file from the public site (UpdatesUrl).</p></a>
 <a class="type-item" href="WorldPrompts.html"><span class="type-name">WorldPrompts</span><p>When the world&#x27;s use prompts draw (the look-at card of a car or door, the press hint): not while a modal panel covers the screen, so a car&#x27;s &quot;Locked&quot; and &quot;Press E to get into the car.&quot; lines never…</p></a>
 </div>
@@ -258,6 +259,7 @@
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
 <a class="type-item" href="HudViewRequest.html"><span class="type-name">HudViewRequest</span><p>A parsed /hud line.</p></a>
+<a class="type-item" href="StreamHudChange.html"><span class="type-name">StreamHudChange</span><p>The HUD change !stream asks for, and the hint that goes with it.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="HudOption.html"><span class="type-name">HudOption</span><p>A HUD part /hud can switch on or off (CityRP2).</p></a>

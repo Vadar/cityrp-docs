@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.70177c3e4e.js">
+<body data-root="../../" data-search="search.c9485e85b2.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -231,7 +231,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.World</h1><p class="page-meta">146 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.World</h1><p class="page-meta">148 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPermanentEntitySpawner.html"><span class="type-name">IPermanentEntitySpawner</span><p>Creates one entity in the scene; the adapter implements it.</p></a>
 <a class="type-item" href="IWorldEvents.html"><span class="type-name">IWorldEvents</span> <span class="badge badge-hook">Hook</span><p>Lifecycle events the world raises.</p></a>
@@ -248,6 +248,7 @@
 <a class="type-item" href="Atmosphere.html"><span class="type-name">Atmosphere</span><p>Fog by time of day and area, and how the weather&#x27;s fog combines with it (art round 17, (redacted) R10: a slightly warm horizon by day, golden at 17:30, blue by night with a…</p></a>
 <a class="type-item" href="BusStopPlacement.html"><span class="type-name">BusStopPlacement</span><p>Where a bus stop&#x27;s shelter stands and which way it faces, from the road polygons.</p></a>
 <a class="type-item" href="CarSnowBox.html"><span class="type-name">CarSnowBox</span><p>The floor of the box that keeps the snow layer off a car (sweep T25).</p></a>
+<a class="type-item" href="CentreRoute.html"><span class="type-name">CentreRoute</span><p>A route along road centre lines: its points from start to destination and the road&#x27;s half-width at each.</p></a>
 <a class="type-item" href="CitySky.html"><span class="type-name">CitySky</span><p>The city sky by hour and weather (feat-night-sky; art critique 2026-11-21 item 7): clear blue by day, golden and mauve at dusk, and at night a warm sodium skyglow low down fading to deep navy…</p></a>
 <a class="type-item" href="ClockSettings.html"><span class="type-name">ClockSettings</span><p>Clock settings.</p></a>
 <a class="type-item" href="ClockText.html"><span class="type-name">ClockText</span><p>Clock text for /time and !settime (brief rule 7).</p></a>
@@ -286,6 +287,7 @@
 <a class="type-item" href="RainGlass.html"><span class="type-name">RainGlass</span><p>Rain on car glass [E] (owner 2026-11-21; CityRP2 had none): beads and runs on the windows while the car stands in the rain, drying under cover.</p></a>
 <a class="type-item" href="RainLens.html"><span class="type-name">RainLens</span><p>Raindrops on the screen that refract the scene behind them.</p></a>
 <a class="type-item" href="RainSurfaces.html"><span class="type-name">RainSurfaces</span><p>How hard it is raining, 0 to 1, for the surfaces rain touches: the screen (RainLens), car glass (RainGlass) and puddles (Puddles).</p></a>
+<a class="type-item" href="RoadCentreLines.html"><span class="type-name">RoadCentreLines</span><p>The centre lines of a road surface, derived from its polygons: the surface is rasterised on a fine grid, thinned to a one-cell skeleton (Zhang-Suen), and short spurs from the kerb corners are pruned.</p></a>
 <a class="type-item" href="RoadGraph.html"><span class="type-name">RoadGraph</span><p>Road polygons and the grid built from them: on-road test, nearest nodes and A* routes (CityRP2).</p></a>
 <a class="type-item" href="RoadRoute.html"><span class="type-name">RoadRoute</span><p>A road route: points from start to destination, and whether the leg into each point is off road.</p></a>
 <a class="type-item" href="RouteSmoothing.html"><span class="type-name">RouteSmoothing</span><p>Rounds the bends of a route polyline for drawing without ever leaving the road: each bend gets one tangent circular arc, straight runs stay exactly as routed.</p></a>

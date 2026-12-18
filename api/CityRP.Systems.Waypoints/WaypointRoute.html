@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WaypointRoute · CityRP Documentation</title>
-<meta name="description" content="Client only: the sat-nav line from the local player to the active waypoint along the map&#x27;s roads.">
+<meta name="description" content="Client only: the sat-nav line from the local player to the active waypoint along the centre of the map&#x27;s roads.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.70177c3e4e.js">
+<body data-root="../../" data-search="search.c9485e85b2.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (2)</a></li>
+<li><a href="#section-property">Properties (3)</a></li>
 <li><a href="#section-method">Methods (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -230,11 +230,12 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Waypoints</a></div>
 <div class="page-header"><h1>WaypointRoute</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-client">Client</span></p></div>
 <div class="sig"><pre><code>public static class WaypointRoute</code></pre></div>
-<p>Client only: the sat-nav line from the local player to the active waypoint along the map's roads. Panels call <a href="#WaypointRoute.Refresh"><code>Refresh</code></a> each frame; the route is rebuilt when the waypoint changes or the player strays off it, at most every 1.5 s, and not at all without a waypoint.</p>
+<p>Client only: the sat-nav line from the local player to the active waypoint along the centre of the map's roads. Panels call <a href="#WaypointRoute.Refresh"><code>Refresh</code></a> each frame; the route is rebuilt when the waypoint changes or the player strays off it, at most every 1.5 s, and not at all without a waypoint.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Waypoints/WaypointRoute.Client.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="WaypointRoute.Version"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static int Version</code><a class="anchor" href="#WaypointRoute.Version" aria-label="Link to this member">#</a></div><div class="member-body"><p>Rises whenever <a href="#WaypointRoute.Points"><code>Points</code></a> change enough to redraw.</p></div></div>
 <div class="member" id="WaypointRoute.Points"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static IReadOnlyList&lt;Vector3&gt; Points</code><a class="anchor" href="#WaypointRoute.Points" aria-label="Link to this member">#</a></div><div class="member-body"><p>The route still ahead, from the player to the waypoint; empty without a waypoint or road data.</p></div></div>
+<div class="member" id="WaypointRoute.HalfWidths"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static IReadOnlyList&lt;double&gt; HalfWidths</code><a class="anchor" href="#WaypointRoute.HalfWidths" aria-label="Link to this member">#</a></div><div class="member-body"><p>The road's half-width at each of <a href="#WaypointRoute.Points"><code>Points</code></a> (world units), for bends scaled to the road; empty when unknown.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="WaypointRoute.Refresh"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static void Refresh()</code><a class="anchor" href="#WaypointRoute.Refresh" aria-label="Link to this member">#</a></div><div class="member-body"><p>Brings the route up to date, at most once per check interval; cheap to call every frame.</p></div></div>

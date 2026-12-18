@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.70177c3e4e.js">
+<body data-root="../../" data-search="search.c9485e85b2.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -231,7 +231,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Staff</h1><p class="page-meta">99 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Staff</h1><p class="page-meta">103 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IAccessRows.html"><span class="type-name">IAccessRows</span><p>What the staff access commands (!giveaccess, !takeaccess, !blacklist, !unblacklist) run against: the backend&#x27;s per-player rows and this server&#x27;s live players.</p></a>
 <a class="type-item" href="IAccessTakeEffects.html"><span class="type-name">IAccessTakeEffects</span><p>The host&#x27;s side of a staff take on a player on this server (CityRP2): what job they hold, and each AccessTakeEffect applied at once.</p></a>
@@ -254,6 +254,7 @@
 <a class="type-item" href="IStaffPlayers.html"><span class="type-name">IStaffPlayers</span><p>Players by SteamID64, online or offline.</p></a>
 <a class="type-item" href="IStaffPremiumPromos.html"><span class="type-name">IStaffPremiumPromos</span><p>Free Premium windows (CityRP2): the backend re-checks staff.freepremium, the length cap and overlaps, and records each change with its key; the host reloads its…</p></a>
 <a class="type-item" href="IStaffSaves.html"><span class="type-name">IStaffSaves</span><p>Flushes the writes the host holds back for online players (!dsave, the owner 2026-11-21).</p></a>
+<a class="type-item" href="IStaffTeleportState.html"><span class="type-name">IStaffTeleportState</span><p>The host&#x27;s view of teleport-relevant state (AFK team, phase, rank, knocked out); never client-supplied.</p></a>
 <a class="type-item" href="IWarningStore.html"><span class="type-name">IWarningStore</span><p>Warning rows, through the backend.</p></a>
 </div>
 <h2 id="Classes">Classes</h2><div class="type-list">
@@ -301,6 +302,7 @@
 <a class="type-item" href="StaffRolePanel.html"><span class="type-name">StaffRolePanel</span><p>The staff role panel&#x27;s wire and its pre-send check.</p></a>
 <a class="type-item" href="StaffServices.html"><span class="type-name">StaffServices</span><p>What the staff tools run against.</p></a>
 <a class="type-item" href="SteamIds.html"><span class="type-name">SteamIds</span><p>Reads an individual SteamID in Steam2, Steam3 or SteamID64 form.</p></a>
+<a class="type-item" href="TeleportRestrictions.html"><span class="type-name">TeleportRestrictions</span><p>CityRP2 ProcessTPRestrictions (CityRP2) and the knocked-out refusal; messages are CityRP2&#x27;s.</p></a>
 <a class="type-item" href="WarningRecord.html"><span class="type-name">WarningRecord</span><p>One warning.</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
@@ -326,6 +328,8 @@
 <a class="type-item" href="StaffRecordSearch.html"><span class="type-name">StaffRecordSearch</span><p>A classified records search.</p></a>
 <a class="type-item" href="StaffRoleHeld.html"><span class="type-name">StaffRoleHeld</span><p>A role the selected player holds, as the staff role panel shows it.</p></a>
 <a class="type-item" href="StaffRoleOffer.html"><span class="type-name">StaffRoleOffer</span><p>A role the reader may hand out, as the staff role panel shows it.</p></a>
+<a class="type-item" href="TeleportCaller.html"><span class="type-name">TeleportCaller</span><p>The host&#x27;s view of the staff member teleporting.</p></a>
+<a class="type-item" href="TeleportTarget.html"><span class="type-name">TeleportTarget</span><p>The host&#x27;s view of a teleport target (never client-supplied).</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="AccessTakeEffect.html"><span class="type-name">AccessTakeEffect</span><p>One thing the host does to a player at once when staff take a letter from them (CityRP2).</p></a>

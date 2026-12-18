@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.70177c3e4e.js">
+<body data-root="../../" data-search="search.c9485e85b2.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -230,7 +230,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.UI.Hud</a></div>
 <div class="page-header"><h1>RouteLine</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class RouteLine</code></pre></div>
-<p>Draws <a href="../CityRP.Systems.Waypoints/WaypointRoute.html#WaypointRoute.Points"><code>Points</code></a> as one continuous solid stroke (a dark outline stroke under a bright one, both single engine paths with round joins and caps) inside a map image panel (minimap or full map), so the line pans, zooms and turns with the image. The road path is kept exactly; only the bends get a small tangent arc. The pixel path is rebuilt only when the route or the image size changes.</p>
+<p>Draws <a href="../CityRP.Systems.Waypoints/WaypointRoute.html#WaypointRoute.Points"><code>Points</code></a> as one continuous solid stroke (a dark outline stroke under a bright one, both single engine paths with round joins and caps) inside a map image panel (minimap or full map), so the line pans, zooms and turns with the image. The route runs down the road's centre line; each bend is a tangent arc of up to two road half-widths that stays on the road (owner 2026-12-18: "more rounded", "follow the road centrally"). The pixel path is rebuilt only when the route or the image size changes.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/UI/Hud/RouteLine.cs</code></p>
 <section class="members"><h2 id="section-constructor">Constructors</h2>
 <div class="member" id="RouteLine.RouteLine"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public RouteLine(float thickness)</code><a class="anchor" href="#RouteLine.RouteLine" aria-label="Link to this member">#</a></div><div class="member-body"><p>Creates a line drawer.</p><h4>Parameters</h4><ul class="args"><li><code>thickness</code><span>Line thickness in panel pixels.</span></li></ul></div></div>

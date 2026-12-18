@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.70177c3e4e.js">
+<body data-root="../../" data-search="search.c9485e85b2.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (2)</a></li>
+<li><a href="#section-method">Methods (4)</a></li>
+<li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -233,7 +234,12 @@
 <p class="declared">Declared in <code>game/Code/Core/Laboratory/LaboratoryClientView.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="LaboratoryClientView.Of"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Of(string json)</code><a class="anchor" href="#LaboratoryClientView.Of" aria-label="Link to this member">#</a></div><div class="member-body"><p>The client view of the laboratory file (or of a view already reduced); null when the text is missing or malformed.</p><h4>Parameters</h4><ul class="args"><li><code>json</code><span>The full data file or a view.</span></li></ul><h4>Returns</h4><p>The view's JSON, or null.</p></div></div>
+<div class="member" id="LaboratoryClientView.Of-2"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Of(string json, Func&lt;string, string&gt; name)</code><a class="anchor" href="#LaboratoryClientView.Of-2" aria-label="Link to this member">#</a></div><div class="member-body"><p>The same view plus a <code>names</code> map: the display name of each item id the recipes use (inputs and outputs), and nothing else. Display names are public (the market lists them). An id the lookup does not know is left out and the panel shows the id as words.</p><h4>Parameters</h4><ul class="args"><li><code>json</code><span>The full data file or a view.</span></li><li><code>name</code><span>The host's item display-name lookup; null for none.</span></li></ul><h4>Returns</h4><p>The view's JSON, or null.</p></div></div>
+<div class="member" id="LaboratoryClientView.ReadNames"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyDictionary&lt;string, string&gt; ReadNames(string json)</code><a class="anchor" href="#LaboratoryClientView.ReadNames" aria-label="Link to this member">#</a></div><div class="member-body"><p>Reads the view's <code>names</code> map; empty when absent or malformed. Never throws.</p><h4>Parameters</h4><ul class="args"><li><code>json</code><span>The view's text, or null.</span></li></ul><h4>Returns</h4><p>Item id to display name.</p></div></div>
 <div class="member" id="LaboratoryClientView.TryParseRecipes"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool TryParseRecipes(string json, out IReadOnlyList&lt;LaboratoryRecipe&gt; recipes)</code><a class="anchor" href="#LaboratoryClientView.TryParseRecipes" aria-label="Link to this member">#</a></div><div class="member-body"><p>Reads the panel's recipe rows from the full data file or from <a href="#LaboratoryClientView.Of"><code>Of</code></a>'s view. Never throws: missing or malformed text gives false and no rows. A row read from a view carries <code>Instability</code> 1 when volatile and 0 otherwise, and no output meta.</p><h4>Parameters</h4><ul class="args"><li><code>json</code><span>The text, or null while it is on its way.</span></li><li><code>recipes</code><span>The rows, in menu order; empty on false.</span></li></ul><h4>Returns</h4><p>True when every row read.</p></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="LaboratoryClientView.MaxNameLength"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxNameLength</code><a class="anchor" href="#LaboratoryClientView.MaxNameLength" aria-label="Link to this member">#</a></div><div class="member-body"><p>The longest display name the view carries.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-18.</footer>
 </main>
