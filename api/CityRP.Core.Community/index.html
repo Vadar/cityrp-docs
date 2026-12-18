@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.1f25feb52f.js">
+<body data-root="../../" data-search="search.bc6ac324e7.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -230,7 +230,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Community</h1><p class="page-meta">63 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Community</h1><p class="page-meta">66 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="ICommunityOutbox.html"><span class="type-name">ICommunityOutbox</span><p>The only way community sends anything out of the game.</p></a>
 <a class="type-item" href="ICommunityRandom.html"><span class="type-name">ICommunityRandom</span><p>Randomness for community, in CityRP2&#x27;s math.random(min, max) form.</p></a>
@@ -257,6 +257,8 @@
 <a class="type-item" href="ReferralRules.html"><span class="type-name">ReferralRules</span><p>Referral rules from data (brief rules 14-22).</p></a>
 <a class="type-item" href="ReferralText.html"><span class="type-name">ReferralText</span><p>The referral lines players see, as CityRP2 words them (CityRP2).</p></a>
 <a class="type-item" href="SeasonalCalendar.html"><span class="type-name">SeasonalCalendar</span><p>Seasonal event windows (rule 23), in UTC.</p></a>
+<a class="type-item" href="SteamGroupMembers.html"><span class="type-name">SteamGroupMembers</span><p>The Limelight Steam group&#x27;s member list, cached, as CityRP2&#x27;s CityRP2 kept it: fetched on a timer (300 s, not per join), everyone is not a member until the first fetch lands, and a…</p></a>
+<a class="type-item" href="SteamGroupRun.html"><span class="type-name">SteamGroupRun</span><p>One refresh of the member list, page by page: starts at FirstPageUrl, follows the group&#x27;s own next links up to MaxPages, and succeeds only when every page was a valid list and the ids reach nine…</p></a>
 <a class="type-item" href="WebsiteRewardService.html"><span class="type-name">WebsiteRewardService</span><p>Runs /claim (rules 11, 12).</p></a>
 <a class="type-item" href="WebsiteRewardText.html"><span class="type-name">WebsiteRewardText</span><p>The website reward&#x27;s player lines, as CityRP2 words them (CityRP2).</p></a>
 </div>
@@ -282,6 +284,7 @@
 <a class="type-item" href="ReferralSettings.html"><span class="type-name">ReferralSettings</span><p>Referral constants (community/referrals.json; on as CityRP2, the owner 2026-11-21).</p></a>
 <a class="type-item" href="ReferralTokenLedger.html"><span class="type-name">ReferralTokenLedger</span><p>A player&#x27;s token row: earned (CityRP2) and redeemed in game.</p></a>
 <a class="type-item" href="SeasonalEvent.html"><span class="type-name">SeasonalEvent</span><p>A date-gated seasonal collectable event.</p></a>
+<a class="type-item" href="SteamGroupPage.html"><span class="type-name">SteamGroupPage</span><p>One parsed page of the group&#x27;s member list.</p></a>
 <a class="type-item" href="WebsiteClaimResult.html"><span class="type-name">WebsiteClaimResult</span><p>What a website claim did.</p></a>
 <a class="type-item" href="WebsiteRewardSettings.html"><span class="type-name">WebsiteRewardSettings</span><p>The website link reward.</p></a>
 </div>
