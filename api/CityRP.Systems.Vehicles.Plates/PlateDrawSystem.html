@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.c9485e85b2.js">
+<body data-root="../../" data-search="search.a063621cc1.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -230,7 +230,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Vehicles.Plates</a></div>
 <div class="page-header"><h1>PlateDrawSystem</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class PlateDrawSystem : GameObjectSystem&lt;PlateDrawSystem&gt;</code></pre></div>
-<p>Draws every car's number plates on this machine (CityRP2). Each frame it gives a car with a published <code>Plate</code> one <a href="PlateRenderer.html"><code>PlateRenderer</code></a> per published layout, refreshes them when the plate, look or layout changes, and shows only the plates within <a href="../CityRP.Systems.World/DrawDistance.html"><code>DrawDistance</code></a> of the camera. The plates are local objects, never networked. A dedicated server draws nothing.</p>
+<p>Draws every car's number plates on this machine (CityRP2). Each frame it gives a car with a published <a href="../CityRP.Systems.Vehicles/GlideVehicle.html#GlideVehicle.Plate"><code>Plate</code></a> one <a href="PlateRenderer.html"><code>PlateRenderer</code></a> per published layout, refreshes them when the plate, look or layout changes, and shows only the plates within <a href="../CityRP.Systems.World/DrawDistance.html"><code>DrawDistance</code></a> of the camera. The plates are local objects, never networked. A dedicated server draws nothing.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Vehicles/Plates/PlateDrawSystem.cs</code></p>
 <section class="members"><h2 id="section-constructor">Constructors</h2>
 <div class="member" id="PlateDrawSystem.PlateDrawSystem"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public PlateDrawSystem(Scene scene)</code><a class="anchor" href="#PlateDrawSystem.PlateDrawSystem" aria-label="Link to this member">#</a></div><div class="member-body"><p>Created by the engine for each scene.</p><h4>Parameters</h4><ul class="args"><li><code>scene</code><span>The scene.</span></li></ul></div></div>

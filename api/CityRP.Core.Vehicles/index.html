@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.c9485e85b2.js">
+<body data-root="../../" data-search="search.a063621cc1.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -231,7 +231,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Vehicles</h1><p class="page-meta">222 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Vehicles</h1><p class="page-meta">236 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPlateItems.html"><span class="type-name">IPlateItems</span><p>Item meta schemas, for reading and writing the vin and plate fields.</p></a>
 <a class="type-item" href="IPlateRandom.html"><span class="type-name">IPlateRandom</span><p>Randomness for plates and VIN stamps, in CityRP2&#x27;s math.random(min, max) form.</p></a>
@@ -251,6 +251,8 @@
 <a class="type-item" href="ChargerFinder.html"><span class="type-name">ChargerFinder</span><p>The Lodestar phone app&#x27;s list and its &quot;Nearest available&quot; (lane EV3, owner 2026-12-10).</p></a>
 <a class="type-item" href="ChargerPricing.html"><span class="type-name">ChargerPricing</span><p>The chargers&#x27; prices and rates (CityRP2), shared so the screen shows what the host charges.</p></a>
 <a class="type-item" href="ChargerScreenText.html"><span class="type-name">ChargerScreenText</span><p>The screen&#x27;s state lines, shared so the client can tell which buttons a Message calls for.</p></a>
+<a class="type-item" href="CivilianKit.html"><span class="type-name">CivilianKit</span><p>Fitting a civilian light kit to an owned car (CityRP2).</p></a>
+<a class="type-item" href="CivilianKitTable.html"><span class="type-name">CivilianKitTable</span><p>Which fleet car takes which civilian light kit (data/vehicles/civilian-kits.json, written by tools/extract/extract_civilian_kits.py from CityRP2&#x27;s carLighting, CityRP2,…</p></a>
 <a class="type-item" href="ElsLampData.html"><span class="type-name">ElsLampData</span><p>Emergency light heads per Photon preset (CityRP2): where Limelight&#x27;s…</p></a>
 <a class="type-item" href="ElsLayout.html"><span class="type-name">ElsLayout</span><p>Where a car&#x27;s emergency lights go.</p></a>
 <a class="type-item" href="ElsPatterns.html"><span class="type-name">ElsPatterns</span><p>The flash patterns, authored for the port (Photon&#x27;s pattern files are CC BY-NC and are not copied).</p></a>
@@ -279,6 +281,11 @@
 <a class="type-item" href="GlideWheelMount.html"><span class="type-name">GlideWheelMount</span><p>Where one wheel is mounted on the body.</p></a>
 <a class="type-item" href="GlideWheelParams.html"><span class="type-name">GlideWheelParams</span><p>A wheel&#x27;s tuning: Glide&#x27;s glide_wheel parameters, with Glide&#x27;s defaults.</p></a>
 <a class="type-item" href="GlideWheelState.html"><span class="type-name">GlideWheelState</span><p>A wheel&#x27;s changing state, kept between steps.</p></a>
+<a class="type-item" href="HeadlightRules.html"><span class="type-name">HeadlightRules</span><p>Auto headlights (CityRP2): lights are wanted at dusk and night, off at dawn and day.</p></a>
+<a class="type-item" href="HotwireBook.html"><span class="type-name">HotwireBook</span><p>The host&#x27;s open hotwire sessions (CityRP2): one panel per player, one worker per car (HotwireWorkers), the answer kept here and never sent.</p></a>
+<a class="type-item" href="HotwirePuzzle.html"><span class="type-name">HotwirePuzzle</span><p>One four-wire hotwire puzzle (CityRP2).</p></a>
+<a class="type-item" href="HotwireRules.html"><span class="type-name">HotwireRules</span><p>Hotwire rules that need no state: when it fires, when it stops, the alarm gap and the messages.</p></a>
+<a class="type-item" href="HotwireWorkers.html"><span class="type-name">HotwireWorkers</span><p>One worker per car: CityRP2&#x27;s &quot;already hotwiring&quot; and &quot;someone else&quot; refusals.</p></a>
 <a class="type-item" href="LampMaterials.html"><span class="type-name">LampMaterials</span><p>CityRP2&#x27;s per-car lamp material swaps (ENT:UpdatePorterLamps in 7 entity files), from data/vehicles/lamp_materials.json.</p></a>
 <a class="type-item" href="LampOverrides.html"><span class="type-name">LampOverrides</span><p>The one place to fix car lamps by hand: data/vehicles/lamps.json.</p></a>
 <a class="type-item" href="LongitudinalModel.html"><span class="type-name">LongitudinalModel</span><p>A car on a flat straight in one dimension: the same wheel and engine code the game drives, with the body reduced to a mass.</p></a>
@@ -297,7 +304,7 @@
 <a class="type-item" href="StolenReport.html"><span class="type-name">StolenReport</span><p>/stolen (CityRP2): the lines of a player&#x27;s stolen-car report, typo and all.</p></a>
 <a class="type-item" href="TowRig.html"><span class="type-name">TowRig</span><p>The tow truck&#x27;s rig and the vehicle winch (CityRP2).</p></a>
 <a class="type-item" href="TyreState.html"><span class="type-name">TyreState</span><p>One car&#x27;s tyre health, a value per wheel (CityRP2).</p></a>
-<a class="type-item" href="VehicleAccess.html"><span class="type-name">VehicleAccess</span><p>Who may drive a deployed car: CityRP2&#x27;s pMeta:VehicleAccess (CityRP2), cut to the owner and an explicit co-driver list.</p></a>
+<a class="type-item" href="VehicleAccess.html"><span class="type-name">VehicleAccess</span><p>Who may drive a deployed car: CityRP2&#x27;s pMeta:VehicleAccess (CityRP2): the owner, an explicit co-driver list, the owner&#x27;s team or clan group, and the police and fire…</p></a>
 <a class="type-item" href="VehicleBrand.html"><span class="type-name">VehicleBrand</span><p>A car&#x27;s brand: one of our fictional makers (tools/assets/brands/make_logos.py), named by a lowercase slug such as garrison.</p></a>
 <a class="type-item" href="VehicleCarFolders.html"><span class="type-name">VehicleCarFolders</span><p>Where each converted car lives (rebadge Phase B, owner 2026-11-28): a folder per car under Root, named by our brand and model (vehicles/limelight/garrison/ridgerunner), holding &lt;model&gt;.prefab,…</p></a>
 <a class="type-item" href="VehicleCarMenu.html"><span class="type-name">VehicleCarMenu</span><p>The F5 car menu (owner design, 2026-11-18): the owner, at the car, parked, buys and fits kits, parts and wheels, tunes the coilovers and changes the look.</p></a>
@@ -315,6 +322,7 @@
 <a class="type-item" href="VehicleGears.html"><span class="type-name">VehicleGears</span><p>Per-gear ratio overrides the TCU unlocks (ParseGears, EncodeGears, SanitizeGears, LiveGearTable).</p></a>
 <a class="type-item" href="VehicleGlass.html"><span class="type-name">VehicleGlass</span><p>Windscreen glass, from CityRP2&#x27;s vendored Glide Extra Details (CityRP2) and its CityRP edits: every hit on the car adds to the glass&#x27;s damage,…</p></a>
 <a class="type-item" href="VehicleGlassDamage.html"><span class="type-name">VehicleGlassDamage</span><p>A car&#x27;s windscreen: the damage it has soaked up and the state that shows.</p></a>
+<a class="type-item" href="VehicleGrab.html"><span class="type-name">VehicleGrab</span><p>Whether a physgun may grab, freeze or unfreeze a car: staff with physgun powers only (the owner 2026-12-18: &quot;Normal players also shouldn&#x27;t be able to physgun cars at all.</p></a>
 <a class="type-item" href="VehicleLightLook.html"><span class="type-name">VehicleLightLook</span><p>How car lamps and emergency lights look on a client (owner playtest 2026-11-20 evening item 9): like Photon (CityRP2) and Glide, a crisp additive glow at the lens with a…</p></a>
 <a class="type-item" href="VehicleLock.html"><span class="type-name">VehicleLock</span><p>Car locks, CityRP2&#x27;s keys: Sprint + primary locks and Sprint + secondary unlocks a car the player has access to (CityRP2, 217-237, cityrp.vehicle.TrySetLocked…</p></a>
 <a class="type-item" href="VehicleModRules.html"><span class="type-name">VehicleModRules</span><p>CityRP2&#x27;s stage kits, parts, crate engines and Fine Tune limits (CityRP2): what a build may hold, and how a raw build is clamped to it.</p></a>
@@ -419,12 +427,16 @@
 <a class="type-item" href="ElsLight.html"><span class="type-name">ElsLight</span><p>One emergency light on a car, in chassis space (Source units: x forward, y left, z up).</p></a>
 <a class="type-item" href="ElsState.html"><span class="type-name">ElsState</span><p>An emergency car&#x27;s lights and siren, as the host publishes them in one synced number (Pack): every client draws the pattern and plays the tone from it.</p></a>
 <a class="type-item" href="GlideLampState.html"><span class="type-name">GlideLampState</span><p>Which lamps a car shows this frame, before each sprite&#x27;s own conditions (CityRP2).</p></a>
+<a class="type-item" href="KitResult.html"><span class="type-name">KitResult</span><p>What using a kit did.</p></a>
+<a class="type-item" href="KitUse.html"><span class="type-name">KitUse</span><p>Everything the host knows when a player uses a kit on the car they aim at.</p></a>
 <a class="type-item" href="PlateVec.html"><span class="type-name">PlateVec</span><p>A vector in a car&#x27;s frame: inches, +x forward, +y left, +z up (Source&#x27;s and the engine&#x27;s axes).</p></a>
 <a class="type-item" href="RemoteKeysRules.Candidate.html"><span class="type-name">RemoteKeysRules.Candidate</span><p>A car near the player.</p></a>
 <a class="type-item" href="RigVec.html"><span class="type-name">RigVec</span><p>A point or direction in a car&#x27;s own frame (x forward, y left, z up, inches), or Source Euler angles (pitch, yaw, roll).</p></a>
 <a class="type-item" href="TowCarry.html"><span class="type-name">TowCarry</span><p>What a carried hook does this step: drop from the player&#x27;s hands, or pay the rope out to Rope.</p></a>
 <a class="type-item" href="VehicleCardKeys.html"><span class="type-name">VehicleCardKeys</span><p>The viewer&#x27;s live binds a car card names.</p></a>
+<a class="type-item" href="VehicleGroupAccessReply.html"><span class="type-name">VehicleGroupAccessReply</span><p>What a team or clan access line does.</p></a>
 <a class="type-item" href="VehicleLightLook.ElsHeadLook.html"><span class="type-name">VehicleLightLook.ElsHeadLook</span><p>One head&#x27;s sprites at a camera distance: diameters in inches, and the flare&#x27;s strength (0 draws none).</p></a>
+<a class="type-item" href="VehicleRenameReply.html"><span class="type-name">VehicleRenameReply</span><p>What a /vehicle name line does.</p></a>
 <a class="type-item" href="VehicleTypedParse.html"><span class="type-name">VehicleTypedParse</span><p>A parsed /vehicle line.</p></a>
 <a class="type-item" href="WavLoop.Region.html"><span class="type-name">WavLoop.Region</span><p>A loop region in sample frames, with the file&#x27;s length and rate.</p></a>
 </div>
@@ -434,6 +446,7 @@
 <a class="type-item" href="ChargerPostStatus.html"><span class="type-name">ChargerPostStatus</span><p>What every player may know about a post (S5: no car, plate, balance or cost).</p></a>
 <a class="type-item" href="ChargerSite.html"><span class="type-name">ChargerSite</span><p>Which kind of charger: a public Lodestar post or a player&#x27;s Lodestar Home wall unit.</p></a>
 <a class="type-item" href="CheckEngineLamp.html"><span class="type-name">CheckEngineLamp</span><p>The check-engine lamp&#x27;s look (CityRP2).</p></a>
+<a class="type-item" href="CivilianKitKind.html"><span class="type-name">CivilianKitKind</span><p>The four kinds of civilian light kit (CityRP2).</p></a>
 <a class="type-item" href="CrashStrength.html"><span class="type-name">CrashStrength</span><p>How loud a crash sounds: CityRP2&#x27;s soft set, the hard set over it, and the port&#x27;s third, deepest layer.</p></a>
 <a class="type-item" href="CruiseAction.html"><span class="type-name">CruiseAction</span><p>What a cruise request does.</p></a>
 <a class="type-item" href="CruiseCancel.html"><span class="type-name">CruiseCancel</span><p>Why a running cruise ended on its own.</p></a>
@@ -452,6 +465,7 @@
 <a class="type-item" href="GlideSpriteSignal.html"><span class="type-name">GlideSpriteSignal</span><p>The signal side a sprite also blinks with (Glide&#x27;s signal key).</p></a>
 <a class="type-item" href="GlideSpriteType.html"><span class="type-name">GlideSpriteType</span><p>A light sprite&#x27;s type (Glide&#x27;s LightSprites[].type).</p></a>
 <a class="type-item" href="HeadlightBeam.html"><span class="type-name">HeadlightBeam</span><p>The headlight state Glide networks as HeadlightState: 0 off, 1 low beam, 2 high beam.</p></a>
+<a class="type-item" href="HotwireResult.html"><span class="type-name">HotwireResult</span><p>The verdict on one submitted wiring.</p></a>
 <a class="type-item" href="LampFlags.html"><span class="type-name">LampFlags</span><p>The lamp conditions a car&#x27;s own model lamps follow: CityRP2&#x27;s UpdatePorterLamps keys and Glide&#x27;s bodygroup light state.</p></a>
 <a class="type-item" href="MechanicFeeMode.html"><span class="type-name">MechanicFeeMode</span><p>How a mechanic&#x27;s markup is set, in CityRP2&#x27;s FEE_MODES order (1-based, as WriteFee sends it).</p></a>
 <a class="type-item" href="PlateChangeCause.html"><span class="type-name">PlateChangeCause</span><p>Why a car&#x27;s plate is being written; picks what the one transaction does besides the re-key.</p></a>
