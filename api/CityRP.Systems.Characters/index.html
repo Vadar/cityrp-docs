@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.38b9a4c6b8.js">
+<body data-root="../../" data-search="search.516f71e5b7.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -75,7 +75,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">71</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">72</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -88,6 +88,7 @@
 <li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
 <li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
 <li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Clothing/index.html">CityRP.Core.Clothing</a></li>
 <li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
 <li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
 <li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
@@ -231,7 +232,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Systems.Characters</h1><p class="page-meta">8 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Systems.Characters</h1><p class="page-meta">9 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="ISessionEvents.html"><span class="type-name">ISessionEvents</span> <span class="badge badge-hook">Hook</span><p>The host&#x27;s session and pawn lifecycle, raised by CharactersSystem through Scene.RunEvent so a system reacts once instead of polling every player each tick (performance review P-03, P-07).</p></a>
 </div>
@@ -241,6 +242,7 @@
 <a class="type-item" href="CharactersModule.html"><span class="type-name">CharactersModule</span><p>Manifest of the characters module: session lease, character load and save.</p></a>
 <a class="type-item" href="CharactersSystem.html"><span class="type-name">CharactersSystem</span><p>The character chat commands, registered into chat&#x27;s registry: /description (CityRP2), /igname and /gender.</p></a>
 <a class="type-item" href="CharacterState.html"><span class="type-name">CharacterState</span><p>A player&#x27;s public character state, on a host-owned object with fixed ownership (S4).</p></a>
+<a class="type-item" href="ClothingTint.html"><span class="type-name">ClothingTint</span><p>Tints a player&#x27;s recoloured clothing items (clothing groups, the owner 2026-12-19: one colour per CityRP2 look).</p></a>
 <a class="type-item" href="ModelSkinsConsole.html"><span class="type-name">ModelSkinsConsole</span><p>CityRP2&#x27;s cityrp_playermodel_skins (CityRP2): a client-side texture browser that previews the player model&#x27;s materials and exports them as…</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
