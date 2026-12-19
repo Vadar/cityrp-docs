@@ -223,7 +223,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-18 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-19 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Progression</a></div>
@@ -236,7 +236,7 @@
 <div class="member" id="MembershipLive.Decide"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static MembershipLiveAction Decide(bool answered, bool staffChangeInFlight, bool replacedSinceAsked, IReadOnlyList&lt;MembershipSubscription&gt; held, bool grantedHeld, IEnumerable&lt;CityRP.Core.Contracts.MembershipEntry&gt; answeredRows, long now)</code><a class="anchor" href="#MembershipLive.Decide" aria-label="Link to this member">#</a></div><div class="member-body"><p>What the host does with one live re-read of a player's rows.</p><h4>Parameters</h4><ul class="args"><li><code>answered</code><span>Whether the backend answered Ok; a failure (5xx, timeout, refusal) keeps the rows held and never grants.</span></li><li><code>staffChangeInFlight</code><span>Whether a <code>!member</code> or <code>cityrp_member</code> change for the player is awaiting its answer, which applies the rows and tells the player itself.</span></li><li><code>replacedSinceAsked</code><span>Whether the rows held were replaced after the read was sent.</span></li><li><code>held</code><span>The rows held.</span></li><li><code>grantedHeld</code><span>Whether the grant was open when last resolved.</span></li><li><code>answeredRows</code><span>The rows answered.</span></li><li><code>now</code><span>Unix seconds now.</span></li></ul><h4>Returns</h4><p><a href="MembershipLiveAction.html#MembershipLiveAction.Replace"><code>Replace</code></a> only for an answered change no staff answer covers.</p></div></div>
 <div class="member" id="MembershipLive.Notice"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Notice(bool grantedBefore, bool grantedNow)</code><a class="anchor" href="#MembershipLive.Notice" aria-label="Link to this member">#</a></div><div class="member-body"><p>The line the player is told when the staff grant opens or closes (CityRP2), or null.</p><h4>Parameters</h4><ul class="args"><li><code>grantedBefore</code><span>Whether the grant was open before the read.</span></li><li><code>grantedNow</code><span>Whether it is open after.</span></li></ul><h4>Returns</h4><p>The notice, or null when the grant did not flip.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-18.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-19.</footer>
 </main>
 </div>
 <script src="../../site.72a159c4b9.js"></script>
