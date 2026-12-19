@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.7185b526c7.js">
+<body data-root="../../" data-search="search.1b14a92ecb.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -228,7 +228,7 @@
 <div class="sidebar-footer"><p>Generated 2026-12-19 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
-<div class="breadcrumbs"><a href="../../index.html">Home</a> › <a href="index.html">Decisions</a></div><div class="page-header"><h1>ADR 0017: Per-character data</h1><p class="page-meta"><span class="badge">Decisions</span> Last updated <time datetime="2026-12-03">3 December 2026</time></p></div><article class="prose"><div class="table-wrap"><table><thead><tr><th></th><th></th></tr></thead><tbody><tr><td>Status</td><td>Accepted 2026-11-21 by the architect, under the owner's "expand: proceed with the design" for per-character data. The nine open questions are unanswered: each takes the default below, and every default is "owner to confirm"</td></tr><tr><td>Decision record</td><td>D19 in <span class="unlinked">an internal document</span></td></tr><tr><td>Design</td><td><span class="unlinked">an internal document</span>: tables, slots, switching, transfer, staff tools, rollout. This ADR does not repeat it</td></tr><tr><td>Supersedes</td><td>The 2026-11-17 answer "money, inventory, job and progress belong to the account" (<code>docs/STATUS.md</code>)</td></tr><tr><td>Standing order</td><td>Match CityRP2 unless the owner says otherwise. A default that differs from CityRP2 is named under "Differs from CityRP2"</td></tr></tbody></table></div>
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › <a href="index.html">Decisions</a></div><div class="page-header"><h1>ADR 0017: Per-character data</h1><p class="page-meta"><span class="badge">Decisions</span> Last updated <time datetime="2026-12-19">19 December 2026</time></p></div><article class="prose"><div class="table-wrap"><table><thead><tr><th></th><th></th></tr></thead><tbody><tr><td>Status</td><td>Accepted 2026-11-21 by the architect, under the owner's "expand: proceed with the design" for per-character data. The nine open questions are unanswered: each takes the default below, and every default is "owner to confirm"</td></tr><tr><td>Decision record</td><td>D19 in <span class="unlinked">an internal document</span></td></tr><tr><td>Design</td><td><span class="unlinked">an internal document</span>: tables, slots, switching, transfer, staff tools, rollout. This ADR does not repeat it</td></tr><tr><td>Supersedes</td><td>The 2026-11-17 answer "money, inventory, job and progress belong to the account" (<code>docs/STATUS.md</code>)</td></tr><tr><td>Standing order</td><td>Match CityRP2 unless the owner says otherwise. A default that differs from CityRP2 is named under "Differs from CityRP2"</td></tr></tbody></table></div>
 <p>Marks as in <span class="unlinked">an internal document</span>: <code>[V]</code> read in source this session, <code>[D]</code> from a document, <code>[E]</code> derived, <code>[U]</code> unverified.</p>
 <h2 id="context">Context</h2>
 <ul><li>CityRP2 has one <code>players</code> row per SteamID, and that row is the economic person <code>[D]</code> (lifecycle brief). It has no
@@ -260,8 +260,9 @@ buttons, host sync, and <code>/gender</code> staged for the next spawn as CityRP
 and Q8 must be confirmed or changed before it starts.</li><li>2026-12-03 (<code>claude/per-character-782938</code>): phase 4 slots and the arrest rule (Q5) on load, create and switch; phase 5 switch route
 (lease rotated, CityRP2's 10-minute lockout held by the backend across servers) and core gates; phase 6 money transfers with Q4's limits;
 the last slot-1 backfill (<code>(redacted)</code>). Q8's "allowed" is not yet applied: <code>Clans.cs</code> (after clan holdings) and <code>Property.cs</code> still refuse.</li><li>If the owner answers a question differently, the answer replaces the default here and in the note, and the phase that
-builds it reads the answer. No default above has shipped code except Q6 (gender) and Q7 as it stands today
-(per-character blocks; the account-wide block is built in phase 2).</li></ul></article>
+builds it reads the answer. No default above has shipped code except Q6 (gender) and Q7: since migration <code>(redacted)</code> (owner
+2026-12-19, "pm blocks should be player not character") the list and block-everyone are the player's (<code>pm_blocks</code>, <code>players.pm_block_all</code>), a
+block refuses every character of the blocked account, and the blocker is shown only the character they named.</li></ul></article>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-19.</footer>
 </main>
 </div>

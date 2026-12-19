@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.7185b526c7.js">
+<body data-root="../../" data-search="search.1b14a92ecb.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -231,14 +231,14 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Chat</h1><p class="page-meta">68 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Chat</h1><p class="page-meta">70 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IChatDirectory.html"><span class="type-name">IChatDirectory</span><p>Who is online, as plain snapshots.</p></a>
 <a class="type-item" href="IChatLog.html"><span class="type-name">IChatLog</span><p>Writes the chat log (the backend&#x27;s chat_log).</p></a>
 <a class="type-item" href="IChatNotifier.html"><span class="type-name">IChatNotifier</span><p>Shows a notification to one player (not a chat line).</p></a>
 <a class="type-item" href="IChatSink.html"><span class="type-name">IChatSink</span><p>Delivers lines to clients (owner RPC per recipient, or one broadcast).</p></a>
 <a class="type-item" href="IChatSpeakers.html"><span class="type-name">IChatSpeakers</span><p>Looks up a connected player as a chat speaker.</p></a>
-<a class="type-item" href="IPmBlockStore.html"><span class="type-name">IPmBlockStore</span><p>Persists PM blocks per character (the backend&#x27;s chat_blocks).</p></a>
+<a class="type-item" href="IPmBlockStore.html"><span class="type-name">IPmBlockStore</span><p>Persists PM blocks per player (the backend&#x27;s pm_blocks and players.pm_block_all).</p></a>
 <a class="type-item" href="IPmRelay.html"><span class="type-name">IPmRelay</span><p>Carries remote PMs to the backend relay (Send).</p></a>
 <a class="type-item" href="IRadioFrequencyStore.html"><span class="type-name">IRadioFrequencyStore</span><p>Persists a character&#x27;s private radio frequency (CityRP2).</p></a>
 <a class="type-item" href="IRadioMonitorStore.html"><span class="type-name">IRadioMonitorStore</span><p>Where a staff member&#x27;s radio monitor toggle (!aradio) is saved.</p></a>
@@ -282,6 +282,7 @@
 <a class="type-item" href="RadioFrequency.html"><span class="type-name">RadioFrequency</span><p>Private radio frequencies: decimal digits with an optional point and exactly one digit after it, between 80 and 120 inclusive.</p></a>
 <a class="type-item" href="RadioGroups.html"><span class="type-name">RadioGroups</span><p>Team radio recipients (CityRP2).</p></a>
 <a class="type-item" href="RadioRoute.html"><span class="type-name">RadioRoute</span><p>Where one team radio line goes.</p></a>
+<a class="type-item" href="SaveSequence.html"><span class="type-name">SaveSequence</span><p>A save sequence that only rises: each value is above the last one handed out and at least the clock&#x27;s reading.</p></a>
 <a class="type-item" href="SelfSettings.html"><span class="type-name">SelfSettings</span><p>Per-session self settings: /status (CityRP2), /job, /mask, /privacy and the /atmosclock notice.</p></a>
 <a class="type-item" href="TextCodeContext.html"><span class="type-name">TextCodeContext</span><p>The values the % codes expand to for one speaker.</p></a>
 <a class="type-item" href="TextCodes.html"><span class="type-name">TextCodes</span><p>Expands the % codes in a chat body in one left-to-right pass.</p></a>
@@ -296,7 +297,8 @@
 <a class="type-item" href="ChatPart.html"><span class="type-name">ChatPart</span><p>One coloured part of a shown chat line.</p></a>
 <a class="type-item" href="ChatSender.html"><span class="type-name">ChatSender</span><p>Who a line is from, sent by value to clients in place of the sender entity.</p></a>
 <a class="type-item" href="OverheadEntry.html"><span class="type-name">OverheadEntry</span><p>One line to draw on a speaker.</p></a>
-<a class="type-item" href="PmBlockList.html"><span class="type-name">PmBlockList</span><p>One character&#x27;s PM blocks: everyone, or the listed characters.</p></a>
+<a class="type-item" href="PmBlock.html"><span class="type-name">PmBlock</span><p>One name on a PM block list: the character the player blocked and the player behind it.</p></a>
+<a class="type-item" href="PmBlockList.html"><span class="type-name">PmBlockList</span><p>One player&#x27;s PM blocks (owner 2026-12-19: the player&#x27;s, not the character&#x27;s, as CityRP2&#x27;s SteamID-keyed _BlockedPM): everyone, or the listed people.</p></a>
 <a class="type-item" href="RemotePmSend.html"><span class="type-name">RemotePmSend</span><p>One remote PM a player on this server asks the relay to carry.</p></a>
 <a class="type-item" href="RemotePmTarget.html"><span class="type-name">RemotePmTarget</span><p>A remote player a pending remote PM came from.</p></a>
 </div>
