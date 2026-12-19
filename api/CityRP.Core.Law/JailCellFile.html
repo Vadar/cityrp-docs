@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.516f71e5b7.js">
+<body data-root="../../" data-search="search.ee51490593.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (1)</a></li>
+<li><a href="#section-method">Methods (2)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -237,6 +237,7 @@
 <p class="declared">Declared in <code>game/Code/Core/Law/JailCellFile.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="JailCellFile.Parse"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;JailCellPoint&gt; Parse(string json)</code><a class="anchor" href="#JailCellFile.Parse" aria-label="Link to this member">#</a></div><div class="member-body"><p>Parses the file.</p><h4>Parameters</h4><ul class="args"><li><code>json</code><span>The file text, or null.</span></li></ul><h4>Returns</h4><p>The cells in file order, empty when the file is missing or unreadable.</p></div></div>
+<div class="member" id="JailCellFile.ToData"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string ToData(IEnumerable&lt;CityRP.Core.World.WorldPoint&gt; points)</code><a class="anchor" href="#JailCellFile.ToData" aria-label="Link to this member">#</a></div><div class="member-body"><p>The jail system's world data (<code>{ &quot;cells&quot;: [ { &quot;id&quot;: &quot;c1&quot;, &quot;position&quot;: { &quot;x&quot;, &quot;y&quot;, &quot;z&quot; } } ] }</code>), what <a href="#JailCellFile.Parse"><code>Parse</code></a> reads; cells are named c1, c2 and on in order.</p><h4>Parameters</h4><ul class="args"><li><code>points</code><span>The jail points, in order.</span></li></ul><h4>Returns</h4><p>The data as JSON text.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="JailCellFile.MaxCells"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxCells</code><a class="anchor" href="#JailCellFile.MaxCells" aria-label="Link to this member">#</a></div><div class="member-body"><p>Most cells a map may declare; the rest are ignored.</p></div></div>

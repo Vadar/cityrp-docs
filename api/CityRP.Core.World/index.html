@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.516f71e5b7.js">
+<body data-root="../../" data-search="search.ee51490593.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -234,7 +234,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.World</h1><p class="page-meta">150 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.World</h1><p class="page-meta">158 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPermanentEntitySpawner.html"><span class="type-name">IPermanentEntitySpawner</span><p>Creates one entity in the scene; the adapter implements it.</p></a>
 <a class="type-item" href="IWorldEvents.html"><span class="type-name">IWorldEvents</span> <span class="badge badge-hook">Hook</span><p>Lifecycle events the world raises.</p></a>
@@ -323,6 +323,9 @@
 <a class="type-item" href="WeatherSettings.html"><span class="type-name">WeatherSettings</span><p>Scheduler settings; defaults are CityRP2&#x27;s (CityRP2).</p></a>
 <a class="type-item" href="WeatherVisuals.html"><span class="type-name">WeatherVisuals</span><p>How a weather looks, as numbers.</p></a>
 <a class="type-item" href="WorldClock.html"><span class="type-name">WorldClock</span><p>The authoritative in-game clock (brief rules 1 to 6).</p></a>
+<a class="type-item" href="WorldDataFile.html"><span class="type-name">WorldDataFile</span><p>The envelope every world data file shares (ADR 0024 section 2): { &quot;schema&quot;, &quot;map&quot;, &quot;system&quot;, &quot;basedOn&quot;, &quot;data&quot; }.</p></a>
+<a class="type-item" href="WorldDataPaths.html"><span class="type-name">WorldDataPaths</span><p>The world data systems and where their files live (ADR 0024 sections 1 and 4): shipped data/world/&lt;map&gt;/&lt;system&gt;.json read through the mounted file system, the server&#x27;s override…</p></a>
+<a class="type-item" href="WorldDataPrecedence.html"><span class="type-name">WorldDataPrecedence</span><p>Chooses between a system&#x27;s shipped file and the server&#x27;s override (ADR 0024 sections 3 and 5).</p></a>
 <a class="type-item" href="WorldEntityPlan.html"><span class="type-name">WorldEntityPlan</span><p>Which entity classes from CityRP2&#x27;s perma_ents are spawned, marked or skipped.</p></a>
 <a class="type-item" href="WorldMapData.html"><span class="type-name">WorldMapData</span><p>A map&#x27;s world data, keyed by map id in the backend (brief Q3; STATUS: per-map data lives in the backend).</p></a>
 <a class="type-item" href="WorldMapFiles.html"><span class="type-name">WorldMapFiles</span><p>Readers for the per-map files under data/world/&lt;map&gt;/ written by tools/extract/extract_evocity_world.py.</p></a>
@@ -347,6 +350,9 @@
 <a class="type-item" href="WeatherFog.html"><span class="type-name">WeatherFog</span><p>A weather&#x27;s fog (CityRP2): start and end in units, density as the most the fog covers, 0 to 1.</p></a>
 <a class="type-item" href="WeatherParticle.html"><span class="type-name">WeatherParticle</span><p>One particle kind&#x27;s burst near the camera (CityRP2).</p></a>
 <a class="type-item" href="WeatherSky.html"><span class="type-name">WeatherSky</span><p>A weather&#x27;s sky preset (CityRP2), tuned for full daylight.</p></a>
+<a class="type-item" href="WorldDataDocument.html"><span class="type-name">WorldDataDocument</span><p>One world data file read whole: the envelope fields and the system&#x27;s own data as JSON text (ADR 0024 section 2).</p></a>
+<a class="type-item" href="WorldDataParse.html"><span class="type-name">WorldDataParse</span><p>The result of reading a world data file: the document, or why it was refused.</p></a>
+<a class="type-item" href="WorldDataResolved.html"><span class="type-name">WorldDataResolved</span><p>What the precedence rule decided for one system on one map.</p></a>
 <a class="type-item" href="WorldPropertyEntry.html"><span class="type-name">WorldPropertyEntry</span><p>One property in a map&#x27;s extracted properties.json: scene door ids are Hammer ids, the first is the main door.</p></a>
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
@@ -393,6 +399,8 @@
 <a class="type-item" href="SpawnSource.html"><span class="type-name">SpawnSource</span><p>Where a spawn put the player.</p></a>
 <a class="type-item" href="TrafficSignalMode.html"><span class="type-name">TrafficSignalMode</span><p>How the traffic signals run.</p></a>
 <a class="type-item" href="WaypointEnd.html"><span class="type-name">WaypointEnd</span><p>Why a waypoint ended.</p></a>
+<a class="type-item" href="WorldDataMode.html"><span class="type-name">WorldDataMode</span><p>What happens when an override was made from a shipped file that has since changed (ADR 0024 section 3).</p></a>
+<a class="type-item" href="WorldDataSource.html"><span class="type-name">WorldDataSource</span><p>Which layer a system&#x27;s data came from.</p></a>
 <a class="type-item" href="WorldEntityDisposition.html"><span class="type-name">WorldEntityDisposition</span><p>What happens to one entity class from a map&#x27;s entities.json.</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-19.</footer>

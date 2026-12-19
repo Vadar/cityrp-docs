@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WorldSystem · CityRP Documentation</title>
-<meta name="description" content="Host half, map data: registers the map&#x27;s zones with the area tracker and places its CityRP2 entities, once per scene.">
+<meta name="description" content="Host half: !worlddata status, !worlddata export &lt;system|all&gt; and !worlddata clear &lt;system&gt; (ADR 0024 section 4, permission staff.worlddata.export; clear also…">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.516f71e5b7.js">
+<body data-root="../../" data-search="search.ee51490593.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -234,7 +234,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.World</a></div>
 <div class="page-header"><h1>WorldSystem</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed partial class WorldSystem</code></pre></div>
-<p>Host half, map data: registers the map's zones with the area tracker and places its CityRP2 entities, once per scene.</p>
+<p>Host half: <code>!worlddata status</code>, <code>!worlddata export &lt;system|all&gt;</code> and <code>!worlddata clear &lt;system&gt;</code> (ADR 0024 section 4, permission <code>staff.worlddata.export</code>; <code>clear</code> also <code>staff.worlddata.clear</code>). Core <code>WorldDataConsole</code> decides every answer; the export lands in the server data folder's <code>world-export/</code>, which <code>tools/dev/world-export.ps1</code> copies into the repository. No CityRP2 counterpart: its staff copied <code>data/</code> files by hand.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/World/WorldSystem.Areas.cs</code>, <code>game/Code/CityRP/Systems/World/WorldSystem.Client.cs</code>, <code>game/Code/CityRP/Systems/World/WorldSystem.DriveThrough.Client.cs</code>, <code>game/Code/CityRP/Systems/World/WorldSystem.DriveThrough.cs</code>, <code>game/Code/CityRP/Systems/World/WorldSystem.MapProps.cs</code>, <code>game/Code/CityRP/Systems/World/WorldSystem.SpawnBoxes.cs</code>, <code>game/Code/CityRP/Systems/World/WorldSystem.cs</code></p>
 <section class="members"><h2 id="section-constructor">Constructors</h2>
 <div class="member" id="WorldSystem.WorldSystem"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public WorldSystem(Scene scene)</code><a class="anchor" href="#WorldSystem.WorldSystem" aria-label="Link to this member">#</a></div><div class="member-body"><p>Creates the system for a scene.</p><h4>Parameters</h4><ul class="args"><li><code>scene</code><span>The scene.</span></li></ul></div></div>

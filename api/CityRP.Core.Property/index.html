@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.516f71e5b7.js">
+<body data-root="../../" data-search="search.ee51490593.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -267,7 +267,7 @@
 <a class="type-item" href="PropertyPricing.html"><span class="type-name">PropertyPricing</span><p>The purchase price of a property (CityRP2): the property&#x27;s stored rent, clamped at zero, where zero or a door in no…</p></a>
 <a class="type-item" href="PropertyService.html"><span class="type-name">PropertyService</span><p>Buying, selling, access, locking, naming and breaching properties (CityRP2).</p></a>
 <a class="type-item" href="PropertySettings.html"><span class="type-name">PropertySettings</span><p>Door and property tunables.</p></a>
-<a class="type-item" href="PropertyStartupRule.html"><span class="type-name">PropertyStartupRule</span><p>Picks the start-up handling of stored ownership.</p></a>
+<a class="type-item" href="PropertyWorldData.html"><span class="type-name">PropertyWorldData</span><p>The world data system properties (ADR 0024, keep-override): a map&#x27;s property definitions in the shipped row shape of properties.json (name, price, doorHammerIds main door first, persistent).</p></a>
 <a class="type-item" href="RemoteDoorRules.html"><span class="type-name">RemoteDoorRules</span><p>CityRP2&#x27;s cityrp.remotedoor (CityRP2): a government player sitting in a car toggles the large doors within…</p></a>
 <a class="type-item" href="RentSettings.html"><span class="type-name">RentSettings</span><p>Rent: off by default, as CityRP2 never charges it (Q3, B4).</p></a>
 <a class="type-item" href="TeamAccessGroups.html"><span class="type-name">TeamAccessGroups</span><p>Job groups for door and keypad team access, keyed by the owner&#x27;s job (CityRP2).</p></a>
@@ -278,6 +278,7 @@
 <a class="type-item" href="PropertyDefinition.html"><span class="type-name">PropertyDefinition</span><p>A property: a main door, its doors (the main one first) and a purchase price (CityRP2).</p></a>
 <a class="type-item" href="PropertyEditPlan.html"><span class="type-name">PropertyEditPlan</span><p>A save or delete the editor has checked, for the host to write to the backend before anything changes.</p></a>
 <a class="type-item" href="PropertyEditReply.html"><span class="type-name">PropertyEditReply</span><p>The editor&#x27;s answer: lines for the caller, whether they are errors, and a plan when the host must write.</p></a>
+<a class="type-item" href="PropertyPurchaseHold.html"><span class="type-name">PropertyPurchaseHold</span><p>A purchase waiting on its money debit (Reserve); the property is held for the buyer until it settles.</p></a>
 <a class="type-item" href="PropertySettingsChange.html"><span class="type-name">PropertySettingsChange</span><p>A property&#x27;s owner-set name, team access and clan access, checked by PlanSettings and written by the backend.</p></a>
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
@@ -295,7 +296,6 @@
 <a class="type-item" href="KeypadPress.html"><span class="type-name">KeypadPress</span><p>Why a press was or was not taken.</p></a>
 <a class="type-item" href="KeypadSound.html"><span class="type-name">KeypadSound</span><p>The sound a press makes.</p></a>
 <a class="type-item" href="KeypadWriteOutcome.html"><span class="type-name">KeypadWriteOutcome</span><p>The outcome of a keypad flag write as the host saw it.</p></a>
-<a class="type-item" href="PropertyStartup.html"><span class="type-name">PropertyStartup</span><p>What the host does with stored ownership when the server starts.</p></a>
 <a class="type-item" href="RemoteOperator.html"><span class="type-name">RemoteOperator</span><p>Whose door remote and door access a RemoteDoor press uses.</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-19.</footer>

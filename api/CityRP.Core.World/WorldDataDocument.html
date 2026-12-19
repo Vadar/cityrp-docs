@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PropertyStartupRule · CityRP Documentation</title>
-<meta name="description" content="Picks the start-up handling of stored ownership.">
+<title>WorldDataDocument · CityRP Documentation</title>
+<meta name="description" content="One world data file read whole: the envelope fields and the system&#x27;s own data as JSON text (ADR 0024 section 2).">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.516f71e5b7.js">
+<body data-root="../../" data-search="search.ee51490593.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -19,9 +19,6 @@
 <div class="layout">
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
-<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (1)</a></li>
-</ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
 <li><a href="../../topics/players/index.html">Overview of Players</a></li>
@@ -131,7 +128,7 @@
 <li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
 <li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
 <li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
-<li><strong>CityRP.Core.Property</strong></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
 <li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
 <li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
 <li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
@@ -145,7 +142,7 @@
 <li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
 <li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
-<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+<li><strong>CityRP.Core.World</strong></li>
 </ul></details>
 <details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">77</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
@@ -229,14 +226,11 @@
 <div class="sidebar-footer"><p>Generated 2026-12-19 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
-<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Property</a></div>
-<div class="page-header"><h1>PropertyStartupRule</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
-<div class="sig"><pre><code>public static class PropertyStartupRule</code></pre></div>
-<p>Picks the start-up handling of stored ownership.</p>
-<p class="declared">Declared in <code>game/Code/Core/Property/PropertyService.cs</code></p>
-<section class="members"><h2 id="section-method">Methods</h2>
-<div class="member" id="PropertyStartupRule.Of"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static PropertyStartup Of(PropertySettings settings)</code><a class="anchor" href="#PropertyStartupRule.Of" aria-label="Link to this member">#</a></div><div class="member-body"><p>The start-up handling for the settings.</p><h4>Parameters</h4><ul class="args"><li><code>settings</code><span>The property settings.</span></li></ul><h4>Returns</h4><p><a href="PropertyStartup.html#PropertyStartup.LoadOwners"><code>LoadOwners</code></a> only when ownership is kept across restarts.</p></div></div>
-</section>
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.World</a></div>
+<div class="page-header"><h1>WorldDataDocument</h1><p class="page-meta"><span class="badge">record</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public sealed record WorldDataDocument(int Schema, string Map, string System, string BasedOn, string DataJson)</code></pre></div>
+<p>One world data file read whole: the envelope fields and the system's own <code>data</code> as JSON text (ADR 0024 section 2).</p>
+<p class="declared">Declared in <code>game/Code/Core/World/WorldDataFile.cs</code></p>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-19.</footer>
 </main>
 </div>
