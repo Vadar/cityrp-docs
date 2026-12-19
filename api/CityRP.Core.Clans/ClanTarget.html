@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.c06e70860a.js">
+<body data-root="../../" data-search="search.7185b526c7.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (3)</a></li>
+<li><a href="#section-method">Methods (4)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -236,6 +236,7 @@
 <div class="member" id="ClanTarget.TryParse"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool TryParse(string text, out ClanTarget target)</code><a class="anchor" href="#ClanTarget.TryParse" aria-label="Link to this member">#</a></div><div class="member-body"><p>Reads a target. A SteamID is 17 digits; a character id is 1 to 15 digits; a slot is 1 to 9 after a colon. Anything else is refused.</p><h4>Parameters</h4><ul class="args"><li><code>text</code><span>The text a client sent.</span></li><li><code>target</code><span>The target, or null.</span></li></ul><h4>Returns</h4><p>Whether the text names a member.</p></div></div>
 <div class="member" id="ClanTarget.For"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string For(ClanMember member)</code><a class="anchor" href="#ClanTarget.For" aria-label="Link to this member">#</a></div><div class="member-body"><p>The text a client sends for a member row: the character id when the row has one, else the SteamID.</p><h4>Parameters</h4><ul class="args"><li><code>member</code><span>The row.</span></li></ul><h4>Returns</h4><p>The target text.</p></div></div>
 <div class="member" id="ClanTarget.Names"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Names(ClanMember member)</code><a class="anchor" href="#ClanTarget.Names" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a member row is the one this target names.</p><h4>Parameters</h4><ul class="args"><li><code>member</code><span>The row.</span></li></ul><h4>Returns</h4><p>True when it matches.</p></div></div>
+<div class="member" id="ClanTarget.TryReadAccount"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool TryReadAccount(string query, out string steamId)</code><a class="anchor" href="#ClanTarget.TryReadAccount" aria-label="Link to this member">#</a></div><div class="member-body"><p>The account a clan command's typed id names, for a player who may be offline: a Steam2, Steam3 or SteamID64 id (owner, 2026-12-19), else, as before, any bare decimal up to 20 digits for the backend to check. False for anything else, which the command then looks up as an online name.</p><h4>Parameters</h4><ul class="args"><li><code>query</code><span>The text as typed.</span></li><li><code>steamId</code><span>The SteamID64, or the bare decimal as typed.</span></li></ul><h4>Returns</h4><p>Whether the text is an id.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="ClanTarget.MaxLength"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxLength</code><a class="anchor" href="#ClanTarget.MaxLength" aria-label="Link to this member">#</a></div><div class="member-body"><p>The longest text accepted.</p></div></div>
