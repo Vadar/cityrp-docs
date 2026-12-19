@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.22dbb33afc.js">
+<body data-root="../../" data-search="search.30c88e37d0.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-method">Methods (17)</a></li>
+<li><a href="#section-method">Methods (18)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -245,6 +245,7 @@
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="PhoneEndpoints.RequestPhoneOpen"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPhoneOpen()</code><a class="anchor" href="#PhoneEndpoints.RequestPhoneOpen" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to open the phone (issues the number on first open) and send the snapshot.</p></div></div>
 <div class="member" id="PhoneEndpoints.RequestPhoneThread"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPhoneThread(string number, long beforeId)</code><a class="anchor" href="#PhoneEndpoints.RequestPhoneThread" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host for a page of the thread with a number.</p><h4>Parameters</h4><ul class="args"><li><code>number</code><span>The other party's number.</span></li><li><code>beforeId</code><span>0 for the newest page; otherwise only older messages.</span></li></ul></div></div>
+<div class="member" id="PhoneEndpoints.RequestPhoneRingtone"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPhoneRingtone(string ringtoneId, int ringMode)</code><a class="anchor" href="#PhoneEndpoints.RequestPhoneRingtone" aria-label="Link to this member">#</a></div><div class="member-body"><p>Tells the host this character's ringtone and ring mode, for the ring others nearby hear (playtest 2026-12-19).</p><h4>Parameters</h4><ul class="args"><li><code>ringtoneId</code><span>A listed ringtone id (core <code>PhoneRingtones</code>).</span></li><li><code>ringMode</code><span>The ring mode (core <code>PhoneRingMode</code>); only Ring is heard.</span></li></ul></div></div>
 <div class="member" id="PhoneEndpoints.RequestPhoneAnswer"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPhoneAnswer(long callId)</code><a class="anchor" href="#PhoneEndpoints.RequestPhoneAnswer" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to answer a ringing call.</p><h4>Parameters</h4><ul class="args"><li><code>callId</code><span>The call the host named.</span></li></ul></div></div>
 <div class="member" id="PhoneEndpoints.RequestPhoneDecline"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPhoneDecline(long callId)</code><a class="anchor" href="#PhoneEndpoints.RequestPhoneDecline" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to decline a ringing call.</p><h4>Parameters</h4><ul class="args"><li><code>callId</code><span>The call the host named.</span></li></ul></div></div>
 <div class="member" id="PhoneEndpoints.RequestPhoneHangUp"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPhoneHangUp(long callId)</code><a class="anchor" href="#PhoneEndpoints.RequestPhoneHangUp" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to hang up a call.</p><h4>Parameters</h4><ul class="args"><li><code>callId</code><span>The call the host named.</span></li></ul></div></div>

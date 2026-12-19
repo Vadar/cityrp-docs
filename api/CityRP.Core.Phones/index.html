@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.22dbb33afc.js">
+<body data-root="../../" data-search="search.30c88e37d0.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -236,7 +236,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Phones</h1><p class="page-meta">43 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Phones</h1><p class="page-meta">48 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="DarknetHandles.html"><span class="type-name">DarknetHandles</span><p>Darknet handles, rotating (owner 2026-12-10, &quot;pick one&quot;): a fresh handle per character session, and a fresh one each time the character takes or leaves the Black Market Dealer job, so a buyer&#x27;s…</p></a>
 <a class="type-item" href="DarknetReplies.html"><span class="type-name">DarknetReplies</span><p>What the Darknet app tells players.</p></a>
@@ -256,7 +256,9 @@
 <a class="type-item" href="PhoneNotes.html"><span class="type-name">PhoneNotes</span><p>The Notes app&#x27;s list.</p></a>
 <a class="type-item" href="PhoneNumbers.html"><span class="type-name">PhoneNumbers</span><p>US phone numbers (the owner, 2026-11-21): ten digits, NPA NXX XXXX.</p></a>
 <a class="type-item" href="PhoneReplies.html"><span class="type-name">PhoneReplies</span><p>What the phone tells players.</p></a>
-<a class="type-item" href="PhoneSettings.html"><span class="type-name">PhoneSettings</span><p>The Settings app: choices that change only how this player&#x27;s own client behaves (ringtone, text notices, whether their dials withhold the caller ID).</p></a>
+<a class="type-item" href="PhoneRingSync.html"><span class="type-name">PhoneRingSync</span><p>The client&#x27;s rule for telling the host its ringtone and ring mode (security review 2026-12-19): only once loaded and while the phone is on (the host&#x27;s guard refuses an incapacitated caller), again…</p></a>
+<a class="type-item" href="PhoneRingtones.html"><span class="type-name">PhoneRingtones</span><p>The ringtone list (playtest 2026-12-19).</p></a>
+<a class="type-item" href="PhoneSettings.html"><span class="type-name">PhoneSettings</span><p>The Settings app: choices that change only how this player&#x27;s own client behaves (ring mode, text notices, whether their dials withhold the caller ID), and each character&#x27;s ringtone (playtest…</p></a>
 <a class="type-item" href="PhoneSocialReplies.html"><span class="type-name">PhoneSocialReplies</span><p>What the social app tells players.</p></a>
 <a class="type-item" href="PhoneSocialText.html"><span class="type-name">PhoneSocialText</span><p>The shape rules of a post and a handle.</p></a>
 <a class="type-item" href="PhoneSocialWire.html"><span class="type-name">PhoneSocialWire</span><p>The one wire format between the host and the owner for a timeline page: tab-separated fields, one record per line.</p></a>
@@ -266,6 +268,7 @@
 <a class="type-item" href="PhoneUnread.html"><span class="type-name">PhoneUnread</span><p>The owner&#x27;s unread texts as the host has confirmed them (Lane PH finish).</p></a>
 <a class="type-item" href="PhoneVoicemailReplies.html"><span class="type-name">PhoneVoicemailReplies</span><p>What the answerphone tells a player.</p></a>
 <a class="type-item" href="PhoneWire.html"><span class="type-name">PhoneWire</span><p>The one wire format between the host and its owner for the phone: tab-separated fields, one record per line.</p></a>
+<a class="type-item" href="PhoneWorldRing.html"><span class="type-name">PhoneWorldRing</span><p>The host&#x27;s world ring (playtest 2026-12-19: &quot;ringtones emit from the player but quiet so others can know if they were being rang&quot;).</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="DarknetListing.html"><span class="type-name">DarknetListing</span><p>One listing as a reader sees it: the dealer&#x27;s handle, never their name, number, character or inventory.</p></a>
@@ -277,6 +280,8 @@
 <a class="type-item" href="PhoneIncoming.html"><span class="type-name">PhoneIncoming</span><p>A text shown to its recipient as it arrives.</p></a>
 <a class="type-item" href="PhoneJobLine.html"><span class="type-name">PhoneJobLine</span><p>A job line: a number-less service that rings whoever is on duty in one of its job groups.</p></a>
 <a class="type-item" href="PhoneMinesBoard.html"><span class="type-name">PhoneMinesBoard</span><p>A Mines board preset.</p></a>
+<a class="type-item" href="PhoneRingtone.html"><span class="type-name">PhoneRingtone</span><p>One ringtone the phone offers.</p></a>
+<a class="type-item" href="PhoneWorldRingTick.html"><span class="type-name">PhoneWorldRingTick</span><p>Who the world ring starts for this tick and whose ring stops.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="PhoneCallState.html"><span class="type-name">PhoneCallState</span><p>Where a call stands, as its parties see it.</p></a>
