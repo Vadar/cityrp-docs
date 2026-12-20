@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ContrabandOptions · CityRP Documentation</title>
-<meta name="description" content="Contraband tracker options.">
+<title>NullPlacedGear · CityRP Documentation</title>
+<meta name="description" content="Placed gear while tracking is off: refunds nothing, never throws.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.d1b7be95b6.js">
+<body data-root="../../" data-search="search.a65d49858d.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (4)</a></li>
+<li><a href="#section-method">Methods (1)</a></li>
+<li><a href="#section-field">Fields (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -232,15 +233,15 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Support</a></div>
-<div class="page-header"><h1>ContrabandOptions</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
-<div class="sig"><pre><code>public sealed class ContrabandOptions</code></pre></div>
-<p>Contraband tracker options.</p>
-<p class="declared">Declared in <code>game/Code/Core/Support/SupportModels.cs</code></p>
-<section class="members"><h2 id="section-property">Properties</h2>
-<div class="member" id="ContrabandOptions.Server"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Server</code><a class="anchor" href="#ContrabandOptions.Server" aria-label="Link to this member">#</a></div><div class="member-body"><p>This server's code; rows are scoped to it.</p></div></div>
-<div class="member" id="ContrabandOptions.SessionId"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string SessionId</code><a class="anchor" href="#ContrabandOptions.SessionId" aria-label="Link to this member">#</a></div><div class="member-body"><p>This server run's session id, issued by the backend at connect.</p></div></div>
-<div class="member" id="ContrabandOptions.Enabled"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Enabled</code><a class="anchor" href="#ContrabandOptions.Enabled" aria-label="Link to this member">#</a></div><div class="member-body"><p>False on the build server (CityRP2).</p></div></div>
-<div class="member" id="ContrabandOptions.RetentionSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long RetentionSeconds</code><a class="anchor" href="#ContrabandOptions.RetentionSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>How long an unflagged row of a past session stays refundable (architect: 24 hours).</p></div></div>
+<div class="page-header"><h1>NullPlacedGear</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public sealed class NullPlacedGear : IPlacedGear</code></pre></div>
+<p>Placed gear while tracking is off: refunds nothing, never throws.</p>
+<p class="declared">Declared in <code>game/Code/Core/Support/PlacedGear.cs</code></p>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="NullPlacedGear.RefundLiveAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Task&lt;int&gt; RefundLiveAsync(string ownerId, string actorId)</code><a class="anchor" href="#NullPlacedGear.RefundLiveAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>Moves the owner's gear standing this run back to them and removes the objects.</p><h4>Parameters</h4><ul class="args"><li><code>ownerId</code><span>The owner.</span></li><li><code>actorId</code><span>The staff member.</span></li></ul><h4>Returns</h4><p>How many objects were refunded.</p></div></div>
+</section>
+<section class="members"><h2 id="section-field">Fields</h2>
+<div class="member" id="NullPlacedGear.Instance"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly NullPlacedGear Instance</code><a class="anchor" href="#NullPlacedGear.Instance" aria-label="Link to this member">#</a></div><div class="member-body"><p>The one instance.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-20.</footer>
 </main>

@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ContrabandLoad · CityRP Documentation</title>
-<meta name="description" content="What loading a player&#x27;s rows did.">
+<title>UnitStacks · CityRP Documentation</title>
+<meta name="description" content="Stack grouping, picking and lookup over the units of one holder (ADR 0023 sections 1 and 5).">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.d1b7be95b6.js">
+<body data-root="../../" data-search="search.a65d49858d.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (5)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -111,7 +111,7 @@
 <li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
 <li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
 <li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
-<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><strong>CityRP.Core.Items</strong></li>
 <li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
 <li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
 <li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
@@ -140,7 +140,7 @@
 <li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
 <li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
-<li><strong>CityRP.Core.Support</strong></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
 <li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
 <li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
@@ -231,17 +231,15 @@
 <div class="sidebar-footer"><p>Generated 2026-12-20 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
-<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Support</a></div>
-<div class="page-header"><h1>ContrabandLoad</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
-<div class="sig"><pre><code>public sealed class ContrabandLoad</code></pre></div>
-<p>What loading a player's rows did.</p>
-<p class="declared">Declared in <code>game/Code/Core/Support/SupportModels.cs</code></p>
-<section class="members"><h2 id="section-property">Properties</h2>
-<div class="member" id="ContrabandLoad.Empty"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static ContrabandLoad Empty</code><a class="anchor" href="#ContrabandLoad.Empty" aria-label="Link to this member">#</a></div><div class="member-body"><p>An empty load (tracker off, or nothing tracked).</p></div></div>
-<div class="member" id="ContrabandLoad.Reown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public List&lt;ContrabandRow&gt; Reown</code><a class="anchor" href="#ContrabandLoad.Reown" aria-label="Link to this member">#</a></div><div class="member-body"><p>Current-session entities to hand back to the owner (re-own only).</p></div></div>
-<div class="member" id="ContrabandLoad.Refunded"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public List&lt;ContrabandRow&gt; Refunded</code><a class="anchor" href="#ContrabandLoad.Refunded" aria-label="Link to this member">#</a></div><div class="member-body"><p>Rows refunded by this load.</p></div></div>
-<div class="member" id="ContrabandLoad.Expired"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public List&lt;ContrabandRow&gt; Expired</code><a class="anchor" href="#ContrabandLoad.Expired" aria-label="Link to this member">#</a></div><div class="member-body"><p>Rows past the retention window, closed and reported.</p></div></div>
-<div class="member" id="ContrabandLoad.Grants"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public List&lt;ContrabandGrant&gt; Grants</code><a class="anchor" href="#ContrabandLoad.Grants" aria-label="Link to this member">#</a></div><div class="member-body"><p>The grants made, in order.</p></div></div>
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Items</a></div>
+<div class="page-header"><h1>UnitStacks</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public static class UnitStacks</code></pre></div>
+<p>Stack grouping, picking and lookup over the units of one holder (ADR 0023 sections 1 and 5).</p>
+<p class="declared">Declared in <code>game/Code/Core/Items/UnitStacks.cs</code></p>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="UnitStacks.Group"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;UnitStack&gt; Group(IEnumerable&lt;ItemUnit&gt; units, Func&lt;ItemUnit, string&gt; visibleMeta = null)</code><a class="anchor" href="#UnitStacks.Group" aria-label="Link to this member">#</a></div><div class="member-body"><p>Groups units into stacks by item and meta, ordered by item then meta (ordinal), serials ascending.</p><h4>Parameters</h4><ul class="args"><li><code>units</code><span>The units.</span></li><li><code>visibleMeta</code><span>Maps a unit to the meta it groups by, so a hidden field never splits a stack; null groups by the unit's own key.</span></li></ul><h4>Returns</h4><p>The stacks.</p></div></div>
+<div class="member" id="UnitStacks.Pick"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;long&gt; Pick(IEnumerable&lt;ItemUnit&gt; units, string item, string meta, long count)</code><a class="anchor" href="#UnitStacks.Pick" aria-label="Link to this member">#</a></div><div class="member-body"><p>Picks <code class="parameter">count</code> units of an item and meta: the lowest serials first.</p><h4>Parameters</h4><ul class="args"><li><code>units</code><span>The holder's units.</span></li><li><code>item</code><span>The item id.</span></li><li><code>meta</code><span>The meta key.</span></li><li><code>count</code><span>Above 0.</span></li></ul><h4>Returns</h4><p>The serials, ascending; null when the holder has fewer than asked or the count is not positive (the whole pick is refused).</p></div></div>
+<div class="member" id="UnitStacks.Find"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static ItemUnit Find(IEnumerable&lt;ItemUnit&gt; units, UnitLocation holder, long serial)</code><a class="anchor" href="#UnitStacks.Find" aria-label="Link to this member">#</a></div><div class="member-body"><p>Looks a serial up inside one place only. A serial held anywhere else, destroyed, never issued or not even valid all answer null, so a guessed serial reveals nothing (hard rule 5).</p><h4>Parameters</h4><ul class="args"><li><code>units</code><span>Units that may include other places' units.</span></li><li><code>holder</code><span>The caller's own place.</span></li><li><code>serial</code><span>The serial named by an intent.</span></li></ul><h4>Returns</h4><p>The unit, or null.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-20.</footer>
 </main>

@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IContrabandGrants · CityRP Documentation</title>
-<meta name="description" content="Grants contraband refunds.">
+<title>IPlacedGearStore · CityRP Documentation</title>
+<meta name="description" content="The backend&#x27;s placed gear routes (PlacedRoutes, ticket E-item-serials step 10c): tracked gear is its unit in the placed location under the server&#x27;s current run.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.d1b7be95b6.js">
+<body data-root="../../" data-search="search.a65d49858d.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (1)</a></li>
+<li><a href="#section-method">Methods (6)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -232,12 +232,17 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Support</a></div>
-<div class="page-header"><h1>IContrabandGrants</h1><p class="page-meta"><span class="badge">interface</span> <span class="badge badge-shared">Shared</span></p></div>
-<div class="sig"><pre><code>public interface IContrabandGrants</code></pre></div>
-<p>Grants contraband refunds. A repeat of the key grants nothing.</p>
-<p class="declared">Declared in <code>game/Code/Core/Support/SupportPorts.cs</code></p>
+<div class="page-header"><h1>IPlacedGearStore</h1><p class="page-meta"><span class="badge">interface</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public interface IPlacedGearStore</code></pre></div>
+<p>The backend's placed gear routes (<code>PlacedRoutes</code>, ticket E-item-serials step 10c): tracked gear is its unit in the <code>placed</code> location under the server's current run. Every call is idempotent by its key; an unanswered call throws, so nothing is guessed.</p>
+<p class="declared">Declared in <code>game/Code/Core/Support/PlacedGear.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
-<div class="member" id="IContrabandGrants.GrantAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Task GrantAsync(string ownerId, IReadOnlyList&lt;ContrabandGrant&gt; grants, string idempotencyKey)</code><a class="anchor" href="#IContrabandGrants.GrantAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>Grants one row's items to its owner, forced past the space limit as CityRP2 does.</p><h4>Parameters</h4><ul class="args"><li><code>ownerId</code><span>The owner.</span></li><li><code>grants</code><span>The items.</span></li><li><code>idempotencyKey</code><span><code>contraband:&lt;server&gt;:&lt;session&gt;:&lt;entity&gt;</code>.</span></li></ul></div></div>
+<div class="member" id="IPlacedGearStore.PlaceAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Task&lt;InventoryUnitsChangeResponse&gt; PlaceAsync(string ownerId, string entityId, string item, string meta, string idempotencyKey)</code><a class="anchor" href="#IPlacedGearStore.PlaceAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>Moves the owner's lowest serial of the stack to <code>placed</code> under the entity, before the entity stands.</p><h4>Parameters</h4><ul class="args"><li><code>ownerId</code><span>The owner's SteamID64.</span></li><li><code>entityId</code><span>The entity id.</span></li><li><code>item</code><span>The item id.</span></li><li><code>meta</code><span>The stack's meta key.</span></li><li><code>idempotencyKey</code><span>One per placing.</span></li></ul><h4>Returns</h4><p>The moved unit.</p></div></div>
+<div class="member" id="IPlacedGearStore.PickupAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Task&lt;InventoryUnitsChangeResponse&gt; PickupAsync(string ownerId, string entityId, string idempotencyKey)</code><a class="anchor" href="#IPlacedGearStore.PickupAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>Moves every unit under the entity back to the player, the same serials.</p><h4>Parameters</h4><ul class="args"><li><code>ownerId</code><span>The player picking up.</span></li><li><code>entityId</code><span>The entity id.</span></li><li><code>idempotencyKey</code><span>One per pickup.</span></li></ul><h4>Returns</h4><p>The moved units.</p></div></div>
+<div class="member" id="IPlacedGearStore.RemoveAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Task&lt;InventoryUnitsChangeResponse&gt; RemoveAsync(string entityId, string reason, IReadOnlyList&lt;long&gt; serials, string idempotencyKey)</code><a class="anchor" href="#IPlacedGearStore.RemoveAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>Destroys the units under the entity in play, or only the named ones.</p><h4>Parameters</h4><ul class="args"><li><code>entityId</code><span>The entity id.</span></li><li><code>reason</code><span>One of <code>InPlay</code>.</span></li><li><code>serials</code><span>Only these, or null for every unit under it.</span></li><li><code>idempotencyKey</code><span>One per removal.</span></li></ul><h4>Returns</h4><p>The destroyed units.</p></div></div>
+<div class="member" id="IPlacedGearStore.SeizeAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Task&lt;InventoryUnitsChangeResponse&gt; SeizeAsync(string entityId, LedgerTransactionRequest reward, string idempotencyKey)</code><a class="anchor" href="#IPlacedGearStore.SeizeAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>Destroys the units under the entity and credits the reward in one transaction.</p><h4>Parameters</h4><ul class="args"><li><code>entityId</code><span>The entity id.</span></li><li><code>reward</code><span>The credit to the seizer.</span></li><li><code>idempotencyKey</code><span>One per seizure.</span></li></ul><h4>Returns</h4><p>The destroyed units, or <code>RewardRefused</code>.</p></div></div>
+<div class="member" id="IPlacedGearStore.MetaAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Task&lt;InventoryUnitsChangeResponse&gt; MetaAsync(string entityId, long serial, string meta, string idempotencyKey)</code><a class="anchor" href="#IPlacedGearStore.MetaAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>Writes a placed unit's changed meta.</p><h4>Parameters</h4><ul class="args"><li><code>entityId</code><span>The entity id.</span></li><li><code>serial</code><span>The unit.</span></li><li><code>meta</code><span>The new meta key.</span></li><li><code>idempotencyKey</code><span>One per write.</span></li></ul><h4>Returns</h4><p>The change, or nothing when the meta was the same.</p></div></div>
+<div class="member" id="IPlacedGearStore.JoinAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Task&lt;PlacedJoinResponse&gt; JoinAsync(string ownerId, string idempotencyKey)</code><a class="anchor" href="#IPlacedGearStore.JoinAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>Re-owns this run's gear and moves gear of earlier runs inside the window back to the owner.</p><h4>Parameters</h4><ul class="args"><li><code>ownerId</code><span>The owner's SteamID64.</span></li><li><code>idempotencyKey</code><span>One per join.</span></li></ul><h4>Returns</h4><p>The answer.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-20.</footer>
 </main>

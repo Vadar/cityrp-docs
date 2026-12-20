@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.d1b7be95b6.js">
+<body data-root="../../" data-search="search.a65d49858d.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -236,16 +236,12 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Vehicles</h1><p class="page-meta">236 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Vehicles</h1><p class="page-meta">231 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPlateItems.html"><span class="type-name">IPlateItems</span><p>Item meta schemas, for reading and writing the vin and plate fields.</p></a>
 <a class="type-item" href="IPlateRandom.html"><span class="type-name">IPlateRandom</span><p>Randomness for plates and VIN stamps, in CityRP2&#x27;s math.random(min, max) form.</p></a>
 <a class="type-item" href="IPlateStore.html"><span class="type-name">IPlateStore</span><p>The plate registry and the plate transaction, through the backend (vehicle_plates, vehicle_plate_log).</p></a>
 <a class="type-item" href="IPlateWallet.html"><span class="type-name">IPlateWallet</span><p>The money check the plate gates make before asking the backend, which charges and checks again.</p></a>
-<a class="type-item" href="IVinCounter.html"><span class="type-name">IVinCounter</span><p>The shared VIN counter (backend vehicle_vin_sequence).</p></a>
-<a class="type-item" href="IVinHost.html"><span class="type-name">IVinHost</span><p>The stamper&#x27;s effects on the host: notices, the audit line, warnings and the retry timer.</p></a>
-<a class="type-item" href="IVinInventory.html"><span class="type-name">IVinInventory</span><p>The host&#x27;s in-memory inventories, as the stamper reads and re-keys them.</p></a>
-<a class="type-item" href="IVinItems.html"><span class="type-name">IVinItems</span><p>What the stamper needs to know about vehicle items.</p></a>
 </div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="BenchPlateau.html"><span class="type-name">BenchPlateau</span><p>The bench&#x27;s top-speed rule (CityRP2).</p></a>
@@ -347,7 +343,7 @@
 <a class="type-item" href="VehicleUseHint.html"><span class="type-name">VehicleUseHint</span><p>The look-at card for a car, as CityRP2&#x27;s GM:DrawTargetInformation vehicle branch (CityRP2): the car&#x27;s name, &quot;Locked&quot; or &quot;Unlocked&quot;, its status, the engine hint, the owner&#x27;s lock keys and…</p></a>
 <a class="type-item" href="VehicleWheelFit.html"><span class="type-name">VehicleWheelFit</span><p>How a fitted wheel set looks on a car, as CityRP2&#x27;s cityrp.vehiclemods.ApplyWheels (CityRP2) put it on the Glide wheels: another car&#x27;s factory wheels take that car&#x27;s wheel on the…</p></a>
 <a class="type-item" href="VehicleWheels.html"><span class="type-name">VehicleWheels</span><p>The wheel sets the car menu sells (CityRP2).</p></a>
-<a class="type-item" href="Vin.html"><span class="type-name">Vin</span><p>Vehicle identification numbers (CityRP2): a zero-padded six-digit decimal from one counter shared by every car and server, stamped once into the car stack&#x27;s vin meta field…</p></a>
+<a class="type-item" href="Vin.html"><span class="type-name">Vin</span><p>Vehicle identification numbers.</p></a>
 <a class="type-item" href="WavLoop.html"><span class="type-name">WavLoop</span><p>A WAV file&#x27;s own loop region, as Source plays a looping sound: the first smpl loop, else from the first cue point to the end.</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
@@ -412,7 +408,6 @@
 <a class="type-item" href="VehicleSeat.html"><span class="type-name">VehicleSeat</span><p>One seat: chassis-space offset (x forward, y left, z up), pitch-yaw-roll angle, exit offset.</p></a>
 <a class="type-item" href="VehicleTuning.html"><span class="type-name">VehicleTuning</span><p>The Glide tuning a definition sets in CreateFeatures.</p></a>
 <a class="type-item" href="VehicleWheel.html"><span class="type-name">VehicleWheel</span><p>One wheel.</p></a>
-<a class="type-item" href="VinStamped.html"><span class="type-name">VinStamped</span><p>A unit stamped with a VIN: the item and the stack key it now sits under.</p></a>
 <a class="type-item" href="WheelChoice.html"><span class="type-name">WheelChoice</span><p>One wheel set the car menu offers.</p></a>
 <a class="type-item" href="WheelFitVisual.html"><span class="type-name">WheelFitVisual</span><p>What one corner of a car shows for a fitted wheel set: the converted model and the turn it is drawn with (Source angles, degrees).</p></a>
 </div>

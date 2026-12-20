@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NullContrabandTracker · CityRP Documentation</title>
-<meta name="description" content="The tracker when support is off: tracks nothing, refunds nothing, never throws.">
+<title>DecayRuns · CityRP Documentation</title>
+<meta name="description" content="Where a decay rule&#x27;s clock runs.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.d1b7be95b6.js">
+<body data-root="../../" data-search="search.a65d49858d.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (4)</a></li>
-<li><a href="#section-field">Fields (1)</a></li>
+<li><a href="#section-value">Values (3)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -112,7 +111,7 @@
 <li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
 <li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
 <li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
-<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><strong>CityRP.Core.Items</strong></li>
 <li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
 <li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
 <li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
@@ -141,7 +140,7 @@
 <li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
 <li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
-<li><strong>CityRP.Core.Support</strong></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
 <li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
 <li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
@@ -232,19 +231,15 @@
 <div class="sidebar-footer"><p>Generated 2026-12-20 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
-<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Support</a></div>
-<div class="page-header"><h1>NullContrabandTracker</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
-<div class="sig"><pre><code>public sealed class NullContrabandTracker : IContrabandTracker</code></pre></div>
-<p>The tracker when support is off: tracks nothing, refunds nothing, never throws.</p>
-<p class="declared">Declared in <code>game/Code/Core/Support/Contraband.cs</code></p>
-<section class="members"><h2 id="section-method">Methods</h2>
-<div class="member" id="NullContrabandTracker.TrackAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Task&lt;bool&gt; TrackAsync(ContrabandPlacement placement)</code><a class="anchor" href="#NullContrabandTracker.TrackAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>Writes the row before the entity is placed (S1). False when the class is not tracked or the tracker is off.</p><h4>Parameters</h4><ul class="args"><li><code>placement</code><span>The entity.</span></li></ul></div></div>
-<div class="member" id="NullContrabandTracker.RemovedAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Task RemovedAsync(string entityId)</code><a class="anchor" href="#NullContrabandTracker.RemovedAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>Closes the row of an entity removed in play; it is never refunded.</p><h4>Parameters</h4><ul class="args"><li><code>entityId</code><span>The entity.</span></li></ul></div></div>
-<div class="member" id="NullContrabandTracker.LoadAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Task&lt;ContrabandLoad&gt; LoadAsync(string ownerId)</code><a class="anchor" href="#NullContrabandTracker.LoadAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>On join: re-owns this session's entities and refunds open rows of past sessions inside the retention window.</p><h4>Parameters</h4><ul class="args"><li><code>ownerId</code><span>The player.</span></li></ul></div></div>
-<div class="member" id="NullContrabandTracker.RefundLiveAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Task&lt;ContrabandLoad&gt; RefundLiveAsync(string ownerId, string actorId)</code><a class="anchor" href="#NullContrabandTracker.RefundLiveAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>!refundcontra</code>: refunds and removes the owner's live entities of this session.</p><h4>Parameters</h4><ul class="args"><li><code>ownerId</code><span>The owner.</span></li><li><code>actorId</code><span>The staff member.</span></li></ul></div></div>
-</section>
-<section class="members"><h2 id="section-field">Fields</h2>
-<div class="member" id="NullContrabandTracker.Instance"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly NullContrabandTracker Instance</code><a class="anchor" href="#NullContrabandTracker.Instance" aria-label="Link to this member">#</a></div><div class="member-body"><p>The one instance.</p></div></div>
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Items</a></div>
+<div class="page-header"><h1>DecayRuns</h1><p class="page-meta"><span class="badge">enum</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public enum DecayRuns</code></pre></div>
+<p>Where a decay rule's clock runs.</p>
+<p class="declared">Declared in <code>game/Code/Core/Items/DecayRule.cs</code></p>
+<section class="members"><h2 id="section-value">Values</h2>
+<div class="member" id="DecayRuns.World"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">World</code><a class="anchor" href="#DecayRuns.World" aria-label="Link to this member">#</a></div><div class="member-body"><p>Placed or dropped in the world.</p></div></div>
+<div class="member" id="DecayRuns.Held"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Held</code><a class="anchor" href="#DecayRuns.Held" aria-label="Link to this member">#</a></div><div class="member-body"><p>In an online character's inventory.</p></div></div>
+<div class="member" id="DecayRuns.Anywhere"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Anywhere</code><a class="anchor" href="#DecayRuns.Anywhere" aria-label="Link to this member">#</a></div><div class="member-body"><p>In every place.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-20.</footer>
 </main>

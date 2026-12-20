@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IClanHoldingsStore · CityRP Documentation</title>
-<meta name="description" content="Clan holdings rows, through the backend (ledger account clan_bank:&lt;id&gt;, tables clan_stash, clan_stash_ledger and clan_ranks.perms).">
+<meta name="description" content="Clan holdings rows, through the backend (ledger account clan_bank:&lt;id&gt;, tables item_units (location clan), clan_stash_ledger and clan_ranks.perms).">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.d1b7be95b6.js">
+<body data-root="../../" data-search="search.a65d49858d.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -234,7 +234,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Clans</a></div>
 <div class="page-header"><h1>IClanHoldingsStore</h1><p class="page-meta"><span class="badge">interface</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public interface IClanHoldingsStore</code></pre></div>
-<p>Clan holdings rows, through the backend (ledger account <code>clan_bank:&lt;id&gt;</code>, tables <code>clan_stash</code>, <code>clan_stash_ledger</code> and <code>clan_ranks.perms</code>). Each write is one transaction that locks the clan, re-reads the member's rank and applies the rule itself, so a host that skipped a check still cannot move what the rank may not. Money moves as one ledger transfer and items through the inventory write path in the same transaction. Every write takes an idempotency key; a retry answers the first outcome and writes nothing. Reads throw when the backend fails.</p>
+<p>Clan holdings rows, through the backend (ledger account <code>clan_bank:&lt;id&gt;</code>, tables <code>item_units</code> (location <code>clan</code>), <code>clan_stash_ledger</code> and <code>clan_ranks.perms</code>). Each write is one transaction that locks the clan, re-reads the member's rank and applies the rule itself, so a host that skipped a check still cannot move what the rank may not. Money moves as one ledger transfer and items through the inventory write path in the same transaction. Every write takes an idempotency key; a retry answers the first outcome and writes nothing. Reads throw when the backend fails.</p>
 <p class="declared">Declared in <code>game/Code/Core/Clans/ClanHoldings.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="IClanHoldingsStore.HoldingsAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Task&lt;ClanHoldingsSnapshot&gt; HoldingsAsync(int clanId, int historyRows, string playerId = null)</code><a class="anchor" href="#IClanHoldingsStore.HoldingsAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>A clan's holdings.</p><h4>Parameters</h4><ul class="args"><li><code>clanId</code><span>The clan.</span></li><li><code>historyRows</code><span>How many bank entries to list.</span></li><li><code>playerId</code><span>A member whose withdrawals over the rolling day to sum; null for none.</span></li></ul></div></div>

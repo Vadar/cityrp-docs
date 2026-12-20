@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.d1b7be95b6.js">
+<body data-root="../../" data-search="search.a65d49858d.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -235,13 +235,12 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Support</h1><p class="page-meta">41 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Support</h1><p class="page-meta">35 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
-<a class="type-item" href="IContrabandGrants.html"><span class="type-name">IContrabandGrants</span><p>Grants contraband refunds.</p></a>
-<a class="type-item" href="IContrabandStore.html"><span class="type-name">IContrabandStore</span><p>The contraband tracker table (backend contraband_tracker, a literal table name).</p></a>
-<a class="type-item" href="IContrabandTracker.html"><span class="type-name">IContrabandTracker</span><p>The contraband tracker every contraband item use calls (CityRP2).</p></a>
 <a class="type-item" href="IContrabandWorld.html"><span class="type-name">IContrabandWorld</span><p>Removes live world entities for !refundcontra.</p></a>
 <a class="type-item" href="IItemPrices.html"><span class="type-name">IItemPrices</span><p>Catalogue prices (CityRP2).</p></a>
+<a class="type-item" href="IPlacedGear.html"><span class="type-name">IPlacedGear</span><p>What the support tools ask of placed gear (!refundcontra).</p></a>
+<a class="type-item" href="IPlacedGearStore.html"><span class="type-name">IPlacedGearStore</span><p>The backend&#x27;s placed gear routes (PlacedRoutes, ticket E-item-serials step 10c): tracked gear is its unit in the placed location under the server&#x27;s current run.</p></a>
 <a class="type-item" href="IRefundSettlement.html"><span class="type-name">IRefundSettlement</span><p>Pays a refund in one transaction over the inventory and the ledger: for ItemValue the item leaves the inventory and the money enters in the same commit, or neither does.</p></a>
 <a class="type-item" href="IRefundStore.html"><span class="type-name">IRefundStore</span><p>The refund request table (backend refund_requests).</p></a>
 <a class="type-item" href="IRewardGrants.html"><span class="type-name">IRewardGrants</span><p>Trading card and sticker grants.</p></a>
@@ -251,16 +250,14 @@
 </div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="ContrabandCatalog.html"><span class="type-name">ContrabandCatalog</span><p>Assets/data/support/contraband.json: which entity classes are tracked and what each refunds.</p></a>
-<a class="type-item" href="ContrabandLoad.html"><span class="type-name">ContrabandLoad</span><p>What loading a player&#x27;s rows did.</p></a>
-<a class="type-item" href="ContrabandOptions.html"><span class="type-name">ContrabandOptions</span><p>Contraband tracker options.</p></a>
 <a class="type-item" href="ContrabandRefund.html"><span class="type-name">ContrabandRefund</span><p>The output of the refund rules over a set of past-session rows (CityRP2).</p></a>
 <a class="type-item" href="ContrabandRefundRules.html"><span class="type-name">ContrabandRefundRules</span><p>CityRP2&#x27;s refund rules for one past-session row (CityRP2).</p></a>
-<a class="type-item" href="ContrabandTracker.html"><span class="type-name">ContrabandTracker</span><p>The tracker.</p></a>
 <a class="type-item" href="HelpDesk.html"><span class="type-name">HelpDesk</span><p>The host&#x27;s help requests, in memory: open, claim, release, reply, close, and the player&#x27;s own cancel.</p></a>
 <a class="type-item" href="HelpDeskSettings.html"><span class="type-name">HelpDeskSettings</span><p>Limits of the help desk.</p></a>
 <a class="type-item" href="HelpReplies.html"><span class="type-name">HelpReplies</span><p>Replies the help desk gives.</p></a>
 <a class="type-item" href="HelpTicket.html"><span class="type-name">HelpTicket</span><p>One help request.</p></a>
-<a class="type-item" href="NullContrabandTracker.html"><span class="type-name">NullContrabandTracker</span><p>The tracker when support is off: tracks nothing, refunds nothing, never throws.</p></a>
+<a class="type-item" href="NullPlacedGear.html"><span class="type-name">NullPlacedGear</span><p>Placed gear while tracking is off: refunds nothing, never throws.</p></a>
+<a class="type-item" href="PlacedGearOptions.html"><span class="type-name">PlacedGearOptions</span><p>Placed gear options.</p></a>
 <a class="type-item" href="RefundAsk.html"><span class="type-name">RefundAsk</span><p>A staff member&#x27;s refund ask, before validation.</p></a>
 <a class="type-item" href="RefundOptions.html"><span class="type-name">RefundOptions</span><p>Refund options.</p></a>
 <a class="type-item" href="RefundSelfApproval.html"><span class="type-name">RefundSelfApproval</span><p>Who may approve a refund of their own, as requester or target (owner decision 2026-11-17, docs/STATUS.md).</p></a>
@@ -270,15 +267,12 @@
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="ContrabandGrant.html"><span class="type-name">ContrabandGrant</span><p>One item and count a contraband refund grants.</p></a>
-<a class="type-item" href="ContrabandPlacement.html"><span class="type-name">ContrabandPlacement</span><p>A contraband entity a player placed.</p></a>
-<a class="type-item" href="ContrabandRow.html"><span class="type-name">ContrabandRow</span><p>One tracker row.</p></a>
 <a class="type-item" href="HelpLine.html"><span class="type-name">HelpLine</span><p>One line of a help request&#x27;s conversation.</p></a>
 <a class="type-item" href="HelpResult.html"><span class="type-name">HelpResult</span><p>What a help desk call did.</p></a>
 <a class="type-item" href="RefundRequest.html"><span class="type-name">RefundRequest</span><p>One refund request, as stored.</p></a>
 <a class="type-item" href="RefundResult.html"><span class="type-name">RefundResult</span><p>What a refund call returns.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
-<a class="type-item" href="ContrabandOutcome.html"><span class="type-name">ContrabandOutcome</span><p>Why a tracked row was closed.</p></a>
 <a class="type-item" href="HelpTicketState.html"><span class="type-name">HelpTicketState</span><p>Where a help request stands.</p></a>
 <a class="type-item" href="RefundFailure.html"><span class="type-name">RefundFailure</span><p>Why a refund call did nothing.</p></a>
 <a class="type-item" href="RefundKind.html"><span class="type-name">RefundKind</span><p>What a refund gives back.</p></a>
