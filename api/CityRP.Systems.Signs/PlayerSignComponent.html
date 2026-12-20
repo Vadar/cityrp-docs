@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h1a47983b33.js">
+<body data-root="../../" data-search="search.h149a57f0ad.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (1)</a></li>
+<li><a href="#section-property">Properties (7)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -73,7 +73,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">73</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">74</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -138,6 +138,7 @@
 <li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
 <li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
 <li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Signs/index.html">CityRP.Core.Signs</a></li>
 <li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
 <li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
@@ -234,10 +235,16 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Signs</a></div>
 <div class="page-header"><h1>PlayerSignComponent</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class PlayerSignComponent : Component, Component.IPressable</code></pre></div>
-<p>A player's sign (CityRP2). Its text is public, as CityRP2 drew it for everyone; the owner stays in the host's table (<code>SignsSystem.Server.cs</code>), so nothing here names a player. Each peer draws <a href="#PlayerSignComponent.Text"><code>Text</code></a> on two local text faces, front and back [U: look and facing]. Pressing it asks the host for the editor, which only the owner or an admin gets.</p>
+<p>A player's sign (CityRP2). Its text and image are public, as CityRP2 drew them for everyone; the owner stays in the host's table (<code>SignsSystem.Server.cs</code>), so nothing here names a player. Each peer draws <a href="#PlayerSignComponent.Text"><code>Text</code></a> and the image on two local faces, front and back [U: look and facing]. The image is fetched by each client only after it checks the URL against the allow-list again (<code>BillboardTextures.Web</code>), and is stretched into its box (CityRP2) at 0.3 units a canvas pixel (CityRP2), behind the text. Pressing the sign asks the host for the editor, which only the owner or an admin gets.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Signs/PlayerSignComponent.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="PlayerSignComponent.Text"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Text</code><a class="anchor" href="#PlayerSignComponent.Text" aria-label="Link to this member">#</a></div><div class="member-body"><p>The sign's text, lines joined by a newline, as core <code>PlayerSignRules.TryText</code> stored it.</p></div></div>
+<div class="member" id="PlayerSignComponent.ImageUrl"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string ImageUrl</code><a class="anchor" href="#PlayerSignComponent.ImageUrl" aria-label="Link to this member">#</a></div><div class="member-body"><p>The image's https URL as core <code>SignImageRules.TryImage</code> stored it, or empty for none.</p></div></div>
+<div class="member" id="PlayerSignComponent.ImageX"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int ImageX</code><a class="anchor" href="#PlayerSignComponent.ImageX" aria-label="Link to this member">#</a></div><div class="member-body"><p>The image box's left edge, canvas pixels.</p></div></div>
+<div class="member" id="PlayerSignComponent.ImageY"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int ImageY</code><a class="anchor" href="#PlayerSignComponent.ImageY" aria-label="Link to this member">#</a></div><div class="member-body"><p>The image box's top edge, canvas pixels.</p></div></div>
+<div class="member" id="PlayerSignComponent.ImageWidth"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int ImageWidth</code><a class="anchor" href="#PlayerSignComponent.ImageWidth" aria-label="Link to this member">#</a></div><div class="member-body"><p>The image box's width, canvas pixels.</p></div></div>
+<div class="member" id="PlayerSignComponent.ImageHeight"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int ImageHeight</code><a class="anchor" href="#PlayerSignComponent.ImageHeight" aria-label="Link to this member">#</a></div><div class="member-body"><p>The image box's height, canvas pixels.</p></div></div>
+<div class="member" id="PlayerSignComponent.HasImage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool HasImage</code><a class="anchor" href="#PlayerSignComponent.HasImage" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the sign shows an image whose box fits the canvas.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-20.</footer>
 </main>
