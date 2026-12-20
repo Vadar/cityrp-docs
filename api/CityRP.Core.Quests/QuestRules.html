@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hb035b5e7ea.js">
+<body data-root="../../" data-search="search.h3b05f61172.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (13)</a></li>
+<li><a href="#section-method">Methods (14)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -66,7 +66,7 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">29</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">31</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
@@ -239,6 +239,7 @@
 <p class="declared">Declared in <code>game/Code/Core/Quests/QuestRules.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="QuestRules.AccountFlag"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string AccountFlag(QuestDefinition quest)</code><a class="anchor" href="#QuestRules.AccountFlag" aria-label="Link to this member">#</a></div><div class="member-body"><p>The account flag a once-per-account quest sets when it pays.</p><h4>Parameters</h4><ul class="args"><li><code>quest</code><span>The quest.</span></li></ul><h4>Returns</h4><p>The flag name (<code>quest.&lt;id&gt;</code>).</p></div></div>
+<div class="member" id="QuestRules.ChainTotal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static long ChainTotal(IEnumerable&lt;QuestDefinition&gt; chain)</code><a class="anchor" href="#QuestRules.ChainTotal" aria-label="Link to this member">#</a></div><div class="member-body"><p>The most one account is paid by the account-once quests of a chain: the sum of their rewards, a pay group counted once.</p><h4>Parameters</h4><ul class="args"><li><code>chain</code><span>The chain's quests.</span></li></ul><h4>Returns</h4><p>The total.</p></div></div>
 <div class="member" id="QuestRules.DoneFlag"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string DoneFlag(QuestDefinition quest)</code><a class="anchor" href="#QuestRules.DoneFlag" aria-label="Link to this member">#</a></div><div class="member-body"><p>The account flag a quest that pays nothing (a guide) sets when it is done, so guides are per account like every quest (security review 2026-12-19). It also stamps the quest: a reward added to the same id later is refused for an account that holds it.</p><h4>Parameters</h4><ul class="args"><li><code>quest</code><span>The quest.</span></li></ul><h4>Returns</h4><p>The flag name (<code>done.&lt;id&gt;</code>), which the host writes through the flags route.</p></div></div>
 <div class="member" id="QuestRules.Validate"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;string&gt; Validate(IReadOnlyList&lt;QuestDefinition&gt; quests, QuestLimits limits = null)</code><a class="anchor" href="#QuestRules.Validate" aria-label="Link to this member">#</a></div><div class="member-body"><p>Checks a loaded list; an empty result means it is usable.</p><h4>Parameters</h4><ul class="args"><li><code>quests</code><span>The definitions.</span></li><li><code>limits</code><span>The limits, or null for the defaults.</span></li></ul><h4>Returns</h4><p>One message per problem.</p></div></div>
 <div class="member" id="QuestRules.IsClaimed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsClaimed(QuestDefinition quest, QuestProgress progress, IReadOnlySet&lt;string&gt; accountFlags)</code><a class="anchor" href="#QuestRules.IsClaimed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a quest counts as claimed for a character: it claimed it, the quest pays once per account and the account's flag is set, or the account finished it as a guide (<a href="#QuestRules.DoneFlag"><code>DoneFlag</code></a>).</p><h4>Parameters</h4><ul class="args"><li><code>quest</code><span>The quest.</span></li><li><code>progress</code><span>The character's progress on it, or null.</span></li><li><code>accountFlags</code><span>The account's flags.</span></li></ul><h4>Returns</h4><p>True when claimed.</p></div></div>

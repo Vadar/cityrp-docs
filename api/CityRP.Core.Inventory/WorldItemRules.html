@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hb035b5e7ea.js">
+<body data-root="../../" data-search="search.h3b05f61172.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (13)</a></li>
+<li><a href="#section-method">Methods (14)</a></li>
 <li><a href="#section-const">Constants (11)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -66,7 +66,7 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">29</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">31</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
@@ -245,6 +245,7 @@
 <div class="member" id="WorldItemRules.InPickupReach"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool InPickupReach(float distanceSquared)</code><a class="anchor" href="#WorldItemRules.InPickupReach" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the feet are within pickup reach.</p><h4>Parameters</h4><ul class="args"><li><code>distanceSquared</code><span>The squared distance from the feet to the stack.</span></li></ul><h4>Returns</h4><p>True when in reach.</p></div></div>
 <div class="member" id="WorldItemRules.InDropReach"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool InDropReach(double distance)</code><a class="anchor" href="#WorldItemRules.InDropReach" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a drop's aim point is close enough.</p><h4>Parameters</h4><ul class="args"><li><code>distance</code><span>The distance from the feet to the aim point.</span></li></ul><h4>Returns</h4><p>True when close enough.</p></div></div>
 <div class="member" id="WorldItemRules.Label"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Label(long amount, string item)</code><a class="anchor" href="#WorldItemRules.Label" aria-label="Link to this member">#</a></div><div class="member-body"><p>The pickup label: <code>&quot;3x cola&quot;</code>, or the id alone for one (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>amount</code><span>How many were taken.</span></li><li><code>item</code><span>The item id.</span></li></ul><h4>Returns</h4><p>The label.</p></div></div>
+<div class="member" id="WorldItemRules.DisplayLabel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string DisplayLabel(long amount, string name, string item)</code><a class="anchor" href="#WorldItemRules.DisplayLabel" aria-label="Link to this member">#</a></div><div class="member-body"><p>The pickup label shown to the player: the display name (owner 2026-12-20; CityRP2 printed the id), <code>&quot;3x Cola&quot;</code>; the id when the item has no name.</p><h4>Parameters</h4><ul class="args"><li><code>amount</code><span>How many were taken.</span></li><li><code>name</code><span>The item's display name, or null.</span></li><li><code>item</code><span>The item id, used when no name is known.</span></li></ul><h4>Returns</h4><p>The label.</p></div></div>
 <div class="member" id="WorldItemRules.NoRoomMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string NoRoomMessage(string name)</code><a class="anchor" href="#WorldItemRules.NoRoomMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>Nothing fits (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>name</code><span>The item name.</span></li></ul><h4>Returns</h4><p>The message.</p></div></div>
 <div class="member" id="WorldItemRules.RemainMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string RemainMessage(long remaining, string plural)</code><a class="anchor" href="#WorldItemRules.RemainMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>Part fits (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>remaining</code><span>How many stay.</span></li><li><code>plural</code><span>The item's plural.</span></li></ul><h4>Returns</h4><p>The message.</p></div></div>
 <div class="member" id="WorldItemRules.PickedUpMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string PickedUpMessage(string label, string dropperName)</code><a class="anchor" href="#WorldItemRules.PickedUpMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>The taker's line (CityRP2); the dropper is named without the SteamID CityRP2 printed to the console.</p><h4>Parameters</h4><ul class="args"><li><code>label</code><span>The pickup label.</span></li><li><code>dropperName</code><span>The dropper's name, or null for an ownerless stack.</span></li></ul><h4>Returns</h4><p>The message.</p></div></div>

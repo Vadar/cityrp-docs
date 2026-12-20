@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hb035b5e7ea.js">
+<body data-root="../../" data-search="search.h3b05f61172.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -22,6 +22,7 @@
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
 <li><a href="#section-property">Properties (5)</a></li>
+<li><a href="#section-method">Methods (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -66,7 +67,7 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">29</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">31</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
@@ -246,6 +247,9 @@
 <div class="member" id="InventorySystem.MaxTenths"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long MaxTenths</code><a class="anchor" href="#InventorySystem.MaxTenths" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the capacity, in tenths.</p></div></div>
 <div class="member" id="InventorySystem.LastResult"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string LastResult</code><a class="anchor" href="#InventorySystem.LastResult" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the last result, for the verification scripts.</p></div></div>
 <div class="member" id="InventorySystem.HiddenItems"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;HiddenRow&gt; HiddenItems</code><a class="anchor" href="#InventorySystem.HiddenItems" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store, staff only: the hidden items for the Give item tab; empty until asked for.</p></div></div>
+</section>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="InventorySystem.ParseUnitSerials"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;long&gt; ParseUnitSerials(string packed)</code><a class="anchor" href="#InventorySystem.ParseUnitSerials" aria-label="Link to this member">#</a></div><div class="member-body"><p>Parses the comma-joined unit serials of a stack: positive numbers only, at most the cap, lowest first.</p><h4>Parameters</h4><ul class="args"><li><code>packed</code><span>The field.</span></li></ul><h4>Returns</h4><p>The serials, or null when none.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-20.</footer>
 </main>

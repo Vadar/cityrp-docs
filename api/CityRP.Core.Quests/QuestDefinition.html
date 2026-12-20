@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hb035b5e7ea.js">
+<body data-root="../../" data-search="search.h3b05f61172.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (1)</a></li>
+<li><a href="#section-property">Properties (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -65,7 +65,7 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">29</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">31</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
@@ -238,6 +238,7 @@
 <p class="declared">Declared in <code>game/Code/Core/Quests/QuestDefinition.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="QuestDefinition.Replay"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Replay</code><a class="anchor" href="#QuestDefinition.Replay" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a done quest can be replayed from the Quests tab: its guided steps run again with no reward (the owner 2026-12-19, guides moved into quests). A replay lives in host memory for the session only; it never saves, claims or pays.</p></div></div>
+<div class="member" id="QuestDefinition.PayGroup"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string PayGroup</code><a class="anchor" href="#QuestDefinition.PayGroup" aria-label="Link to this member">#</a></div><div class="member-body"><p>The pay group, or null. Quests of one group (same chain, same reward, account-once) share one account flag, so the first one claimed pays and every other one is refused as already paid: one reward per account however many of them are finished (the owner 2026-12-20, Job starter branch).</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-20.</footer>
 </main>
