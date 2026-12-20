@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.5ada8e04f2.js">
+<body data-root="../../" data-search="search.12f15b1cec.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -22,6 +22,7 @@
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#Classes">Classes</a></li>
 <li><a href="#Records">Records</a></li>
+<li><a href="#Structs">Structs</a></li>
 <li><a href="#Enums">Enums</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -234,7 +235,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Phones</h1><p class="page-meta">48 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Phones</h1><p class="page-meta">52 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="DarknetHandles.html"><span class="type-name">DarknetHandles</span><p>Darknet handles, rotating (owner 2026-12-10, &quot;pick one&quot;): a fresh handle per character session, and a fresh one each time the character takes or leaves the Black Market Dealer job, so a buyer&#x27;s…</p></a>
 <a class="type-item" href="DarknetReplies.html"><span class="type-name">DarknetReplies</span><p>What the Darknet app tells players.</p></a>
@@ -245,6 +246,8 @@
 <a class="type-item" href="PhoneCallLabels.html"><span class="type-name">PhoneCallLabels</span><p>Labels a party sees in place of a number.</p></a>
 <a class="type-item" href="PhoneCallReplies.html"><span class="type-name">PhoneCallReplies</span><p>What the phone tells a player about calls.</p></a>
 <a class="type-item" href="PhoneCallWire.html"><span class="type-name">PhoneCallWire</span><p>The call log on the wire: one call per line, fields split by |, a seventh field for a label.</p></a>
+<a class="type-item" href="PhoneContactShare.html"><span class="type-name">PhoneContactShare</span><p>Sharing a number with people nearby (owner playtest 2026-12-19: &quot;Contacts should allow sharing to people in close proximity and others can see people sharing close to add them&quot;).</p></a>
+<a class="type-item" href="PhoneContactShareReplies.html"><span class="type-name">PhoneContactShareReplies</span><p>What the share tells a player.</p></a>
 <a class="type-item" href="PhoneCountUp.html"><span class="type-name">PhoneCountUp</span><p>A number on screen that counts to each new value it is given (the Bank balance).</p></a>
 <a class="type-item" href="PhoneFeedPoll.html"><span class="type-name">PhoneFeedPoll</span><p>When the Feed page asks the host for the newest posts (Lane PH finish): every BaseSeconds while the page is open; a poll with no page back by the next one doubles the wait, up to MaxSeconds; a page…</p></a>
 <a class="type-item" href="PhoneFilter.html"><span class="type-name">PhoneFilter</span><p>The chat filter as it applies to texts (the owner, 2026-11-21): the restricted-site list players&#x27; names already go through, and server addresses.</p></a>
@@ -257,6 +260,7 @@
 <a class="type-item" href="PhoneRingSync.html"><span class="type-name">PhoneRingSync</span><p>The client&#x27;s rule for telling the host its ringtone and ring mode (security review 2026-12-19): only once loaded and while the phone is on (the host&#x27;s guard refuses an incapacitated caller), again…</p></a>
 <a class="type-item" href="PhoneRingtones.html"><span class="type-name">PhoneRingtones</span><p>The ringtone list (playtest 2026-12-19).</p></a>
 <a class="type-item" href="PhoneSettings.html"><span class="type-name">PhoneSettings</span><p>The Settings app: choices that change only how this player&#x27;s own client behaves (ring mode, text notices, whether their dials withhold the caller ID), and each character&#x27;s ringtone (playtest…</p></a>
+<a class="type-item" href="PhoneShareWire.html"><span class="type-name">PhoneShareWire</span><p>The nearby list on the wire: one id TAB name row per sharer.</p></a>
 <a class="type-item" href="PhoneSocialReplies.html"><span class="type-name">PhoneSocialReplies</span><p>What the social app tells players.</p></a>
 <a class="type-item" href="PhoneSocialText.html"><span class="type-name">PhoneSocialText</span><p>The shape rules of a post and a handle.</p></a>
 <a class="type-item" href="PhoneSocialWire.html"><span class="type-name">PhoneSocialWire</span><p>The one wire format between the host and the owner for a timeline page: tab-separated fields, one record per line.</p></a>
@@ -280,6 +284,9 @@
 <a class="type-item" href="PhoneMinesBoard.html"><span class="type-name">PhoneMinesBoard</span><p>A Mines board preset.</p></a>
 <a class="type-item" href="PhoneRingtone.html"><span class="type-name">PhoneRingtone</span><p>One ringtone the phone offers.</p></a>
 <a class="type-item" href="PhoneWorldRingTick.html"><span class="type-name">PhoneWorldRingTick</span><p>Who the world ring starts for this tick and whose ring stops.</p></a>
+</div>
+<h2 id="Structs">Structs</h2><div class="type-list">
+<a class="type-item" href="PhoneSharer.html"><span class="type-name">PhoneSharer</span><p>One sharer as a viewer is shown them.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="PhoneCallState.html"><span class="type-name">PhoneCallState</span><p>Where a call stands, as its parties see it.</p></a>
