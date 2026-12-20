@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CommunicationSystem · CityRP Documentation</title>
-<meta name="description" content="Client half: installs the host&#x27;s audience on the local voice, both ways, and reports the typing indicator.">
+<meta name="description" content="Client half: installs the host&#x27;s audience on the local voice, both ways, and reports the typing indicator and the overhead activity (the F1 menu or the phone in hand; never which…">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.30c88e37d0.js">
+<body data-root="../../" data-search="search.6ac0b0e0f3.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,9 +21,9 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (6)</a></li>
-<li><a href="#section-method">Methods (5)</a></li>
-<li><a href="#section-const">Constants (1)</a></li>
+<li><a href="#section-property">Properties (8)</a></li>
+<li><a href="#section-method">Methods (7)</a></li>
+<li><a href="#section-const">Constants (4)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -76,7 +76,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">74</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">73</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -113,7 +113,6 @@
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
 <li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
 <li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
-<li><a href="../../api/CityRP.Core.Guides/index.html">CityRP.Core.Guides</a></li>
 <li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
 <li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
 <li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
@@ -152,7 +151,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">78</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -189,7 +188,6 @@
 <li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
 <li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
 <li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
-<li><a href="../../api/CityRP.Systems.Guides/index.html">CityRP.Systems.Guides</a></li>
 <li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
 <li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
 <li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
@@ -233,14 +231,14 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-19 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-20 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Communication</a></div>
 <div class="page-header"><h1>CommunicationSystem</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed partial class CommunicationSystem</code></pre></div>
-<p>Client half: installs the host's audience on the local voice, both ways, and reports the typing indicator. The hooks fail closed: before the host's first audience, and when this system is gone, the local voice sends to and plays nobody.</p>
-<p class="declared">Declared in <code>game/Code/CityRP/Systems/Communication/CommunicationSystem.Client.cs</code>, <code>game/Code/CityRP/Systems/Communication/CommunicationSystem.cs</code></p>
+<p>Client half: installs the host's audience on the local voice, both ways, and reports the typing indicator and the overhead activity (the F1 menu or the phone in hand; never which tab or app). The hooks fail closed: before the host's first audience, and when this system is gone, the local voice sends to and plays nobody.</p>
+<p class="declared">Declared in <code>game/Code/CityRP/Systems/Communication/CommunicationSystem.Client.cs</code>, <code>game/Code/CityRP/Systems/Communication/CommunicationSystem.Overhead.Client.cs</code>, <code>game/Code/CityRP/Systems/Communication/CommunicationSystem.cs</code></p>
 <section class="members"><h2 id="section-constructor">Constructors</h2>
 <div class="member" id="CommunicationSystem.CommunicationSystem"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public CommunicationSystem(Scene scene)</code><a class="anchor" href="#CommunicationSystem.CommunicationSystem" aria-label="Link to this member">#</a></div><div class="member-body"><p>Created by the engine for each scene.</p><h4>Parameters</h4><ul class="args"><li><code>scene</code><span>The scene.</span></li></ul></div></div>
 </section>
@@ -251,18 +249,25 @@
 <div class="member" id="CommunicationSystem.HearFrom"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyCollection&lt;Guid&gt; HearFrom</code><a class="anchor" href="#CommunicationSystem.HearFrom" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the connections whose voice this client may play.</p></div></div>
 <div class="member" id="CommunicationSystem.OwnOutput"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public RadioChannel OwnOutput</code><a class="anchor" href="#CommunicationSystem.OwnOutput" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: this client's own radio output (<code>/voice</code>) as the host last sent it; team until then.</p></div></div>
 <div class="member" id="CommunicationSystem.OwnInput"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public RadioInput OwnInput</code><a class="anchor" href="#CommunicationSystem.OwnInput" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: this client's own radio input (<code>/listen</code>) as the host last sent it; all until then.</p></div></div>
+<div class="member" id="CommunicationSystem.StatusLines"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public IReadOnlyDictionary&lt;Guid, StatusLine&gt; StatusLines</code><a class="anchor" href="#CommunicationSystem.StatusLines" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: each player's overhead status, keyed by their connection.</p></div></div>
+<div class="member" id="CommunicationSystem.StatusVersion"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public int StatusVersion</code><a class="anchor" href="#CommunicationSystem.StatusVersion" aria-label="Link to this member">#</a></div><div class="member-body"><p>Changes when a player's line is added or dropped, for the overlay's build hash.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="CommunicationSystem.SetRadioKey"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static void SetRadioKey(bool down)</code><a class="anchor" href="#CommunicationSystem.SetRadioKey" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to mark the radio key down or up. For the input binding, once the UX session assigns a key.</p><h4>Parameters</h4><ul class="args"><li><code>down</code><span>Down.</span></li></ul></div></div>
-<div class="member" id="CommunicationSystem.ReportTyping"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public void ReportTyping(bool typing, bool inMenu, string typed)</code><a class="anchor" href="#CommunicationSystem.ReportTyping" aria-label="Link to this member">#</a></div><div class="member-body"><p>Reports the typing indicator: the action of the typed text is worked out here and only it is sent. Repeats are not sent.</p><h4>Parameters</h4><ul class="args"><li><code>typing</code><span>The chat box is open.</span></li><li><code>inMenu</code><span>The main menu is open.</span></li><li><code>typed</code><span>The text in the chat box; it never leaves this client.</span></li></ul></div></div>
+<div class="member" id="CommunicationSystem.ReportTyping"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public void ReportTyping(bool typing, string typed)</code><a class="anchor" href="#CommunicationSystem.ReportTyping" aria-label="Link to this member">#</a></div><div class="member-body"><p>Records the chat box's typing state for the next report: the action of the typed text is worked out here and only it is sent.</p><h4>Parameters</h4><ul class="args"><li><code>typing</code><span>The chat box is open.</span></li><li><code>typed</code><span>The text in the chat box; it never leaves this client.</span></li></ul></div></div>
+<div class="member" id="CommunicationSystem.LocalActivity"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static OverheadActivity LocalActivity()</code><a class="anchor" href="#CommunicationSystem.LocalActivity" aria-label="Link to this member">#</a></div><div class="member-body"><p>The local overhead activity: the F1 menu (CityRP2), else the phone open in the hand (owner 2026-12-19). A call is the host's to set, so it is never claimed here.</p></div></div>
 <div class="member" id="CommunicationSystem.MayHear"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool MayHear(Connection speaker)</code><a class="anchor" href="#CommunicationSystem.MayHear" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether this client may play a speaker's voice.</p><h4>Parameters</h4><ul class="args"><li><code>speaker</code><span>The speaker's connection.</span></li></ul></div></div>
 <div class="member" id="CommunicationSystem.Exclusions"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IEnumerable&lt;Connection&gt; Exclusions()</code><a class="anchor" href="#CommunicationSystem.Exclusions" aria-label="Link to this member">#</a></div><div class="member-body"><p>The connections this client's voice must not go to: everyone but the audience.</p></div></div>
 <div class="member" id="CommunicationSystem.RadioChannelOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public RadioChannel? RadioChannelOf(Connection speaker)</code><a class="anchor" href="#CommunicationSystem.RadioChannelOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the radio channel of a speaker whose radio reaches this client; null for anyone else.</p><h4>Parameters</h4><ul class="args"><li><code>speaker</code><span>The speaker's connection.</span></li></ul></div></div>
+<div class="member" id="CommunicationSystem.ActivityOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public OverheadActivity ActivityOf(VoiceTag tag)</code><a class="anchor" href="#CommunicationSystem.ActivityOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The activity to draw for a player's tag: a published phone use becomes a call, ear pose, only when the host has told this client the player is on a call near it (<a href="../CityRP.Core.Communication/CallProximity.html"><code>CallProximity</code></a>); the synced tag never carries a call.</p><h4>Parameters</h4><ul class="args"><li><code>tag</code><span>The player's tag.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="CommunicationSystem.ReportGap"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const float ReportGap</code><a class="anchor" href="#CommunicationSystem.ReportGap" aria-label="Link to this member">#</a></div><div class="member-body"><p>Least seconds between two typing reports, above the host's <code>MinInterval</code> so it never drops a report that shows something; a change inside the gap waits and goes on a later frame, so the last state always reaches the host.</p></div></div>
 <div class="member" id="CommunicationSystem.MaxAudience"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxAudience</code><a class="anchor" href="#CommunicationSystem.MaxAudience" aria-label="Link to this member">#</a></div><div class="member-body"><p>Most connections one audience message may name; anything past it is dropped.</p></div></div>
+<div class="member" id="CommunicationSystem.StatusLift"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const float StatusLift</code><a class="anchor" href="#CommunicationSystem.StatusLift" aria-label="Link to this member">#</a></div><div class="member-body"><p>Units above the top of the model's bounds (CityRP2).</p></div></div>
+<div class="member" id="CommunicationSystem.StatusBob"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const float StatusBob</code><a class="anchor" href="#CommunicationSystem.StatusBob" aria-label="Link to this member">#</a></div><div class="member-body"><p>Pixels the text bobs up and down (CityRP2 <code>math.sin(CurTime()) * cityrp.ui.Scale(8)</code>, <code>CityRP2</code>).</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-19.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-20.</footer>
 </main>
 </div>
 <script src="../../site.72a159c4b9.js"></script>
