@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.5062cbd34a.js">
+<body data-root="../../" data-search="search.5ada8e04f2.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (17)</a></li>
+<li><a href="#section-property">Properties (20)</a></li>
 <li><a href="#section-method">Methods (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -255,6 +255,9 @@
 <div class="member" id="VoiceSpeaker.JobKey"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string JobKey</code><a class="anchor" href="#VoiceSpeaker.JobKey" aria-label="Link to this member">#</a></div><div class="member-body"><p>Job key.</p></div></div>
 <div class="member" id="VoiceSpeaker.Frequency"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double? Frequency</code><a class="anchor" href="#VoiceSpeaker.Frequency" aria-label="Link to this member">#</a></div><div class="member-body"><p>Private frequency; null when none is set.</p></div></div>
 <div class="member" id="VoiceSpeaker.ClanId"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int ClanId</code><a class="anchor" href="#VoiceSpeaker.ClanId" aria-label="Link to this member">#</a></div><div class="member-body"><p>Clan id; 0 for none.</p></div></div>
+<div class="member" id="VoiceSpeaker.Facing"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public ChatPosition Facing</code><a class="anchor" href="#VoiceSpeaker.Facing" aria-label="Link to this member">#</a></div><div class="member-body"><p>The direction the player faces (host eye direction, not necessarily unit length); all zero or non-finite means none, so no megaphone cone.</p></div></div>
+<div class="member" id="VoiceSpeaker.Megaphone"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Megaphone</code><a class="anchor" href="#VoiceSpeaker.Megaphone" aria-label="Link to this member">#</a></div><div class="member-body"><p>The player's megaphone is switched on (set by the host from session state).</p></div></div>
+<div class="member" id="VoiceSpeaker.Speaking"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Speaking</code><a class="anchor" href="#VoiceSpeaker.Speaking" aria-label="Link to this member">#</a></div><div class="member-body"><p>The player is talking now (their own client's report, sent only while their megaphone is on); gates the megaphone sound list.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="VoiceSpeaker.Has"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Has(string permission)</code><a class="anchor" href="#VoiceSpeaker.Has" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the player holds a permission.</p><h4>Parameters</h4><ul class="args"><li><code>permission</code><span>The permission.</span></li></ul></div></div>
