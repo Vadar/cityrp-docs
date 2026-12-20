@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h1380868525.js">
+<body data-root="../../" data-search="search.hda063bfda1.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -233,7 +233,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Clothing</h1><p class="page-meta">12 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Clothing</h1><p class="page-meta">13 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="ClothingColours.html"><span class="type-name">ClothingColours</span><p>The worn pieces&#x27; tints as one synced string (piece=#rrggbb;...).</p></a>
 <a class="type-item" href="ClothingWear.html"><span class="type-name">ClothingWear</span><p>The host&#x27;s whole refusal chain for a look (security review 2026-12-19): job uniform, block-list, accessory-worn and item-only.</p></a>
@@ -242,6 +242,7 @@
 <a class="type-item" href="SerialQueue.html"><span class="type-name">SerialQueue</span><p>Runs async jobs one at a time in the order they were queued, so two overlapping saves of one player&#x27;s look cannot revert each other (security review 2026-12-18).</p></a>
 <a class="type-item" href="WardrobeBlocklist.html"><span class="type-name">WardrobeBlocklist</span><p>The wardrobe block-list (data/clothing/wardrobe-blocked.json, owner 2026-12-18): pieces no citizen may pick, each with a reason.</p></a>
 <a class="type-item" href="WardrobeGate.html"><span class="type-name">WardrobeGate</span><p>Wardrobe rules that need no inventory: a piece is free unless it is blocked or an accessory item wears it (owner 2026-12-18).</p></a>
+<a class="type-item" href="WardrobeHiddenList.html"><span class="type-name">WardrobeHiddenList</span><p>The pieces one player&#x27;s wardrobe does not list, as the host works them out and sends to that player alone (wire format Pack): blocked pieces, pieces an accessory item wears, and item-only pieces the…</p></a>
 <a class="type-item" href="WardrobeUnlocked.html"><span class="type-name">WardrobeUnlocked</span><p>The item-only pieces one player may pick now, as the host tells that player (owner only) and as the client wardrobe uses it to hide the rest.</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">

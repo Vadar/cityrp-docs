@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WardrobeHidden · CityRP Documentation</title>
-<meta name="description" content="Pieces the wardrobe does not list: item-only pieces the player does not hold (the host sends the unlocked list), those on data/clothing/wardrobe-blocked.json and those an…">
+<meta name="description" content="Pieces the wardrobe does not list, as the host last told this player (owner-only message, core WardrobeHiddenList): blocked pieces, pieces an accessory item wears, and item-only…">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h1380868525.js">
+<body data-root="../../" data-search="search.hda063bfda1.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -234,10 +234,10 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.UI.Menu</a></div>
 <div class="page-header"><h1>WardrobeHidden</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public static class WardrobeHidden</code></pre></div>
-<p>Pieces the wardrobe does not list: item-only pieces the player does not hold (the host sends the unlocked list), those on <code>data/clothing/wardrobe-blocked.json</code> and those an accessory item wears (owner 2026-12-18, allow by default). Display only: the host refuses the same pieces. A file that fails to load hides nothing here and the host still refuses (S10).</p>
+<p>Pieces the wardrobe does not list, as the host last told this player (owner-only message, core <code>WardrobeHiddenList</code>): blocked pieces, pieces an accessory item wears, and item-only pieces the player may not pick now (owner 2026-12-18, allow by default). A <code>+connect</code> client has none of the files behind it (they are not in the package), so the host sends only this list (fix/client-data-and-harness-create, 2026-12-20). Display only: the host refuses the same pieces. Until a list from this host arrives nothing is hidden here, and the host still refuses (S10).</p>
 <p class="declared">Declared in <code>game/Code/CityRP/UI/Menu/WardrobeHidden.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
-<div class="member" id="WardrobeHidden.Hides"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Hides(string piece)</code><a class="anchor" href="#WardrobeHidden.Hides" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the wardrobe hides the piece.</p><h4>Parameters</h4><ul class="args"><li><code>piece</code><span>The clothing resource path.</span></li></ul><h4>Returns</h4><p>True when blocked or worn through an accessory item.</p></div></div>
+<div class="member" id="WardrobeHidden.Hides"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Hides(string piece)</code><a class="anchor" href="#WardrobeHidden.Hides" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the wardrobe hides the piece.</p><h4>Parameters</h4><ul class="args"><li><code>piece</code><span>The clothing resource path.</span></li></ul><h4>Returns</h4><p>True when the current host's list names it.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-20.</footer>
 </main>
