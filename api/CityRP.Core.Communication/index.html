@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.6ac0b0e0f3.js">
+<body data-root="../../" data-search="search.5062cbd34a.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -23,6 +23,7 @@
 <li><a href="#Interfaces">Interfaces</a></li>
 <li><a href="#Classes">Classes</a></li>
 <li><a href="#Records">Records</a></li>
+<li><a href="#Structs">Structs</a></li>
 <li><a href="#Enums">Enums</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -235,13 +236,14 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Communication</h1><p class="page-meta">28 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Communication</h1><p class="page-meta">31 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="ICommunicationRandom.html"><span class="type-name">ICommunicationRandom</span><p>Randomness for communication (the black-market dealer&#x27;s front), in CityRP2&#x27;s math.random(min, max) form.</p></a>
 <a class="type-item" href="IVoiceRadioVeto.html"><span class="type-name">IVoiceRadioVeto</span><p>Another module&#x27;s say over team, private and clan radio (CityRP2): false blocks, null abstains.</p></a>
 </div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="CallProximity.html"><span class="type-name">CallProximity</span><p>Who may see that a player is on a call (the ear pose): viewers within the yell range, 3 talk radii (CityRP2).</p></a>
+<a class="type-item" href="PayphoneSounds.html"><span class="type-name">PayphoneSounds</span><p>Which payphone sounds play, and the fixed clip each one is.</p></a>
 <a class="type-item" href="Phonebook.html"><span class="type-name">Phonebook</span><p>The business phonebook (in memory, per server, as CityRP2).</p></a>
 <a class="type-item" href="PhonebookRules.html"><span class="type-name">PhonebookRules</span><p>Pure phonebook rules.</p></a>
 <a class="type-item" href="PhonebookSettings.html"><span class="type-name">PhonebookSettings</span><p>Phonebook tunables and job default listings (game/Assets/data/communication/phonebook.json).</p></a>
@@ -262,9 +264,13 @@
 <a class="type-item" href="VoiceRangeChoice.html"><span class="type-name">VoiceRangeChoice</span><p>The outcome of a /vr word.</p></a>
 <a class="type-item" href="VoiceSpeaker.html"><span class="type-name">VoiceSpeaker</span><p>One player as the voice rules see them: plain data the adapter fills from host state.</p></a>
 </div>
+<h2 id="Structs">Structs</h2><div class="type-list">
+<a class="type-item" href="PayphoneSoundStep.html"><span class="type-name">PayphoneSoundStep</span><p>One sound of a plan, started this many seconds after the plan begins.</p></a>
+</div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="HeardVia.html"><span class="type-name">HeardVia</span><p>How a listener hears a talker.</p></a>
 <a class="type-item" href="OverheadActivity.html"><span class="type-name">OverheadActivity</span><p>What a player is doing that others see overhead and in their pose (owner 2026-12-19).</p></a>
+<a class="type-item" href="PayphoneSound.html"><span class="type-name">PayphoneSound</span><p>The sounds a payphone makes at the booth.</p></a>
 <a class="type-item" href="PhonebookRefusal.html"><span class="type-name">PhonebookRefusal</span><p>Why a phonebook change was refused.</p></a>
 <a class="type-item" href="RadioChannel.html"><span class="type-name">RadioChannel</span><p>A voice radio output.</p></a>
 <a class="type-item" href="RadioInput.html"><span class="type-name">RadioInput</span><p>What a player&#x27;s radio receives (/listen).</p></a>
