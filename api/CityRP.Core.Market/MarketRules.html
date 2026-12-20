@@ -9,9 +9,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../site.3dc52541f3.css">
+<link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.a65d49858d.js">
+<body data-root="../../" data-search="search.h1380868525.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (10)</a></li>
+<li><a href="#section-method">Methods (11)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -248,6 +248,7 @@
 <div class="member" id="MarketRules.LimitRefusal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string LimitRefusal(MarketListing item, long held)</code><a class="anchor" href="#MarketRules.LimitRefusal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Why one more batch would pass the listing's carry limit (CityRP2), or null; a limit of 0 is none.</p><h4>Parameters</h4><ul class="args"><li><code>item</code><span>The listing.</span></li><li><code>held</code><span>How many the buyer holds, over every colour (<a href="#MarketRules.Held"><code>Held</code></a>).</span></li></ul><h4>Returns</h4><p>The refusal, or null.</p></div></div>
 <div class="member" id="MarketRules.Locked"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Locked(MarketListing item, MarketBuyer buyer)</code><a class="anchor" href="#MarketRules.Locked" aria-label="Link to this member">#</a></div><div class="member-body"><p>Why the market tile is locked for a buyer (the same rules without the cooldown), or null when it is open.</p><h4>Parameters</h4><ul class="args"><li><code>item</code><span>The listing.</span></li><li><code>buyer</code><span>The buyer.</span></li></ul><h4>Returns</h4><p>The reason, or null.</p></div></div>
 <div class="member" id="MarketRules.Bought"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Bought(MarketListing item)</code><a class="anchor" href="#MarketRules.Bought" aria-label="Link to this member">#</a></div><div class="member-body"><p>What the player is told after a purchase (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>item</code><span>The listing bought.</span></li></ul><h4>Returns</h4><p>The message.</p></div></div>
+<div class="member" id="MarketRules.QuestEvent"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string QuestEvent(MarketListing item)</code><a class="anchor" href="#MarketRules.QuestEvent" aria-label="Link to this member">#</a></div><div class="member-body"><p>The quest event a purchase raises: <a href="../CityRP.Core.Quests/QuestEvents.html#QuestEvents.VehicleBought"><code>VehicleBought</code></a> for a vehicle of any sub-category (owner 2026-12-20: the trunk's car quest sends a new player to buy one), none for anything else.</p><h4>Parameters</h4><ul class="args"><li><code>item</code><span>The listing bought.</span></li></ul><h4>Returns</h4><p>The event, or null for none.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="MarketRules.CooldownSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double CooldownSeconds</code><a class="anchor" href="#MarketRules.CooldownSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>The to-inventory cooldown in seconds (CityRP2).</p></div></div>
@@ -255,6 +256,6 @@
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-20.</footer>
 </main>
 </div>
-<script src="../../site.72a159c4b9.js"></script>
+<script src="../../site.h72a159c4b9.js"></script>
 </body>
 </html>
