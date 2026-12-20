@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hda063bfda1.js">
+<body data-root="../../" data-search="search.h7770103231.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -237,7 +237,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">165 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">172 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPlayerPresence.html"><span class="type-name">IPlayerPresence</span><p>Who is online, as prop protection needs it.</p></a>
 </div>
@@ -262,6 +262,7 @@
 <a class="type-item" href="DupeFolders.html"><span class="type-name">DupeFolders</span><p>Folders of the client-local dupe library ((redacted) &quot;Gap table&quot;: folders as a name path).</p></a>
 <a class="type-item" href="DupeIntake.html"><span class="type-name">DupeIntake</span><p>The dupe intake rule ((redacted) S3, S10, S11): every package a player hands the host, uploaded or copied, passes this before it is kept.</p></a>
 <a class="type-item" href="DupeKeys.html"><span class="type-name">DupeKeys</span><p>The engine&#x27;s reserved keys in a pasted dupe (security audit 7.4 D1).</p></a>
+<a class="type-item" href="DupeLayout.html"><span class="type-name">DupeLayout</span><p>DP-7: the apartment layout entry point&#x27;s rules.</p></a>
 <a class="type-item" href="DupeLimits.html"><span class="type-name">DupeLimits</span><p>Every number the dupe system uses ((redacted) Q1, Q6, Q8, Q9).</p></a>
 <a class="type-item" href="DupeModels.html"><span class="type-name">DupeModels</span><p>Reads every model a pasted object names, for the paste gate (security review 2026-12-17, S3).</p></a>
 <a class="type-item" href="DupeNames.html"><span class="type-name">DupeNames</span><p>Dupe names (CityRP2).</p></a>
@@ -313,6 +314,7 @@
 <a class="type-item" href="SecurityDoorState.html"><span class="type-name">SecurityDoorState</span><p>One linked door as the activation reads and the fade changes it.</p></a>
 <a class="type-item" href="SensorListRules.html"><span class="type-name">SensorListRules</span><p>The sensor&#x27;s manual player list (CityRP2).</p></a>
 <a class="type-item" href="SpawnAllowlist.html"><span class="type-name">SpawnAllowlist</span><p>The approved spawn list: the non-local idents a player may spawn, as Key writes them.</p></a>
+<a class="type-item" href="SpawnerLayout.html"><span class="type-name">SpawnerLayout</span><p>The stored text of a player&#x27;s contraption spawners and the restore plan.</p></a>
 <a class="type-item" href="SpawnGate.html"><span class="type-name">SpawnGate</span><p>What a client may ask the host to spawn, decided before anything is loaded (owner 2026-12-15).</p></a>
 <a class="type-item" href="SpawnGateResult.html"><span class="type-name">SpawnGateResult</span><p>The spawn gate&#x27;s decision.</p></a>
 <a class="type-item" href="SpawnLists.html"><span class="type-name">SpawnLists</span><p>Loads the approved spawn list and the banned models from data (tools/extract/extract_spawn_lists.py).</p></a>
@@ -356,8 +358,11 @@
 <a class="type-item" href="PaidEntryDecision.html"><span class="type-name">PaidEntryDecision</span><p>A paid-entry decision.</p></a>
 <a class="type-item" href="PresenceChange.html"><span class="type-name">PresenceChange</span><p>What one Observe saw change.</p></a>
 <a class="type-item" href="PropCleanupPlan.html"><span class="type-name">PropCleanupPlan</span><p>A cleanup decision.</p></a>
+<a class="type-item" href="SavedSpawner.html"><span class="type-name">SavedSpawner</span><p>One stored contraption spawner: where it stood, its delays and its dupe package (owner default (a) of C-dupes: the full package, capped).</p></a>
 <a class="type-item" href="SecurityDoorActivation.html"><span class="type-name">SecurityDoorActivation</span><p>What access does to the linked doors.</p></a>
 <a class="type-item" href="SecurityDoorEditResult.html"><span class="type-name">SecurityDoorEditResult</span><p>A configuration edit&#x27;s answer.</p></a>
+<a class="type-item" href="SpawnerRestorePlan.html"><span class="type-name">SpawnerRestorePlan</span><p>The spawners a restore keeps, and how many it dropped.</p></a>
+<a class="type-item" href="SpawnerSelection.html"><span class="type-name">SpawnerSelection</span><p>The spawners chosen for storing.</p></a>
 <a class="type-item" href="StackerPlan.html"><span class="type-name">StackerPlan</span><p>How much of a stack may spawn.</p></a>
 <a class="type-item" href="ToolSpawnCheck.html"><span class="type-name">ToolSpawnCheck</span><p>The decision on a tool spawn.</p></a>
 <a class="type-item" href="WaterSettings.html"><span class="type-name">WaterSettings</span><p>A waterized prop&#x27;s settings.</p></a>
@@ -371,6 +376,7 @@
 <a class="type-item" href="SavedProp.html"><span class="type-name">SavedProp</span><p>One saved prop (CityRP2): its model, where it stood in the world and its tint.</p></a>
 <a class="type-item" href="SecurityCodeStep.html"><span class="type-name">SecurityCodeStep</span><p>A digit&#x27;s answer.</p></a>
 <a class="type-item" href="SecurityDoorCommand.html"><span class="type-name">SecurityDoorCommand</span><p>One door&#x27;s drive.</p></a>
+<a class="type-item" href="SpawnerIntake.html"><span class="type-name">SpawnerIntake</span><p>What a re-run of the dupe intake found for a stored package.</p></a>
 <a class="type-item" href="ToolCap.html"><span class="type-name">ToolCap</span><p>A per-player cap on one kind.</p></a>
 <a class="type-item" href="ToolDecision.html"><span class="type-name">ToolDecision</span><p>A tool policy answer with the message for the player, or null.</p></a>
 <a class="type-item" href="ToolLimitBinding.html"><span class="type-name">ToolLimitBinding</span><p>A kind that spends a limit-registry type.</p></a>
@@ -391,6 +397,7 @@
 <a class="type-item" href="DupePasteIntentOutcome.html"><span class="type-name">DupePasteIntentOutcome</span><p>Why a paste&#x27;s intent was decided as it was.</p></a>
 <a class="type-item" href="DupePasteMode.html"><span class="type-name">DupePasteMode</span><p>Where a paste goes (CityRP2).</p></a>
 <a class="type-item" href="DupePasteOutcome.html"><span class="type-name">DupePasteOutcome</span><p>Why a paste was decided as it was.</p></a>
+<a class="type-item" href="DupeProfile.html"><span class="type-name">DupeProfile</span><p>Who a dupe paste is for ((redacted)).</p></a>
 <a class="type-item" href="DupeSiteOutcome.html"><span class="type-name">DupeSiteOutcome</span><p>Why a paste&#x27;s site was decided as it was.</p></a>
 <a class="type-item" href="DupeSkipReason.html"><span class="type-name">DupeSkipReason</span><p>Why one object of a paste was left out.</p></a>
 <a class="type-item" href="DupeUploadOutcome.html"><span class="type-name">DupeUploadOutcome</span><p>Why an upload step was taken or refused.</p></a>
