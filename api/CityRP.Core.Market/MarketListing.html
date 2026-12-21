@@ -230,7 +230,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-20 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-21 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Market</a></div>
@@ -264,7 +264,7 @@
 <div class="member" id="MarketListing.Pick"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public MarketPick Pick(string colour)</code><a class="anchor" href="#MarketListing.Pick" aria-label="Link to this member">#</a></div><div class="member-body"><p>The sale of one batch in a picked colour (CityRP2): only a colour from the item's own variants is taken, and none picked (null or empty) is the first; the charge is that colour's own price, else the item's cost, times the batch (<code>GetCost</code>). Null for a colour the item is not sold in, or any colour for an item sold in one look: the port refuses it (rule S3), where CityRP2's console fell back to the first.</p><h4>Parameters</h4><ul class="args"><li><code>colour</code><span>The colour the client named, or null.</span></li></ul><h4>Returns</h4><p>The pick, or null when refused.</p></div></div>
 <div class="member" id="MarketListing.BatchPrice"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static long? BatchPrice(long unit, int batch)</code><a class="anchor" href="#MarketListing.BatchPrice" aria-label="Link to this member">#</a></div><div class="member-body"><p>Unit cost times batch, or null when either is negative or the product would not fit a <code>long</code> (security review 2026-12-17: checked, never wrapped). The catalogue refuses a cost above <a href="../CityRP.Core.Items/ItemPriceLimits.html#ItemPriceLimits.MaxCost"><code>MaxCost</code></a>, so a loaded listing never reaches the null.</p><h4>Parameters</h4><ul class="args"><li><code>unit</code><span>The unit cost.</span></li><li><code>batch</code><span>The batch.</span></li></ul><h4>Returns</h4><p>The batch price, or null.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-20.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>
