@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h149a57f0ad.js">
+<body data-root="../../" data-search="search.hc6f0f7be4b.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (4)</a></li>
+<li><a href="#section-property">Properties (5)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -241,6 +241,7 @@
 <div class="member" id="NativeModel.IsCloud"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool IsCloud</code><a class="anchor" href="#NativeModel.IsCloud" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether <code>Model</code> is a cloud ident, which has to be in the adapter's compile-time table to ship.</p></div></div>
 <div class="member" id="NativeModel.Fallback"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Fallback</code><a class="anchor" href="#NativeModel.Fallback" aria-label="Link to this member">#</a></div><div class="member-body"><p>A second reference drawn when <code>Model</code> does not load (data <code>fallback</code>, engine sweep T86: a release without the bodybag's new model still draws the trash bag it had before), or null.</p></div></div>
 <div class="member" id="NativeModel.Animated"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Animated</code><a class="anchor" href="#NativeModel.Animated" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the host draws it with a skinned renderer so its sequences can play (data <code>animated: true</code>; the custom money printer's <code>run</code> and <code>idle</code>, owner 2026-12-18). False for everything else, which keeps the plain model renderer.</p></div></div>
+<div class="member" id="NativeModel.Fx"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public ModelFx Fx</code><a class="anchor" href="#NativeModel.Fx" aria-label="Link to this member">#</a></div><div class="member-body"><p>A cosmetic effect every client draws on its own copy (data <code>fx</code>, <a href="ModelFxNames.html"><code>ModelFxNames</code></a>; the magical cake's RGB pulse, owner 2026-12-21), or <a href="ModelFx.html#ModelFx.None"><code>None</code></a>.</p></div></div>
 <div class="member" id="NativeModel.LoadOrder"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;string&gt; LoadOrder</code><a class="anchor" href="#NativeModel.LoadOrder" aria-label="Link to this member">#</a></div><div class="member-body"><p>The references to try, in order: the model, then the fallback when there is one that differs.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>

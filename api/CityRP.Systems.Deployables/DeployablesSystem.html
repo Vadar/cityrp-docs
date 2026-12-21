@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h149a57f0ad.js">
+<body data-root="../../" data-search="search.hc6f0f7be4b.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (1)</a></li>
+<li><a href="#section-property">Properties (2)</a></li>
 <li><a href="#section-method">Methods (3)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -238,11 +238,12 @@
 <div class="page-header"><h1>DeployablesSystem</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed partial class DeployablesSystem</code></pre></div>
 <p>Client half: console commands on the deployable under the crosshair. Each is an intent the host checks (owner, reach).</p>
-<p class="declared">Declared in <code>game/Code/CityRP/Systems/Deployables/DeployablesSystem.Client.cs</code>, <code>game/Code/CityRP/Systems/Deployables/DeployablesSystem.Fireworks.cs</code>, <code>game/Code/CityRP/Systems/Deployables/DeployablesSystem.Stove.Client.cs</code>, <code>game/Code/CityRP/Systems/Deployables/DeployablesSystem.Stove.cs</code>, <code>game/Code/CityRP/Systems/Deployables/DeployablesSystem.cs</code></p>
+<p class="declared">Declared in <code>game/Code/CityRP/Systems/Deployables/DeployablesSystem.Client.cs</code>, <code>game/Code/CityRP/Systems/Deployables/DeployablesSystem.Fireworks.cs</code>, <code>game/Code/CityRP/Systems/Deployables/DeployablesSystem.Piano.Client.cs</code>, <code>game/Code/CityRP/Systems/Deployables/DeployablesSystem.Piano.cs</code>, <code>game/Code/CityRP/Systems/Deployables/DeployablesSystem.Stove.Client.cs</code>, <code>game/Code/CityRP/Systems/Deployables/DeployablesSystem.Stove.cs</code>, <code>game/Code/CityRP/Systems/Deployables/DeployablesSystem.cs</code></p>
 <section class="members"><h2 id="section-constructor">Constructors</h2>
 <div class="member" id="DeployablesSystem.DeployablesSystem"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public DeployablesSystem(Scene scene)</code><a class="anchor" href="#DeployablesSystem.DeployablesSystem" aria-label="Link to this member">#</a></div><div class="member-body"><p>Created by the engine for each scene.</p><h4>Parameters</h4><ul class="args"><li><code>scene</code><span>The scene.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-property">Properties</h2>
+<div class="member" id="DeployablesSystem.LocalAtPiano"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static bool LocalAtPiano</code><a class="anchor" href="#DeployablesSystem.LocalAtPiano" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client only: the local player sits at a piano, so its keys are notes (item binds stand down).</p></div></div>
 <div class="member" id="DeployablesSystem.LocalStoveMenu"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public StoveMenu LocalStoveMenu</code><a class="anchor" href="#DeployablesSystem.LocalStoveMenu" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the last stove menu the host sent the local player; null before any.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>

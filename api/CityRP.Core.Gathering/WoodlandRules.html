@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h149a57f0ad.js">
+<body data-root="../../" data-search="search.hc6f0f7be4b.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (6)</a></li>
+<li><a href="#section-method">Methods (7)</a></li>
+<li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -244,6 +245,11 @@
 <div class="member" id="WoodlandRules.BestAxe"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static AxeDefinition BestAxe(IEnumerable&lt;AxeDefinition&gt; axes, Func&lt;string, bool&gt; holds)</code><a class="anchor" href="#WoodlandRules.BestAxe" aria-label="Link to this member">#</a></div><div class="member-body"><p>The best axe a player carries: the one with the best base loot chance.</p><h4>Parameters</h4><ul class="args"><li><code>axes</code><span>The catalogue's axes.</span></li><li><code>holds</code><span>Whether the player holds an item class.</span></li></ul><h4>Returns</h4><p>The axe, or null.</p></div></div>
 <div class="member" id="WoodlandRules.Rummage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static BinLoot Rummage(BinDefinition bin, Func&lt;int, int&gt; next)</code><a class="anchor" href="#WoodlandRules.Rummage" aria-label="Link to this member">#</a></div><div class="member-body"><p>A weighted pick from a bin's loot table.</p><h4>Parameters</h4><ul class="args"><li><code>bin</code><span>The bin.</span></li><li><code>next</code><span>A uniform integer in [0, max).</span></li></ul><h4>Returns</h4><p>The line, or null for an empty table.</p></div></div>
 <div class="member" id="WoodlandRules.BinGives"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool BinGives(BinDefinition bin, string item)</code><a class="anchor" href="#WoodlandRules.BinGives" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a bin yields an item: the backend accepts only items its table lists.</p><h4>Parameters</h4><ul class="args"><li><code>bin</code><span>The bin.</span></li><li><code>item</code><span>The item.</span></li></ul><h4>Returns</h4><p>True when listed.</p></div></div>
+<div class="member" id="WoodlandRules.BinFindSpot"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (double X, double Y, double Z) BinFindSpot(double x, double y, double z)</code><a class="anchor" href="#WoodlandRules.BinFindSpot" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where a bin find lands: in the world above the bin, not in the inventory (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>x</code><span>The bin's x.</span></li><li><code>y</code><span>The bin's y.</span></li><li><code>z</code><span>The bin's z.</span></li></ul><h4>Returns</h4><p>The point the find is made at.</p></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="WoodlandRules.BinFindLift"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double BinFindLift</code><a class="anchor" href="#WoodlandRules.BinFindLift" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far above the bin's origin a find is made (<code>CityRP2</code>, <code>Vector(0, 0, 40)</code>).</p></div></div>
+<div class="member" id="WoodlandRules.BinFindAmount"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int BinFindAmount</code><a class="anchor" href="#WoodlandRules.BinFindAmount" aria-label="Link to this member">#</a></div><div class="member-body"><p>How many of the item one find makes (<code>cityrp.item.make</code> with no amount makes one).</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
 </main>

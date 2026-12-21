@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h149a57f0ad.js">
+<body data-root="../../" data-search="search.hc6f0f7be4b.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-method">Methods (6)</a></li>
+<li><a href="#section-method">Methods (8)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -248,6 +248,8 @@
 <div class="member" id="DeployablesEndpoints.RequestRemoveDeployable"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestRemoveDeployable(Guid entity)</code><a class="anchor" href="#DeployablesEndpoints.RequestRemoveDeployable" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to remove one of the caller's own deployables (CityRP2). Nothing is given back.</p><h4>Parameters</h4><ul class="args"><li><code>entity</code><span>The object.</span></li></ul></div></div>
 <div class="member" id="DeployablesEndpoints.RequestRenameSign"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestRenameSign(Guid entity, string name)</code><a class="anchor" href="#DeployablesEndpoints.RequestRenameSign" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to set the business name on the caller's own open/closed sign.</p><h4>Parameters</h4><ul class="args"><li><code>entity</code><span>The sign.</span></li><li><code>name</code><span>The name; the host cleans and cuts it.</span></li></ul></div></div>
 <div class="member" id="DeployablesEndpoints.RequestCookRecipe"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestCookRecipe(Guid entity, string recipe)</code><a class="anchor" href="#DeployablesEndpoints.RequestCookRecipe" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to queue one dish on the caller's own electric stove (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>entity</code><span>The stove.</span></li><li><code>recipe</code><span>The recipe id (the dish it gives).</span></li></ul></div></div>
+<div class="member" id="DeployablesEndpoints.RequestPlayPianoNote"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPlayPianoNote(Guid entity, string note)</code><a class="anchor" href="#DeployablesEndpoints.RequestPlayPianoNote" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to sound one note on the piano the caller sits at (CityRP2); the host sends it to players within hearing.</p><h4>Parameters</h4><ul class="args"><li><code>entity</code><span>The piano.</span></li><li><code>note</code><span>The note, <code>a1</code>..<code>a36</code> or <code>b1</code>..<code>b25</code>.</span></li></ul></div></div>
+<div class="member" id="DeployablesEndpoints.RequestLeavePiano"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestLeavePiano(Guid entity)</code><a class="anchor" href="#DeployablesEndpoints.RequestLeavePiano" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to stand the caller up from the piano they sit at (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>entity</code><span>The piano.</span></li></ul></div></div>
 <div class="member" id="DeployablesEndpoints.RequestStoveAction"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestStoveAction(Guid entity)</code><a class="anchor" href="#DeployablesEndpoints.RequestStoveAction" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to press the caller's own stove's action button: start cooking, collect the food or throw burnt food away (<code>bunny_start_cooking</code>).</p><h4>Parameters</h4><ul class="args"><li><code>entity</code><span>The stove.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
