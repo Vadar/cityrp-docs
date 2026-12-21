@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hbbfd129e4a.js">
+<body data-root="../../" data-search="search.hadddff6a75.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -239,7 +239,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Casino</h1><p class="page-meta">73 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Casino</h1><p class="page-meta">76 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="ICasinoPrizes.html"><span class="type-name">ICasinoPrizes</span><p>Grants casino item prizes into a player&#x27;s inventory.</p></a>
 <a class="type-item" href="ICasinoRandom.html"><span class="type-name">ICasinoRandom</span><p>The casino&#x27;s randomness.</p></a>
@@ -255,6 +255,7 @@
 <a class="type-item" href="CasinoData.html"><span class="type-name">CasinoData</span><p>Reads the extracted casino data.</p></a>
 <a class="type-item" href="CasinoLayout.html"><span class="type-name">CasinoLayout</span><p>The seat layouts the converter&#x27;s stools were placed on (tools/mapconvert casino.py), so each seat&#x27;s panel sits in front of its stool.</p></a>
 <a class="type-item" href="CasinoMachineStore.html"><span class="type-name">CasinoMachineStore</span><p>The persisted file of per-machine settings (host-only data).</p></a>
+<a class="type-item" href="CasinoModels.html"><span class="type-name">CasinoModels</span><p>The own casino set (tools/assets/casino_set, approved by the owner 2026-12-21), as the table code draws it: the model paths, the material group each denomination wears, the bodygroup choice of each…</p></a>
 <a class="type-item" href="CasinoOdds.html"><span class="type-name">CasinoOdds</span><p>/odds [preset id] (CityRP2): the published machine maths from the odds browser in CityRP2, as chat lines for the caller alone.</p></a>
 <a class="type-item" href="CasinoPads.html"><span class="type-name">CasinoPads</span><p>The pad rectangles of the in-world casino panels (pCasino&#x27;s GetCurrentPad bounds for blackjack, the same grid for Hold&#x27;em, strips on the roulette felt) and the ray maths that turns a player&#x27;s eye ray…</p></a>
 <a class="type-item" href="CasinoPayoutCaps.html"><span class="type-name">CasinoPayoutCaps</span><p>Builds every game&#x27;s CasinoGameCap from the casino data, the same data the game plays from.</p></a>
@@ -269,6 +270,7 @@
 <a class="type-item" href="JackpotRules.html"><span class="type-name">JackpotRules</span><p>Jackpot pot arithmetic (G1.2, G1.5, rule 19).</p></a>
 <a class="type-item" href="MysteryWheel.html"><span class="type-name">MysteryWheel</span><p>The Mystery Wheel: free spins only, never sold (G3, feature rule 3).</p></a>
 <a class="type-item" href="ReelMotion.html"><span class="type-name">ReelMotion</span><p>One reel drum&#x27;s motion.</p></a>
+<a class="type-item" href="RouletteBallMotion.html"><span class="type-name">RouletteBallMotion</span><p>The roulette ball&#x27;s roll for one spin, against the turning rotor: it runs round the back track the other way, slows, drops and comes to rest exactly in the host&#x27;s pocket, then rides the rotor.</p></a>
 <a class="type-item" href="RouletteFelt.html"><span class="type-name">RouletteFelt</span><p>The roulette table&#x27;s felt in table-local inches, as the drawn felt lays it out: which pad a spot is, where a pad&#x27;s chips sit, and how a pad&#x27;s public chips are packed.</p></a>
 <a class="type-item" href="RouletteRules.html"><span class="type-name">RouletteRules</span><p>European single-zero roulette (G5).</p></a>
 <a class="type-item" href="RouletteTable.html"><span class="type-name">RouletteTable</span><p>A roulette table&#x27;s round (G5).</p></a>
@@ -311,6 +313,7 @@
 <a class="type-item" href="WheelSegment.html"><span class="type-name">WheelSegment</span><p>One wheel segment.</p></a>
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
+<a class="type-item" href="CasinoDressing.html"><span class="type-name">CasinoDressing</span><p>A set piece&#x27;s intended place on a table (Dressing).</p></a>
 <a class="type-item" href="PadRect.html"><span class="type-name">PadRect</span><p>One button on an in-world casino panel, in pCasino&#x27;s panel units (x right, y up, the content sitting at y -11.7 to -0.4).</p></a>
 <a class="type-item" href="SeatSpot.html"><span class="type-name">SeatSpot</span><p>Where a seat&#x27;s panel and cards sit on a table, in the table model&#x27;s local inches (+X toward the players).</p></a>
 </div>

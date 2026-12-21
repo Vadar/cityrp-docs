@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RouletteTableComponent · CityRP Documentation</title>
-<meta name="description" content="Client half of RouletteTableComponent: the chip stacks every machine draws on the felt from the synced ChipsText (pCasino&#x27;s chip and plaque models, one denomination each, from its…">
+<meta name="description" content="Client half of RouletteTableComponent: the chip stacks every machine draws on the felt from the synced ChipsText (the own casino set&#x27;s chip and plaque models, one denomination…">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hbbfd129e4a.js">
+<body data-root="../../" data-search="search.hadddff6a75.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -238,7 +238,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Casino</a></div>
 <div class="page-header"><h1>RouletteTableComponent</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed partial class RouletteTableComponent</code></pre></div>
-<p>Client half of <a href="RouletteTableComponent.html"><code>RouletteTableComponent</code></a>: the chip stacks every machine draws on the felt from the synced <a href="#RouletteTableComponent.ChipsText"><code>ChipsText</code></a> (pCasino's chip and plaque models, one denomination each, from its chip breakdown), the chip step controls and round state drawn on the felt, and the control the camera aims at lit gold. Nothing here picks a pad for a bet: the host reads the player's own eye ray when E is pressed. [U: the felt's top is read as local z <a href="#RouletteTableComponent.FeltZ"><code>FeltZ</code></a> from the box collider; check a stack sits on the cloth in the editor.]</p>
+<p>Client half of <a href="RouletteTableComponent.html"><code>RouletteTableComponent</code></a>: the chip stacks every machine draws on the felt from the synced <a href="#RouletteTableComponent.ChipsText"><code>ChipsText</code></a> (the own casino set's chip and plaque models, one denomination each, from pCasino's chip breakdown), the wheel with its ball resting in the last number, the chip step controls and round state drawn on the felt, and the control the camera aims at lit gold. Nothing here picks a pad for a bet: the host reads the player's own eye ray when E is pressed. [U: the felt's top is read as local z <a href="#RouletteTableComponent.FeltZ"><code>FeltZ</code></a> from the box collider; check a stack sits on the cloth in the editor.]</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Casino/RouletteTableComponent.Client.cs</code>, <code>game/Code/CityRP/Systems/Casino/RouletteTableComponent.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="RouletteTableComponent.Round"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int Round</code><a class="anchor" href="#RouletteTableComponent.Round" aria-label="Link to this member">#</a></div><div class="member-body"><p>The round in play, counted from 1 at each server start.</p></div></div>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CasinoModels · CityRP Documentation</title>
+<meta name="description" content="The own casino set (tools/assets/casino_set, approved by the owner 2026-12-21), as the table code draws it: the model paths, the material group each denomination wears, the…">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.h3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.hadddff6a75.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#section-method">Methods (6)</a></li>
+<li><a href="#section-field">Fields (3)</a></li>
+<li><a href="#section-const">Constants (18)</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">31</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+<li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">75</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><strong>CityRP.Core.Casino</strong></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Clothing/index.html">CityRP.Core.Clothing</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Lockpick/index.html">CityRP.Core.Crime.Lockpick</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Laboratory/index.html">CityRP.Core.Laboratory</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Quests/index.html">CityRP.Core.Quests</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Replays/index.html">CityRP.Core.Replays</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Signs/index.html">CityRP.Core.Signs</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Accessories/index.html">CityRP.Systems.Accessories</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
+<li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Laboratory/index.html">CityRP.Systems.Laboratory</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Lockpick/index.html">CityRP.Systems.Lockpick</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Quests/index.html">CityRP.Systems.Quests</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Replays/index.html">CityRP.Systems.Replays</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Stats/index.html">CityRP.Systems.Stats</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-21 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Casino</a></div>
+<div class="page-header"><h1>CasinoModels</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public static class CasinoModels</code></pre></div>
+<p>The own casino set (tools/assets/casino_set, approved by the owner 2026-12-21), as the table code draws it: the model paths, the material group each denomination wears, the bodygroup choice of each card, and where the roulette pockets sit on the rotor model. The models are exported by <code>casino_export.py</code> in inches with +X the model's front and +Z up; the wheel's numbers are the art's (<code>design.WHEEL_ORDER</code>).</p>
+<p class="declared">Declared in <code>game/Code/Core/Casino/CasinoModels.cs</code></p>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="CasinoModels.ChipModel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string ChipModel(int type)</code><a class="anchor" href="#CasinoModels.ChipModel" aria-label="Link to this member">#</a></div><div class="member-body"><p>The model for a denomination.</p><h4>Parameters</h4><ul class="args"><li><code>type</code><span>The denomination index.</span></li></ul></div></div>
+<div class="member" id="CasinoModels.ChipGroup"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string ChipGroup(int type)</code><a class="anchor" href="#CasinoModels.ChipGroup" aria-label="Link to this member">#</a></div><div class="member-body"><p>The material group (and vmat name, no extension) a denomination wears on <a href="#CasinoModels.ChipModel"><code>ChipModel</code></a>. pCasino's converted names stay in <a href="CasinoChips.html#CasinoChips.MaterialName"><code>MaterialName</code></a>.</p><h4>Parameters</h4><ul class="args"><li><code>type</code><span>The denomination index; out of range reads as the smallest chip.</span></li></ul></div></div>
+<div class="member" id="CasinoModels.CardChoice"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int CardChoice(int rank, int suit)</code><a class="anchor" href="#CasinoModels.CardChoice" aria-label="Link to this member">#</a></div><div class="member-body"><p>The bodygroup choice of a card: the art's atlas order, spades, hearts, diamonds, clubs, ace to king.</p><h4>Parameters</h4><ul class="args"><li><code>rank</code><span>1 ace to 13 king; out of range is clamped.</span></li><li><code>suit</code><span>The game's suit index, 0 hearts, 1 diamonds, 2 clubs, 3 spades; any other value wraps.</span></li></ul></div></div>
+<div class="member" id="CasinoModels.PocketDegrees"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double PocketDegrees(int number)</code><a class="anchor" href="#CasinoModels.PocketDegrees" aria-label="Link to this member">#</a></div><div class="member-body"><p>The centre of a number's pocket on the rotor model, degrees anticlockwise from the model's +X seen from above (the zero at 180).</p><h4>Parameters</h4><ul class="args"><li><code>number</code><span>0 to 36; anything else reads as the zero.</span></li></ul></div></div>
+<div class="member" id="CasinoModels.DealerButtonSpot"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (double X, double Y) DealerButtonSpot(SeatSpot spot)</code><a class="anchor" href="#CasinoModels.DealerButtonSpot" aria-label="Link to this member">#</a></div><div class="member-body"><p>The dealer button's spot on a Hold'em table: on the felt in front of the dealer's seat, between the seat panel and the board.</p><h4>Parameters</h4><ul class="args"><li><code>spot</code><span>The dealer's seat.</span></li></ul></div></div>
+<div class="member" id="CasinoModels.LimitSignGroup"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string LimitSignGroup(string game)</code><a class="anchor" href="#CasinoModels.LimitSignGroup" aria-label="Link to this member">#</a></div><div class="member-body"><p>The limit sign's material group for a game, or null when the set has no sign for it.</p><h4>Parameters</h4><ul class="args"><li><code>game</code><span>The game name (<a href="CasinoRounds.html"><code>CasinoRounds</code></a>).</span></li></ul></div></div>
+</section>
+<section class="members"><h2 id="section-field">Fields</h2>
+<div class="member" id="CasinoModels.All"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlyList&lt;string&gt; All</code><a class="anchor" href="#CasinoModels.All" aria-label="Link to this member">#</a></div><div class="member-body"><p>Every model of the set.</p></div></div>
+<div class="member" id="CasinoModels.WheelOrder"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlyList&lt;int&gt; WheelOrder</code><a class="anchor" href="#CasinoModels.WheelOrder" aria-label="Link to this member">#</a></div><div class="member-body"><p>The rotor's pockets clockwise from the zero, seen from above: the European single-zero wheel.</p></div></div>
+<div class="member" id="CasinoModels.Dressing"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlyList&lt;CasinoDressing&gt; Dressing</code><a class="anchor" href="#CasinoModels.Dressing" aria-label="Link to this member">#</a></div><div class="member-body"><p>Set pieces with no drawing hook yet (data only, not drawn): where each would stand on its table, table-local inches with +X toward the players and yaw 0 facing them. Blackjack's converted pCasino table already bakes a dealer chip tray and a small card stack into its mesh (<code>blackjack_table.obj</code>), so the tray and shoe wait until those are cut out; the limit signs and the Hold'em deck box wait for an engine look at the spots. [U: every spot is unchecked in the engine.]</p></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="CasinoModels.Folder"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Folder</code><a class="anchor" href="#CasinoModels.Folder" aria-label="Link to this member">#</a></div><div class="member-body"><p>The set's folder under the assets root.</p></div></div>
+<div class="member" id="CasinoModels.Chip"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Chip</code><a class="anchor" href="#CasinoModels.Chip" aria-label="Link to this member">#</a></div><div class="member-body"><p>The clay chip (denominations 1 to 5,000), one material group per value.</p></div></div>
+<div class="member" id="CasinoModels.Plaque"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Plaque</code><a class="anchor" href="#CasinoModels.Plaque" aria-label="Link to this member">#</a></div><div class="member-body"><p>The plaque (25,000 and up), one material group per value.</p></div></div>
+<div class="member" id="CasinoModels.Card"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Card</code><a class="anchor" href="#CasinoModels.Card" aria-label="Link to this member">#</a></div><div class="member-body"><p>The playing card: one bodygroup choice per card, face up on +Z.</p></div></div>
+<div class="member" id="CasinoModels.CardStack"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string CardStack</code><a class="anchor" href="#CasinoModels.CardStack" aria-label="Link to this member">#</a></div><div class="member-body"><p>A face-down stack of 26 cards.</p></div></div>
+<div class="member" id="CasinoModels.DeckBox"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string DeckBox</code><a class="anchor" href="#CasinoModels.DeckBox" aria-label="Link to this member">#</a></div><div class="member-body"><p>The tuck box.</p></div></div>
+<div class="member" id="CasinoModels.RouletteWheel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string RouletteWheel</code><a class="anchor" href="#CasinoModels.RouletteWheel" aria-label="Link to this member">#</a></div><div class="member-body"><p>The roulette bowl and its diamonds; the rotor turns inside it about the model origin.</p></div></div>
+<div class="member" id="CasinoModels.RouletteRotor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string RouletteRotor</code><a class="anchor" href="#CasinoModels.RouletteRotor" aria-label="Link to this member">#</a></div><div class="member-body"><p>The roulette rotor with its frets and turret, sharing the bowl's origin.</p></div></div>
+<div class="member" id="CasinoModels.RouletteBall"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string RouletteBall</code><a class="anchor" href="#CasinoModels.RouletteBall" aria-label="Link to this member">#</a></div><div class="member-body"><p>The roulette ball, centred on its origin.</p></div></div>
+<div class="member" id="CasinoModels.DealerButton"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string DealerButton</code><a class="anchor" href="#CasinoModels.DealerButton" aria-label="Link to this member">#</a></div><div class="member-body"><p>The Hold'em dealer button.</p></div></div>
+<div class="member" id="CasinoModels.ChipTray"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ChipTray</code><a class="anchor" href="#CasinoModels.ChipTray" aria-label="Link to this member">#</a></div><div class="member-body"><p>The dealer's chip tray.</p></div></div>
+<div class="member" id="CasinoModels.CardShoe"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string CardShoe</code><a class="anchor" href="#CasinoModels.CardShoe" aria-label="Link to this member">#</a></div><div class="member-body"><p>The six-deck card shoe, its nose toward +X.</p></div></div>
+<div class="member" id="CasinoModels.LimitSign"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string LimitSign</code><a class="anchor" href="#CasinoModels.LimitSign" aria-label="Link to this member">#</a></div><div class="member-body"><p>The table-limit sign, one material group per game.</p></div></div>
+<div class="member" id="CasinoModels.CardBodyGroup"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string CardBodyGroup</code><a class="anchor" href="#CasinoModels.CardBodyGroup" aria-label="Link to this member">#</a></div><div class="member-body"><p>The card model's bodygroup.</p></div></div>
+<div class="member" id="CasinoModels.BallPocketRadius"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double BallPocketRadius</code><a class="anchor" href="#CasinoModels.BallPocketRadius" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the ball rests in a pocket: radius from the wheel axis, inches (226 mm).</p></div></div>
+<div class="member" id="CasinoModels.BallPocketZ"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double BallPocketZ</code><a class="anchor" href="#CasinoModels.BallPocketZ" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the ball rests in a pocket: height of its centre above the bowl's foot, inches (41 mm floor plus the 19 mm ball's radius).</p></div></div>
+<div class="member" id="CasinoModels.BallTrackRadius"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double BallTrackRadius</code><a class="anchor" href="#CasinoModels.BallTrackRadius" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the ball rolls on the back track: radius, inches (379 mm).</p></div></div>
+<div class="member" id="CasinoModels.BallTrackZ"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double BallTrackZ</code><a class="anchor" href="#CasinoModels.BallTrackZ" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the ball rolls on the back track: height of its centre, inches (95 mm track plus the ball's radius).</p></div></div>
+</section>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
+</main>
+</div>
+<script src="../../site.h72a159c4b9.js"></script>
+</body>
+</html>
