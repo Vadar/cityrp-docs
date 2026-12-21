@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hd62498e5ba.js">
+<body data-root="../../" data-search="search.hf95c62e10b.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -239,7 +239,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Inventory</h1><p class="page-meta">39 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Inventory</h1><p class="page-meta">44 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IInventoryItems.html"><span class="type-name">IInventoryItems</span><p>What the inventory rules need to know about items.</p></a>
 </div>
@@ -256,10 +256,13 @@
 <a class="type-item" href="InventoryLoader.html"><span class="type-name">InventoryLoader</span><p>Builds an inventory from saved rows (cityrp.inventory.LoadInventory).</p></a>
 <a class="type-item" href="InventoryRules.html"><span class="type-name">InventoryRules</span><p>The inventory rules of cityrp.inventory (CityRP2), as pure host-side functions over a PlayerInventory.</p></a>
 <a class="type-item" href="ItemGiveRules.html"><span class="type-name">ItemGiveRules</span><p>Giving an item to the player you are looking at (CityRP2).</p></a>
+<a class="type-item" href="ItemIconReference.html"><span class="type-name">ItemIconReference</span><p>The picture references a tile draws besides a model or a vehicle (ticket fix-item-world-drops, bug 2 widened, coordinator 2026-12-21: the clothing and accessory tiles showed only the category glyph,…</p></a>
+<a class="type-item" href="ItemPreviewFraming.html"><span class="type-name">ItemPreviewFraming</span><p>How far the item picture camera stands from a model so the whole model fits the frame at every turn (item check 2026-12-21: fifteen food models, tall bottles and round cheeses, were cut off at the…</p></a>
 <a class="type-item" href="ItemTransfers.html"><span class="type-name">ItemTransfers</span><p>Whether a stack may leave its owner, before any other check (CityRP2).</p></a>
 <a class="type-item" href="PlayerInventory.html"><span class="type-name">PlayerInventory</span><p>One character&#x27;s stacks.</p></a>
 <a class="type-item" href="SlotIndexGlyphs.html"><span class="type-name">SlotIndexGlyphs</span><p>The inventory slot number drawn as cells: a solid block, one cell wider than its digits all round, with each digit knocked out of it in a three by five grid.</p></a>
 <a class="type-item" href="StaffGrantRules.html"><span class="type-name">StaffGrantRules</span><p>The validation of the staff give, take and refund menu (itemgrantmenu).</p></a>
+<a class="type-item" href="WorldItemRest.html"><span class="type-name">WorldItemRest</span><p>How a dropped or spawned item rests on the ground (ticket fix-item-world-drops, bug 3).</p></a>
 <a class="type-item" href="WorldItemRules.html"><span class="type-name">WorldItemRules</span><p>The rules and words of dropped stacks (CityRP2).</p></a>
 <a class="type-item" href="WorldStack.html"><span class="type-name">WorldStack</span><p>One dropped stack lying in the world (CityRP2): an item, its meta key, how many, and who dropped it.</p></a>
 </div>
@@ -271,6 +274,7 @@
 <a class="type-item" href="InventoryReader.html"><span class="type-name">InventoryReader</span><p>A request to read an inventory&#x27;s contents.</p></a>
 <a class="type-item" href="InventoryResult.html"><span class="type-name">InventoryResult</span><p>The outcome of one inventory action.</p></a>
 <a class="type-item" href="InventoryRow.html"><span class="type-name">InventoryRow</span><p>A saved inventory row as the backend returns it.</p></a>
+<a class="type-item" href="ItemIconReference.OutfitPiece.html"><span class="type-name">ItemIconReference.OutfitPiece</span><p>One piece of an outfit reference.</p></a>
 <a class="type-item" href="ItemMenuOption.html"><span class="type-name">ItemMenuOption</span><p>One button of the inventory item menu.</p></a>
 <a class="type-item" href="LoadedInventory.html"><span class="type-name">LoadedInventory</span><p>An inventory loaded from rows.</p></a>
 </div>
@@ -288,6 +292,7 @@
 <a class="type-item" href="InventoryReaderKind.html"><span class="type-name">InventoryReaderKind</span><p>Who is asking to see an inventory.</p></a>
 <a class="type-item" href="ReadPurpose.html"><span class="type-name">ReadPurpose</span><p>Why the contents are being read.</p></a>
 <a class="type-item" href="TransferKind.html"><span class="type-name">TransferKind</span><p>A way a stack leaves its owner&#x27;s hands.</p></a>
+<a class="type-item" href="WorldItemRest.Axis.html"><span class="type-name">WorldItemRest.Axis</span><p>The model&#x27;s own axis that points up once the item rests.</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
 </main>

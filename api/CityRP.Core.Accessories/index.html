@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hd62498e5ba.js">
+<body data-root="../../" data-search="search.hf95c62e10b.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -237,13 +237,15 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Accessories</h1><p class="page-meta">20 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Accessories</h1><p class="page-meta">25 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="AccessoryCatalog.html"><span class="type-name">AccessoryCatalog</span><p>The accessory definitions, the items that wear them and the job blacklist, from data/accessories/definitions.json (extracted from CityRP2 CityRP2 by…</p></a>
 <a class="type-item" href="AccessoryEditor.html"><span class="type-name">AccessoryEditor</span><p>Who may save accessory offsets in the accessory editor (owner 2026-12-11: admins and developers only).</p></a>
 <a class="type-item" href="AccessoryLimits.html"><span class="type-name">AccessoryLimits</span><p>Bounds on a worn set, its rows and its stored text.</p></a>
 <a class="type-item" href="AccessoryOffsetRules.html"><span class="type-name">AccessoryOffsetRules</span><p>The staff offset editor&#x27;s arguments (owner 2026-12-11: one offset set per accessory on the one rig, saved by admins and developers).</p></a>
 <a class="type-item" href="AccessoryPublicText.html"><span class="type-name">AccessoryPublicText</span><p>The synced public list as text: id:skin per shown row, comma-joined (core PublicList, nothing else).</p></a>
+<a class="type-item" href="BodygroupCatalog.html"><span class="type-name">BodygroupCatalog</span><p>Builds the bodygroup items (CityRP2) as accessories worn through their approved native-map piece (data/accessories/native-map.json rows of file…</p></a>
+<a class="type-item" href="BodygroupFit.html"><span class="type-name">BodygroupFit</span><p>The CityRP2 player models a bodygroup item works on (CityRP2), translated to the port&#x27;s checks: a job that lists one of the models for the player&#x27;s gender while its…</p></a>
 <a class="type-item" href="ClothingClashRule.html"><span class="type-name">ClothingClashRule</span><p>The clothing one accessory refuses, by slot or by piece id (owner 2026-12-16: a per-accessory clothing clash list, checked both ways).</p></a>
 <a class="type-item" href="NativeClothingMap.html"><span class="type-name">NativeClothingMap</span><p>The native engine clothing an accessory item wears instead of a bone-attached model (data/accessories/native-map.json, research 2026-12-16 section 5, route 1).</p></a>
 <a class="type-item" href="SuitBadgeWatch.html"><span class="type-name">SuitBadgeWatch</span><p>Tells the host&#x27;s once-a-second look when a wearer&#x27;s badge needs working out again: only when the saved look text, job, pass, prisoner outfit or life changes, so a full look parse and inventory read…</p></a>
@@ -256,6 +258,9 @@
 <a class="type-item" href="AccessoryItem.html"><span class="type-name">AccessoryItem</span><p>An inventory item that wears an accessory: CityRP2 CityRP2.</p></a>
 <a class="type-item" href="AccessoryOffset.html"><span class="type-name">AccessoryOffset</span><p>Where one accessory sits relative to its human bone (written by the staff offset editor).</p></a>
 <a class="type-item" href="AccessoryVariant.html"><span class="type-name">AccessoryVariant</span><p>One colour or style an accessory item is sold in (SetSkinVariants).</p></a>
+<a class="type-item" href="BodygroupSet.html"><span class="type-name">BodygroupSet</span><p>The bodygroup items as accessories: the wearable ones, and why each other one is refused.</p></a>
+<a class="type-item" href="BodygroupWear.html"><span class="type-name">BodygroupWear</span><p>How a CityRP2 bodygroup item is worn: its lines (CityRP2), where it fits, and whether it replaces the item on its bodygroup.</p></a>
+<a class="type-item" href="FitFacts.html"><span class="type-name">FitFacts</span><p>What the host knows about a player&#x27;s look when a bodygroup item is worn or kept on.</p></a>
 <a class="type-item" href="JobAccessoryRule.html"><span class="type-name">JobAccessoryRule</span><p>What a job takes off while it is worked (owner 2026-12-11): accessory ids and types.</p></a>
 <a class="type-item" href="PublicAccessory.html"><span class="type-name">PublicAccessory</span><p>What everyone sees of one worn accessory.</p></a>
 <a class="type-item" href="WornAccessory.html"><span class="type-name">WornAccessory</span><p>One row of a character&#x27;s set: what is worn, from which item and colour, and whether it is held back.</p></a>
