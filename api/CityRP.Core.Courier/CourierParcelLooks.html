@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.he41fd8584e.js">
+<body data-root="../../" data-search="search.h17ad5d42b7.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-method">Methods (1)</a></li>
-<li><a href="#section-const">Constants (2)</a></li>
+<li><a href="#section-const">Constants (3)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -238,7 +238,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Courier</a></div>
 <div class="page-header"><h1>CourierParcelLooks</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public static class CourierParcelLooks</code></pre></div>
-<p>What each parcel model of the branch's courier config (CityRP2) draws here, from the art the owner approved on 20 Dec: the Facepunch cardboard box for every box and, until an envelope pick is approved, the envelope; the batch 2 Sketchfab gift box (Multipainkiller_Studio, CC BY) for the Christmas gift boxes.</p>
+<p>What each parcel model of the branch's courier config (CityRP2) draws here, from the art the owner approved on 20 Dec: the Facepunch cardboard box for every box; the batch 2 Sketchfab gift box (Multipainkiller_Studio, CC BY) for the Christmas gift boxes; and, from 21 Dec, the SixGames envelope (card <code>uncarded-r1:courier_envelope</code>, pick #2, CC BY) for the envelope.</p>
 <p class="declared">Declared in <code>game/Code/Core/Courier/CourierParcelLooks.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="CourierParcelLooks.For"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static CourierParcelLook For(string branchModel)</code><a class="anchor" href="#CourierParcelLooks.For" aria-label="Link to this member">#</a></div><div class="member-body"><p>The look for a parcel model the courier service chose.</p><h4>Parameters</h4><ul class="args"><li><code>branchModel</code><span>The branch's model path, or null.</span></li></ul><h4>Returns</h4><p>The look; the box for anything unknown.</p></div></div>
@@ -246,6 +246,7 @@
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="CourierParcelLooks.Box"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Box</code><a class="anchor" href="#CourierParcelLooks.Box" aria-label="Link to this member">#</a></div><div class="member-body"><p>The cardboard box (card <code>D-other-gameplay-art:courier_box</code>).</p></div></div>
 <div class="member" id="CourierParcelLooks.Gift"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Gift</code><a class="anchor" href="#CourierParcelLooks.Gift" aria-label="Link to this member">#</a></div><div class="member-body"><p>The gift box (card <code>sketchfab:D-other-gameplay-art:courier_gift</code>, pick #2).</p></div></div>
+<div class="member" id="CourierParcelLooks.Envelope"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Envelope</code><a class="anchor" href="#CourierParcelLooks.Envelope" aria-label="Link to this member">#</a></div><div class="member-body"><p>The envelope (card <code>uncarded-r1:courier_envelope</code>, pick #2), converted at the CityRP2 envelope's 25 cm.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
 </main>
