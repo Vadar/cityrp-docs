@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hadddff6a75.js">
+<body data-root="../../" data-search="search.he41fd8584e.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -65,7 +65,7 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">31</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">32</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
@@ -237,7 +237,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Maintenance</a></div>
 <div class="page-header"><h1>MaintenanceJobComponent</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class MaintenanceJobComponent : Component, Component.IPressable</code></pre></div>
-<p>The object a job shows in the world (a rockfall's rocks, a leak's spot, the spark point of a broken appliance), spawned and removed by the host. Its type and label are public and synced from the host; pressing it only names the tool it needs (CityRP2), the repair itself is the tool's press. On a client it draws the job's look (<a href="MaintenanceFx.html"><code>MaintenanceFx</code></a>): a leak's spray, drips or cloud, an electrical fault's sparks every <a href="MaintenanceFx.html#MaintenanceFx.SparkEverySeconds"><code>SparkEverySeconds</code></a>.</p>
+<p>The object a job shows in the world (a rockfall's rocks, a leak's spot, the spark point of a broken appliance), spawned and removed by the host. Its type and label are public and synced from the host; pressing it only names the tool it needs (CityRP2), the repair itself is the tool's press. On a client it draws the job's look (<a href="MaintenanceFx.html"><code>MaintenanceFx</code></a>): a leak's spray (or the engine splash every <a href="MaintenanceFx.html#MaintenanceFx.SplashEverySeconds"><code>SplashEverySeconds</code></a>), drips or cloud, an electrical fault's sparks every <a href="MaintenanceFx.html#MaintenanceFx.SparkEverySeconds"><code>SparkEverySeconds</code></a>.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Maintenance/MaintenanceJobComponent.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="MaintenanceJobComponent.Kind"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Kind</code><a class="anchor" href="#MaintenanceJobComponent.Kind" aria-label="Link to this member">#</a></div><div class="member-body"><p>The job type name ("Rockfall", "Water", "Electric").</p></div></div>

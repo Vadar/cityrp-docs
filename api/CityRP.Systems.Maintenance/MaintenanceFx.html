@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hadddff6a75.js">
+<body data-root="../../" data-search="search.he41fd8584e.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,9 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (2)</a></li>
-<li><a href="#section-const">Constants (1)</a></li>
+<li><a href="#section-property">Properties (1)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
+<li><a href="#section-const">Constants (4)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -66,7 +67,7 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">31</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">32</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
@@ -240,12 +241,19 @@
 <div class="sig"><pre><code>public static class MaintenanceFx</code></pre></div>
 <p>Client-only looks for maintenance jobs (CityRP2), built from the engine's own particle components and core particle textures through the fire system's <a href="../CityRP.Systems.Fire/FireFx.html"><code>FireFx</code></a> builder: a water leak sprays, a petrol leak drips, a gas leak clouds, a broken appliance sparks every few seconds, a failed electrical repair sparks at the repairer and a burst pipe splashes. Nothing here is gameplay; a dedicated server draws nothing. Each emitter is local (<code>Never</code>) and small.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Maintenance/MaintenanceFx.cs</code></p>
+<section class="members"><h2 id="section-property">Properties</h2>
+<div class="member" id="MaintenanceFx.SplashLoads"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool SplashLoads</code><a class="anchor" href="#MaintenanceFx.SplashLoads" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the engine splash loads, so a water leak splashes every <a href="#MaintenanceFx.SplashEverySeconds"><code>SplashEverySeconds</code></a> instead of spraying.</p></div></div>
+</section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="MaintenanceFx.Leak"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static GameObject Leak(Scene scene, GameObject parent, string kind)</code><a class="anchor" href="#MaintenanceFx.Leak" aria-label="Link to this member">#</a></div><div class="member-body"><p>Builds the looping effect for a leak, under <code class="parameter">parent</code>; null for a kind that has none (rockfall, electric).</p><h4>Parameters</h4><ul class="args"><li><code>scene</code><span>The scene.</span></li><li><code>parent</code><span>The job's object.</span></li><li><code>kind</code><span>The job type's name ("Water", "Petrol", "Gas").</span></li></ul><h4>Returns</h4><p>The emitter's object, enabled, or null.</p></div></div>
 <div class="member" id="MaintenanceFx.Play"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void Play(Scene scene, OneShot kind, Vector3 at)</code><a class="anchor" href="#MaintenanceFx.Play" aria-label="Link to this member">#</a></div><div class="member-body"><p>Plays a one-shot effect at a point.</p><h4>Parameters</h4><ul class="args"><li><code>scene</code><span>The scene.</span></li><li><code>kind</code><span>The effect.</span></li><li><code>at</code><span>Where.</span></li></ul></div></div>
+<div class="member" id="MaintenanceFx.Splash"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void Splash(Scene scene, Vector3 at)</code><a class="anchor" href="#MaintenanceFx.Splash" aria-label="Link to this member">#</a></div><div class="member-body"><p>A water leak's splash at a point (the engine splash; nothing when it does not load or the point is far away).</p><h4>Parameters</h4><ul class="args"><li><code>scene</code><span>The scene.</span></li><li><code>at</code><span>Where.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="MaintenanceFx.SparkEverySeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float SparkEverySeconds</code><a class="anchor" href="#MaintenanceFx.SparkEverySeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between an electrical fault's spark bursts (CityRP2).</p></div></div>
+<div class="member" id="MaintenanceFx.SplashEverySeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float SplashEverySeconds</code><a class="anchor" href="#MaintenanceFx.SplashEverySeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between a water leak's splashes (CityRP2).</p></div></div>
+<div class="member" id="MaintenanceFx.SparksPrefab"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string SparksPrefab</code><a class="anchor" href="#MaintenanceFx.SparksPrefab" aria-label="Link to this member">#</a></div><div class="member-body"><p>The engine's spark burst (Facepunch's default content <code>particles/sparks_sparse.prefab</code>, copied unchanged; core textures only): GMod's <code>ManhackSparks</code> and <code>ElectricSpark</code> counterpart. When it does not load, the builder below draws the sparks instead.</p></div></div>
+<div class="member" id="MaintenanceFx.SplashPrefab"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string SplashPrefab</code><a class="anchor" href="#MaintenanceFx.SplashPrefab" aria-label="Link to this member">#</a></div><div class="member-body"><p>The engine's water splash (Facepunch Sandbox <code>entities/particles/emitter/fx_water_splash.prefab</code>, copied unchanged; core textures only): GMod's <code>WaterSplash</code> counterpart. When it does not load, a water leak keeps the builder's looping spray.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
 </main>

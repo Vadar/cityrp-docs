@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hadddff6a75.js">
+<body data-root="../../" data-search="search.he41fd8584e.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -69,7 +69,7 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">31</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">32</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
@@ -239,7 +239,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Vehicles</h1><p class="page-meta">231 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Vehicles</h1><p class="page-meta">236 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPlateItems.html"><span class="type-name">IPlateItems</span><p>Item meta schemas, for reading and writing the vin and plate fields.</p></a>
 <a class="type-item" href="IPlateRandom.html"><span class="type-name">IPlateRandom</span><p>Randomness for plates and VIN stamps, in CityRP2&#x27;s math.random(min, max) form.</p></a>
@@ -348,6 +348,9 @@
 <a class="type-item" href="VehicleWheels.html"><span class="type-name">VehicleWheels</span><p>The wheel sets the car menu sells (CityRP2).</p></a>
 <a class="type-item" href="Vin.html"><span class="type-name">Vin</span><p>Vehicle identification numbers.</p></a>
 <a class="type-item" href="WavLoop.html"><span class="type-name">WavLoop</span><p>A WAV file&#x27;s own loop region, as Source plays a looping sound: the first smpl loop, else from the first cue point to the end.</p></a>
+<a class="type-item" href="WheelClamp.html"><span class="type-name">WheelClamp</span><p>Numbers and rules of CityRP2&#x27;s wheel clamp (CityRP2).</p></a>
+<a class="type-item" href="WheelClampRegistry.html"><span class="type-name">WheelClampRegistry</span><p>Which cars wear a clamp and on which wheel: one per car, and a clamped car cannot be driven (ent_clamp&#x27;s VehicleMove hook).</p></a>
+<a class="type-item" href="WheelClampSession.html"><span class="type-name">WheelClampSession</span><p>One owner&#x27;s fit or removal in progress.</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="CarAssemblyData.html"><span class="type-name">CarAssemblyData</span><p>A converted car&#x27;s look: its parts and its chassis bounds.</p></a>
@@ -480,6 +483,8 @@
 <a class="type-item" href="TowRigKind.html"><span class="type-name">TowRigKind</span><p>Which rig a car carries.</p></a>
 <a class="type-item" href="TurnSignal.html"><span class="type-name">TurnSignal</span><p>The turn signal state Glide networks as TurnSignalState: 0 off, 1 left, 2 right, 3 hazards.</p></a>
 <a class="type-item" href="VehicleSub.html"><span class="type-name">VehicleSub</span><p>What /vehicle was asked to do.</p></a>
+<a class="type-item" href="WheelClampMode.html"><span class="type-name">WheelClampMode</span><p>Whether a clamp session fits a clamp or takes one off.</p></a>
+<a class="type-item" href="WheelClampProgress.html"><span class="type-name">WheelClampProgress</span><p>Where a clamp session stands.</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
 </main>

@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.h3dc52541f3.css">
 </head>
-<body data-root="" data-search="search.hadddff6a75.js">
+<body data-root="" data-search="search.he41fd8584e.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -25,7 +25,7 @@
 <li><a href="#IBuildingEvents">IBuildingEvents</a></li>
 <li><a href="#ISessionEvents">ISessionEvents</a></li>
 <li><a href="#IDupesEvents">IDupesEvents</a></li>
-<li><a href="#events">C# events (19)</a></li>
+<li><a href="#events">C# events (20)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -70,7 +70,7 @@
 <li><a href="topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Hooks</h2><span class="count">31</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Hooks</h2><span class="count">32</span></summary><ul class="nav-list">
 <li><strong>All hooks and events</strong></li>
 <li><a href="hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="hooks.html#IWorldEvents">IWorldEvents</a></li>
@@ -240,7 +240,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="index.html">Home</a> › API</div>
-<div class="page-header"><h1>Hooks and events</h1><p class="page-meta">31 hooks</p></div>
+<div class="page-header"><h1>Hooks and events</h1><p class="page-meta">32 hooks</p></div>
 <div class="prose"><p>A system reacts to something happening elsewhere by implementing a hook interface (an <code>ISceneEvent&lt;T&gt;</code> interface: the engine calls every component in the scene that implements it, through <code>Scene.RunEvent</code>), or by subscribing to a C# event on the system that raises it. Hook methods have empty default bodies, so a system implements only the ones it needs.</p></div>
 <section class="hook-group" id="IClanEvents"><h2><a href="api/CityRP.Core.Clans/IClanEvents.html">IClanEvents</a> <span class="badge badge-shared">Shared</span></h2><p class="declared">CityRP.Core.Clans</p><p>Where the clan service reports events and notices for players other than the caller.</p>
 <div class="member" id="IClanEvents.Raise"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">void Raise(ClanEvent clanEvent)</code><a class="anchor" href="#IClanEvents.Raise" aria-label="Link to this member">#</a></div><div class="member-body"><p>Raises a lifecycle event.</p><h4>Parameters</h4><ul class="args"><li><code>clanEvent</code><span>The event.</span></li></ul></div></div>
@@ -283,6 +283,7 @@
 <div class="member" id="PropertyService.Taken"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public event Action&lt;string, int&gt; Taken</code><a class="anchor" href="#PropertyService.Taken" aria-label="Link to this member">#</a></div><div class="member-body"><p class="declared">On <a href="api/CityRP.Core.Property/PropertyService.html"><code>CityRP.Core.Property.PropertyService</code></a></p><p>Raised when a property is given up: former owner id and main door (CityRP2).</p></div></div>
 <div class="member" id="event-CityRP.Core.Staff.StaffAdminTools.EspToggled"><div class="member-head"><span class="badge badge-server">Server</span><code class="member-sig">public event Action EspToggled</code><a class="anchor" href="#event-CityRP.Core.Staff.StaffAdminTools.EspToggled" aria-label="Link to this member">#</a></div><div class="member-body"><p class="declared">On <code>CityRP.Core.Staff.StaffAdminTools</code></p><p>Raised after a staff member flips an <code>!esp</code> toggle, so the host can save them.</p></div></div>
 <div class="member" id="HostDataSystem.Arrived"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public event Action&lt;string&gt; Arrived</code><a class="anchor" href="#HostDataSystem.Arrived" aria-label="Link to this member">#</a></div><div class="member-body"><p class="declared">On <a href="api/CityRP.Systems.HostData/HostDataSystem.html"><code>CityRP.Systems.HostData.HostDataSystem</code></a></p><p>Raised on a joined client when a requested path arrives from the host (or is reported missing); the argument is the path.</p></div></div>
+<div class="member" id="IdTerminalEndpoints.TerminalSideOpened"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public event Action&lt;Panel&gt; TerminalSideOpened</code><a class="anchor" href="#IdTerminalEndpoints.TerminalSideOpened" aria-label="Link to this member">#</a></div><div class="member-body"><p class="declared">On <a href="api/CityRP.Systems.Jobs/IdTerminalEndpoints.html"><code>CityRP.Systems.Jobs.IdTerminalEndpoints</code></a></p><p>Raised on the client when a roster sheet opens with its empty side column.</p></div></div>
 <div class="member" id="RadioSystem.DataArrived"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public event Action DataArrived</code><a class="anchor" href="#RadioSystem.DataArrived" aria-label="Link to this member">#</a></div><div class="member-body"><p class="declared">On <a href="api/CityRP.Systems.Radio/RadioSystem.html"><code>CityRP.Systems.Radio.RadioSystem</code></a></p><p>Raised on a joined client when a station file arrives from the host, so an open tuner can redraw.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>

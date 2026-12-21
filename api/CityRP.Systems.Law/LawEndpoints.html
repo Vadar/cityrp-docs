@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LawEndpoints · CityRP Documentation</title>
-<meta name="description" content="Every client-callable law method.">
+<meta name="description" content="Client half of the warrant delegation terminal (CityRP2): the warrant authority card in the identity terminal&#x27;s side column and the…">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hadddff6a75.js">
+<body data-root="../../" data-search="search.he41fd8584e.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,8 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-method">Methods (8)</a></li>
+<li><a href="#section-property">Properties (1)</a></li>
+<li><a href="#section-method">Methods (11)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -66,7 +67,7 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">31</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">32</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
@@ -237,11 +238,14 @@
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Law</a></div>
 <div class="page-header"><h1>LawEndpoints</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
-<div class="sig"><pre><code>public sealed partial class LawEndpoints : GameObjectSystem&lt;LawEndpoints&gt;</code></pre></div>
-<p>Every client-callable law method. Shells only: each hands <code>Caller</code> and its raw arguments to the server body.</p>
-<p class="declared">Declared in <code>game/Code/CityRP/Systems/Law/LawEndpoints.cs</code></p>
+<div class="sig"><pre><code>public sealed partial class LawEndpoints</code></pre></div>
+<p>Client half of the warrant delegation terminal (CityRP2): the warrant authority card in the identity terminal's side column and the delegate's accept or decline popup. Display only: every button sends a <code>Request...</code> call and the host decides.</p>
+<p class="declared">Declared in <code>game/Code/CityRP/Systems/Law/LawEndpoints.Client.cs</code>, <code>game/Code/CityRP/Systems/Law/LawEndpoints.cs</code></p>
 <section class="members"><h2 id="section-constructor">Constructors</h2>
 <div class="member" id="LawEndpoints.LawEndpoints"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public LawEndpoints(Scene scene)</code><a class="anchor" href="#LawEndpoints.LawEndpoints" aria-label="Link to this member">#</a></div><div class="member-body"><p>Created by the engine for each scene.</p><h4>Parameters</h4><ul class="args"><li><code>scene</code><span>The scene.</span></li></ul></div></div>
+</section>
+<section class="members"><h2 id="section-property">Properties</h2>
+<div class="member" id="LawEndpoints.DelegationTerminal"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public Guid DelegationTerminal</code><a class="anchor" href="#LawEndpoints.DelegationTerminal" aria-label="Link to this member">#</a></div><div class="member-body"><p>The identity terminal the local player last pressed (client only, never synced); the card's buttons name it to the host, which checks reach again.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="LawEndpoints.RequestWarrant"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestWarrant(Guid target, string warrantClass, float minutes, string reason)</code><a class="anchor" href="#LawEndpoints.RequestWarrant" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to warrant a player (<code>/warrant</code>).</p><h4>Parameters</h4><ul class="args"><li><code>target</code><span>The target's connection id.</span></li><li><code>warrantClass</code><span><code>search</code>, <code>arrest</code> or <code>bolo</code>.</span></li><li><code>minutes</code><span>Sentence minutes for an arrest warrant; 0 for the default.</span></li><li><code>reason</code><span>The reason.</span></li></ul></div></div>
@@ -252,6 +256,9 @@
 <div class="member" id="LawEndpoints.RequestArrest"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestArrest(Guid target)</code><a class="anchor" href="#LawEndpoints.RequestArrest" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to arrest a restrained player with the jail stick the caller holds.</p><h4>Parameters</h4><ul class="args"><li><code>target</code><span>The target's connection id.</span></li></ul></div></div>
 <div class="member" id="LawEndpoints.RequestUnarrest"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestUnarrest(Guid target)</code><a class="anchor" href="#LawEndpoints.RequestUnarrest" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to release another player from arrest (<code>PlayerCanUnarrest</code>: law enforcement, Rebel Leader, Mafia Boss).</p><h4>Parameters</h4><ul class="args"><li><code>target</code><span>The prisoner's connection id.</span></li></ul></div></div>
 <div class="member" id="LawEndpoints.RequestJailAlarm"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestJailAlarm()</code><a class="anchor" href="#LawEndpoints.RequestJailAlarm" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to press the jail control panel's alarm button: sounds the jail alarm, or silences it (playtest 2026-11-19c MP6).</p></div></div>
+<div class="member" id="LawEndpoints.RequestDelegationState"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestDelegationState(Guid terminal)</code><a class="anchor" href="#LawEndpoints.RequestDelegationState" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host for the caller's warrant delegation sidebar at an identity terminal.</p><h4>Parameters</h4><ul class="args"><li><code>terminal</code><span>The terminal object.</span></li></ul></div></div>
+<div class="member" id="LawEndpoints.RequestDelegationAct"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestDelegationAct(Guid terminal, int action, int argument)</code><a class="anchor" href="#LawEndpoints.RequestDelegationAct" aria-label="Link to this member">#</a></div><div class="member-body"><p>Presses a sidebar button.</p><h4>Parameters</h4><ul class="args"><li><code>terminal</code><span>The terminal object.</span></li><li><code>action</code><span>The action number (1 to 7).</span></li><li><code>argument</code><span>A user id for a sub-delegation; 0 otherwise.</span></li></ul></div></div>
+<div class="member" id="LawEndpoints.RequestDelegationRespond"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestDelegationRespond(bool accepted)</code><a class="anchor" href="#LawEndpoints.RequestDelegationRespond" aria-label="Link to this member">#</a></div><div class="member-body"><p>Answers a pending delegation request.</p><h4>Parameters</h4><ul class="args"><li><code>accepted</code><span>Accept or decline.</span></li></ul></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
 </main>
