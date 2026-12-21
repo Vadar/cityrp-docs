@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ClothingTint · CityRP Documentation</title>
-<meta name="description" content="Tints a player&#x27;s recoloured clothing items (clothing groups, the owner 2026-12-19: one colour per CityRP2 look).">
+<meta name="description" content="Tints a player&#x27;s recoloured clothing items (clothing groups, the owner 2026-12-19: one colour per CityRP2 look) and worn accessories&#x27; native pieces (native-map tint, ticket…">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7b3e90ec97.js">
+<body data-root="../../" data-search="search.hbbfd129e4a.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -237,7 +237,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Characters</a></div>
 <div class="page-header"><h1>ClothingTint</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class ClothingTint : Component</code></pre></div>
-<p>Tints a player's recoloured clothing items (clothing groups, the owner 2026-12-19: one colour per CityRP2 look). The host works the tints out from item data and the items the player holds (core <a href="../CityRP.Core.Clothing/ItemOnlyClothing.html#ItemOnlyClothing.Colours"><code>Colours</code></a>) and sets <a href="#ClothingTint.Packed"><code>Packed</code></a>; every peer unpacks it with limits and tints the clothing renderers whose model is the piece's (<code>Tint</code>, as the staff look tint does). A client never sets a tint.</p>
+<p>Tints a player's recoloured clothing items (clothing groups, the owner 2026-12-19: one colour per CityRP2 look) and worn accessories' native pieces (native-map <code>tint</code>, ticket D-model-tint). The host works the tints out from item data and the items the player holds (core <a href="../CityRP.Core.Clothing/ItemOnlyClothing.html#ItemOnlyClothing.Colours"><code>Colours</code></a>, <code>NativeClothingMap.TintOf</code>) and sets <a href="#ClothingTint.Packed"><code>Packed</code></a>; every peer unpacks it with limits and tints the clothing renderers whose model is the piece's (<code>Tint</code>, as the staff look tint does). A client never sets a tint.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Characters/ClothingTint.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="ClothingTint.Packed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Packed</code><a class="anchor" href="#ClothingTint.Packed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Piece tints, <code>piece=#rrggbb;...</code> (<a href="../CityRP.Core.Clothing/ClothingColours.html"><code>ClothingColours</code></a>), set by the host; empty tints nothing.</p></div></div>

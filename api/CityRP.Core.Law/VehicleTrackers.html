@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7b3e90ec97.js">
+<body data-root="../../" data-search="search.hbbfd129e4a.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (2)</a></li>
-<li><a href="#section-method">Methods (6)</a></li>
+<li><a href="#section-method">Methods (7)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -247,6 +247,7 @@
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="VehicleTrackers.Press"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Press(string officerId, double now)</code><a class="anchor" href="#VehicleTrackers.Press" aria-label="Link to this member">#</a></div><div class="member-body"><p>Takes a press of the tool, at most one a second per officer.</p><h4>Parameters</h4><ul class="args"><li><code>officerId</code><span>The officer.</span></li><li><code>now</code><span>Host seconds.</span></li></ul><h4>Returns</h4><p>False when too soon after the last.</p></div></div>
 <div class="member" id="VehicleTrackers.Attach"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void Attach(string officerId, string vehicleId)</code><a class="anchor" href="#VehicleTrackers.Attach" aria-label="Link to this member">#</a></div><div class="member-body"><p>Fits the officer's tracker to a vehicle, moving it from any other.</p><h4>Parameters</h4><ul class="args"><li><code>officerId</code><span>The officer.</span></li><li><code>vehicleId</code><span>The vehicle.</span></li></ul></div></div>
+<div class="member" id="VehicleTrackers.Damage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Damage(string officerId, double amount)</code><a class="anchor" href="#VehicleTrackers.Damage" aria-label="Link to this member">#</a></div><div class="member-body"><p>Damages the officer's tracker. It is destroyed only once its health drops below zero, as <code>ent_tracker</code>'s <code>OnTakeDamage</code> (CityRP2); a negative or non-finite amount does nothing.</p><h4>Parameters</h4><ul class="args"><li><code>officerId</code><span>The officer whose tracker is hit.</span></li><li><code>amount</code><span>The damage.</span></li></ul><h4>Returns</h4><p>True when this hit destroyed it (it is then no longer fitted).</p></div></div>
 <div class="member" id="VehicleTrackers.Of"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Of(string officerId)</code><a class="anchor" href="#VehicleTrackers.Of" aria-label="Link to this member">#</a></div><div class="member-body"><p>The vehicle the officer's tracker is on, or null.</p><h4>Parameters</h4><ul class="args"><li><code>officerId</code><span>The officer.</span></li></ul><h4>Returns</h4><p>The vehicle id, or null.</p></div></div>
 <div class="member" id="VehicleTrackers.Remove"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Remove(string officerId)</code><a class="anchor" href="#VehicleTrackers.Remove" aria-label="Link to this member">#</a></div><div class="member-body"><p>Takes the officer's tracker off.</p><h4>Parameters</h4><ul class="args"><li><code>officerId</code><span>The officer.</span></li></ul><h4>Returns</h4><p>False when they had none.</p></div></div>
 <div class="member" id="VehicleTrackers.VehicleGone"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;string&gt; VehicleGone(string vehicleId)</code><a class="anchor" href="#VehicleTrackers.VehicleGone" aria-label="Link to this member">#</a></div><div class="member-body"><p>Drops every tracker on a vehicle that is gone.</p><h4>Parameters</h4><ul class="args"><li><code>vehicleId</code><span>The vehicle.</span></li></ul><h4>Returns</h4><p>The officers who lost theirs, in ordinal order.</p></div></div>
