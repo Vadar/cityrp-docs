@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h17ad5d42b7.js">
+<body data-root="../../" data-search="search.hd62498e5ba.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -239,7 +239,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Vehicles</h1><p class="page-meta">236 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Vehicles</h1><p class="page-meta">244 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPlateItems.html"><span class="type-name">IPlateItems</span><p>Item meta schemas, for reading and writing the vin and plate fields.</p></a>
 <a class="type-item" href="IPlateRandom.html"><span class="type-name">IPlateRandom</span><p>Randomness for plates and VIN stamps, in CityRP2&#x27;s math.random(min, max) form.</p></a>
@@ -249,6 +249,9 @@
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="BenchPlateau.html"><span class="type-name">BenchPlateau</span><p>The bench&#x27;s top-speed rule (CityRP2).</p></a>
 <a class="type-item" href="BikeHelmet.html"><span class="type-name">BikeHelmet</span><p>The Bike Helmet&#x27;s shared facts (CityRP2): the item, the reach and timing of the right-click hold that puts it on or takes it off, and…</p></a>
+<a class="type-item" href="BootAim.html"><span class="type-name">BootAim</span><p>Where on a car plain E opens the boot (owner 2026-12-19: plain E at the back of the car opens the trunk lid and the boot together).</p></a>
+<a class="type-item" href="BootRules.html"><span class="type-name">BootRules</span><p>Car boot storage rules.</p></a>
+<a class="type-item" href="BootView.html"><span class="type-name">BootView</span><p>The boot sheet&#x27;s wire text (ticket E-vehicle-boot step 5).</p></a>
 <a class="type-item" href="CarAssemblyPack.html"><span class="type-name">CarAssemblyPack</span><p>A converted car&#x27;s assembly as the host sends it to a client (UI7b).</p></a>
 <a class="type-item" href="CarPaint.html"><span class="type-name">CarPaint</span><p>CityRP2&#x27;s paint zones (CityRP2): a driver inside Radius of a map&#x27;s zone steps the car through its skins with fl_paint_prev / fl_paint_next (:111, :114).</p></a>
 <a class="type-item" href="ChargerDisplay.html"><span class="type-name">ChargerDisplay</span><p>The screen&#x27;s figures (lane EV2).</p></a>
@@ -353,6 +356,9 @@
 <a class="type-item" href="WheelClampSession.html"><span class="type-name">WheelClampSession</span><p>One owner&#x27;s fit or removal in progress.</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
+<a class="type-item" href="BootOpenState.html"><span class="type-name">BootOpenState</span><p>The host&#x27;s facts when a player asks to open a boot.</p></a>
+<a class="type-item" href="BootViewModel.html"><span class="type-name">BootViewModel</span><p>What the boot sheet shows: the space meter, the boot&#x27;s stacks and the player&#x27;s own stacks that may go in.</p></a>
+<a class="type-item" href="BootViewRow.html"><span class="type-name">BootViewRow</span><p>One stack on the boot sheet.</p></a>
 <a class="type-item" href="CarAssemblyData.html"><span class="type-name">CarAssemblyData</span><p>A converted car&#x27;s look: its parts and its chassis bounds.</p></a>
 <a class="type-item" href="CarAssemblyPart.html"><span class="type-name">CarAssemblyPart</span><p>One placed part of a converted car: its model path, its pose under the car&#x27;s origin and its factory tint.</p></a>
 <a class="type-item" href="CarMenuFacts.html"><span class="type-name">CarMenuFacts</span><p>What the host reads before anyone works on a car from the F5 car menu.</p></a>
@@ -447,6 +453,8 @@
 <a class="type-item" href="WavLoop.Region.html"><span class="type-name">WavLoop.Region</span><p>A loop region in sample frames, with the file&#x27;s length and rate.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
+<a class="type-item" href="BootClass.html"><span class="type-name">BootClass</span><p>A car&#x27;s boot class: how much it holds (ticket E-vehicle-boot rule 1).</p></a>
+<a class="type-item" href="BootRefusal.html"><span class="type-name">BootRefusal</span><p>Why a boot may not be opened.</p></a>
 <a class="type-item" href="CarMenuPurchase.html"><span class="type-name">CarMenuPurchase</span><p>What a car menu request buys or changes.</p></a>
 <a class="type-item" href="ChargerPhase.html"><span class="type-name">ChargerPhase</span><p>What a Lodestar post&#x27;s screen shows to one viewer.</p></a>
 <a class="type-item" href="ChargerPostStatus.html"><span class="type-name">ChargerPostStatus</span><p>What every player may know about a post (S5: no car, plate, balance or cost).</p></a>
