@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hf95c62e10b.js">
+<body data-root="../../" data-search="search.h22a77dd9a1.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (2)</a></li>
+<li><a href="#section-property">Properties (4)</a></li>
 <li><a href="#section-method">Methods (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -242,6 +242,8 @@
 <p class="declared">Declared in <code>game/Code/Core/Accessories/AccessoryDefinition.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="AccessoryDefinition.Type"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Type</code><a class="anchor" href="#AccessoryDefinition.Type" aria-label="Link to this member">#</a></div><div class="member-body"><p>The main type (<code>Type</code>), which the jail rule reads, or null.</p></div></div>
+<div class="member" id="AccessoryDefinition.Tint"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Content.ModelTint? Tint</code><a class="anchor" href="#AccessoryDefinition.Tint" aria-label="Link to this member">#</a></div><div class="member-body"><p>A static colour clients put on the drawn model (definitions <code>tint</code>, <code>#rrggbb</code>), or null for the model's own colours: one reflective strip model drawn in each CityRP2 strip colour (ticket fix-bodygroup-items-2). A malformed value is dropped.</p></div></div>
+<div class="member" id="AccessoryDefinition.BodyFrame"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool BodyFrame</code><a class="anchor" href="#AccessoryDefinition.BodyFrame" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the accessory's offset is in the body frame of the bind pose (definitions <code>offsetFrame</code> <code>body</code>: +X forward, +Y left, +Z up, from the bone's bind position) rather than the bone's own frame; clients turn it into the bone's frame with the bone's bind rotation. The drawn bodygroup looks use it, so offsets computed from CityRP2's meshes need no bone axes (ticket fix-bodygroup-items-2).</p></div></div>
 <div class="member" id="AccessoryDefinition.IsDrawn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool IsDrawn</code><a class="anchor" href="#AccessoryDefinition.IsDrawn" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether clients draw the accessory as a model on its bone: a project <code>.vmdl</code> (own art, such as the FBI badge) or a Workshop cloud ident (such as <code>a3d.cigarette</code>, loaded through the shipped cloud table). A CityRP2 <code>.mdl</code> path is not drawn.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>

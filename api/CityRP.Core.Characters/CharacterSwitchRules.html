@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hf95c62e10b.js">
+<body data-root="../../" data-search="search.h22a77dd9a1.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -238,7 +238,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Characters</a></div>
 <div class="page-header"><h1>CharacterSwitchRules</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public static class CharacterSwitchRules</code></pre></div>
-<p>Gates and channel rules for switching character in session. Ported from CityRP2 lite_character: [V] CityRP2 (lockout 600 s), :57 (channel 10 s), :60 (move tolerance 8 units); CityRP2 BeginActivation order: lockout :810, dead :815, AFK :820, jail :824, tied/cuffed :828; channel cancel poll (:855-865: dead/jail/tied/AFK "You can no longer do this.", moved past tolerance "You moved."). Damage cancel, Warranted, KnockedOut, InVehicle and TimedAction are port additions; CityRP2 cancels on death only.</p>
+<p>Gates and channel rules for switching character in session. Ported from CityRP2 lite_character: [V] CityRP2 (lockout 600 s), :57 (channel 10 s), :60 (move tolerance 8 units); CityRP2 BeginActivation order: lockout :810, dead :815, AFK :820, jail :824, tied/cuffed :828; channel cancel poll (:855-865: dead/jail/tied/AFK "You can no longer do this.", moved past tolerance "You moved."). Damage cancel, Warranted, KnockedOut, Tranquillised, InVehicle and TimedAction are port additions; CityRP2 cancels on death only. Tranquillised closes the five seconds between a dart and its knockout (security review 2026-12-21), with CityRP2's words for its own <code>_Pretranq</code> block (CityRP2).</p>
 <p class="declared">Declared in <code>game/Code/Core/Characters/CharacterSwitchRules.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="CharacterSwitchRules.IsValidTargetSlot"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsValidTargetSlot(int current, int target)</code><a class="anchor" href="#CharacterSwitchRules.IsValidTargetSlot" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the target is a usable slot other than the current one.</p><h4>Parameters</h4><ul class="args"><li><code>current</code><span>The slot in use.</span></li><li><code>target</code><span>The slot asked for.</span></li></ul><h4>Returns</h4><p>True when valid and different.</p></div></div>
