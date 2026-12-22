@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hc4b7d72865.js">
+<body data-root="../../" data-search="search.h7dc838b96f.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (5)</a></li>
-<li><a href="#section-method">Methods (9)</a></li>
+<li><a href="#section-property">Properties (6)</a></li>
+<li><a href="#section-method">Methods (10)</a></li>
 <li><a href="#section-const">Constants (3)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -246,12 +246,14 @@
 <p class="declared">Declared in <code>game/Code/Core/Content/NativeModelMap.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="NativeModelMap.Empty"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static NativeModelMap Empty</code><a class="anchor" href="#NativeModelMap.Empty" aria-label="Link to this member">#</a></div><div class="member-body"><p>An empty map: everything keeps its stand-in.</p></div></div>
+<div class="member" id="NativeModelMap.DropAsBoxItems"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyCollection&lt;string&gt; DropAsBoxItems</code><a class="anchor" href="#NativeModelMap.DropAsBoxItems" aria-label="Link to this member">#</a></div><div class="member-body"><p>Every item id that drops as the generic item box.</p></div></div>
 <div class="member" id="NativeModelMap.Refused"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;string&gt; Refused</code><a class="anchor" href="#NativeModelMap.Refused" aria-label="Link to this member">#</a></div><div class="member-body"><p>Entries the parser dropped, as <code>section.key</code>, for the load log.</p></div></div>
 <div class="member" id="NativeModelMap.ItemIds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IEnumerable&lt;string&gt; ItemIds</code><a class="anchor" href="#NativeModelMap.ItemIds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Every item id with a model.</p></div></div>
 <div class="member" id="NativeModelMap.EntityClasses"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IEnumerable&lt;string&gt; EntityClasses</code><a class="anchor" href="#NativeModelMap.EntityClasses" aria-label="Link to this member">#</a></div><div class="member-body"><p>Every entity class with a model.</p></div></div>
 <div class="member" id="NativeModelMap.CloudIdents"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;string&gt; CloudIdents</code><a class="anchor" href="#NativeModelMap.CloudIdents" aria-label="Link to this member">#</a></div><div class="member-body"><p>Every distinct cloud ident the file names.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="NativeModelMap.DropsAsBox"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool DropsAsBox(string itemId)</code><a class="anchor" href="#NativeModelMap.DropsAsBox" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a dropped stack of the item draws the generic item box (<a href="#NativeModelMap.DefaultItemModel"><code>DefaultItemModel</code></a>) instead of its own model (the file's top-level <code>dropAsBox</code> list; the owner 22 Dec, item-check review: rings, nail varnish, the SWAT strips and patches, the life alert and the lock pick are too small to see or pick up on the floor). Its tile, preview and held or worn model keep the item's own art.</p><h4>Parameters</h4><ul class="args"><li><code>itemId</code><span>The item id, or null.</span></li></ul></div></div>
 <div class="member" id="NativeModelMap.Entity"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public NativeModel Entity(string entityClass)</code><a class="anchor" href="#NativeModelMap.Entity" aria-label="Link to this member">#</a></div><div class="member-body"><p>The model for a placed entity class, or null.</p><h4>Parameters</h4><ul class="args"><li><code>entityClass</code><span>The CityRP2 class, for example <code>cityrp_govlocker</code>.</span></li></ul></div></div>
 <div class="member" id="NativeModelMap.Item"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public NativeModel Item(string itemId)</code><a class="anchor" href="#NativeModelMap.Item" aria-label="Link to this member">#</a></div><div class="member-body"><p>The model for an item id, or null.</p><h4>Parameters</h4><ul class="args"><li><code>itemId</code><span>The item id.</span></li></ul></div></div>
 <div class="member" id="NativeModelMap.IsCloudIdent"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsCloudIdent(string reference)</code><a class="anchor" href="#NativeModelMap.IsCloudIdent" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a reference is a Workshop cloud ident: <code>org.name</code>, lower case letters, digits and underscores, each part at most 64 characters, no version pin, and a name part that is not a model file extension (<code>gun.mdl</code> is a file, not a package).</p><h4>Parameters</h4><ul class="args"><li><code>reference</code><span>The reference, or null.</span></li></ul></div></div>

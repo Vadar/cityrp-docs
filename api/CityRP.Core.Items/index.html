@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hc4b7d72865.js">
+<body data-root="../../" data-search="search.h7dc838b96f.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -241,10 +241,12 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Items</h1><p class="page-meta">35 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Items</h1><p class="page-meta">40 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="CountedItems.html"><span class="type-name">CountedItems</span><p>Items held as one counted row per place instead of one serialised row per unit (ADR 0023, E-item-serials step 3b finding).</p></a>
 <a class="type-item" href="DecayDisplay.html"><span class="type-name">DecayDisplay</span><p>The owner&#x27;s view of the clock (ADR 0023 section 6, Display): a picture only; the host decides at its next touch.</p></a>
+<a class="type-item" href="DrugEffects.html"><span class="type-name">DrugEffects</span><p>Constants for the cocaine layers and the crafting-only rags (CityRP2).</p></a>
+<a class="type-item" href="DrugTimers.html"><span class="type-name">DrugTimers</span><p>Which timed drug effects are running: one timer per player and drug, restarted by a second dose.</p></a>
 <a class="type-item" href="ItemCatalog.html"><span class="type-name">ItemCatalog</span><p>Every item definition, loaded from the extracted data files.</p></a>
 <a class="type-item" href="ItemCategoryTable.html"><span class="type-name">ItemCategoryTable</span><p>Item id to category and sub-category, for the inventory&#x27;s grouping.</p></a>
 <a class="type-item" href="ItemDefinition.html"><span class="type-name">ItemDefinition</span><p>One item definition loaded from game/Assets/data/items.</p></a>
@@ -253,6 +255,8 @@
 <a class="type-item" href="ItemPriceLimits.html"><span class="type-name">ItemPriceLimits</span><p>The ceiling on any one price the data names (security review 2026-12-17): an item&#x27;s cost, a colour&#x27;s own cost, a world shop row&#x27;s price.</p></a>
 <a class="type-item" href="MetaField.html"><span class="type-name">MetaField</span><p>One field of an item&#x27;s meta schema (CityRPItemMetaField in CityRP2).</p></a>
 <a class="type-item" href="MetaValues.html"><span class="type-name">MetaValues</span><p>A typed, immutable view of one stack&#x27;s meta ((redacted)) over ItemMeta&#x27;s canonical key: reads return the field&#x27;s declared type, and writes are checked against the item&#x27;s schema before…</p></a>
+<a class="type-item" href="PlacedFoodState.html"><span class="type-name">PlacedFoodState</span><p>The state of a placed food entity the poison vial reads and writes.</p></a>
+<a class="type-item" href="PoisonRules.html"><span class="type-name">PoisonRules</span><p>The poison vial (CityRP2) and poisoned food (CityRP2).</p></a>
 <a class="type-item" href="StackMatcher.html"><span class="type-name">StackMatcher</span><p>Finds inventory stacks from a meta input.</p></a>
 <a class="type-item" href="UniformCooldowns.html"><span class="type-name">UniformCooldowns</span><p>CityRP2 uniforms (CityRP2): a stolen uniform may be put on again only DelaySeconds after the player last put that one on (half for a member); the…</p></a>
 <a class="type-item" href="UnitClock.html"><span class="type-name">UnitClock</span><p>The lazy clock of ADR 0023 section 6.</p></a>
@@ -264,6 +268,7 @@
 <a class="type-item" href="DecayShown.html"><span class="type-name">DecayShown</span><p>What the host sends an owner for one decaying unit: the item to draw, and the single &quot;turns at&quot; reading (never shown as a countdown).</p></a>
 <a class="type-item" href="ItemUnit.html"><span class="type-name">ItemUnit</span><p>One unit of an item (ADR 0023): a pack of ammo, a weapon, a food item, a car.</p></a>
 <a class="type-item" href="ItemVariantPrice.html"><span class="type-name">ItemVariantPrice</span><p>One colour or style of an item and its own price, if it has one.</p></a>
+<a class="type-item" href="PoisonPlan.html"><span class="type-name">PoisonPlan</span><p>What eating poisoned food will do, and when.</p></a>
 <a class="type-item" href="UnitStack.html"><span class="type-name">UnitStack</span><p>A stack as the player sees it: units of one item and one visible meta, counted.</p></a>
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
