@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h021f1b82da.js">
+<body data-root="../../" data-search="search.h7665205fa5.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -243,7 +243,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.World</h1><p class="page-meta">159 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.World</h1><p class="page-meta">162 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPermanentEntitySpawner.html"><span class="type-name">IPermanentEntitySpawner</span><p>Creates one entity in the scene; the adapter implements it.</p></a>
 <a class="type-item" href="IWorldEvents.html"><span class="type-name">IWorldEvents</span> <span class="badge badge-hook">Hook</span><p>Lifecycle events the world raises.</p></a>
@@ -252,6 +252,7 @@
 </div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="ActiveWaypoint.html"><span class="type-name">ActiveWaypoint</span><p>A player&#x27;s active waypoint.</p></a>
+<a class="type-item" href="AnnouncementSchedule.html"><span class="type-name">AnnouncementSchedule</span><p>The rhythm of the ambient announcements.</p></a>
 <a class="type-item" href="AreaDefinition.html"><span class="type-name">AreaDefinition</span><p>A named box area (brief rule 19).</p></a>
 <a class="type-item" href="AreaLocation.html"><span class="type-name">AreaLocation</span><p>The location text a request names (CityRP2): the last named area the player stood in, a fixed phrase before they have entered one, and hidden…</p></a>
 <a class="type-item" href="AreaSet.html"><span class="type-name">AreaSet</span><p>A map&#x27;s areas: point lookup with priority (brief rules 19 to 22).</p></a>
@@ -293,6 +294,7 @@
 <a class="type-item" href="NpcLooks.html"><span class="type-name">NpcLooks</span><p>NPC looks by role.</p></a>
 <a class="type-item" href="NullWorldEvents.html"><span class="type-name">NullWorldEvents</span><p>An IWorldEvents that drops every event.</p></a>
 <a class="type-item" href="Openness.html"><span class="type-name">Openness</span><p>How open the camera&#x27;s spot is, for the weather sound (CityRP2).</p></a>
+<a class="type-item" href="ParticleSprites.html"><span class="type-name">ParticleSprites</span><p>Engine check 22h (PT22-PERF-02): with sheet-carrying particle textures in view the engine&#x27;s sprite sheet cache (768 rows) filled every frame and wrote &quot;The sheet cache is full, starting over&quot; each…</p></a>
 <a class="type-item" href="PermanentEntityLoader.html"><span class="type-name">PermanentEntityLoader</span><p>Spawns permanent entities once each; a failure does not stop the rest.</p></a>
 <a class="type-item" href="PermanentEntityRecord.html"><span class="type-name">PermanentEntityRecord</span><p>One permanent gameplay entity placed on a map (brief rule 37), as a data record (P1).</p></a>
 <a class="type-item" href="PermanentSpawnReport.html"><span class="type-name">PermanentSpawnReport</span><p>What spawning a map&#x27;s permanent entities did.</p></a>
@@ -402,6 +404,7 @@
 <a class="type-item" href="FogArea.html"><span class="type-name">FogArea</span><p>The map areas with their own fog (the converter writes one fog volume per area, tools/mapconvert/mapconvert/areafog.py).</p></a>
 <a class="type-item" href="IdTarget.html"><span class="type-name">IdTarget</span><p>Who an identity terminal shows to a viewer, as CityRP2&#x27;s IDTARGET_* bits (CityRP2).</p></a>
 <a class="type-item" href="LookTone.html"><span class="type-name">LookTone</span><p>The colour role of a look-at card row, as CityRP2&#x27;s DrawInformation calls pass it (CityRP2).</p></a>
+<a class="type-item" href="ParticleSpriteKind.html"><span class="type-name">ParticleSpriteKind</span><p>The generated stand-ins for engine particle textures that carry sprite sheets.</p></a>
 <a class="type-item" href="ProbeKind.html"><span class="type-name">ProbeKind</span><p>What one openness probe hit.</p></a>
 <a class="type-item" href="RoadLoadResult.html"><span class="type-name">RoadLoadResult</span><p>Why road data did not load.</p></a>
 <a class="type-item" href="Season.html"><span class="type-name">Season</span><p>A season of the real-world calendar.</p></a>

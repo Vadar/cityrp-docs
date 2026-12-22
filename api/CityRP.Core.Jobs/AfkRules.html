@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h021f1b82da.js">
+<body data-root="../../" data-search="search.h7665205fa5.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (7)</a></li>
+<li><a href="#section-method">Methods (8)</a></li>
 <li><a href="#section-const">Constants (6)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -252,6 +252,7 @@
 <div class="member" id="AfkRules.TakesDamage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool TakesDamage(string jobKey)</code><a class="anchor" href="#AfkRules.TakesDamage" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether damage reaches a player in the job.</p><h4>Parameters</h4><ul class="args"><li><code>jobKey</code><span>The job key.</span></li></ul><h4>Returns</h4><p>False while AFK.</p></div></div>
 <div class="member" id="AfkRules.Change"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static AfkChange Change(string from, string to)</code><a class="anchor" href="#AfkRules.Change" aria-label="Link to this member">#</a></div><div class="member-body"><p>Classifies a job change.</p><h4>Parameters</h4><ul class="args"><li><code>from</code><span>The old job.</span></li><li><code>to</code><span>The new job.</span></li></ul><h4>Returns</h4><p>Enter, leave or none.</p></div></div>
 <div class="member" id="AfkRules.SkyPoint"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (double X, double Y, double Z) SkyPoint(double u, double v, double w)</code><a class="anchor" href="#AfkRules.SkyPoint" aria-label="Link to this member">#</a></div><div class="member-body"><p>The sky spot for a draw in 0 to 1 on each axis; a draw outside that, or not a number, is clamped.</p><h4>Parameters</h4><ul class="args"><li><code>u</code><span>Draw for x.</span></li><li><code>v</code><span>Draw for y.</span></li><li><code>w</code><span>Draw for z.</span></li></ul><h4>Returns</h4><p>The position.</p></div></div>
+<div class="member" id="AfkRules.EnterPlan"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static AfkEnterStep[] EnterPlan(bool seated)</code><a class="anchor" href="#AfkRules.EnterPlan" aria-label="Link to this member">#</a></div><div class="member-body"><p>The steps of entering AFK, in order. A seated player is stood up first (sweep b14: a /sit spot or car seat held an AFK player in the world); CityRP2 respawns a player who becomes AFK at once (<code>ply:Spawn()</code>, <code>CityRP2</code>), which leaves any seat.</p><h4>Parameters</h4><ul class="args"><li><code>seated</code><span>The player sits in a seat now.</span></li></ul><h4>Returns</h4><p>The steps.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="AfkRules.MinXY"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MinXY</code><a class="anchor" href="#AfkRules.MinXY" aria-label="Link to this member">#</a></div><div class="member-body"><p>Lowest x and y of the sky spot.</p></div></div>

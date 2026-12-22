@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h021f1b82da.js">
+<body data-root="../../" data-search="search.h7665205fa5.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (8)</a></li>
-<li><a href="#section-const">Constants (2)</a></li>
+<li><a href="#section-method">Methods (7)</a></li>
+<li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -247,7 +247,6 @@
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="CharacterMenu.Rows"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;CharacterMenuRow&gt; Rows(CharacterListResponse list, int playingSlot, long lockoutRemaining)</code><a class="anchor" href="#CharacterMenu.Rows" aria-label="Link to this member">#</a></div><div class="member-body"><p>The rows for every slot.</p><h4>Parameters</h4><ul class="args"><li><code>list</code><span>An answered, ok list.</span></li><li><code>playingSlot</code><span>The slot playing, or 0 at first join.</span></li><li><code>lockoutRemaining</code><span>Seconds left of the account's switch lockout, 0 for none.</span></li></ul><h4>Returns</h4><p>One row per slot in slot order.</p></div></div>
 <div class="member" id="CharacterMenu.CreateRefusal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string CreateRefusal(CharacterListResponse list, int slot, string name, string gender, bool firstJoin)</code><a class="anchor" href="#CharacterMenu.CreateRefusal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Why a create is refused, or null when the host may go on. The backend checks the slot and the name again under its lock.</p><h4>Parameters</h4><ul class="args"><li><code>list</code><span>The backend's list, or null when it did not answer.</span></li><li><code>slot</code><span>The slot asked for.</span></li><li><code>name</code><span>The new character's name.</span></li><li><code>gender</code><span>A <a href="CharacterGenders.html"><code>CharacterGenders</code></a> value.</span></li><li><code>firstJoin</code><span>The account's first character, before any is bound.</span></li></ul><h4>Returns</h4><p>The refusal or null.</p></div></div>
-<div class="member" id="CharacterMenu.CreationTimedOut"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool CreationTimedOut(double waitedSeconds)</code><a class="anchor" href="#CharacterMenu.CreationTimedOut" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a first-join creation has waited too long.</p><h4>Parameters</h4><ul class="args"><li><code>waitedSeconds</code><span>Seconds since the creation screen was offered.</span></li></ul><h4>Returns</h4><p>True when the connection should be dropped.</p></div></div>
 <div class="member" id="CharacterMenu.JailMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string JailMessage(int arrestSlot)</code><a class="anchor" href="#CharacterMenu.JailMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>The jailed-slot refusal, the host's existing words.</p><h4>Parameters</h4><ul class="args"><li><code>arrestSlot</code><span>The jailed slot.</span></li></ul><h4>Returns</h4><p>The message.</p></div></div>
 <div class="member" id="CharacterMenu.LastPlayed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string LastPlayed(long lastPlayedAt, long now)</code><a class="anchor" href="#CharacterMenu.LastPlayed" aria-label="Link to this member">#</a></div><div class="member-body"><p>When the character was last played, compactly.</p><h4>Parameters</h4><ul class="args"><li><code>lastPlayedAt</code><span>Unix seconds, or 0 for never.</span></li><li><code>now</code><span>Unix seconds now.</span></li></ul><h4>Returns</h4><p>The text.</p></div></div>
 <div class="member" id="CharacterMenu.Played"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Played(long seconds)</code><a class="anchor" href="#CharacterMenu.Played" aria-label="Link to this member">#</a></div><div class="member-body"><p>Time played, as the Character tab writes it.</p><h4>Parameters</h4><ul class="args"><li><code>seconds</code><span>Seconds played.</span></li></ul><h4>Returns</h4><p>The text.</p></div></div>
@@ -256,7 +255,6 @@
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="CharacterMenu.FirstJoinSlot"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int FirstJoinSlot</code><a class="anchor" href="#CharacterMenu.FirstJoinSlot" aria-label="Link to this member">#</a></div><div class="member-body"><p>The slot a new account's first character goes in (<a href="CharacterSlotChoice.html#CharacterSlotChoice.ForJoin"><code>ForJoin</code></a>).</p></div></div>
-<div class="member" id="CharacterMenu.CreationTimeoutSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int CreationTimeoutSeconds</code><a class="anchor" href="#CharacterMenu.CreationTimeoutSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds a first-join creation may wait for the player before the connection is dropped. Five minutes: a held connection has no pawn but still receives the networked world (security review 2026-12-06). The lease is renewed meanwhile.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>

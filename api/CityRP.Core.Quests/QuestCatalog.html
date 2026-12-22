@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h021f1b82da.js">
+<body data-root="../../" data-search="search.h7665205fa5.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (1)</a></li>
+<li><a href="#section-method">Methods (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -245,6 +245,7 @@
 <p class="declared">Declared in <code>game/Code/Core/Quests/QuestCatalog.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="QuestCatalog.Parse"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;QuestDefinition&gt; Parse(string json, QuestLimits limits = null)</code><a class="anchor" href="#QuestCatalog.Parse" aria-label="Link to this member">#</a></div><div class="member-body"><p>Parses and validates the file. Fails closed: any problem throws.</p><h4>Parameters</h4><ul class="args"><li><code>json</code><span>The file text.</span></li><li><code>limits</code><span>The limits, or null for the defaults.</span></li></ul><h4>Returns</h4><p>The definitions.</p></div></div>
+<div class="member" id="QuestCatalog.Retired"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;QuestRetired&gt; Retired(string json)</code><a class="anchor" href="#QuestCatalog.Retired" aria-label="Link to this member">#</a></div><div class="member-body"><p>Reads the <code>retired</code> list: quests removed from the file whose account-once claims still count toward their chain's cap on the backend (owner 2026-12-22: <code>welcome_first_wage</code>). Fails closed: a bad id, a missing chain or one with no live account-once quest, a duplicate, or an id that is still a live quest throws.</p><h4>Parameters</h4><ul class="args"><li><code>json</code><span>The file text.</span></li></ul><h4>Returns</h4><p>The retired quests, empty when the file has none.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>

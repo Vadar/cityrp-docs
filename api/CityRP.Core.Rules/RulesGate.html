@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RulesGate · CityRP Documentation</title>
-<meta name="description" content="The players the host is holding until they accept the rules: pending ones carry RulesPending (every endpoint refuses them but the accept), and one that never accepts expires.">
+<meta name="description" content="The players the host is holding until they accept the rules: pending ones carry RulesPending (every endpoint refuses them but the accept).">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h021f1b82da.js">
+<body data-root="../../" data-search="search.h7665205fa5.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,6 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-method">Methods (10)</a></li>
-<li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -242,8 +241,8 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Rules</a></div>
 <div class="page-header"><h1>RulesGate</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class RulesGate : IPlayerConditions</code></pre></div>
-<p>The players the host is holding until they accept the rules: pending ones carry <a href="../CityRP.Core.Commands/PlayerState.html#PlayerState.RulesPending"><code>RulesPending</code></a> (every endpoint refuses them but the accept), and one that never accepts expires. Host only; time is passed in.</p>
-<h4>Remarks</h4><p>The hold starts when the character loads, which can be long before the client has downloaded the game and loaded the scene (Engine Sweep A, 2026-12-11: a 10-minute join download used up the whole welcome time). So the <a href="#RulesGate.PendingSeconds"><code>PendingSeconds</code></a> clock starts only at <a href="#RulesGate.Shown"><code>Shown</code></a>, which the host calls on its own in-game signal (the pawn spawned after the engine reported the client active), never on a client message. The first <a href="#RulesGate.Shown"><code>Shown</code></a> wins, so nothing a client does can extend the hold, and <a href="#RulesGate.HardLimitSeconds"><code>HardLimitSeconds</code></a> from <a href="#RulesGate.Require"><code>Require</code></a> caps it in all cases.</p>
+<p>The players the host is holding until they accept the rules: pending ones carry <a href="../CityRP.Core.Commands/PlayerState.html#PlayerState.RulesPending"><code>RulesPending</code></a> (every endpoint refuses them but the accept). Host only; time is passed in.</p>
+<h4>Remarks</h4><p>A held player has no time limit: they may download, load and read for as long as they like (owner 2026-12-22, "We should never do that"; CityRP2 has no rules-screen kick). A hold ends when the player accepts, when their session ends, or, as a safety release that is not a kick, when <a href="#RulesGate.Gone"><code>Gone</code></a> finds no session for it. <a href="#RulesGate.Shown"><code>Shown</code></a> records the host's own in-game signal once; a resend does not count again.</p>
 <p class="declared">Declared in <code>game/Code/Core/Rules/RulesAcceptance.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="RulesGate.Require"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void Require(string id, double now)</code><a class="anchor" href="#RulesGate.Require" aria-label="Link to this member">#</a></div><div class="member-body"><p>Starts holding a player.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The player's identity.</span></li><li><code>now</code><span>The host's seconds now.</span></li></ul></div></div>
@@ -255,11 +254,7 @@
 <div class="member" id="RulesGate.Of"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public PlayerState Of(string playerId)</code><a class="anchor" href="#RulesGate.Of" aria-label="Link to this member">#</a></div><div class="member-body"><p>The player's conditions now; <a href="../CityRP.Core.Commands/PlayerState.html#PlayerState.None"><code>None</code></a> for an unknown id.</p><h4>Parameters</h4><ul class="args"><li><code>playerId</code><span>The caller's id.</span></li></ul></div></div>
 <div class="member" id="RulesGate.BeginAccept"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool BeginAccept(string id)</code><a class="anchor" href="#RulesGate.BeginAccept" aria-label="Link to this member">#</a></div><div class="member-body"><p>Marks an accept in flight; false when the player is not held or one is already running.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The identity.</span></li></ul><h4>Returns</h4><p>True when the caller may send the accept.</p></div></div>
 <div class="member" id="RulesGate.EndAccept"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void EndAccept(string id)</code><a class="anchor" href="#RulesGate.EndAccept" aria-label="Link to this member">#</a></div><div class="member-body"><p>Ends an accept in flight (the answer came, or failed).</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The identity.</span></li></ul></div></div>
-<div class="member" id="RulesGate.Expired"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;string&gt; Expired(double now)</code><a class="anchor" href="#RulesGate.Expired" aria-label="Link to this member">#</a></div><div class="member-body"><p>The held players past their time: <a href="#RulesGate.PendingSeconds"><code>PendingSeconds</code></a> since shown, or <a href="#RulesGate.HardLimitSeconds"><code>HardLimitSeconds</code></a> since the hold began.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>The host's seconds now.</span></li></ul><h4>Returns</h4><p>Their identities.</p></div></div>
-</section>
-<section class="members"><h2 id="section-const">Constants</h2>
-<div class="member" id="RulesGate.PendingSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double PendingSeconds</code><a class="anchor" href="#RulesGate.PendingSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds a player may sit on the welcome screen, from when the host saw it in game, before the host drops them.</p></div></div>
-<div class="member" id="RulesGate.HardLimitSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double HardLimitSeconds</code><a class="anchor" href="#RulesGate.HardLimitSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds from the start of the hold (the character load, within the join timeout of the connect) after which the host drops the player anyway.</p></div></div>
+<div class="member" id="RulesGate.Gone"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;string&gt; Gone(System.Func&lt;string, bool&gt; hasSession)</code><a class="anchor" href="#RulesGate.Gone" aria-label="Link to this member">#</a></div><div class="member-body"><p>Releases and returns the held players who no longer have a session (a release the session end did not make). Nobody is dropped.</p><h4>Parameters</h4><ul class="args"><li><code>hasSession</code><span>Whether the identity still has a live session.</span></li></ul><h4>Returns</h4><p>The released identities.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>
