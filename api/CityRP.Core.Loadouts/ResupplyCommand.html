@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h126c126b8d.js">
+<body data-root="../../" data-search="search.hd9ba5937e6.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-method">Methods (1)</a></li>
-<li><a href="#section-const">Constants (4)</a></li>
+<li><a href="#section-const">Constants (6)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -243,12 +243,14 @@
 <p>The checks of CityRP2's <code>/resupply</code> command (CityRP2), in its order.</p>
 <p class="declared">Declared in <code>game/Code/Core/Loadouts/ResupplyCommand.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
-<div class="member" id="ResupplyCommand.Check"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static ResupplyGate Check(bool inVehicle, bool hasTarget, double distanceSquared, bool hostagedOrBlindfolded, bool hasPoint)</code><a class="anchor" href="#ResupplyCommand.Check" aria-label="Link to this member">#</a></div><div class="member-body"><p>Decides whether the command goes on to resupply. No aimed object, or one too far away, ends it with no reply.</p><h4>Parameters</h4><ul class="args"><li><code>inVehicle</code><span>Whether the caller is in a vehicle.</span></li><li><code>hasTarget</code><span>Whether the caller aims at an object.</span></li><li><code>distanceSquared</code><span>Squared distance to it.</span></li><li><code>hostagedOrBlindfolded</code><span>Whether the caller is hostaged or blindfolded.</span></li><li><code>hasPoint</code><span>Whether the object is a resupply point.</span></li></ul></div></div>
+<div class="member" id="ResupplyCommand.Check"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static ResupplyGate Check(bool inVehicle, bool hasTarget, double distanceSquared, bool hostagedOrBlindfolded, bool burning, bool hasPoint)</code><a class="anchor" href="#ResupplyCommand.Check" aria-label="Link to this member">#</a></div><div class="member-body"><p>Decides whether the command goes on to resupply. No aimed object, or one too far away, ends it with no reply.</p><h4>Parameters</h4><ul class="args"><li><code>inVehicle</code><span>Whether the caller is in a vehicle.</span></li><li><code>hasTarget</code><span>Whether the caller aims at an object.</span></li><li><code>distanceSquared</code><span>Squared distance to it.</span></li><li><code>hostagedOrBlindfolded</code><span>Whether the caller is hostaged or blindfolded.</span></li><li><code>burning</code><span>Whether the aimed object has a live fire on it.</span></li><li><code>hasPoint</code><span>Whether the object is a resupply point.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="ResupplyCommand.MaxDistanceSquared"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MaxDistanceSquared</code><a class="anchor" href="#ResupplyCommand.MaxDistanceSquared" aria-label="Link to this member">#</a></div><div class="member-body"><p>The farthest aimed object, squared (CityRP2).</p></div></div>
 <div class="member" id="ResupplyCommand.InVehicle"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string InVehicle</code><a class="anchor" href="#ResupplyCommand.InVehicle" aria-label="Link to this member">#</a></div><div class="member-body"><p>Told when the caller is in a vehicle.</p></div></div>
 <div class="member" id="ResupplyCommand.BadState"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BadState</code><a class="anchor" href="#ResupplyCommand.BadState" aria-label="Link to this member">#</a></div><div class="member-body"><p>Told when the caller is hostaged or blindfolded.</p></div></div>
+<div class="member" id="ResupplyCommand.BurnDamage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float BurnDamage</code><a class="anchor" href="#ResupplyCommand.BurnDamage" aria-label="Link to this member">#</a></div><div class="member-body"><p>Damage the caller takes from a burning object.</p></div></div>
+<div class="member" id="ResupplyCommand.BurnEmote"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BurnEmote</code><a class="anchor" href="#ResupplyCommand.BurnEmote" aria-label="Link to this member">#</a></div><div class="member-body"><p>The emote on burning.</p></div></div>
 <div class="member" id="ResupplyCommand.NotAPoint"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NotAPoint</code><a class="anchor" href="#ResupplyCommand.NotAPoint" aria-label="Link to this member">#</a></div><div class="member-body"><p>Told when the aimed object is not a resupply point.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>

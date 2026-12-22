@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h126c126b8d.js">
+<body data-root="../../" data-search="search.hd9ba5937e6.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -241,7 +241,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Progression</h1><p class="page-meta">77 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Progression</h1><p class="page-meta">82 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IAchievementStore.html"><span class="type-name">IAchievementStore</span><p>Where a player&#x27;s unlock marks live (per character or per account: owner input, E-achievements unknowns).</p></a>
 <a class="type-item" href="IProgressionRandom.html"><span class="type-name">IProgressionRandom</span><p>Randomness for progression, in CityRP2&#x27;s math.random(min, max) form.</p></a>
@@ -273,9 +273,14 @@
 <a class="type-item" href="ProgressionLimitFeed.html"><span class="type-name">ProgressionLimitFeed</span><p>Turns REP, playtime and membership into the limit defaults&#x27; inputs, so the host calls RefreshDefaults from one place.</p></a>
 <a class="type-item" href="ProgressionPermissions.html"><span class="type-name">ProgressionPermissions</span><p>Permission names the progression module checks.</p></a>
 <a class="type-item" href="ProgressionTime.html"><span class="type-name">ProgressionTime</span><p>Day arithmetic shared by the progression rules.</p></a>
+<a class="type-item" href="RepAnnouncement.html"><span class="type-name">RepAnnouncement</span><p>The lines everyone sees when a REP is given or taken (CityRP2).</p></a>
+<a class="type-item" href="RepBatch.html"><span class="type-name">RepBatch</span><p>The checks on how many players one give may reach (CityRP2).</p></a>
 <a class="type-item" href="RepCommand.html"><span class="type-name">RepCommand</span><p>/rep (CityRP2).</p></a>
+<a class="type-item" href="RepGiveClaims.html"><span class="type-name">RepGiveClaims</span><p>The host&#x27;s claim on each player&#x27;s REP cooldown, taken before the backend call so two gives in flight at once cannot both pass the check on the same stale newest row (merge sweep 6 review).</p></a>
+<a class="type-item" href="RepReason.html"><span class="type-name">RepReason</span><p>What CityRP2 does to a typed REP reason, and the limits it shares with the menu (CityRP2).</p></a>
 <a class="type-item" href="ReputationService.html"><span class="type-name">ReputationService</span><p>The REP store and its rules.</p></a>
 <a class="type-item" href="ReputationSettings.html"><span class="type-name">ReputationSettings</span><p>REP settings.</p></a>
+<a class="type-item" href="RepViewGate.html"><span class="type-name">RepViewGate</span><p>One look at another player&#x27;s REP a second per viewer (CityRP2); a refused look does not restart it.</p></a>
 <a class="type-item" href="SkillCatalog.html"><span class="type-name">SkillCatalog</span><p>Reads the skill files.</p></a>
 <a class="type-item" href="SkillIds.html"><span class="type-name">SkillIds</span><p>Well-known skill ids.</p></a>
 <a class="type-item" href="SkillRegistry.html"><span class="type-name">SkillRegistry</span><p>The registered skills.</p></a>
