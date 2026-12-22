@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7dc838b96f.js">
+<body data-root="../../" data-search="search.hb440079c77.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (3)</a></li>
-<li><a href="#section-method">Methods (6)</a></li>
+<li><a href="#section-property">Properties (4)</a></li>
+<li><a href="#section-method">Methods (8)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -153,7 +153,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -164,6 +164,7 @@
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
 <li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.Building.UI/index.html">CityRP.Systems.Building.UI</a></li>
 <li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
@@ -246,13 +247,16 @@
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="QuestGuide.Active"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (QuestStep Step, IReadOnlyList&lt;QuestGuideAction&gt; Actions)? Active</code><a class="anchor" href="#QuestGuide.Active" aria-label="Link to this member">#</a></div><div class="member-body"><p>The step the guide follows: the tracked quest's first unfinished step that has a guide, or null.</p></div></div>
 <div class="member" id="QuestGuide.Target"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Target</code><a class="anchor" href="#QuestGuide.Target" aria-label="Link to this member">#</a></div><div class="member-body"><p>The UI target id the current action asks to pulse, or null.</p></div></div>
-<div class="member" id="QuestGuide.WaypointTarget"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string WaypointTarget</code><a class="anchor" href="#QuestGuide.WaypointTarget" aria-label="Link to this member">#</a></div><div class="member-body"><p>The location id the guide routes the player to: the next target of a step with ordered targets (the guided drive), or null.</p></div></div>
+<div class="member" id="QuestGuide.Item"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Item</code><a class="anchor" href="#QuestGuide.Item" aria-label="Link to this member">#</a></div><div class="member-body"><p>The item id or job key the current action points at, or null: the panel pulses its category, the entry and (with <a href="#QuestGuide.Target"><code>Target</code></a>) the button once the entry is picked (playtest 2026-12-22).</p></div></div>
+<div class="member" id="QuestGuide.WaypointTarget"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string WaypointTarget</code><a class="anchor" href="#QuestGuide.WaypointTarget" aria-label="Link to this member">#</a></div><div class="member-body"><p>The location id the guide routes the player to: the next target of a guided drive (<a href="../CityRP.Core.Quests/QuestEvents.html#QuestEvents.ZoneReachedDriving"><code>ZoneReachedDriving</code></a>), or null. Other steps with targets (a job key, a buyer kind) are not places.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="QuestGuide.Holds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Holds(QuestGuideAction action)</code><a class="anchor" href="#QuestGuide.Holds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether an action's client condition holds now. An action with no condition is never ticked by itself.</p></div></div>
 <div class="member" id="QuestGuide.CurrentIndex"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int CurrentIndex(IReadOnlyList&lt;QuestGuideAction&gt; actions)</code><a class="anchor" href="#QuestGuide.CurrentIndex" aria-label="Link to this member">#</a></div><div class="member-body"><p>The index of the action the player is on: the one after the furthest action whose condition holds, or -1 when every action is done.</p></div></div>
 <div class="member" id="QuestGuide.CurrentIndex-2"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int CurrentIndex(QuestStep step, int done)</code><a class="anchor" href="#QuestGuide.CurrentIndex-2" aria-label="Link to this member">#</a></div><div class="member-body"><p>The action the player is on for a step with <code class="parameter">done</code> counted: a step with ordered targets walks its actions one per target reached.</p></div></div>
-<div class="member" id="QuestGuide.Pulse"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Pulse(string id)</code><a class="anchor" href="#QuestGuide.Pulse" aria-label="Link to this member">#</a></div><div class="member-body"><p>Registers nothing and blocks nothing: a panel asks whether its own target id is the one to pulse and adds a class if so.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The target id of the tab or button.</span></li></ul><h4>Returns</h4><p>True while the current sub-action of the active quest names this target.</p></div></div>
+<div class="member" id="QuestGuide.PulseItem"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool PulseItem(string item)</code><a class="anchor" href="#QuestGuide.PulseItem" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the current action points at this item id or job key.</p><h4>Parameters</h4><ul class="args"><li><code>item</code><span>The entry's item id or job key.</span></li></ul><h4>Returns</h4><p>True while it should pulse.</p></div></div>
+<div class="member" id="QuestGuide.Pulse"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Pulse(string id, string item)</code><a class="anchor" href="#QuestGuide.Pulse" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a button with this target id pulses for this entry: the current action names the target, and names no item or this one. A panel passes the picked entry, so a Buy or Use button pulses only once the right item is picked.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The button's target id.</span></li><li><code>item</code><span>The picked entry's item id or job key, or null.</span></li></ul><h4>Returns</h4><p>True while it should pulse.</p></div></div>
+<div class="member" id="QuestGuide.Pulse-2"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Pulse(string id)</code><a class="anchor" href="#QuestGuide.Pulse-2" aria-label="Link to this member">#</a></div><div class="member-body"><p>Registers nothing and blocks nothing: a panel asks whether its own target id is the one to pulse and adds a class if so.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The target id of the tab or button.</span></li></ul><h4>Returns</h4><p>True while the current sub-action of the active quest names this target.</p></div></div>
 <div class="member" id="QuestGuide.Describe"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Describe(QuestGuideAction a)</code><a class="anchor" href="#QuestGuide.Describe" aria-label="Link to this member">#</a></div><div class="member-body"><p>The text of an action with its key, for the centre prompt.</p></div></div>
 <div class="member" id="QuestGuide.OnQuestsArrived"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void OnQuestsArrived()</code><a class="anchor" href="#QuestGuide.OnQuestsArrived" aria-label="Link to this member">#</a></div><div class="member-body"><p>Called when the host's quest list arrives: when a step or a quest the player already held has just been completed, shows a short centre prompt with the next sub-action.</p></div></div>
 </section>

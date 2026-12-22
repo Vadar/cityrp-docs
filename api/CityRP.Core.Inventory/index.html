@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7dc838b96f.js">
+<body data-root="../../" data-search="search.hb440079c77.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -156,7 +156,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -167,6 +167,7 @@
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
 <li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.Building.UI/index.html">CityRP.Systems.Building.UI</a></li>
 <li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
@@ -242,7 +243,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Inventory</h1><p class="page-meta">47 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Inventory</h1><p class="page-meta">50 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IInventoryItems.html"><span class="type-name">IInventoryItems</span><p>What the inventory rules need to know about items.</p></a>
 </div>
@@ -266,6 +267,7 @@
 <a class="type-item" href="PlayerInventory.html"><span class="type-name">PlayerInventory</span><p>One character&#x27;s stacks.</p></a>
 <a class="type-item" href="SlotIndexGlyphs.html"><span class="type-name">SlotIndexGlyphs</span><p>The inventory slot number drawn as cells: a solid block, one cell wider than its digits all round, with each digit knocked out of it in a three by five grid.</p></a>
 <a class="type-item" href="StaffGrantRules.html"><span class="type-name">StaffGrantRules</span><p>The validation of the staff give, take and refund menu (itemgrantmenu).</p></a>
+<a class="type-item" href="WorldItemCleanup.html"><span class="type-name">WorldItemCleanup</span><p>The cleanup of dropped stacks left lying in the world (owner request, playtest 22 Dec 2026: &quot;Do dropped items have a world cleanup after so long?</p></a>
 <a class="type-item" href="WorldItemLog.html"><span class="type-name">WorldItemLog</span><p>The staff log rows of dropped stacks (CityRP2): who dropped what, and who picked it up from whom.</p></a>
 <a class="type-item" href="WorldItemRest.html"><span class="type-name">WorldItemRest</span><p>How a dropped or spawned item rests on the ground (ticket fix-item-world-drops, bug 3).</p></a>
 <a class="type-item" href="WorldItemRules.html"><span class="type-name">WorldItemRules</span><p>The rules and words of dropped stacks (CityRP2).</p></a>
@@ -287,6 +289,7 @@
 <a class="type-item" href="InventoryChange.html"><span class="type-name">InventoryChange</span><p>One stack&#x27;s quantity before and after an action, returned to the caller so the backend writes it with its ledger entry in one transaction.</p></a>
 <a class="type-item" href="InventoryUpsert.html"><span class="type-name">InventoryUpsert</span><p>A row to write back after loading.</p></a>
 <a class="type-item" href="StackKey.html"><span class="type-name">StackKey</span><p>What one inventory stack is keyed by: the item, its normalised meta key and, for a per-unit item (a car), its unit&#x27;s serial.</p></a>
+<a class="type-item" href="WorldItemCleanup.Settings.html"><span class="type-name">WorldItemCleanup.Settings</span><p>The cleanup&#x27;s settings, clamped to sane bounds.</p></a>
 <a class="type-item" href="WorldUnit.html"><span class="type-name">WorldUnit</span><p>One dropped unit on the host: its serial and how many it holds (1, or an amount for a counted row such as money).</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
@@ -299,6 +302,7 @@
 <a class="type-item" href="ReadPurpose.html"><span class="type-name">ReadPurpose</span><p>Why the contents are being read.</p></a>
 <a class="type-item" href="TransferKind.html"><span class="type-name">TransferKind</span><p>A way a stack leaves its owner&#x27;s hands.</p></a>
 <a class="type-item" href="WorldItemRest.Axis.html"><span class="type-name">WorldItemRest.Axis</span><p>The model&#x27;s own axis that points up once the item rests.</p></a>
+<a class="type-item" href="WorldSweepStep.html"><span class="type-name">WorldSweepStep</span><p>What the cleanup clock asks the host to do this tick.</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>

@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7dc838b96f.js">
+<body data-root="../../" data-search="search.hb440079c77.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,8 +21,8 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (9)</a></li>
-<li><a href="#section-method">Methods (3)</a></li>
+<li><a href="#section-property">Properties (11)</a></li>
+<li><a href="#section-method">Methods (4)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -154,7 +154,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -165,6 +165,7 @@
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
 <li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.Building.UI/index.html">CityRP.Systems.Building.UI</a></li>
 <li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
@@ -243,7 +244,7 @@
 <div class="page-header"><h1>HeldToolWeapon</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed partial class HeldToolWeapon : BaseSandboxWeapon</code></pre></div>
 <p>The one carrier for every tool and utility class (cuffs, taser, radar, medkit, flashbang, ...): a weapon that can be drawn and held, shows a native prop in hand and in the world, and does nothing else. Which prop, its scale and the name come from the class's entry in <code>data/content/weapon-models.json</code> (<code>carriers</code>); the host sends them with <a href="#HeldToolWeapon.Dress"><code>Dress</code></a> and the synced properties carry them to every peer. It never attacks, reloads, throws, deals damage or drops: what a tool does stays in its own system (restraint, medical, law, ...). An entry with an original first-person model (<code>view</code>, <code>viewPrefab</code>: the batons, the jammer and the ram) also gets the native template's viewmodel on its owner, with the original bone-merged onto it (<a href="OriginalViewModel.html"><code>OriginalViewModel</code></a>); the template's weapon is never spawned, so its attack never runs. A tool with a prop and no original first-person model (the keypad cracker, the lockpick, ...) is held in first person by the native one-handed arms with the prop in the right hand (<a href="HeldPropViewModel.html"><code>HeldPropViewModel</code></a>), so no prop tool shows empty hands.</p>
-<p class="declared">Declared in <code>game/Code/CityRP/Systems/Weapons/HeldToolWeapon.Optics.cs</code>, <code>game/Code/CityRP/Systems/Weapons/HeldToolWeapon.cs</code></p>
+<p class="declared">Declared in <code>game/Code/CityRP/Systems/Weapons/HeldToolWeapon.Optics.cs</code>, <code>game/Code/CityRP/Systems/Weapons/HeldToolWeapon.Press.cs</code>, <code>game/Code/CityRP/Systems/Weapons/HeldToolWeapon.cs</code></p>
 <section class="members"><h2 id="section-constructor">Constructors</h2>
 <div class="member" id="HeldToolWeapon.HeldToolWeapon"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public HeldToolWeapon()</code><a class="anchor" href="#HeldToolWeapon.HeldToolWeapon" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
 </section>
@@ -257,11 +258,14 @@
 <div class="member" id="HeldToolWeapon.ViewBoneRef"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string ViewBoneRef</code><a class="anchor" href="#HeldToolWeapon.ViewBoneRef" aria-label="Link to this member">#</a></div><div class="member-body"><p>The bone of the arms' native model the prop goes on (data <code>viewBone</code>), or empty for <a href="HeldPropViewModel.html#HeldPropViewModel.HoldBone"><code>HoldBone</code></a>.</p></div></div>
 <div class="member" id="HeldToolWeapon.ToolTitle"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string ToolTitle</code><a class="anchor" href="#HeldToolWeapon.ToolTitle" aria-label="Link to this member">#</a></div><div class="member-body"><p>The name shown for the held tool.</p></div></div>
 <div class="member" id="HeldToolWeapon.WeaponClass"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string WeaponClass</code><a class="anchor" href="#HeldToolWeapon.WeaponClass" aria-label="Link to this member">#</a></div><div class="member-body"><p>The weapon class this carrier stands for, so each peer knows which tool it is. Set by the host.</p></div></div>
+<div class="member" id="HeldToolWeapon.PressText"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string PressText</code><a class="anchor" href="#HeldToolWeapon.PressText" aria-label="Link to this member">#</a></div><div class="member-body"><p>What a press shows (core <a href="../CityRP.Core.Weapons/ToolPress.html#ToolPress.Text"><code>Text</code></a>), or empty for nothing. Set by the host from the carrier's <code>press</code> entry.</p></div></div>
+<div class="member" id="HeldToolWeapon.Press"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public ToolPress Press</code><a class="anchor" href="#HeldToolWeapon.Press" aria-label="Link to this member">#</a></div><div class="member-body"><p>The press read from <a href="#HeldToolWeapon.PressText"><code>PressText</code></a>, or null.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
-<div class="member" id="HeldToolWeapon.Dress"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void Dress(string modelRef, float scale, string title, string view = null, string viewPrefab = null, CityRP.Core.Weapons.ToolViewOffset? viewOffset = null, string viewArms = null, string viewBone = null)</code><a class="anchor" href="#HeldToolWeapon.Dress" aria-label="Link to this member">#</a></div><div class="member-body"><p>Sets the look of this carrier from the data entry. Host only.</p><h4>Parameters</h4><ul class="args"><li><code>modelRef</code><span>A native model reference, or null for empty hands.</span></li><li><code>scale</code><span>Uniform scale.</span></li><li><code>title</code><span>The display name.</span></li><li><code>view</code><span>The original first-person model, or null for none.</span></li><li><code>viewPrefab</code><span>The native viewmodel prefab that animates it, or null.</span></li><li><code>viewOffset</code><span>Where a prop with no original view sits on the first-person hand (data <code>viewOffset</code>), or null for the bone itself.</span></li><li><code>viewArms</code><span>The native viewmodel prefab whose arms hold the prop (data <code>viewArms</code>), or null for the grenade arms.</span></li><li><code>viewBone</code><span>The bone of those arms' native model the prop goes on (data <code>viewBone</code>), or null for <code>hold_R</code>.</span></li></ul></div></div>
+<div class="member" id="HeldToolWeapon.Dress"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void Dress(string modelRef, float scale, string title, string view = null, string viewPrefab = null, CityRP.Core.Weapons.ToolViewOffset? viewOffset = null, string viewArms = null, string viewBone = null, CityRP.Core.Weapons.ToolPress press = null)</code><a class="anchor" href="#HeldToolWeapon.Dress" aria-label="Link to this member">#</a></div><div class="member-body"><p>Sets the look of this carrier from the data entry. Host only.</p><h4>Parameters</h4><ul class="args"><li><code>modelRef</code><span>A native model reference, or null for empty hands.</span></li><li><code>scale</code><span>Uniform scale.</span></li><li><code>title</code><span>The display name.</span></li><li><code>view</code><span>The original first-person model, or null for none.</span></li><li><code>viewPrefab</code><span>The native viewmodel prefab that animates it, or null.</span></li><li><code>viewOffset</code><span>Where a prop with no original view sits on the first-person hand (data <code>viewOffset</code>), or null for the bone itself.</span></li><li><code>viewArms</code><span>The native viewmodel prefab whose arms hold the prop (data <code>viewArms</code>), or null for the grenade arms.</span></li><li><code>viewBone</code><span>The bone of those arms' native model the prop goes on (data <code>viewBone</code>), or null for <code>hold_R</code>.</span></li><li><code>press</code><span>What a press shows (data <code>press</code>), or null for nothing.</span></li></ul></div></div>
 <div class="member" id="HeldToolWeapon.CanPrimaryAttack"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public override bool CanPrimaryAttack()</code><a class="anchor" href="#HeldToolWeapon.CanPrimaryAttack" aria-label="Link to this member">#</a></div><div class="member-body"><p>Never attacks: the tool is only held.</p></div></div>
 <div class="member" id="HeldToolWeapon.CanSecondaryAttack"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public override bool CanSecondaryAttack()</code><a class="anchor" href="#HeldToolWeapon.CanSecondaryAttack" aria-label="Link to this member">#</a></div><div class="member-body"><p>Never attacks: the tool is only held.</p></div></div>
+<div class="member" id="HeldToolWeapon.ReceivePress"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void ReceivePress()</code><a class="anchor" href="#HeldToolWeapon.ReceivePress" aria-label="Link to this member">#</a></div><div class="member-body"><p>The host relays a press to every peer but the owner, who has already shown it.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>

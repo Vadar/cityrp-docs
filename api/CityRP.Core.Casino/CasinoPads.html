@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7dc838b96f.js">
+<body data-root="../../" data-search="search.hb440079c77.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (7)</a></li>
-<li><a href="#section-field">Fields (1)</a></li>
+<li><a href="#section-method">Methods (8)</a></li>
+<li><a href="#section-field">Fields (3)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -154,7 +154,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -165,6 +165,7 @@
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
 <li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.Building.UI/index.html">CityRP.Systems.Building.UI</a></li>
 <li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
@@ -252,9 +253,12 @@
 <div class="member" id="CasinoPads.Hit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Hit(IReadOnlyList&lt;PadRect&gt; pads, double x, double y)</code><a class="anchor" href="#CasinoPads.Hit" aria-label="Link to this member">#</a></div><div class="member-body"><p>The id of the pad containing a spot, or null.</p><h4>Parameters</h4><ul class="args"><li><code>pads</code><span>The pads.</span></li><li><code>x</code><span>X.</span></li><li><code>y</code><span>Y.</span></li></ul></div></div>
 <div class="member" id="CasinoPads.CrossT"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double? CrossT(double a, double b, double plane)</code><a class="anchor" href="#CasinoPads.CrossT" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where along a segment it crosses a plane, as a fraction, when it passes from the front side (above <code class="parameter">plane</code>) to the back. Null when it starts behind, never reaches, or is not a number.</p><h4>Parameters</h4><ul class="args"><li><code>a</code><span>The start's coordinate on the plane's axis.</span></li><li><code>b</code><span>The end's.</span></li><li><code>plane</code><span>The plane's coordinate.</span></li></ul></div></div>
 <div class="member" id="CasinoPads.PanelHit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (double X, double Y)? PanelHit(double ax, double ay, double az, double bx, double by, double bz, double size)</code><a class="anchor" href="#CasinoPads.PanelHit" aria-label="Link to this member">#</a></div><div class="member-body"><p>The pad-space spot where a segment meets a panel. The segment is in the panel's frame: X the normal toward the player, Y the viewer's right, Z up. Null from behind or when it does not reach.</p><h4>Parameters</h4><ul class="args"><li><code>ax</code><span>Start X.</span></li><li><code>ay</code><span>Start Y.</span></li><li><code>az</code><span>Start Z.</span></li><li><code>bx</code><span>End X.</span></li><li><code>by</code><span>End Y.</span></li><li><code>bz</code><span>End Z.</span></li><li><code>size</code><span>Inches per pad unit.</span></li></ul></div></div>
+<div class="member" id="CasinoPads.PanelHitAt"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (double X, double Y, double T)? PanelHitAt(double ax, double ay, double az, double bx, double by, double bz, double size)</code><a class="anchor" href="#CasinoPads.PanelHitAt" aria-label="Link to this member">#</a></div><div class="member-body"><p>As <a href="#CasinoPads.PanelHit"><code>PanelHit</code></a>, with the fraction along the segment where it meets the panel, so where two seat panels overlap the nearer one is taken (pt22-casino: the five blackjack panels are wider than the gap between seats).</p><h4>Parameters</h4><ul class="args"><li><code>ax</code><span>Start X.</span></li><li><code>ay</code><span>Start Y.</span></li><li><code>az</code><span>Start Z.</span></li><li><code>bx</code><span>End X.</span></li><li><code>by</code><span>End Y.</span></li><li><code>bz</code><span>End Z.</span></li><li><code>size</code><span>Inches per pad unit.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-field">Fields</h2>
 <div class="member" id="CasinoPads.RouletteControls"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlyList&lt;PadRect&gt; RouletteControls</code><a class="anchor" href="#CasinoPads.RouletteControls" aria-label="Link to this member">#</a></div><div class="member-body"><p>The roulette table's own controls on the felt (table-local inches, outside every bet zone): the chip step, undo and clear.</p></div></div>
+<div class="member" id="CasinoPads.RouletteAmountAt"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly (double X, double Y) RouletteAmountAt</code><a class="anchor" href="#CasinoPads.RouletteAmountAt" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the chip amount reads on the roulette felt, between the step arrows (table-local inches).</p></div></div>
+<div class="member" id="CasinoPads.RouletteStateAt"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly (double X, double Y) RouletteStateAt</code><a class="anchor" href="#CasinoPads.RouletteStateAt" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the round state reads on the roulette felt, between the wheel and the baked chips (table-local inches).</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="CasinoPads.CentreY"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double CentreY</code><a class="anchor" href="#CasinoPads.CentreY" aria-label="Link to this member">#</a></div><div class="member-body"><p>The y of the panel's centre in pad units: pad y is the panel's local up, less this.</p></div></div>

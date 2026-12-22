@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7dc838b96f.js">
+<body data-root="../../" data-search="search.hb440079c77.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -23,7 +23,7 @@
 <li><a href="#section-constructor">Constructors (1)</a></li>
 <li><a href="#section-property">Properties (9)</a></li>
 <li><a href="#section-method">Methods (2)</a></li>
-<li><a href="#section-const">Constants (3)</a></li>
+<li><a href="#section-const">Constants (4)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -155,7 +155,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -166,6 +166,7 @@
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
 <li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.Building.UI/index.html">CityRP.Systems.Building.UI</a></li>
 <li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
@@ -264,6 +265,7 @@
 <div class="member" id="ProgressionSystem.Display"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Display(string id)</code><a class="anchor" href="#ProgressionSystem.Display" aria-label="Link to this member">#</a></div><div class="member-body"><p>A skill or unlock id as a player reads it: <code>coal_ore</code> becomes "Coal ore".</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The id.</span></li></ul><h4>Returns</h4><p>The display text.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="ProgressionSystem.RepSound"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const string RepSound</code><a class="anchor" href="#ProgressionSystem.RepSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The REP sound, played to everyone on a give. Empty until the owner approves a real recording: CityRP2's <code>garrysmod/save_load1.wav</code> is Garry's Mod content and the engine's Kenney UI clips are refused (art-decisions refused row "Kenney (all packs)"). Card: <code>sound-r1:rep-give</code> (<code>(redacted)</code>); on approval add <code>sounds/ui/rep_give.sound</code> and set this to it.</p></div></div>
 <div class="member" id="ProgressionSystem.Field"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const char Field</code><a class="anchor" href="#ProgressionSystem.Field" aria-label="Link to this member">#</a></div><div class="member-body"><p>Separates fields in a packed sheet row.</p></div></div>
 <div class="member" id="ProgressionSystem.UnlockSeparator"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const char UnlockSeparator</code><a class="anchor" href="#ProgressionSystem.UnlockSeparator" aria-label="Link to this member">#</a></div><div class="member-body"><p>Separates unlocks inside the unlock field.</p></div></div>
 <div class="member" id="ProgressionSystem.UnlockLevel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const char UnlockLevel</code><a class="anchor" href="#ProgressionSystem.UnlockLevel" aria-label="Link to this member">#</a></div><div class="member-body"><p>Separates an unlock's level from its text.</p></div></div>

@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7dc838b96f.js">
+<body data-root="../../" data-search="search.hb440079c77.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -22,7 +22,7 @@
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
 <li><a href="#section-property">Properties (1)</a></li>
-<li><a href="#section-method">Methods (11)</a></li>
+<li><a href="#section-method">Methods (12)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -154,7 +154,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -165,6 +165,7 @@
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
 <li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.Building.UI/index.html">CityRP.Systems.Building.UI</a></li>
 <li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
@@ -258,6 +259,7 @@
 <div class="member" id="LawEndpoints.RequestUnwarrant"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestUnwarrant(Guid target)</code><a class="anchor" href="#LawEndpoints.RequestUnwarrant" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to clear a player's warrant (<code>/unwarrant</code>).</p><h4>Parameters</h4><ul class="args"><li><code>target</code><span>The target's connection id.</span></li></ul></div></div>
 <div class="member" id="LawEndpoints.RequestArrest"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestArrest(Guid target)</code><a class="anchor" href="#LawEndpoints.RequestArrest" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to arrest a restrained player with the jail stick the caller holds.</p><h4>Parameters</h4><ul class="args"><li><code>target</code><span>The target's connection id.</span></li></ul></div></div>
 <div class="member" id="LawEndpoints.RequestUnarrest"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestUnarrest(Guid target)</code><a class="anchor" href="#LawEndpoints.RequestUnarrest" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to release another player from arrest (<code>PlayerCanUnarrest</code>: law enforcement, Rebel Leader, Mafia Boss).</p><h4>Parameters</h4><ul class="args"><li><code>target</code><span>The prisoner's connection id.</span></li></ul></div></div>
+<div class="member" id="LawEndpoints.RequestJailStickPress"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestJailStickPress(bool secondary)</code><a class="anchor" href="#LawEndpoints.RequestJailStickPress" aria-label="Link to this member">#</a></div><div class="member-body"><p>The drawn arrest baton or unarrest baton was pressed (CityRP2). Nothing is named: the host reads the baton in hand from its own record and finds the target by its own trace from the caller's eye.</p><h4>Parameters</h4><ul class="args"><li><code>secondary</code><span>True for the secondary press.</span></li></ul></div></div>
 <div class="member" id="LawEndpoints.RequestJailAlarm"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestJailAlarm()</code><a class="anchor" href="#LawEndpoints.RequestJailAlarm" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to press the jail control panel's alarm button: sounds the jail alarm, or silences it (playtest 2026-11-19c MP6).</p></div></div>
 <div class="member" id="LawEndpoints.RequestDelegationState"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestDelegationState(Guid terminal)</code><a class="anchor" href="#LawEndpoints.RequestDelegationState" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host for the caller's warrant delegation sidebar at an identity terminal.</p><h4>Parameters</h4><ul class="args"><li><code>terminal</code><span>The terminal object.</span></li></ul></div></div>
 <div class="member" id="LawEndpoints.RequestDelegationAct"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestDelegationAct(Guid terminal, int action, int argument)</code><a class="anchor" href="#LawEndpoints.RequestDelegationAct" aria-label="Link to this member">#</a></div><div class="member-body"><p>Presses a sidebar button.</p><h4>Parameters</h4><ul class="args"><li><code>terminal</code><span>The terminal object.</span></li><li><code>action</code><span>The action number (1 to 7).</span></li><li><code>argument</code><span>A user id for a sub-delegation; 0 otherwise.</span></li></ul></div></div>

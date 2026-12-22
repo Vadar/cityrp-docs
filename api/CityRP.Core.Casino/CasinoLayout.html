@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7dc838b96f.js">
+<body data-root="../../" data-search="search.hb440079c77.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (3)</a></li>
-<li><a href="#section-const">Constants (1)</a></li>
+<li><a href="#section-method">Methods (5)</a></li>
+<li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -153,7 +153,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -164,6 +164,7 @@
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
 <li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.Building.UI/index.html">CityRP.Systems.Building.UI</a></li>
 <li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
@@ -246,10 +247,13 @@
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="CasinoLayout.BlackjackSeat"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static SeatSpot BlackjackSeat(int seat)</code><a class="anchor" href="#CasinoLayout.BlackjackSeat" aria-label="Link to this member">#</a></div><div class="member-body"><p>The blackjack seat's panel spot: the player's arc, <code>a</code> from -56 to 56 degrees.</p><h4>Parameters</h4><ul class="args"><li><code>seat</code><span>0 to 4.</span></li></ul></div></div>
 <div class="member" id="CasinoLayout.BlackjackCards"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (double X, double Y) BlackjackCards(int seat)</code><a class="anchor" href="#CasinoLayout.BlackjackCards" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where a seat's cards go (the playing area just inside its panel).</p><h4>Parameters</h4><ul class="args"><li><code>seat</code><span>0 to 4.</span></li></ul></div></div>
+<div class="member" id="CasinoLayout.HoldemStool"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static SeatSpot HoldemStool(int seat)</code><a class="anchor" href="#CasinoLayout.HoldemStool" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where a map Hold'em table's stool stands, table-local inches before the table's scale, facing the table's centre: tools/mapconvert <code>casino.py</code> places them at <code>(54 cos a, 34 sin a)</code> world round a table turned 90 degrees, which is local <code>(34 sin a, -54 cos a)</code>.</p><h4>Parameters</h4><ul class="args"><li><code>seat</code><span>0 to <a href="#CasinoLayout.HoldemStools"><code>HoldemStools</code></a> - 1.</span></li></ul></div></div>
+<div class="member" id="CasinoLayout.HoldemChair"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static SeatSpot HoldemChair(int seat, int count, double halfX, double halfY)</code><a class="anchor" href="#CasinoLayout.HoldemChair" aria-label="Link to this member">#</a></div><div class="member-body"><p>The chair spot for a seat at a table with no stools (a player's own table): out past its edge on the seat panel's line, facing the centre.</p><h4>Parameters</h4><ul class="args"><li><code>seat</code><span>The seat.</span></li><li><code>count</code><span>Seats at the table.</span></li><li><code>halfX</code><span>The table's half extent along local X, inches.</span></li><li><code>halfY</code><span>The table's half extent along local Y, inches.</span></li></ul></div></div>
 <div class="member" id="CasinoLayout.HoldemSeat"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static SeatSpot HoldemSeat(int seat, int count)</code><a class="anchor" href="#CasinoLayout.HoldemSeat" aria-label="Link to this member">#</a></div><div class="member-body"><p>The Hold'em seat's panel spot, round the oval felt, facing out to its stool.</p><h4>Parameters</h4><ul class="args"><li><code>seat</code><span>The seat.</span></li><li><code>count</code><span>Seats at the table.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="CasinoLayout.BlackjackSeats"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int BlackjackSeats</code><a class="anchor" href="#CasinoLayout.BlackjackSeats" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seats at a blackjack table.</p></div></div>
+<div class="member" id="CasinoLayout.HoldemStools"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int HoldemStools</code><a class="anchor" href="#CasinoLayout.HoldemStools" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seats at a map Hold'em table: one per stool the map places round it (pt22-casino; casino.json's 9 is for a player's own table).</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>

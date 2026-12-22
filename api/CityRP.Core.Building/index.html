@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7dc838b96f.js">
+<body data-root="../../" data-search="search.hb440079c77.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -157,7 +157,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -168,6 +168,7 @@
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
 <li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.Building.UI/index.html">CityRP.Systems.Building.UI</a></li>
 <li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
@@ -243,7 +244,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">175 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">177 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPlayerPresence.html"><span class="type-name">IPlayerPresence</span><p>Who is online, as prop protection needs it.</p></a>
 </div>
@@ -303,6 +304,7 @@
 <a class="type-item" href="PropCleanup.html"><span class="type-name">PropCleanup</span><p>Who may clean up whose objects, and which objects (spp_cleanupprops, spp_cdp).</p></a>
 <a class="type-item" href="PropConsole.html"><span class="type-name">PropConsole</span><p>The rules of CityRP2&#x27;s prop protection console commands (CityRP2): spp_cdp, spp_cleanupprops, spp_applyfriends, spp_clearfriends and spp_apply…</p></a>
 <a class="type-item" href="PropFriends.html"><span class="type-name">PropFriends</span><p>Each owner&#x27;s friends, for this session only (CityRP2).</p></a>
+<a class="type-item" href="PropGhostRules.html"><span class="type-name">PropGhostRules</span><p>Physgun ghosting (owner 2026-12-22, playtest pt22): while the host moves a prop for a physgun, the prop carries GhostTag, which ProjectSettings/Collision.config sets to ignore PassesThrough, so it…</p></a>
 <a class="type-item" href="PropLayout.html"><span class="type-name">PropLayout</span><p>The stored text of a prop session and its bounds.</p></a>
 <a class="type-item" href="PropLimitConfig.html"><span class="type-name">PropLimitConfig</span><p>Prop limit numbers (CityRP2).</p></a>
 <a class="type-item" href="PropLimitDefaults.html"><span class="type-name">PropLimitDefaults</span><p>The inputs of the prop limit default (CityRP2).</p></a>
@@ -321,6 +323,7 @@
 <a class="type-item" href="SecurityDoorState.html"><span class="type-name">SecurityDoorState</span><p>One linked door as the activation reads and the fade changes it.</p></a>
 <a class="type-item" href="SensorListRules.html"><span class="type-name">SensorListRules</span><p>The sensor&#x27;s manual player list (CityRP2).</p></a>
 <a class="type-item" href="SpawnAllowlist.html"><span class="type-name">SpawnAllowlist</span><p>The approved spawn list: the non-local idents a player may spawn, as Key writes them.</p></a>
+<a class="type-item" href="SpawnCloudView.html"><span class="type-name">SpawnCloudView</span><p>A client&#x27;s copy of the host&#x27;s listed cloud packages (CloudText, served as SpawnCloudEntry).</p></a>
 <a class="type-item" href="SpawnerLayout.html"><span class="type-name">SpawnerLayout</span><p>The stored text of a player&#x27;s contraption spawners and the restore plan.</p></a>
 <a class="type-item" href="SpawnGate.html"><span class="type-name">SpawnGate</span><p>What a client may ask the host to spawn, decided before anything is loaded (owner 2026-12-15).</p></a>
 <a class="type-item" href="SpawnGateResult.html"><span class="type-name">SpawnGateResult</span><p>The spawn gate&#x27;s decision.</p></a>

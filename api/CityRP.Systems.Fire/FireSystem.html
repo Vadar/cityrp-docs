@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7dc838b96f.js">
+<body data-root="../../" data-search="search.hb440079c77.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,8 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (2)</a></li>
+<li><a href="#section-property">Properties (4)</a></li>
+<li><a href="#section-method">Methods (1)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -154,7 +155,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -165,6 +166,7 @@
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
 <li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.Building.UI/index.html">CityRP.Systems.Building.UI</a></li>
 <li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
@@ -250,6 +252,11 @@
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="FireSystem.LocalHoldsExtinguisher"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LocalHoldsExtinguisher</code><a class="anchor" href="#FireSystem.LocalHoldsExtinguisher" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: whether the local player holds the extinguisher, as the host last said.</p></div></div>
 <div class="member" id="FireSystem.LocalHoldsMolotov"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LocalHoldsMolotov</code><a class="anchor" href="#FireSystem.LocalHoldsMolotov" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: whether the local player holds a molotov, as the host last said.</p></div></div>
+<div class="member" id="FireSystem.LocalTank"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int LocalTank</code><a class="anchor" href="#FireSystem.LocalTank" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the extinguisher's tank in whole percent while the local player holds it, else -1 (playtest 22 Dec: the HUD showed no % left). CityRP2 drew no ammo for it (<code>DrawAmmo = false</code>); the owner asked for the gauge.</p></div></div>
+<div class="member" id="FireSystem.LocalTankReserve"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int LocalTankReserve</code><a class="anchor" href="#FireSystem.LocalTankReserve" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the reserve in whole percent of one tank (up to 300) while held, else -1.</p></div></div>
+</section>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="FireSystem.ExtinguisherCharge"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (string Icon, float Percent)? ExtinguisherCharge()</code><a class="anchor" href="#FireSystem.ExtinguisherCharge" aria-label="Link to this member">#</a></div><div class="member-body"><p>The extinguisher's tank on the HUD's held-tool charge bar (<a href="../CityRP.UI.Hud/HudHooks.html#HudHooks.HeldCharge"><code>HeldCharge</code></a>, shared with the taser's battery), while the local player holds it.</p><h4>Returns</h4><p>The icon and the tank in percent, or null when not held.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="FireSystem.FireTag"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string FireTag</code><a class="anchor" href="#FireSystem.FireTag" aria-label="Link to this member">#</a></div><div class="member-body"><p>The tag on every fire object.</p></div></div>

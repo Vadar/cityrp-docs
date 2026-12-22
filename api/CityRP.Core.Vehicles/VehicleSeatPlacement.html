@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7dc838b96f.js">
+<body data-root="../../" data-search="search.hb440079c77.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (2)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
 <li><a href="#section-field">Fields (3)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
@@ -154,7 +154,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -165,6 +165,7 @@
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
 <li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.Building.UI/index.html">CityRP.Systems.Building.UI</a></li>
 <li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
@@ -246,7 +247,8 @@
 <p class="declared">Declared in <code>game/Code/Core/Vehicles/VehicleSeatPlacement.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="VehicleSeatPlacement.SeatUp"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double[] SeatUp(double[] angle)</code><a class="anchor" href="#VehicleSeatPlacement.SeatUp" aria-label="Link to this member">#</a></div><div class="member-body"><p>The seat's up axis in the car's frame, from a Source <code>Angle( pitch, yaw, roll )</code> (yaw about z, pitch about y, roll about x).</p><h4>Parameters</h4><ul class="args"><li><code>angle</code><span>Pitch, yaw and roll in degrees; missing values are 0.</span></li></ul><h4>Returns</h4><p>A unit vector.</p></div></div>
-<div class="member" id="VehicleSeatPlacement.Place"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static SeatPlacement? Place(VehicleSeat? seat, double bodyShift)</code><a class="anchor" href="#VehicleSeatPlacement.Place" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where a Glide seat's chair points go.</p><h4>Parameters</h4><ul class="args"><li><code>seat</code><span>The definition's seat, or null.</span></li><li><code>bodyShift</code><span>How far the converter raised the car's body over its wheel mounts (the body part's height); the seat goes with it.</span></li></ul><h4>Returns</h4><p>The placement, or null for a seat with no offset.</p></div></div>
+<div class="member" id="VehicleSeatPlacement.Place"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static SeatPlacement? Place(VehicleSeat? seat, double bodyShift, string? profileId = null)</code><a class="anchor" href="#VehicleSeatPlacement.Place" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where a Glide seat's chair points go.</p><h4>Parameters</h4><ul class="args"><li><code>seat</code><span>The definition's seat, or null.</span></li><li><code>bodyShift</code><span>How far the converter raised the car's body over its wheel mounts (the body part's height); the seat goes with it.</span></li><li><code>profileId</code><span>The car's fleet id, for its seat floor (<a href="#VehicleSeatPlacement.SitFloorOf"><code>SitFloorOf</code></a>), or null.</span></li></ul><h4>Returns</h4><p>The placement, or null for a seat with no offset.</p></div></div>
+<div class="member" id="VehicleSeatPlacement.SitFloorOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double? SitFloorOf(string? profileId)</code><a class="anchor" href="#VehicleSeatPlacement.SitFloorOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lowest a seated body's root may go in a car whose GMod seats sat below its floor, in the car's frame before the body shift, or null for any other car. The Zarya Kroha (playtest 2026-12-22: the driver's feet hung out of the bottom): its seats at z -27 and -22 put the root at -33.4 and -28.4, under the body's bottom at -24.5 (the converted <code>oka.vmdl</code>'s bounds), where every other car sits it at or above; -23.5 puts the feet on the floor [U] by the bounds, not seen in game.</p><h4>Parameters</h4><ul class="args"><li><code>profileId</code><span>The car's fleet id, or null.</span></li></ul><h4>Returns</h4><p>The floor, or null.</p></div></div>
 </section>
 <section class="members"><h2 id="section-field">Fields</h2>
 <div class="member" id="VehicleSeatPlacement.FirstPersonOffset"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly double[] FirstPersonOffset</code><a class="anchor" href="#VehicleSeatPlacement.FirstPersonOffset" aria-label="Link to this member">#</a></div><div class="member-body"><p>Glide's first-person view from the eyes, in the car's frame.</p></div></div>

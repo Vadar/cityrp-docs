@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7dc838b96f.js">
+<body data-root="../../" data-search="search.hb440079c77.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (5)</a></li>
-<li><a href="#section-const">Constants (4)</a></li>
+<li><a href="#section-method">Methods (7)</a></li>
+<li><a href="#section-const">Constants (6)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -153,7 +153,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -164,6 +164,7 @@
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
 <li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.Building.UI/index.html">CityRP.Systems.Building.UI</a></li>
 <li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
@@ -245,6 +246,8 @@
 <p class="declared">Declared in <code>game/Code/Core/Jobs/AfkRules.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="AfkRules.IsAfk"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsAfk(string jobKey)</code><a class="anchor" href="#AfkRules.IsAfk" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the job is AFK.</p><h4>Parameters</h4><ul class="args"><li><code>jobKey</code><span>The job key.</span></li></ul><h4>Returns</h4><p>True for the AFK job.</p></div></div>
+<div class="member" id="AfkRules.Condition"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static PlayerState Condition(string jobKey)</code><a class="anchor" href="#AfkRules.Condition" aria-label="Link to this member">#</a></div><div class="member-body"><p>The endpoint condition a player in the job carries: <a href="../CityRP.Core.Commands/PlayerState.html#PlayerState.Away"><code>Away</code></a> while AFK, so every endpoint that does not allow it refuses (use, inventory, attack, building). Owner 2026-12-22: an AFK player is frozen and may only look around.</p><h4>Parameters</h4><ul class="args"><li><code>jobKey</code><span>The job key.</span></li></ul><h4>Returns</h4><p>Away while AFK, otherwise none.</p></div></div>
+<div class="member" id="AfkRules.MayReturn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool MayReturn(string jobKey)</code><a class="anchor" href="#AfkRules.MayReturn" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a player in the job may ask to return by the hold.</p><h4>Parameters</h4><ul class="args"><li><code>jobKey</code><span>The job key.</span></li></ul><h4>Returns</h4><p>True only while AFK.</p></div></div>
 <div class="member" id="AfkRules.DrainsSurvival"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool DrainsSurvival(string jobKey)</code><a class="anchor" href="#AfkRules.DrainsSurvival" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether hunger, stamina and oxygen tick for a player in the job.</p><h4>Parameters</h4><ul class="args"><li><code>jobKey</code><span>The job key.</span></li></ul><h4>Returns</h4><p>False while AFK.</p></div></div>
 <div class="member" id="AfkRules.TakesDamage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool TakesDamage(string jobKey)</code><a class="anchor" href="#AfkRules.TakesDamage" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether damage reaches a player in the job.</p><h4>Parameters</h4><ul class="args"><li><code>jobKey</code><span>The job key.</span></li></ul><h4>Returns</h4><p>False while AFK.</p></div></div>
 <div class="member" id="AfkRules.Change"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static AfkChange Change(string from, string to)</code><a class="anchor" href="#AfkRules.Change" aria-label="Link to this member">#</a></div><div class="member-body"><p>Classifies a job change.</p><h4>Parameters</h4><ul class="args"><li><code>from</code><span>The old job.</span></li><li><code>to</code><span>The new job.</span></li></ul><h4>Returns</h4><p>Enter, leave or none.</p></div></div>
@@ -255,6 +258,8 @@
 <div class="member" id="AfkRules.MaxXY"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MaxXY</code><a class="anchor" href="#AfkRules.MaxXY" aria-label="Link to this member">#</a></div><div class="member-body"><p>Highest x and y of the sky spot.</p></div></div>
 <div class="member" id="AfkRules.MinZ"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MinZ</code><a class="anchor" href="#AfkRules.MinZ" aria-label="Link to this member">#</a></div><div class="member-body"><p>Lowest z of the sky spot.</p></div></div>
 <div class="member" id="AfkRules.MaxZ"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MaxZ</code><a class="anchor" href="#AfkRules.MaxZ" aria-label="Link to this member">#</a></div><div class="member-body"><p>Highest z of the sky spot.</p></div></div>
+<div class="member" id="AfkRules.HoldSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double HoldSeconds</code><a class="anchor" href="#AfkRules.HoldSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds left click is held to return from AFK as a Citizen (owner 2026-12-22; CityRP2 had no such hold, its AFK players picked a job).</p></div></div>
+<div class="member" id="AfkRules.ReturnJob"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ReturnJob</code><a class="anchor" href="#AfkRules.ReturnJob" aria-label="Link to this member">#</a></div><div class="member-body"><p>The job the hold returns the player to.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>

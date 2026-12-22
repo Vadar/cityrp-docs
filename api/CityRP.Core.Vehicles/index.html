@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7dc838b96f.js">
+<body data-root="../../" data-search="search.hb440079c77.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -156,7 +156,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -167,6 +167,7 @@
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
 <li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.Building.UI/index.html">CityRP.Systems.Building.UI</a></li>
 <li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
@@ -242,7 +243,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Vehicles</h1><p class="page-meta">249 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Vehicles</h1><p class="page-meta">252 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPlateItems.html"><span class="type-name">IPlateItems</span><p>Item meta schemas, for reading and writing the vin and plate fields.</p></a>
 <a class="type-item" href="IPlateRandom.html"><span class="type-name">IPlateRandom</span><p>Randomness for plates and VIN stamps, in CityRP2&#x27;s math.random(min, max) form.</p></a>
@@ -252,6 +253,7 @@
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="BenchPlateau.html"><span class="type-name">BenchPlateau</span><p>The bench&#x27;s top-speed rule (CityRP2).</p></a>
 <a class="type-item" href="BikeHelmet.html"><span class="type-name">BikeHelmet</span><p>The Bike Helmet&#x27;s shared facts (CityRP2): the item, the reach and timing of the right-click hold that puts it on or takes it off, and…</p></a>
+<a class="type-item" href="BikeWheelFit.html"><span class="type-name">BikeWheelFit</span><p>A motorcycle&#x27;s wheels drawn by its own model (playtest 2026-12-22: the Sakai Kaze 1000&#x27;s wheels did not turn and it floated).</p></a>
 <a class="type-item" href="BootAim.html"><span class="type-name">BootAim</span><p>Where on a car plain E opens the boot (owner 2026-12-19: plain E at the back of the car opens the trunk lid and the boot together).</p></a>
 <a class="type-item" href="BootRules.html"><span class="type-name">BootRules</span><p>Car boot storage rules.</p></a>
 <a class="type-item" href="BootView.html"><span class="type-name">BootView</span><p>The boot sheet&#x27;s wire text (ticket E-vehicle-boot step 5).</p></a>
@@ -354,6 +356,7 @@
 <a class="type-item" href="VehicleUseHint.html"><span class="type-name">VehicleUseHint</span><p>The look-at card for a car, as CityRP2&#x27;s GM:DrawTargetInformation vehicle branch (CityRP2): the car&#x27;s name, &quot;Locked&quot; or &quot;Unlocked&quot;, its status, the engine hint, the owner&#x27;s lock keys and…</p></a>
 <a class="type-item" href="VehicleWheelFit.html"><span class="type-name">VehicleWheelFit</span><p>How a fitted wheel set looks on a car, as CityRP2&#x27;s cityrp.vehiclemods.ApplyWheels (CityRP2) put it on the Glide wheels: another car&#x27;s factory wheels take that car&#x27;s wheel on the…</p></a>
 <a class="type-item" href="VehicleWheels.html"><span class="type-name">VehicleWheels</span><p>The wheel sets the car menu sells (CityRP2).</p></a>
+<a class="type-item" href="VehicleWreck.html"><span class="type-name">VehicleWreck</span><p>The dead wreck (owner, playtest 2026-12-22: a blown-up car &quot;should just become dead model&quot;): a burning wreck and a burnt-out shell take no lock, no engine, no seats and no driving, and their paint…</p></a>
 <a class="type-item" href="Vin.html"><span class="type-name">Vin</span><p>Vehicle identification numbers.</p></a>
 <a class="type-item" href="WavLoop.html"><span class="type-name">WavLoop</span><p>A WAV file&#x27;s own loop region, as Source plays a looping sound: the first smpl loop, else from the first cue point to the end.</p></a>
 <a class="type-item" href="WheelClamp.html"><span class="type-name">WheelClamp</span><p>Numbers and rules of CityRP2&#x27;s wheel clamp (CityRP2).</p></a>
@@ -498,6 +501,7 @@
 <a class="type-item" href="TowButtonAction.html"><span class="type-name">TowButtonAction</span><p>What a pad button does.</p></a>
 <a class="type-item" href="TowRigKind.html"><span class="type-name">TowRigKind</span><p>Which rig a car carries.</p></a>
 <a class="type-item" href="TurnSignal.html"><span class="type-name">TurnSignal</span><p>The turn signal state Glide networks as TurnSignalState: 0 off, 1 left, 2 right, 3 hazards.</p></a>
+<a class="type-item" href="VehicleKeyHand.html"><span class="type-name">VehicleKeyHand</span><p>What the viewer holds when looking at a car, which picks the card&#x27;s lock line (CityRP2).</p></a>
 <a class="type-item" href="VehicleSub.html"><span class="type-name">VehicleSub</span><p>What /vehicle was asked to do.</p></a>
 <a class="type-item" href="WheelClampMode.html"><span class="type-name">WheelClampMode</span><p>Whether a clamp session fits a clamp or takes one off.</p></a>
 <a class="type-item" href="WheelClampProgress.html"><span class="type-name">WheelClampProgress</span><p>Where a clamp session stands.</p></a>

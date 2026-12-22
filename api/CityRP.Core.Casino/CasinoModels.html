@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7dc838b96f.js">
+<body data-root="../../" data-search="search.hb440079c77.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (6)</a></li>
+<li><a href="#section-method">Methods (7)</a></li>
 <li><a href="#section-field">Fields (3)</a></li>
 <li><a href="#section-const">Constants (18)</a></li>
 </ul></details>
@@ -154,7 +154,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -165,6 +165,7 @@
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
 <li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.Building.UI/index.html">CityRP.Systems.Building.UI</a></li>
 <li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
 <li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
@@ -250,6 +251,7 @@
 <div class="member" id="CasinoModels.CardChoice"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int CardChoice(int rank, int suit)</code><a class="anchor" href="#CasinoModels.CardChoice" aria-label="Link to this member">#</a></div><div class="member-body"><p>The bodygroup choice of a card: the art's atlas order, spades, hearts, diamonds, clubs, ace to king.</p><h4>Parameters</h4><ul class="args"><li><code>rank</code><span>1 ace to 13 king; out of range is clamped.</span></li><li><code>suit</code><span>The game's suit index, 0 hearts, 1 diamonds, 2 clubs, 3 spades; any other value wraps.</span></li></ul></div></div>
 <div class="member" id="CasinoModels.PocketDegrees"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double PocketDegrees(int number)</code><a class="anchor" href="#CasinoModels.PocketDegrees" aria-label="Link to this member">#</a></div><div class="member-body"><p>The centre of a number's pocket on the rotor model, degrees anticlockwise from the model's +X seen from above (the zero at 180).</p><h4>Parameters</h4><ul class="args"><li><code>number</code><span>0 to 36; anything else reads as the zero.</span></li></ul></div></div>
 <div class="member" id="CasinoModels.DealerButtonSpot"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (double X, double Y) DealerButtonSpot(SeatSpot spot)</code><a class="anchor" href="#CasinoModels.DealerButtonSpot" aria-label="Link to this member">#</a></div><div class="member-body"><p>The dealer button's spot on a Hold'em table: on the felt in front of the dealer's seat, between the seat panel and the board.</p><h4>Parameters</h4><ul class="args"><li><code>spot</code><span>The dealer's seat.</span></li></ul></div></div>
+<div class="member" id="CasinoModels.KnownFelt"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double? KnownFelt(string modelName)</code><a class="anchor" href="#CasinoModels.KnownFelt" aria-label="Link to this member">#</a></div><div class="member-body"><p>The felt height of a table model whose mesh rises above its cloth, model-local inches, or null for any other model (pt22-casino). The pCasino blackjack table's bounds top out at its baked card stack (20.9 about its centre) and the map's stand-in tables at their rail (32.9), so a felt read from the bounds floated the cards, chips and panels above the cloth. Measured from the meshes: <code>models/freeman/pcasino/models/blackjack_table.obj</code> (the flat cloth at 15.85) and <code>tools/mapconvert/data/casino/table_*.obj</code> (object <code>felt</code> at 30.05).</p><h4>Parameters</h4><ul class="args"><li><code>modelName</code><span>The model's name (its path); any case, either slash.</span></li></ul></div></div>
 <div class="member" id="CasinoModels.LimitSignGroup"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string LimitSignGroup(string game)</code><a class="anchor" href="#CasinoModels.LimitSignGroup" aria-label="Link to this member">#</a></div><div class="member-body"><p>The limit sign's material group for a game, or null when the set has no sign for it.</p><h4>Parameters</h4><ul class="args"><li><code>game</code><span>The game name (<a href="CasinoRounds.html"><code>CasinoRounds</code></a>).</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-field">Fields</h2>
