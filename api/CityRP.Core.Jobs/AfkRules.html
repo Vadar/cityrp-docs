@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hb440079c77.js">
+<body data-root="../../" data-search="search.h58fb7b49f0.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -242,7 +242,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Jobs</a></div>
 <div class="page-header"><h1>AfkRules</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public static class AfkRules</code></pre></div>
-<p>The AFK job's rules. CityRP2 spawned <code>TEAM_AFK</code> players at <code>(random(-5000,-7000), random(-5000,-7000), random(11000,12000))</code> (CityRP2) and skipped them in the hunger tick (CityRP2). Differences kept on purpose: here AFK also drops stamina drain, damage and weapons, and a job change restores them.</p>
+<p>The AFK job's rules. CityRP2 spawned <code>TEAM_AFK</code> players at <code>(random(-5000,-7000), random(-5000,-7000), random(11000,12000))</code> (CityRP2) and skipped them in the hunger tick (CityRP2). Differences kept on purpose: here AFK also drops stamina drain, damage and weapons. Leaving AFK respawns the player at a normal spawn point, as CityRP2's <code>cityrp.team.make</code> does (CityRP2): neither the old position nor the old weapons come back.</p>
 <p class="declared">Declared in <code>game/Code/Core/Jobs/AfkRules.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="AfkRules.IsAfk"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsAfk(string jobKey)</code><a class="anchor" href="#AfkRules.IsAfk" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the job is AFK.</p><h4>Parameters</h4><ul class="args"><li><code>jobKey</code><span>The job key.</span></li></ul><h4>Returns</h4><p>True for the AFK job.</p></div></div>
