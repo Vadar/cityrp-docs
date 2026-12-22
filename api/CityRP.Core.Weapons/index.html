@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h986a4938ca.js">
+<body data-root="../../" data-search="search.h126c126b8d.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -241,7 +241,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Weapons</h1><p class="page-meta">115 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Weapons</h1><p class="page-meta">124 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IWeaponInventory.html"><span class="type-name">IWeaponInventory</span><p>The inventory as the weapon verbs see it; the adapter implements it over Core.Inventory.</p></a>
 </div>
@@ -257,6 +257,7 @@
 <a class="type-item" href="BackWeapons.html"><span class="type-name">BackWeapons</span><p>The CityRP2 back-weapon table: classes, slots and offsets (CityRP2).</p></a>
 <a class="type-item" href="BeanbagHit.html"><span class="type-name">BeanbagHit</span><p>One beanbag round landing on a player, as the host sees it.</p></a>
 <a class="type-item" href="BeanbagRounds.html"><span class="type-name">BeanbagRounds</span><p>CityRP2 cityrp_beanbag (CityRP2): a beanbag deals no damage; on a player it disorients and rolls for a knockout that is certain within CloseRange and impossible from…</p></a>
+<a class="type-item" href="CrackerRules.html"><span class="type-name">CrackerRules</span><p>The keypad cracker (CityRP2).</p></a>
 <a class="type-item" href="DamageRules.html"><span class="type-name">DamageRules</span><p>Damage scaling over hit group, weapon and armour.</p></a>
 <a class="type-item" href="DisarmRules.html"><span class="type-name">DisarmRules</span><p>The player&#x27;s own /disarm (CityRP2): a stand-still wait of Disarm Waiting Time seconds, then WeaponService.Disarm if the player has not moved and CanBeDisarmed…</p></a>
 <a class="type-item" href="DrawRules.html"><span class="type-name">DrawRules</span><p>The draw refusals in CityRP2&#x27;s order (UseWeapon).</p></a>
@@ -307,8 +308,10 @@
 <a class="type-item" href="BackWeaponLook.html"><span class="type-name">BackWeaponLook</span><p>What a class shows on the body: its world model and the look the held gun carries.</p></a>
 <a class="type-item" href="BackWeaponView.html"><span class="type-name">BackWeaponView</span><p>A slot to draw on a player, as the host synced it.</p></a>
 <a class="type-item" href="DamageSettings.html"><span class="type-name">DamageSettings</span><p>The damage tunables.</p></a>
+<a class="type-item" href="DeployInput.html"><span class="type-name">DeployInput</span><p>The facts of one placement.</p></a>
 <a class="type-item" href="DrawCheck.html"><span class="type-name">DrawCheck</span><p>A draw decision.</p></a>
 <a class="type-item" href="FireModeDefinition.html"><span class="type-name">FireModeDefinition</span><p>A registered fire mode.</p></a>
+<a class="type-item" href="HandCrackInput.html"><span class="type-name">HandCrackInput</span><p>The facts of a hand crack at one moment.</p></a>
 <a class="type-item" href="HitResult.html"><span class="type-name">HitResult</span><p>A resolved hit.</p></a>
 <a class="type-item" href="InventoryChange.html"><span class="type-name">InventoryChange</span><p>The result of an inventory change.</p></a>
 <a class="type-item" href="PendingDraw.html"><span class="type-name">PendingDraw</span><p>A draw in flight.</p></a>
@@ -329,9 +332,11 @@
 <a class="type-item" href="AxeVehicleStep.html"><span class="type-name">AxeVehicleStep</span><p>One step of the vehicle sequence.</p></a>
 <a class="type-item" href="BeanbagResult.html"><span class="type-name">BeanbagResult</span><p>What one beanbag round did.</p></a>
 <a class="type-item" href="BinocularProfile.html"><span class="type-name">BinocularProfile</span><p>The zoom numbers of one binoculars class (CityRP2).</p></a>
+<a class="type-item" href="DeployResult.html"><span class="type-name">DeployResult</span><p>The placement outcome and its line.</p></a>
 <a class="type-item" href="FlashEffect.html"><span class="type-name">FlashEffect</span><p>What a flashbang does to one player.</p></a>
 <a class="type-item" href="JamOutcome.html"><span class="type-name">JamOutcome</span><p>What one jam did, decided from the two rolls.</p></a>
 <a class="type-item" href="PunchResult.html"><span class="type-name">PunchResult</span><p>What a punch does: its kind, damage, knock-out length and stamina cost.</p></a>
+<a class="type-item" href="RetrieveResult.html"><span class="type-name">RetrieveResult</span><p>Whether a retrieval is allowed.</p></a>
 <a class="type-item" href="RubberResult.html"><span class="type-name">RubberResult</span><p>What one rubber round did.</p></a>
 <a class="type-item" href="ShieldBlock.html"><span class="type-name">ShieldBlock</span><p>Whether a held shield stopped a shot, and the stamina it cost the holder.</p></a>
 <a class="type-item" href="ShieldBulletResult.html"><span class="type-name">ShieldBulletResult</span><p>A ballistic shield after taking a bullet.</p></a>
@@ -353,10 +358,14 @@
 <a class="type-item" href="BackHoldKind.html"><span class="type-name">BackHoldKind</span><p>Which pose set a back slot uses, chosen from the held weapon (CityRP2).</p></a>
 <a class="type-item" href="BackSlotKind.html"><span class="type-name">BackSlotKind</span><p>Where a back slot is worn: shoulders and back take long guns, the hips take pistols.</p></a>
 <a class="type-item" href="BackStance.html"><span class="type-name">BackStance</span><p>The body&#x27;s stance, which moves the front slot while crouching (CityRP2).</p></a>
+<a class="type-item" href="CrackerPickup.html"><span class="type-name">CrackerPickup</span><p>What a picked-up device gives back.</p></a>
+<a class="type-item" href="DeployOutcome.html"><span class="type-name">DeployOutcome</span><p>What placing the device did.</p></a>
+<a class="type-item" href="DeviceStep.html"><span class="type-name">DeviceStep</span><p>What a device second brings.</p></a>
 <a class="type-item" href="DrawOutcome.html"><span class="type-name">DrawOutcome</span><p>Why a draw was refused, or that it may go ahead.</p></a>
 <a class="type-item" href="DrawRefusal.html"><span class="type-name">DrawRefusal</span><p>Why the host refused a request to draw an inventory weapon item.</p></a>
 <a class="type-item" href="FireDecision.html"><span class="type-name">FireDecision</span><p>What pressing the trigger did.</p></a>
 <a class="type-item" href="GasKind.html"><span class="type-name">GasKind</span><p>Which cost a gas cuts.</p></a>
+<a class="type-item" href="HandCrackState.html"><span class="type-name">HandCrackState</span><p>State of a hand crack.</p></a>
 <a class="type-item" href="HeldUse.html"><span class="type-name">HeldUse</span><p>What a press does with a held class (CityRP2).</p></a>
 <a class="type-item" href="HitGroup.html"><span class="type-name">HitGroup</span><p>A body part a bullet hit (the engine&#x27;s hit groups).</p></a>
 <a class="type-item" href="HitOutcome.html"><span class="type-name">HitOutcome</span><p>What became of a hit on a player.</p></a>
