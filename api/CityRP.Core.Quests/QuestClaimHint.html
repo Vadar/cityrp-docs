@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h17d332a499.js">
+<body data-root="../../" data-search="search.ha30a961f73.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (1)</a></li>
+<li><a href="#section-method">Methods (2)</a></li>
+<li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -243,7 +244,11 @@
 <p>The words the HUD quest box shows for a finished quest: where to claim it. Claiming is only in the menu's Quests tab (no NPC claim exists).</p>
 <p class="declared">Declared in <code>game/Code/Core/Quests/QuestClaimHint.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="QuestClaimHint.Line"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Line(QuestDefinition quest)</code><a class="anchor" href="#QuestClaimHint.Line" aria-label="Link to this member">#</a></div><div class="member-body"><p>The per-quest line "Claim at: ..." for the quest lists, or null for a quest that pays nothing (a guide has nothing to claim).</p><h4>Parameters</h4><ul class="args"><li><code>quest</code><span>The quest definition.</span></li></ul></div></div>
 <div class="member" id="QuestClaimHint.Route"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (string Before, string After) Route(string key)</code><a class="anchor" href="#QuestClaimHint.Route" aria-label="Link to this member">#</a></div><div class="member-body"><p>The text before and after the key cap; with no bound key the first part has no cap to follow, so it reads on its own.</p></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="QuestClaimHint.DefaultPlace"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string DefaultPlace</code><a class="anchor" href="#QuestClaimHint.DefaultPlace" aria-label="Link to this member">#</a></div><div class="member-body"><p>The place a quest is claimed when its data names none: CityRP2 has no quest givers, so claiming is the menu's Quests tab.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>
