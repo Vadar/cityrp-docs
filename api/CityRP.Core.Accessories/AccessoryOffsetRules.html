@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.ha30a961f73.js">
+<body data-root="../../" data-search="search.hc4b7d72865.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (1)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
 <li><a href="#section-const">Constants (5)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -245,6 +245,8 @@
 <p class="declared">Declared in <code>game/Code/Core/Accessories/AccessoryHostData.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="AccessoryOffsetRules.TryParse"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool TryParse(string bone, string position, string rotation, float scale, out AccessoryOffset offset)</code><a class="anchor" href="#AccessoryOffsetRules.TryParse" aria-label="Link to this member">#</a></div><div class="member-body"><p>Reads and bounds one offset from the editor.</p><h4>Parameters</h4><ul class="args"><li><code>bone</code><span>A bone override, or null or empty for the bone map's; letters, digits and underscores only.</span></li><li><code>position</code><span>"x,y,z".</span></li><li><code>rotation</code><span>"pitch,yaw,roll".</span></li><li><code>scale</code><span>Uniform scale.</span></li><li><code>offset</code><span>The offset, or null when refused.</span></li></ul><h4>Returns</h4><p>True when every value is in bounds.</p></div></div>
+<div class="member" id="AccessoryOffsetRules.WithoutOverride"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static Dictionary&lt;string, AccessoryOffset&gt; WithoutOverride(IReadOnlyDictionary&lt;string, AccessoryOffset&gt; saved, string accessory)</code><a class="anchor" href="#AccessoryOffsetRules.WithoutOverride" aria-label="Link to this member">#</a></div><div class="member-body"><p>The saved overrides without one accessory's: Revert (CityRP2). The input is not changed.</p><h4>Parameters</h4><ul class="args"><li><code>saved</code><span>The saved overrides, or null.</span></li><li><code>accessory</code><span>The accessory whose override is dropped.</span></li></ul><h4>Returns</h4><p>A new map.</p></div></div>
+<div class="member" id="AccessoryOffsetRules.Merge"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static Dictionary&lt;string, AccessoryOffset&gt; Merge(IReadOnlyDictionary&lt;string, AccessoryOffset&gt; shipped, IReadOnlyDictionary&lt;string, AccessoryOffset&gt; saved)</code><a class="anchor" href="#AccessoryOffsetRules.Merge" aria-label="Link to this member">#</a></div><div class="member-body"><p>The shipped offsets with the saved overrides on top: what the offsets file holds.</p><h4>Parameters</h4><ul class="args"><li><code>shipped</code><span>The offsets the catalog shipped with, or null.</span></li><li><code>saved</code><span>The saved overrides, or null.</span></li></ul><h4>Returns</h4><p>A new map.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="AccessoryOffsetRules.MaxPosition"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float MaxPosition</code><a class="anchor" href="#AccessoryOffsetRules.MaxPosition" aria-label="Link to this member">#</a></div><div class="member-body"><p>Largest position offset on any axis, in inches.</p></div></div>
