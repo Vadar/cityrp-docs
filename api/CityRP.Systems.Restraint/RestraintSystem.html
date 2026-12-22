@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h22a77dd9a1.js">
+<body data-root="../../" data-search="search.h986a4938ca.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,8 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (4)</a></li>
+<li><a href="#section-property">Properties (7)</a></li>
+<li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -74,7 +75,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">75</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -142,6 +143,7 @@
 <li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
 <li><a href="../../api/CityRP.Core.Signs/index.html">CityRP.Core.Signs</a></li>
 <li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Staff.Developer/index.html">CityRP.Core.Staff.Developer</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
 <li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
@@ -151,7 +153,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -180,6 +182,7 @@
 <li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Developer/index.html">CityRP.Systems.Developer</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
@@ -232,7 +235,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-21 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-22 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Restraint</a></div>
@@ -248,8 +251,15 @@
 <div class="member" id="RestraintSystem.LocalFrozen"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LocalFrozen</code><a class="anchor" href="#RestraintSystem.LocalFrozen" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: whether an applying action holds the local player still.</p></div></div>
 <div class="member" id="RestraintSystem.LastResult"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string LastResult</code><a class="anchor" href="#RestraintSystem.LastResult" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the last notice, for the verification scripts.</p></div></div>
 <div class="member" id="RestraintSystem.LocalHoldsTool"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LocalHoldsTool</code><a class="anchor" href="#RestraintSystem.LocalHoldsTool" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: whether the local player has cuffs, zip-ties or rope drawn, as the host last said; only then is a press sent.</p></div></div>
+<div class="member" id="RestraintSystem.LocalBlindfolded"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LocalBlindfolded</code><a class="anchor" href="#RestraintSystem.LocalBlindfolded" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: whether the host says the local player is blindfolded, sent to the wearer only for the black screen.</p></div></div>
+<div class="member" id="RestraintSystem.LocalBlindFade"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public RealTimeSince? LocalBlindFade</code><a class="anchor" href="#RestraintSystem.LocalBlindFade" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: time since the host started the local blindfold fade (CityRP2), or null when none ran.</p></div></div>
+<div class="member" id="RestraintSystem.LocalBlindness"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float LocalBlindness</code><a class="anchor" href="#RestraintSystem.LocalBlindness" aria-label="Link to this member">#</a></div><div class="member-body"><p>How black the local screen is for the blindfold, 0 to 1: solid while blindfolded, the fade before it, clear once taken off.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="RestraintSystem.BlindFadeIn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float BlindFadeIn</code><a class="anchor" href="#RestraintSystem.BlindFadeIn" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds the blindfold fade takes to reach black, and holds it, before the blindfold itself goes on (CityRP2).</p></div></div>
+<div class="member" id="RestraintSystem.BlindFadeHold"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float BlindFadeHold</code><a class="anchor" href="#RestraintSystem.BlindFadeHold" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds the blindfold fade takes to reach black, and holds it, before the blindfold itself goes on (CityRP2).</p></div></div>
+</section>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

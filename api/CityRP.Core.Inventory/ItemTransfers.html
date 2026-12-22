@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h22a77dd9a1.js">
+<body data-root="../../" data-search="search.h986a4938ca.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-method">Methods (3)</a></li>
-<li><a href="#section-const">Constants (5)</a></li>
+<li><a href="#section-const">Constants (6)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">75</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -142,6 +142,7 @@
 <li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
 <li><a href="../../api/CityRP.Core.Signs/index.html">CityRP.Core.Signs</a></li>
 <li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Staff.Developer/index.html">CityRP.Core.Staff.Developer</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
 <li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
@@ -151,7 +152,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -180,6 +181,7 @@
 <li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Developer/index.html">CityRP.Systems.Developer</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
@@ -232,7 +234,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-21 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-22 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Inventory</a></div>
@@ -246,13 +248,14 @@
 <div class="member" id="ItemTransfers.VehicleRefusal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string VehicleRefusal(TransferKind kind, bool isVehicle, bool deployed)</code><a class="anchor" href="#ItemTransfers.VehicleRefusal" aria-label="Link to this member">#</a></div><div class="member-body"><p>The vehicle item's own refusal, after <a href="#ItemTransfers.Refusal"><code>Refusal</code></a>: a car is never dropped, and a car that is out keeps its item, so it cannot be given, sold or stored (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>kind</code><span>How it would leave.</span></li><li><code>isVehicle</code><span>The item is a <code>base_vehicle</code> item.</span></li><li><code>deployed</code><span>The stack has its car out now.</span></li></ul><h4>Returns</h4><p>The player's message, or null.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="ItemTransfers.PlateDropMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string PlateDropMessage</code><a class="anchor" href="#ItemTransfers.PlateDropMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2's refusal to drop a license plate (CityRP2): plates are passed on by giving them.</p></div></div>
 <div class="member" id="ItemTransfers.VehicleDropMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string VehicleDropMessage</code><a class="anchor" href="#ItemTransfers.VehicleDropMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2's refusal to drop any car (CityRP2): a dropped item would just be gone.</p></div></div>
 <div class="member" id="ItemTransfers.DeployedGiveMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string DeployedGiveMessage</code><a class="anchor" href="#ItemTransfers.DeployedGiveMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2's refusal to give a car that is out (CityRP2).</p></div></div>
 <div class="member" id="ItemTransfers.DeployedSellMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string DeployedSellMessage</code><a class="anchor" href="#ItemTransfers.DeployedSellMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2's refusal to sell a car that is out (CityRP2).</p></div></div>
-<div class="member" id="ItemTransfers.DeployedDestroyMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string DeployedDestroyMessage</code><a class="anchor" href="#ItemTransfers.DeployedDestroyMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>The refusal to destroy a car's item while the car is out: destroying it would leave a car nobody can store.</p></div></div>
+<div class="member" id="ItemTransfers.DeployedDestroyMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string DeployedDestroyMessage</code><a class="anchor" href="#ItemTransfers.DeployedDestroyMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>The refusal to destroy a car's item while the car is out (CityRP2).</p></div></div>
 <div class="member" id="ItemTransfers.DeployedStoreMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string DeployedStoreMessage</code><a class="anchor" href="#ItemTransfers.DeployedStoreMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>The refusal to put a car that is out in a container; CityRP2 has none, so it is worded as the give refusal.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

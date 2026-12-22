@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h22a77dd9a1.js">
+<body data-root="../../" data-search="search.h986a4938ca.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -22,7 +22,8 @@
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (2)</a></li>
 <li><a href="#section-method">Methods (6)</a></li>
-<li><a href="#section-const">Constants (5)</a></li>
+<li><a href="#section-field">Fields (1)</a></li>
+<li><a href="#section-const">Constants (4)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -75,7 +76,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">75</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -143,6 +144,7 @@
 <li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
 <li><a href="../../api/CityRP.Core.Signs/index.html">CityRP.Core.Signs</a></li>
 <li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Staff.Developer/index.html">CityRP.Core.Staff.Developer</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
 <li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
@@ -152,7 +154,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -181,6 +183,7 @@
 <li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Developer/index.html">CityRP.Systems.Developer</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
@@ -233,13 +236,13 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-21 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-22 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Servers</a></div>
 <div class="page-header"><h1>RestartCountdown</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class RestartCountdown</code></pre></div>
-<p>The rules of a planned restart. CityRP2 (CityRP2) counted down 20 minutes, warning at once and every 2 minutes, announcing a cancel, then "Reloading the map." Here the last minute also warns at 30 and 10 seconds and refuses new joins, so no player is loading a character when the process stops. Times are seconds on any monotonic clock the host chooses; the host passes them in.</p>
+<p>The rules of a planned restart. CityRP2 (CityRP2) counts down 30 minutes, warning at once and at 25, 20, 15, 10, 8, 6, 4, 2 and 1 minutes (<code>warnings.chat</code>, :37-40), announcing a cancel, then "Reloading the map." Here the last minute also warns at 30 and 10 seconds and refuses new joins, so no player is loading a character when the process stops. Times are seconds on any monotonic clock the host chooses; the host passes them in.</p>
 <p class="declared">Declared in <code>game/Code/Core/Servers/RestartCountdown.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="RestartCountdown.Active"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Active</code><a class="anchor" href="#RestartCountdown.Active" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a countdown is running (not yet fired).</p></div></div>
@@ -253,14 +256,16 @@
 <div class="member" id="RestartCountdown.RefusesJoins"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool RefusesJoins(double now)</code><a class="anchor" href="#RestartCountdown.RefusesJoins" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a new connection is refused: in the last minute of a countdown, and once the restart has fired.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>The current time.</span></li></ul><h4>Returns</h4><p>True to refuse.</p></div></div>
 <div class="member" id="RestartCountdown.Tick"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public RestartStep Tick(double now)</code><a class="anchor" href="#RestartCountdown.Tick" aria-label="Link to this member">#</a></div><div class="member-body"><p>Advances the countdown. A tick that is late says only the newest warning due, and the restart step is returned once.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>The current time.</span></li></ul><h4>Returns</h4><p>What is due.</p></div></div>
 </section>
+<section class="members"><h2 id="section-field">Fields</h2>
+<div class="member" id="RestartCountdown.WarningMinutes"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlyList&lt;int&gt; WarningMinutes</code><a class="anchor" href="#RestartCountdown.WarningMinutes" aria-label="Link to this member">#</a></div><div class="member-body"><p>The minutes before the restart at which a warning goes to chat, longest first (CityRP2).</p></div></div>
+</section>
 <section class="members"><h2 id="section-const">Constants</h2>
-<div class="member" id="RestartCountdown.DefaultSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int DefaultSeconds</code><a class="anchor" href="#RestartCountdown.DefaultSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>The default countdown, 20 minutes (CityRP2).</p></div></div>
+<div class="member" id="RestartCountdown.DefaultSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int DefaultSeconds</code><a class="anchor" href="#RestartCountdown.DefaultSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>The default countdown, 30 minutes (CityRP2).</p></div></div>
 <div class="member" id="RestartCountdown.MaxSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxSeconds</code><a class="anchor" href="#RestartCountdown.MaxSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>The longest countdown accepted, a day.</p></div></div>
-<div class="member" id="RestartCountdown.WarningIntervalSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int WarningIntervalSeconds</code><a class="anchor" href="#RestartCountdown.WarningIntervalSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>The gap between warnings, 2 minutes (CityRP2).</p></div></div>
 <div class="member" id="RestartCountdown.JoinRefusalSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int JoinRefusalSeconds</code><a class="anchor" href="#RestartCountdown.JoinRefusalSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Joins are refused when this many seconds or fewer remain.</p></div></div>
 <div class="member" id="RestartCountdown.JoinRefusal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string JoinRefusal</code><a class="anchor" href="#RestartCountdown.JoinRefusal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Shown to a player who tries to join in the last minute or after the restart fired.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

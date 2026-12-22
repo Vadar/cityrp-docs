@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h22a77dd9a1.js">
+<body data-root="../../" data-search="search.h986a4938ca.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -76,7 +76,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">75</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -144,6 +144,7 @@
 <li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
 <li><a href="../../api/CityRP.Core.Signs/index.html">CityRP.Core.Signs</a></li>
 <li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Staff.Developer/index.html">CityRP.Core.Staff.Developer</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
 <li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
@@ -153,7 +154,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -182,6 +183,7 @@
 <li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Developer/index.html">CityRP.Systems.Developer</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
@@ -234,11 +236,11 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-21 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-22 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Community</h1><p class="page-meta">66 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Community</h1><p class="page-meta">70 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="ICommunityOutbox.html"><span class="type-name">ICommunityOutbox</span><p>The only way community sends anything out of the game.</p></a>
 <a class="type-item" href="ICommunityRandom.html"><span class="type-name">ICommunityRandom</span><p>Randomness for community, in CityRP2&#x27;s math.random(min, max) form.</p></a>
@@ -255,6 +257,8 @@
 <a class="type-item" href="CommunityData.html"><span class="type-name">CommunityData</span><p>Parses the extracted community data under Assets/data/community.</p></a>
 <a class="type-item" href="CommunityTime.html"><span class="type-name">CommunityTime</span><p>UTC civil dates from unix seconds, without DateOnly or the system clock.</p></a>
 <a class="type-item" href="CommunityTopics.html"><span class="type-name">CommunityTopics</span><p>Outbox topics community writes (brief target design).</p></a>
+<a class="type-item" href="DiscordFeed.html"><span class="type-name">DiscordFeed</span><p>Builds the notices the game hands the Discord relay, with CityRP2&#x27;s rules for what is announced (CityRP2).</p></a>
+<a class="type-item" href="DiscordNoticeRules.html"><span class="type-name">DiscordNoticeRules</span><p>What the backend takes from a game server as a Discord notice: game-owned topics only, known field names, bounded sizes.</p></a>
 <a class="type-item" href="DiscordRelayConfig.html"><span class="type-name">DiscordRelayConfig</span><p>The operator&#x27;s Discord configuration: a bot token and a channel, read from the API&#x27;s environment (never committed, synced or logged).</p></a>
 <a class="type-item" href="DiscordRelayText.html"><span class="type-name">DiscordRelayText</span><p>Shapes outbox notices into Discord messages (CityRP2), neutralising whatever players wrote.</p></a>
 <a class="type-item" href="LoginCalendar.html"><span class="type-name">LoginCalendar</span><p>The login calendar&#x27;s pure rules (CityRP2).</p></a>
@@ -274,6 +278,8 @@
 <a class="type-item" href="AchievementDisplayRow.html"><span class="type-name">AchievementDisplayRow</span><p>One achievement as the F1 menu&#x27;s profile tab shows it (architect decision Q8).</p></a>
 <a class="type-item" href="CollectablePacing.html"><span class="type-name">CollectablePacing</span><p>Collectable spawn pacing (CityRP2).</p></a>
 <a class="type-item" href="CommunityGrant.html"><span class="type-name">CommunityGrant</span><p>One grant.</p></a>
+<a class="type-item" href="DiscordNoticeRequest.html"><span class="type-name">DiscordNoticeRequest</span><p>A game server&#x27;s request to relay one notice to Discord (host to backend).</p></a>
+<a class="type-item" href="DiscordNoticeResponse.html"><span class="type-name">DiscordNoticeResponse</span><p>The backend&#x27;s answer: Ok is false when the request was refused outright.</p></a>
 <a class="type-item" href="DiscordOutbound.html"><span class="type-name">DiscordOutbound</span><p>One message ready for the transport: the content and the only roles it may mention.</p></a>
 <a class="type-item" href="DiscordRelaySettings.html"><span class="type-name">DiscordRelaySettings</span><p>The Discord relay&#x27;s shaping and rate settings (community/discord_relay.json): CityRP2&#x27;s announcement templates (CityRP2) without the connect link, port-chosen chat…</p></a>
 <a class="type-item" href="EventPrize.html"><span class="type-name">EventPrize</span><p>One weighted prize of an event.</p></a>
@@ -313,7 +319,7 @@
 <a class="type-item" href="WebsiteClaimOutcome.html"><span class="type-name">WebsiteClaimOutcome</span><p>Result of a website claim.</p></a>
 <a class="type-item" href="WebsiteClaimState.html"><span class="type-name">WebsiteClaimState</span><p>The website link reward&#x27;s state (CityRP2).</p></a>
 </div>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

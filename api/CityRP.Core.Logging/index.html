@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h22a77dd9a1.js">
+<body data-root="../../" data-search="search.h986a4938ca.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -75,7 +75,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">75</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -143,6 +143,7 @@
 <li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
 <li><a href="../../api/CityRP.Core.Signs/index.html">CityRP.Core.Signs</a></li>
 <li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Staff.Developer/index.html">CityRP.Core.Staff.Developer</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
 <li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
@@ -152,7 +153,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -181,6 +182,7 @@
 <li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Developer/index.html">CityRP.Systems.Developer</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
@@ -233,11 +235,11 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-21 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-22 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Logging</h1><p class="page-meta">24 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Logging</h1><p class="page-meta">27 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IAuditStore.html"><span class="type-name">IAuditStore</span><p>Where audit batches go: the backend&#x27;s append-only POST /audit.</p></a>
 <a class="type-item" href="ILogLevelStore.html"><span class="type-name">ILogLevelStore</span><p>Where explicit log levels are kept between restarts (CityRP2).</p></a>
@@ -259,6 +261,9 @@
 <a class="type-item" href="LogText.html"><span class="type-name">LogText</span><p>How players, entities and numbers read in a diagnostic log, as CityRP2 renders them.</p></a>
 <a class="type-item" href="MetadataJson.html"><span class="type-name">MetadataJson</span><p>Writes a sanitised fields table (Sanitize) as compact JSON, for the audit row&#x27;s fourth value.</p></a>
 <a class="type-item" href="PlayerLogName.html"><span class="type-name">PlayerLogName</span><p>How a server log line names a player: &lt;id&gt; (&lt;Steam name&gt;), or the id alone when no name is known.</p></a>
+<a class="type-item" href="PropSpawnAudit.html"><span class="type-name">PropSpawnAudit</span><p>The audit row for a prop a player spawned.</p></a>
+<a class="type-item" href="ServerLifecycleAudit.html"><span class="type-name">ServerLifecycleAudit</span><p>The audit rows for a server process starting and stopping.</p></a>
+<a class="type-item" href="SpawnAudit.html"><span class="type-name">SpawnAudit</span><p>The audit rows for a character entering play.</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="AuditActor.html"><span class="type-name">AuditActor</span><p>Who an audit row names: a player&#x27;s name and SteamID, or None.</p></a>
@@ -268,7 +273,7 @@
 <a class="type-item" href="LogEntry.html"><span class="type-name">LogEntry</span><p>One diagnostic message as every sink receives it.</p></a>
 <a class="type-item" href="PropFact.html"><span class="type-name">PropFact</span><p>A prop involved in a death, as the adapter found it.</p></a>
 </div>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

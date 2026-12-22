@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h22a77dd9a1.js">
+<body data-root="../../" data-search="search.h986a4938ca.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (2)</a></li>
-<li><a href="#section-const">Constants (3)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
+<li><a href="#section-const">Constants (4)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">75</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -142,6 +142,7 @@
 <li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
 <li><a href="../../api/CityRP.Core.Signs/index.html">CityRP.Core.Signs</a></li>
 <li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Staff.Developer/index.html">CityRP.Core.Staff.Developer</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
 <li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
@@ -151,7 +152,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -180,6 +181,7 @@
 <li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Developer/index.html">CityRP.Systems.Developer</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
@@ -232,7 +234,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-21 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-22 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Content</a></div>
@@ -242,14 +244,16 @@
 <p class="declared">Declared in <code>game/Code/Core/Content/OutfitDrop.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="OutfitDrop.WorldModel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static NativeModel WorldModel(NativeModelMap map, string item, string category, string cityrp2Model = null)</code><a class="anchor" href="#OutfitDrop.WorldModel" aria-label="Link to this member">#</a></div><div class="member-body"><p>The model a dropped item draws: its own row; else, for an outfit or an item whose CityRP2 model is <a href="#OutfitDrop.Cityrp2Briefcase"><code>Cityrp2Briefcase</code></a>, the briefcase row; else null (the caller then tries the item's piece, then the stand-in box).</p><h4>Parameters</h4><ul class="args"><li><code>map</code><span>The native model map, or null.</span></li><li><code>item</code><span>The item id, or null.</span></li><li><code>category</code><span>The item's category, or null.</span></li><li><code>cityrp2Model</code><span>The item's CityRP2 world model (its data <code>model</code> field), or null.</span></li></ul><h4>Returns</h4><p>The row to draw, or null.</p></div></div>
-<div class="member" id="OutfitDrop.PieceModel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static NativeModel PieceModel(string modelPath, string tint)</code><a class="anchor" href="#OutfitDrop.PieceModel" aria-label="Link to this member">#</a></div><div class="member-body"><p>The model a dropped accessory or clothing piece draws (accessories check 2026-12-21: they dropped the box): the piece's own model, the one its tile draws, at its real size and in its tile's tint, as CityRP2's accessory base drops each accessory's own world model. Null for a path that is not an engine model path.</p><h4>Parameters</h4><ul class="args"><li><code>modelPath</code><span>The piece's model path (its Human model, else its citizen model).</span></li><li><code>tint</code><span>The tint, <code>#rrggbb</code>, or null; a malformed one is left off.</span></li></ul><h4>Returns</h4><p>The row to draw, or null.</p></div></div>
+<div class="member" id="OutfitDrop.PieceModel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static NativeModel PieceModel(string piece, string tint)</code><a class="anchor" href="#OutfitDrop.PieceModel" aria-label="Link to this member">#</a></div><div class="member-body"><p>The model a dropped accessory or clothing piece draws (accessories check 2026-12-21: they dropped the box): the piece's own model, the one its tile draws, at its real size and in its tile's tint, as CityRP2's accessory base drops each accessory's own world model. The row names the piece (<code>clothing:&lt;piece&gt;</code>, read back by <a href="#OutfitDrop.PieceOf"><code>PieceOf</code></a>), not a model path: the adapter loads the piece and draws its own model when it dresses the drop. A Workshop or pack piece's model is a pack-relative path no native model row may name, so a path-named row drew the box for the Top Hat and the Party Hat (re-check of release 34f578e8). Null for anything that is not a clothing reference.</p><h4>Parameters</h4><ul class="args"><li><code>piece</code><span>The piece: an engine clothing path or a Workshop package ident (<a href="../CityRP.Core.Clothing/ClothingReference.html"><code>ClothingReference</code></a>).</span></li><li><code>tint</code><span>The tint, <code>#rrggbb</code>, or null; a malformed one is left off.</span></li></ul><h4>Returns</h4><p>The row to draw, or null.</p></div></div>
+<div class="member" id="OutfitDrop.PieceOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string PieceOf(string reference)</code><a class="anchor" href="#OutfitDrop.PieceOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The piece a row's model names when <a href="#OutfitDrop.PieceModel"><code>PieceModel</code></a> wrote it, else null. A tint or a version pin is never part of it, and no native model row can name one (<a href="NativeModelMap.html#NativeModelMap.IsValidReference"><code>IsValidReference</code></a> refuses the prefix), so only a drop the host built reaches a piece.</p><h4>Parameters</h4><ul class="args"><li><code>reference</code><span>A row's model reference, or null.</span></li></ul><h4>Returns</h4><p>The piece, or null.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="OutfitDrop.Category"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Category</code><a class="anchor" href="#OutfitDrop.Category" aria-label="Link to this member">#</a></div><div class="member-body"><p>The item category of CityRP2's clothing family (<code>data/items/clothing.json</code>).</p></div></div>
 <div class="member" id="OutfitDrop.Cityrp2Briefcase"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Cityrp2Briefcase</code><a class="anchor" href="#OutfitDrop.Cityrp2Briefcase" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2's clothing briefcase. Any item whose CityRP2 model it is drops the briefcase too (81 of the 93 bodygroup accessories, base_modelbg); the SWAT parts with a model of their own drop their piece instead.</p></div></div>
 <div class="member" id="OutfitDrop.BriefcaseRow"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BriefcaseRow</code><a class="anchor" href="#OutfitDrop.BriefcaseRow" aria-label="Link to this member">#</a></div><div class="member-body"><p>The native model row whose art stands in for CityRP2's clothing briefcase.</p></div></div>
+<div class="member" id="OutfitDrop.PiecePrefix"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string PiecePrefix</code><a class="anchor" href="#OutfitDrop.PiecePrefix" aria-label="Link to this member">#</a></div><div class="member-body"><p>The prefix of a piece row's model (<a href="#OutfitDrop.PieceModel"><code>PieceModel</code></a>); the same prefix a tile's clothing reference has.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

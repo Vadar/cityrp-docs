@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h22a77dd9a1.js">
+<body data-root="../../" data-search="search.h986a4938ca.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (6)</a></li>
-<li><a href="#section-const">Constants (2)</a></li>
+<li><a href="#section-method">Methods (7)</a></li>
+<li><a href="#section-const">Constants (5)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">75</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -142,6 +142,7 @@
 <li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
 <li><a href="../../api/CityRP.Core.Signs/index.html">CityRP.Core.Signs</a></li>
 <li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Staff.Developer/index.html">CityRP.Core.Staff.Developer</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
 <li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
@@ -151,7 +152,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -180,6 +181,7 @@
 <li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Developer/index.html">CityRP.Systems.Developer</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
@@ -232,7 +234,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-21 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-22 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Vehicles</a></div>
@@ -242,8 +244,9 @@
 <p class="declared">Declared in <code>game/Code/Core/Vehicles/VehicleGlass.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="VehicleGlass.HasWindscreen"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool HasWindscreen(bool bike)</code><a class="anchor" href="#VehicleGlass.HasWindscreen" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the vehicle has a windscreen: a car does, a bike does not.</p><h4>Parameters</h4><ul class="args"><li><code>bike</code><span>The vehicle is a motorcycle.</span></li></ul><h4>Returns</h4><p>True for a car.</p></div></div>
-<div class="member" id="VehicleGlass.StateFor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static GlassState StateFor(double damage, bool crackOnly)</code><a class="anchor" href="#VehicleGlass.StateFor" aria-label="Link to this member">#</a></div><div class="member-body"><p>The state a damage total shows (<code>RecomputeStateFromDamage</code>).</p><h4>Parameters</h4><ul class="args"><li><code>damage</code><span>Cumulative damage.</span></li><li><code>crackOnly</code><span>The glass is bulletproof (a car with armour 0), so it never shatters from damage.</span></li></ul><h4>Returns</h4><p>The state.</p></div></div>
-<div class="member" id="VehicleGlass.Hit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Hit(VehicleGlassDamage glass, double amount, bool crackOnly)</code><a class="anchor" href="#VehicleGlass.Hit" aria-label="Link to this member">#</a></div><div class="member-body"><p>One hit on the car (<code>EntityTakeDamage</code>, <code>OnDamage</code>): a positive amount adds to the total and the state follows it.</p><h4>Parameters</h4><ul class="args"><li><code>glass</code><span>The glass, changed in place.</span></li><li><code>amount</code><span>The hit's damage, before the car's body share.</span></li><li><code>crackOnly</code><span>The glass is bulletproof.</span></li></ul><h4>Returns</h4><p>True when the state changed.</p></div></div>
+<div class="member" id="VehicleGlass.DamageLimit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static GlassState DamageLimit(double healthPercent)</code><a class="anchor" href="#VehicleGlass.DamageLimit" aria-label="Link to this member">#</a></div><div class="member-body"><p>The worst state damage can put the glass in at this chassis health (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>healthPercent</code><span>Chassis health percent.</span></li></ul><h4>Returns</h4><p>The limit.</p></div></div>
+<div class="member" id="VehicleGlass.StateFor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static GlassState StateFor(VehicleGlassDamage glass, bool crackOnly, double healthPercent)</code><a class="anchor" href="#VehicleGlass.StateFor" aria-label="Link to this member">#</a></div><div class="member-body"><p>The state a damage total shows (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>glass</code><span>The glass: its damage, its current state (the limit never mends it) and whether a bullet has hit it.</span></li><li><code>crackOnly</code><span>The glass is bulletproof (a car with armour 0): it cracks at 150 and never shatters from damage.</span></li><li><code>healthPercent</code><span>The chassis health after the hit.</span></li></ul><h4>Returns</h4><p>The state.</p></div></div>
+<div class="member" id="VehicleGlass.Hit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Hit(VehicleGlassDamage glass, double amount, bool crackOnly, double healthPercent, bool isBullet = false)</code><a class="anchor" href="#VehicleGlass.Hit" aria-label="Link to this member">#</a></div><div class="member-body"><p>One hit on the car (<code>EntityTakeDamage</code>, <code>OnDamage</code>): a positive amount adds to the total and the state follows it, held back by the chassis health.</p><h4>Parameters</h4><ul class="args"><li><code>glass</code><span>The glass, changed in place.</span></li><li><code>amount</code><span>The hit's damage, before the car's body share.</span></li><li><code>crackOnly</code><span>The glass is bulletproof.</span></li><li><code>healthPercent</code><span>The chassis health after the hit (CityRP2).</span></li><li><code>isBullet</code><span>The hit was a bullet.</span></li></ul><h4>Returns</h4><p>True when the state changed.</p></div></div>
 <div class="member" id="VehicleGlass.Shatter"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Shatter(VehicleGlassDamage glass)</code><a class="anchor" href="#VehicleGlass.Shatter" aria-label="Link to this member">#</a></div><div class="member-body"><p>Shatters the glass whatever its damage, bulletproof or not (<code>Glide.BreakVehicleGlass</code>): a crash threw the occupants.</p><h4>Parameters</h4><ul class="args"><li><code>glass</code><span>The glass, changed in place.</span></li></ul><h4>Returns</h4><p>True when the state changed.</p></div></div>
 <div class="member" id="VehicleGlass.Repair"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Repair(VehicleGlassDamage glass)</code><a class="anchor" href="#VehicleGlass.Repair" aria-label="Link to this member">#</a></div><div class="member-body"><p>Makes the glass whole (<code>Glide.RepairVehicleGlass</code>).</p><h4>Parameters</h4><ul class="args"><li><code>glass</code><span>The glass, changed in place.</span></li></ul><h4>Returns</h4><p>True when the state changed.</p></div></div>
 <div class="member" id="VehicleGlass.NeedsRepair"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool NeedsRepair(VehicleGlassDamage glass)</code><a class="anchor" href="#VehicleGlass.NeedsRepair" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the repair bay has glass to fix: any damage at all, or a state that shows (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>glass</code><span>The glass, or null for a vehicle without a windscreen.</span></li></ul><h4>Returns</h4><p>True when there is something to repair.</p></div></div>
@@ -251,8 +254,11 @@
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="VehicleGlass.CrackDamage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double CrackDamage</code><a class="anchor" href="#VehicleGlass.CrackDamage" aria-label="Link to this member">#</a></div><div class="member-body"><p>Cumulative damage that cracks the glass (<code>glide_extension_glass_crack_damage</code>).</p></div></div>
 <div class="member" id="VehicleGlass.BreakDamage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double BreakDamage</code><a class="anchor" href="#VehicleGlass.BreakDamage" aria-label="Link to this member">#</a></div><div class="member-body"><p>Cumulative damage that shatters it (<code>glide_extension_glass_break_damage</code>).</p></div></div>
+<div class="member" id="VehicleGlass.BulletproofCrackDamage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double BulletproofCrackDamage</code><a class="anchor" href="#VehicleGlass.BulletproofCrackDamage" aria-label="Link to this member">#</a></div><div class="member-body"><p>Damage bulletproof glass takes before it cracks (CityRP2).</p></div></div>
+<div class="member" id="VehicleGlass.CrackHealth"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int CrackHealth</code><a class="anchor" href="#VehicleGlass.CrackHealth" aria-label="Link to this member">#</a></div><div class="member-body"><p>Chassis health percent above which damage leaves the glass whole (CityRP2).</p></div></div>
+<div class="member" id="VehicleGlass.ShatterHealth"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int ShatterHealth</code><a class="anchor" href="#VehicleGlass.ShatterHealth" aria-label="Link to this member">#</a></div><div class="member-body"><p>Chassis health percent a car must fall below before damage can shatter its glass (CityRP2).</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h22a77dd9a1.js">
+<body data-root="../../" data-search="search.h986a4938ca.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (2)</a></li>
-<li><a href="#section-method">Methods (11)</a></li>
+<li><a href="#section-method">Methods (12)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">75</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -142,6 +142,7 @@
 <li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
 <li><a href="../../api/CityRP.Core.Signs/index.html">CityRP.Core.Signs</a></li>
 <li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Staff.Developer/index.html">CityRP.Core.Staff.Developer</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
 <li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
@@ -151,7 +152,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -180,6 +181,7 @@
 <li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Developer/index.html">CityRP.Systems.Developer</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
@@ -232,7 +234,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-21 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-22 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Economy</a></div>
@@ -245,6 +247,7 @@
 <div class="member" id="EmployeeSalaryBook.Contracts"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;(string Payer, string Target, long Amount)&gt; Contracts</code><a class="anchor" href="#EmployeeSalaryBook.Contracts" aria-label="Link to this member">#</a></div><div class="member-body"><p>Every salary, in setup order.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="EmployeeSalaryBook.DrainAudit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;SalaryAudit&gt; DrainAudit()</code><a class="anchor" href="#EmployeeSalaryBook.DrainAudit" aria-label="Link to this member">#</a></div><div class="member-body"><p>The audit rows written since the last call, as staff-log entries' source rows (CityRP2). Each row is handed over once.</p><h4>Returns</h4><p>The new rows, oldest first.</p></div></div>
 <div class="member" id="EmployeeSalaryBook.CanAfford"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool CanAfford(long balance, long amount)</code><a class="anchor" href="#EmployeeSalaryBook.CanAfford" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a payer holding <code class="parameter">balance</code> can keep paying <code class="parameter">amount</code>: twelve paydays' worth.</p><h4>Parameters</h4><ul class="args"><li><code>balance</code><span>The payer's balance.</span></li><li><code>amount</code><span>The amount per payday.</span></li></ul><h4>Returns</h4><p>True when affordable.</p></div></div>
 <div class="member" id="EmployeeSalaryBook.PaidBy"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;(string Payer, string Target, long Amount)&gt; PaidBy(string payer)</code><a class="anchor" href="#EmployeeSalaryBook.PaidBy" aria-label="Link to this member">#</a></div><div class="member-body"><p>The salaries one payer pays, in setup order.</p><h4>Parameters</h4><ul class="args"><li><code>payer</code><span>The payer.</span></li></ul><h4>Returns</h4><p>The salaries.</p></div></div>
 <div class="member" id="EmployeeSalaryBook.CancelInsufficient"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool CancelInsufficient(string payer, string target)</code><a class="anchor" href="#EmployeeSalaryBook.CancelInsufficient" aria-label="Link to this member">#</a></div><div class="member-body"><p>A host payroll step: ends one salary as <a href="SalaryCancelReason.html#SalaryCancelReason.InsufficientFunds"><code>InsufficientFunds</code></a>.</p><h4>Parameters</h4><ul class="args"><li><code>payer</code><span>The payer.</span></li><li><code>target</code><span>The recipient.</span></li></ul><h4>Returns</h4><p>False when there was none.</p></div></div>
@@ -257,7 +260,7 @@
 <div class="member" id="EmployeeSalaryBook.PayEachAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public async Task&lt;int&gt; PayEachAsync(Func&lt;string, string, long, Task&lt;bool&gt;&gt; pay)</code><a class="anchor" href="#EmployeeSalaryBook.PayEachAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>The host's payroll run, which awaits the backend between payments (security review 2026-11-19 L4). Walks the salaries in setup order as they stood at the start, but reads each one's amount again just before its payment: a salary stopped while an earlier one was being paid is skipped, and one changed meanwhile is paid at its new amount. <code class="parameter">pay</code> checks affordability, makes the payment and answers whether it was made.</p><h4>Parameters</h4><ul class="args"><li><code>pay</code><span>Pays one salary: payer, recipient, amount; true when the payment was made.</span></li></ul><h4>Returns</h4><p>How many were paid.</p></div></div>
 <div class="member" id="EmployeeSalaryBook.RunPayroll"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int RunPayroll(MoneyLedger ledger, string tickKey)</code><a class="anchor" href="#EmployeeSalaryBook.RunPayroll" aria-label="Link to this member">#</a></div><div class="member-body"><p>One payday. Each salary whose payer holds at least twelve times the amount is paid as a <a href="MoneyTransfer.html#MoneyTransfer.EmployeeSalary"><code>EmployeeSalary</code></a> transfer and stays; any other is cancelled as <a href="SalaryCancelReason.html#SalaryCancelReason.InsufficientFunds"><code>InsufficientFunds</code></a>. Idempotency keys come from <code class="parameter">tickKey</code>.</p><h4>Parameters</h4><ul class="args"><li><code>ledger</code><span>The ledger.</span></li><li><code>tickKey</code><span>A unique id for this payday tick.</span></li></ul><h4>Returns</h4><p>How many were paid.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

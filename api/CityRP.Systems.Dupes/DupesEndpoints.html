@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h22a77dd9a1.js">
+<body data-root="../../" data-search="search.h986a4938ca.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-method">Methods (12)</a></li>
+<li><a href="#section-method">Methods (13)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">75</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -142,6 +142,7 @@
 <li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
 <li><a href="../../api/CityRP.Core.Signs/index.html">CityRP.Core.Signs</a></li>
 <li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Staff.Developer/index.html">CityRP.Core.Staff.Developer</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
 <li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
@@ -151,7 +152,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -180,6 +181,7 @@
 <li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Developer/index.html">CityRP.Systems.Developer</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
 <li><strong>CityRP.Systems.Dupes</strong></li>
 <li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
@@ -232,7 +234,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-21 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-22 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Dupes</a></div>
@@ -247,6 +249,7 @@
 <div class="member" id="DupesEndpoints.RequestBeginDupeUpload"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestBeginDupeUpload(string name, int totalBytes, int chunkCount)</code><a class="anchor" href="#DupesEndpoints.RequestBeginDupeUpload" aria-label="Link to this member">#</a></div><div class="member-body"><p>Opens an upload of a dupe from the caller's library or the Workshop; the host then asks for each chunk.</p><h4>Parameters</h4><ul class="args"><li><code>name</code><span>The dupe's name (filtered on the host).</span></li><li><code>totalBytes</code><span>UTF-8 size of the JSON.</span></li><li><code>chunkCount</code><span>Chunks of <code>DupeLimits.ChunkBytes</code>.</span></li></ul></div></div>
 <div class="member" id="DupesEndpoints.RequestDupeChunk"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestDupeChunk(int index, byte[] data)</code><a class="anchor" href="#DupesEndpoints.RequestDupeChunk" aria-label="Link to this member">#</a></div><div class="member-body"><p>Sends the chunk the host asked for.</p><h4>Parameters</h4><ul class="args"><li><code>index</code><span>Zero-based.</span></li><li><code>data</code><span>The bytes.</span></li></ul></div></div>
 <div class="member" id="DupesEndpoints.RequestPasteDupe"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPasteDupe(Transform aim, int mode, float height, float pitch, float yaw, float roll, int freeze, bool constraints)</code><a class="anchor" href="#DupesEndpoints.RequestPasteDupe" aria-label="Link to this member">#</a></div><div class="member-body"><p>Pastes the caller's current dupe (the one the host holds, never anything sent here) at the hovered point or at its original position (CityRP2). Every argument is an intent the host bounds; the original position comes from the host's copy, never from here.</p><h4>Parameters</h4><ul class="args"><li><code>aim</code><span>The hovered point and facing, before the offsets; ignored for an original-position paste.</span></li><li><code>mode</code><span>A <code>DupePasteMode</code>.</span></li><li><code>height</code><span>Height offset, inches.</span></li><li><code>pitch</code><span>Pitch offset, degrees.</span></li><li><code>yaw</code><span>Yaw offset, degrees.</span></li><li><code>roll</code><span>Roll offset, degrees.</span></li><li><code>freeze</code><span>A <code>DupeFreezeMode</code>.</span></li><li><code>constraints</code><span>Paste the joints between objects.</span></li></ul></div></div>
+<div class="member" id="DupesEndpoints.RequestCancelPaste"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestCancelPaste()</code><a class="anchor" href="#DupesEndpoints.RequestCancelPaste" aria-label="Link to this member">#</a></div><div class="member-body"><p>Stops the caller's own running paste and removes what it made so far (CityRP2). Takes no argument.</p></div></div>
 <div class="member" id="DupesEndpoints.RequestDupeAreaCopy"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestDupeAreaCopy(Vector3 centre, float radius)</code><a class="anchor" href="#DupesEndpoints.RequestDupeAreaCopy" aria-label="Link to this member">#</a></div><div class="member-body"><p>Radius copy: the host copies the objects the caller has access to (their own and friends') within <code class="parameter">radius</code> of the aimed point (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>centre</code><span>The aimed point; finite and inside the world bound on the host.</span></li><li><code>radius</code><span>Inches; the host caps it at 30720.</span></li></ul></div></div>
 <div class="member" id="DupesEndpoints.RequestPlaceContraptionSpawner"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPlaceContraptionSpawner(Transform at, float delay, float undoDelay)</code><a class="anchor" href="#DupesEndpoints.RequestPlaceContraptionSpawner" aria-label="Link to this member">#</a></div><div class="member-body"><p>Places a contraption spawner holding the caller's current dupe (the one the host holds) where the ghost is.</p><h4>Parameters</h4><ul class="args"><li><code>at</code><span>The ghost's transform; bounded on the host.</span></li><li><code>delay</code><span>Seconds between spawns; the host clamps it.</span></li><li><code>undoDelay</code><span>Seconds before each spawn is removed; the host clamps it.</span></li></ul></div></div>
 <div class="member" id="DupesEndpoints.RequestUseContraptionSpawner"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestUseContraptionSpawner(Guid spawner, bool undo)</code><a class="anchor" href="#DupesEndpoints.RequestUseContraptionSpawner" aria-label="Link to this member">#</a></div><div class="member-body"><p>Works a contraption spawner the caller owns: spawn its dupe (E), or remove its last spawn (Shift+E, also aimed at an object of that spawn).</p><h4>Parameters</h4><ul class="args"><li><code>spawner</code><span>The spawner object, or for an undo an object of its newest spawn (the host maps it to the spawner).</span></li><li><code>undo</code><span>True to remove the last spawn.</span></li></ul></div></div>
@@ -257,7 +260,7 @@
 <div class="member" id="DupesEndpoints.RequestDeletePublicDupe"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestDeletePublicDupe(long id)</code><a class="anchor" href="#DupesEndpoints.RequestDeletePublicDupe" aria-label="Link to this member">#</a></div><div class="member-body"><p>Deletes one of the caller's own shared dupes (the backend checks it is theirs).</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The dupe's id.</span></li></ul></div></div>
 <div class="member" id="DupesEndpoints.RequestModeratePublicDupe"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestModeratePublicDupe(long id, int action, string reason)</code><a class="anchor" href="#DupesEndpoints.RequestModeratePublicDupe" aria-label="Link to this member">#</a></div><div class="member-body"><p>Staff moderation of a shared dupe: hide, unhide, delete, or ban or unban its uploader from sharing.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The dupe's id.</span></li><li><code>action</code><span>A <code>PublicDupeAction</code> number.</span></li><li><code>reason</code><span>Why; required.</span></li></ul></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

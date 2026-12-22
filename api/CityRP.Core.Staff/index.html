@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h22a77dd9a1.js">
+<body data-root="../../" data-search="search.h986a4938ca.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -77,7 +77,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">75</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -145,6 +145,7 @@
 <li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
 <li><a href="../../api/CityRP.Core.Signs/index.html">CityRP.Core.Signs</a></li>
 <li><strong>CityRP.Core.Staff</strong></li>
+<li><a href="../../api/CityRP.Core.Staff.Developer/index.html">CityRP.Core.Staff.Developer</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
 <li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
@@ -154,7 +155,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -183,6 +184,7 @@
 <li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Developer/index.html">CityRP.Systems.Developer</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
@@ -235,11 +237,11 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-21 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-22 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Staff</h1><p class="page-meta">103 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Staff</h1><p class="page-meta">104 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IAccessRows.html"><span class="type-name">IAccessRows</span><p>What the staff access commands (!giveaccess, !takeaccess, !blacklist, !unblacklist) run against: the backend&#x27;s per-player rows and this server&#x27;s live players.</p></a>
 <a class="type-item" href="IAccessTakeEffects.html"><span class="type-name">IAccessTakeEffects</span><p>The host&#x27;s side of a staff take on a player on this server (CityRP2): what job they hold, and each AccessTakeEffect applied at once.</p></a>
@@ -278,6 +280,7 @@
 <a class="type-item" href="BanTimeText.html"><span class="type-name">BanTimeText</span><p>A ban length in words, from CityRP2&#x27;s formattime (CityRP2).</p></a>
 <a class="type-item" href="EventCategories.html"><span class="type-name">EventCategories</span><p>!category (CityRP2): staff turn the food category off for an RP event.</p></a>
 <a class="type-item" href="HackCheckReport.html"><span class="type-name">HackCheckReport</span><p>Formats !hackcheck.</p></a>
+<a class="type-item" href="JoinQueueRules.html"><span class="type-name">JoinQueueRules</span><p>Who skips the join queue (CityRP2).</p></a>
 <a class="type-item" href="JoinVerdict.html"><span class="type-name">JoinVerdict</span><p>Whether a joining player may connect.</p></a>
 <a class="type-item" href="KnownPlayer.html"><span class="type-name">KnownPlayer</span><p>A player who has joined at least once, online or not.</p></a>
 <a class="type-item" href="ModelRestrictionRules.html"><span class="type-name">ModelRestrictionRules</span><p>!setmodel&#x27;s decisions and lines (CityRP2).</p></a>
@@ -353,7 +356,7 @@
 <a class="type-item" href="StaffRestartOrigin.html"><span class="type-name">StaffRestartOrigin</span><p>Which command started the restart countdown that is running.</p></a>
 <a class="type-item" href="StaffVisibility.html"><span class="type-name">StaffVisibility</span><p>Who sees a staff echo (CityRP2).</p></a>
 </div>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

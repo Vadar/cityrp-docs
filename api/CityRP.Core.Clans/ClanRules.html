@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h22a77dd9a1.js">
+<body data-root="../../" data-search="search.h986a4938ca.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (12)</a></li>
-<li><a href="#section-const">Constants (1)</a></li>
+<li><a href="#section-method">Methods (14)</a></li>
+<li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">75</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -142,6 +142,7 @@
 <li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
 <li><a href="../../api/CityRP.Core.Signs/index.html">CityRP.Core.Signs</a></li>
 <li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Staff.Developer/index.html">CityRP.Core.Staff.Developer</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
 <li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
@@ -151,7 +152,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -180,6 +181,7 @@
 <li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Developer/index.html">CityRP.Systems.Developer</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
@@ -232,7 +234,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-21 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-22 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Clans</a></div>
@@ -246,6 +248,8 @@
 <div class="member" id="ClanRules.ValidateName"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static ClanOutcome ValidateName(string name, ClanSettings settings)</code><a class="anchor" href="#ClanRules.ValidateName" aria-label="Link to this member">#</a></div><div class="member-body"><p>Checks a name's length (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>name</code><span>The name as typed.</span></li><li><code>settings</code><span>The tunables.</span></li></ul><h4>Returns</h4><p>Ok, <a href="ClanResult.html#ClanResult.NameTooShort"><code>NameTooShort</code></a> or <a href="ClanResult.html#ClanResult.NameTooLong"><code>NameTooLong</code></a>.</p></div></div>
 <div class="member" id="ClanRules.CheckNameText"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static ClanOutcome CheckNameText(string name, ClanSettings settings)</code><a class="anchor" href="#ClanRules.CheckNameText" aria-label="Link to this member">#</a></div><div class="member-body"><p>The endpoint's own check of a typed name, before the service: an empty name and one past the wire bound get CityRP2's notice instead of a silent refusal.</p><h4>Parameters</h4><ul class="args"><li><code>name</code><span>The name as received.</span></li><li><code>settings</code><span>The tunables.</span></li></ul><h4>Returns</h4><p>Ok, or the refusal with the notice the caller reads.</p></div></div>
 <div class="member" id="ClanRules.RefusalNotice"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string RefusalNotice(ClanRefusal why)</code><a class="anchor" href="#ClanRules.RefusalNotice" aria-label="Link to this member">#</a></div><div class="member-body"><p>The notice for a request the host's endpoint guard refused. Port-chosen wording (CityRP2); each is distinct.</p><h4>Parameters</h4><ul class="args"><li><code>why</code><span>Which check failed.</span></li></ul><h4>Returns</h4><p>The line the caller sees.</p></div></div>
+<div class="member" id="ClanRules.InfoLines"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string[] InfoLines(ClanIdentity identity)</code><a class="anchor" href="#ClanRules.InfoLines" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lines <code>/clan info</code> answers with, as CityRP2 prints them (CityRP2): id, name, then the rank NUMBER.</p><h4>Parameters</h4><ul class="args"><li><code>identity</code><span>The caller's clan identity; null while it is still loading.</span></li></ul><h4>Returns</h4><p>The reply lines.</p></div></div>
+<div class="member" id="ClanRules.OnlineAnnounceLine"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string OnlineAnnounceLine(string name, bool stealthed)</code><a class="anchor" href="#ClanRules.OnlineAnnounceLine" aria-label="Link to this member">#</a></div><div class="member-body"><p>The line the clan reads when a member comes online (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>name</code><span>The member's display name.</span></li><li><code>stealthed</code><span>Whether staff stealth hides the member (CityRP2).</span></li></ul><h4>Returns</h4><p>The announcement, or null for none.</p></div></div>
 <div class="member" id="ClanRules.CheckInvite"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static ClanOutcome CheckInvite(ClanRank actor)</code><a class="anchor" href="#ClanRules.CheckInvite" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a rank may invite and uninvite.</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The caller's rank.</span></li></ul><h4>Returns</h4><p>Ok or <a href="ClanResult.html#ClanResult.NoPermission"><code>NoPermission</code></a>.</p></div></div>
 <div class="member" id="ClanRules.CheckKick"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static ClanOutcome CheckKick(ClanRank actor, int targetRank)</code><a class="anchor" href="#ClanRules.CheckKick" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a rank may kick a member of <code class="parameter">targetRank</code>, in CityRP2's check order.</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The caller's rank.</span></li><li><code>targetRank</code><span>The target's rank id.</span></li></ul><h4>Returns</h4><p>Ok or the refusal.</p></div></div>
 <div class="member" id="ClanRules.CheckSetRank"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static ClanOutcome CheckSetRank(ClanRank actor, int targetRank, int newRank, IReadOnlyList&lt;ClanRank&gt; ranks)</code><a class="anchor" href="#ClanRules.CheckSetRank" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a rank may move a member from <code class="parameter">targetRank</code> to <code class="parameter">newRank</code>, in CityRP2's check order, plus the K9 check that the clan has the rank.</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The caller's rank.</span></li><li><code>targetRank</code><span>The target's current rank id.</span></li><li><code>newRank</code><span>The rank id asked for.</span></li><li><code>ranks</code><span>The clan's ranks.</span></li></ul><h4>Returns</h4><p>Ok or the refusal.</p></div></div>
@@ -256,8 +260,9 @@
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="ClanRules.MaxWireNameLength"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxWireNameLength</code><a class="anchor" href="#ClanRules.MaxWireNameLength" aria-label="Link to this member">#</a></div><div class="member-body"><p>Longest name the host's endpoint accepts on the wire; a name past <a href="ClanSettings.html#ClanSettings.NameMaxLength"><code>NameMaxLength</code></a> but within this reaches the service, which says "too long".</p></div></div>
+<div class="member" id="ClanRules.OnlineAnnounceDelaySeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double OnlineAnnounceDelaySeconds</code><a class="anchor" href="#ClanRules.OnlineAnnounceDelaySeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds after a member's clan loads before the clan is told they are online (CityRP2).</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

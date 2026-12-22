@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AutoRestartPolicy · CityRP Documentation</title>
-<meta name="description" content="When the server restarts by itself (CityRP2): a soft restart once the uptime reaches 4 hours with nobody on, a hard restart once it reaches 8…">
+<meta name="description" content="When the server restarts by itself (CityRP2): the fewer players on, the…">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h22a77dd9a1.js">
+<body data-root="../../" data-search="search.h986a4938ca.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -22,8 +22,9 @@
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
 <li><a href="#section-property">Properties (1)</a></li>
-<li><a href="#section-method">Methods (3)</a></li>
-<li><a href="#section-const">Constants (8)</a></li>
+<li><a href="#section-method">Methods (4)</a></li>
+<li><a href="#section-field">Fields (1)</a></li>
+<li><a href="#section-const">Constants (3)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -76,7 +77,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">75</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -144,6 +145,7 @@
 <li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
 <li><a href="../../api/CityRP.Core.Signs/index.html">CityRP.Core.Signs</a></li>
 <li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Staff.Developer/index.html">CityRP.Core.Staff.Developer</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
 <li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
@@ -153,7 +155,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -182,6 +184,7 @@
 <li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Developer/index.html">CityRP.Systems.Developer</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
@@ -234,36 +237,35 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-21 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-22 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Servers</a></div>
 <div class="page-header"><h1>AutoRestartPolicy</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class AutoRestartPolicy</code></pre></div>
-<p>When the server restarts by itself (CityRP2): a soft restart once the uptime reaches 4 hours with nobody on, a hard restart once it reaches 8 hours with 6 or fewer on; the countdown is cancelled when 1 player (soft) or 10 players (hard) are on again. A build server restarts hard only when empty and 1 player cancels it. A staff cancel (<code>!cancelrestart</code>) holds both off for an hour. The host counts players without the AFK job. Times are seconds on the host's monotonic clock; the policy keeps no clock of its own.</p>
+<p>When the server restarts by itself (CityRP2): the fewer players on, the sooner it arms. A countdown carries on while any tier whose uptime has passed would still hold it (or the tier that armed it), so players joining mid-countdown only cancel it once no tier would have armed with that many on. A player-count cancel holds arming off for <a href="#AutoRestartPolicy.CancelCooldownSeconds"><code>CancelCooldownSeconds</code></a> so a count crossing a cap does not arm and cancel on every change. A staff cancel (<code>!cancelrestart</code>) holds it off for an hour. A build server keeps only the empty tier. The host counts players without the AFK job. Times are seconds on the host's monotonic clock; the policy keeps no clock of its own.</p>
 <p class="declared">Declared in <code>game/Code/Core/Servers/AutoRestartPolicy.cs</code></p>
 <section class="members"><h2 id="section-constructor">Constructors</h2>
 <div class="member" id="AutoRestartPolicy.AutoRestartPolicy"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public AutoRestartPolicy(double startedAt, bool buildServer = false)</code><a class="anchor" href="#AutoRestartPolicy.AutoRestartPolicy" aria-label="Link to this member">#</a></div><div class="member-body"><p>Creates the policy for a server that started at <code class="parameter">startedAt</code>.</p><h4>Parameters</h4><ul class="args"><li><code>startedAt</code><span>The host time the server started.</span></li><li><code>buildServer</code><span>Whether this is a build server (CityRP2).</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-property">Properties</h2>
-<div class="member" id="AutoRestartPolicy.Running"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public AutoRestartKind Running</code><a class="anchor" href="#AutoRestartPolicy.Running" aria-label="Link to this member">#</a></div><div class="member-body"><p>The automatic restart counting down; none when idle or when another countdown runs.</p></div></div>
+<div class="member" id="AutoRestartPolicy.Running"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public AutoRestartTier Running</code><a class="anchor" href="#AutoRestartPolicy.Running" aria-label="Link to this member">#</a></div><div class="member-body"><p>The tier whose automatic restart is counting down; null when idle or when another countdown runs.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="AutoRestartPolicy.Evaluate"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public AutoRestartDecision Evaluate(double now, int players, bool countdownActive)</code><a class="anchor" href="#AutoRestartPolicy.Evaluate" aria-label="Link to this member">#</a></div><div class="member-body"><p>Decides one step. Call it on the host's tick, or every few seconds.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>The host time.</span></li><li><code>players</code><span>Players on, without the AFK job. A negative count is read as zero.</span></li><li><code>countdownActive</code><span>Whether a restart countdown is running (this policy's or anyone else's).</span></li></ul><h4>Returns</h4><p>What to do.</p></div></div>
-<div class="member" id="AutoRestartPolicy.Defer"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void Defer(double now)</code><a class="anchor" href="#AutoRestartPolicy.Defer" aria-label="Link to this member">#</a></div><div class="member-body"><p>A staff cancel: forgets the running restart and holds both kinds off for <a href="#AutoRestartPolicy.DeferSeconds"><code>DeferSeconds</code></a>.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>The host time.</span></li></ul></div></div>
+<div class="member" id="AutoRestartPolicy.Defer"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void Defer(double now)</code><a class="anchor" href="#AutoRestartPolicy.Defer" aria-label="Link to this member">#</a></div><div class="member-body"><p>A staff cancel: forgets the running restart and holds every tier off for <a href="#AutoRestartPolicy.DeferSeconds"><code>DeferSeconds</code></a>.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>The host time.</span></li></ul></div></div>
+<div class="member" id="AutoRestartPolicy.Abandon"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void Abandon(double now)</code><a class="anchor" href="#AutoRestartPolicy.Abandon" aria-label="Link to this member">#</a></div><div class="member-body"><p>The host could not start the countdown this policy asked for: forgets it and waits the cancel cooldown before asking again.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>The host time.</span></li></ul></div></div>
 <div class="member" id="AutoRestartPolicy.Describe"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Describe(bool enabled, double now)</code><a class="anchor" href="#AutoRestartPolicy.Describe" aria-label="Link to this member">#</a></div><div class="member-body"><p>One line naming the <code>cityrp_auto_restart</code> setting and the policy's state, for the server log at start and on change (engine sweep run 9: nothing recorded whether the automatic restart was on).</p><h4>Parameters</h4><ul class="args"><li><code>enabled</code><span>The <code>cityrp_auto_restart</code> value.</span></li><li><code>now</code><span>The host time.</span></li></ul><h4>Returns</h4><p>The line, without the log tag.</p></div></div>
 </section>
+<section class="members"><h2 id="section-field">Fields</h2>
+<div class="member" id="AutoRestartPolicy.Tiers"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlyList&lt;AutoRestartTier&gt; Tiers</code><a class="anchor" href="#AutoRestartPolicy.Tiers" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2 <code>PLUGIN.tiers</code> (CityRP2): 0 on after 2 h, 1 after 6 h, 2 after 8 h, 3 after 10 h, 6 after 12 h.</p></div></div>
+</section>
 <section class="members"><h2 id="section-const">Constants</h2>
-<div class="member" id="AutoRestartPolicy.SoftUptimeSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int SoftUptimeSeconds</code><a class="anchor" href="#AutoRestartPolicy.SoftUptimeSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>The uptime before a soft restart, 4 hours (CityRP2).</p></div></div>
-<div class="member" id="AutoRestartPolicy.SoftMaxPlayers"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int SoftMaxPlayers</code><a class="anchor" href="#AutoRestartPolicy.SoftMaxPlayers" aria-label="Link to this member">#</a></div><div class="member-body"><p>The most players on for a soft restart (CityRP2).</p></div></div>
-<div class="member" id="AutoRestartPolicy.SoftCancelPlayers"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int SoftCancelPlayers</code><a class="anchor" href="#AutoRestartPolicy.SoftCancelPlayers" aria-label="Link to this member">#</a></div><div class="member-body"><p>The players that cancel a soft restart (CityRP2).</p></div></div>
-<div class="member" id="AutoRestartPolicy.HardUptimeSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int HardUptimeSeconds</code><a class="anchor" href="#AutoRestartPolicy.HardUptimeSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>The uptime before a hard restart, 8 hours (CityRP2).</p></div></div>
-<div class="member" id="AutoRestartPolicy.HardMaxPlayers"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int HardMaxPlayers</code><a class="anchor" href="#AutoRestartPolicy.HardMaxPlayers" aria-label="Link to this member">#</a></div><div class="member-body"><p>The most players on for a hard restart (CityRP2).</p></div></div>
-<div class="member" id="AutoRestartPolicy.HardCancelPlayers"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int HardCancelPlayers</code><a class="anchor" href="#AutoRestartPolicy.HardCancelPlayers" aria-label="Link to this member">#</a></div><div class="member-body"><p>The players that cancel a hard restart (CityRP2).</p></div></div>
+<div class="member" id="AutoRestartPolicy.CancelCooldownSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int CancelCooldownSeconds</code><a class="anchor" href="#AutoRestartPolicy.CancelCooldownSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds after a player-count cancel before any tier can arm again (CityRP2).</p></div></div>
 <div class="member" id="AutoRestartPolicy.DeferSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int DeferSeconds</code><a class="anchor" href="#AutoRestartPolicy.DeferSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>How long a staff cancel holds automatic restarts off, an hour (CityRP2).</p></div></div>
 <div class="member" id="AutoRestartPolicy.CancelledLine"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string CancelledLine</code><a class="anchor" href="#AutoRestartPolicy.CancelledLine" aria-label="Link to this member">#</a></div><div class="member-body"><p>What players are told when the policy cancels its countdown (the countdown's own cancel line).</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

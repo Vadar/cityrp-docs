@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h22a77dd9a1.js">
+<body data-root="../../" data-search="search.h986a4938ca.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -76,7 +76,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">75</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -144,6 +144,7 @@
 <li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
 <li><a href="../../api/CityRP.Core.Signs/index.html">CityRP.Core.Signs</a></li>
 <li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Staff.Developer/index.html">CityRP.Core.Staff.Developer</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
 <li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
@@ -153,7 +154,7 @@
 <li><strong>CityRP.Core.Weapons</strong></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -182,6 +183,7 @@
 <li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
 <li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
 <li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Developer/index.html">CityRP.Systems.Developer</a></li>
 <li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
 <li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
@@ -234,7 +236,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-21 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-22 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Weapons</a></div>
@@ -250,20 +252,20 @@
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="TranqState.IsPretranquillised"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool IsPretranquillised(string id)</code><a class="anchor" href="#TranqState.IsPretranquillised" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a dart is still pending on the player.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The player.</span></li></ul><h4>Returns</h4><p>True while drowsy.</p></div></div>
-<div class="member" id="TranqState.Dart"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public TranqHit Dart(string id, double now, int kevlar, bool coinFlipBlocks, bool mayKnockOut, bool newPlayer)</code><a class="anchor" href="#TranqState.Dart" aria-label="Link to this member">#</a></div><div class="member-body"><p>Resolves a dart landing on a player and, when it makes them drowsy, starts the delay.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The target.</span></li><li><code>now</code><span>The clock in seconds.</span></li><li><code>kevlar</code><span>The target's kevlar level.</span></li><li><code>coinFlipBlocks</code><span>The host's coin flip.</span></li><li><code>mayKnockOut</code><span>Whether the target may be knocked out.</span></li><li><code>newPlayer</code><span>Whether the target carries the new-player flag.</span></li></ul><h4>Returns</h4><p>What to do.</p></div></div>
+<div class="member" id="TranqState.Dart"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public TranqHit Dart(string id, double now, int kevlar, bool coinFlipBlocks, bool mayKnockOut, bool memberPerks)</code><a class="anchor" href="#TranqState.Dart" aria-label="Link to this member">#</a></div><div class="member-body"><p>Resolves a dart landing on a player and, when it makes them drowsy, starts the delay.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The target.</span></li><li><code>now</code><span>The clock in seconds.</span></li><li><code>kevlar</code><span>The target's kevlar level.</span></li><li><code>coinFlipBlocks</code><span>The host's coin flip.</span></li><li><code>mayKnockOut</code><span>Whether the target may be knocked out.</span></li><li><code>memberPerks</code><span>Whether the target has member perks (CityRP2).</span></li></ul><h4>Returns</h4><p>What to do.</p></div></div>
 <div class="member" id="TranqState.Cancel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Cancel(string id)</code><a class="anchor" href="#TranqState.Cancel" aria-label="Link to this member">#</a></div><div class="member-body"><p>Ends a pending dart (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The player.</span></li></ul><h4>Returns</h4><p>True when one was pending.</p></div></div>
 <div class="member" id="TranqState.CharacterKey"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string CharacterKey(string id, long characterId)</code><a class="anchor" href="#TranqState.CharacterKey" aria-label="Link to this member">#</a></div><div class="member-body"><p>The key of one character of one account, for a knockout owed across a departure.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The account.</span></li><li><code>characterId</code><span>The character's id.</span></li></ul><h4>Returns</h4><p>The key.</p></div></div>
 <div class="member" id="TranqState.Depart"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Depart(string id, string characterKey, double now)</code><a class="anchor" href="#TranqState.Depart" aria-label="Link to this member">#</a></div><div class="member-body"><p>A player left (disconnect or a switch already in flight): drops the pending dart and, when there was one, owes the character its knockout.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The player.</span></li><li><code>characterKey</code><span>The character they played (<a href="#TranqState.CharacterKey"><code>CharacterKey</code></a>); null owes nothing.</span></li><li><code>now</code><span>The clock in seconds.</span></li></ul><h4>Returns</h4><p>True when a knockout is now owed.</p></div></div>
 <div class="member" id="TranqState.Prune"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void Prune(double now)</code><a class="anchor" href="#TranqState.Prune" aria-label="Link to this member">#</a></div><div class="member-body"><p>Forgets every owed knockout past its window.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>The clock in seconds.</span></li></ul></div></div>
 <div class="member" id="TranqState.Owes"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Owes(string characterKey, double now)</code><a class="anchor" href="#TranqState.Owes" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the character left with a dart pending and has not yet served the knockout.</p><h4>Parameters</h4><ul class="args"><li><code>characterKey</code><span>The character.</span></li><li><code>now</code><span>The clock in seconds.</span></li></ul><h4>Returns</h4><p>True when owed and within the window.</p></div></div>
-<div class="member" id="TranqState.OwedFinish"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public TranqFinish OwedFinish(bool newPlayer)</code><a class="anchor" href="#TranqState.OwedFinish" aria-label="Link to this member">#</a></div><div class="member-body"><p>What an owed knockout does: the same knockout the dart would have given.</p><h4>Parameters</h4><ul class="args"><li><code>newPlayer</code><span>Whether the player carries the new-player flag now.</span></li></ul><h4>Returns</h4><p>What to do.</p></div></div>
+<div class="member" id="TranqState.OwedFinish"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public TranqFinish OwedFinish(bool memberPerks)</code><a class="anchor" href="#TranqState.OwedFinish" aria-label="Link to this member">#</a></div><div class="member-body"><p>What an owed knockout does: the same knockout the dart would have given.</p><h4>Parameters</h4><ul class="args"><li><code>memberPerks</code><span>Whether the player has member perks now.</span></li></ul><h4>Returns</h4><p>What to do.</p></div></div>
 <div class="member" id="TranqState.Settle"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Settle(string characterKey)</code><a class="anchor" href="#TranqState.Settle" aria-label="Link to this member">#</a></div><div class="member-body"><p>Clears an owed knockout once served.</p><h4>Parameters</h4><ul class="args"><li><code>characterKey</code><span>The character.</span></li></ul><h4>Returns</h4><p>True when one was owed.</p></div></div>
-<div class="member" id="TranqState.Due"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public List&lt;(string Id, TranqFinish Finish)&gt; Due(double now, Func&lt;string, bool&gt; isNewPlayer)</code><a class="anchor" href="#TranqState.Due" aria-label="Link to this member">#</a></div><div class="member-body"><p>Takes every dart whose delay is up.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>The clock in seconds.</span></li><li><code>isNewPlayer</code><span>Whether a player carries the new-player flag.</span></li></ul><h4>Returns</h4><p>Each player and what to do to them.</p></div></div>
+<div class="member" id="TranqState.Due"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public List&lt;(string Id, TranqFinish Finish)&gt; Due(double now, Func&lt;string, bool&gt; hasMemberPerks)</code><a class="anchor" href="#TranqState.Due" aria-label="Link to this member">#</a></div><div class="member-body"><p>Takes every dart whose delay is up.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>The clock in seconds.</span></li><li><code>hasMemberPerks</code><span>Whether a player has member perks.</span></li></ul><h4>Returns</h4><p>Each player and what to do to them.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="TranqState.OwedWindowSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double OwedWindowSeconds</code><a class="anchor" href="#TranqState.OwedWindowSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds a knockout stays owed after the departure (security review 2026-12-21): long enough to catch a reconnect, short enough that a dropped connection is not knocked out hours later and a character that never returns is forgotten.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-21.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>
