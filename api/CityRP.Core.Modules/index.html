@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h45c7164ef2.js">
+<body data-root="../../" data-search="search.h17d332a499.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -75,7 +75,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">77</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -112,6 +112,7 @@
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
 <li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
 <li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Hud/index.html">CityRP.Core.Hud</a></li>
 <li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
 <li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
 <li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
@@ -239,18 +240,21 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Modules</h1><p class="page-meta">7 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Modules</h1><p class="page-meta">10 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="ModuleGraph.html"><span class="type-name">ModuleGraph</span><p>Resolves module manifests into statuses and one load order, the way CityRP2&#x27;s plugin loader does (CityRP2): availability first, then required dependencies (a missing one fails the…</p></a>
 <a class="type-item" href="ModuleManifest.html"><span class="type-name">ModuleManifest</span><p>What a module declares about itself: its key, what it needs, where it sits in the load order and where it is available.</p></a>
 <a class="type-item" href="ModuleManifestException.html"><span class="type-name">ModuleManifestException</span><p>A module manifest, or a set of them, is malformed.</p></a>
+<a class="type-item" href="ModuleReport.html"><span class="type-name">ModuleReport</span><p>The lines CityRP2&#x27;s plugin loader writes while it resolves (CityRP2), built from a finished resolution so the host only has to write them.</p></a>
 <a class="type-item" href="ModuleResolution.html"><span class="type-name">ModuleResolution</span><p>The outcome of resolving every module once, on the host.</p></a>
 <a class="type-item" href="ModuleState.html"><span class="type-name">ModuleState</span><p>One module&#x27;s resolution outcome.</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="DroppedOrdering.html"><span class="type-name">DroppedOrdering</span><p>A soft ordering rule the resolver dropped because the opposite order was already required.</p></a>
+<a class="type-item" href="ModuleLogLine.html"><span class="type-name">ModuleLogLine</span><p>One line the loader writes about a resolution.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
+<a class="type-item" href="ModuleLogLevel.html"><span class="type-name">ModuleLogLevel</span><p>How loud a line about a resolution should be.</p></a>
 <a class="type-item" href="ModuleStatus.html"><span class="type-name">ModuleStatus</span><p>Why a module did or did not resolve on this server and map.</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>

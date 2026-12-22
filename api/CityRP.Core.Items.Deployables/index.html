@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h45c7164ef2.js">
+<body data-root="../../" data-search="search.h17d332a499.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -22,6 +22,7 @@
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#Classes">Classes</a></li>
 <li><a href="#Records">Records</a></li>
+<li><a href="#Structs">Structs</a></li>
 <li><a href="#Enums">Enums</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -75,7 +76,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">77</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -112,6 +113,7 @@
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
 <li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
 <li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Hud/index.html">CityRP.Core.Hud</a></li>
 <li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
 <li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
 <li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
@@ -239,7 +241,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Items.Deployables</h1><p class="page-meta">24 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Items.Deployables</h1><p class="page-meta">32 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="CoffeeMachine.html"><span class="type-name">CoffeeMachine</span><p>The coffee machine (CityRP2).</p></a>
 <a class="type-item" href="CoffeeMachineState.html"><span class="type-name">CoffeeMachineState</span><p>A coffee machine&#x27;s host state (cityrp_coffeemachine: self.Choice, Engaged, PropReady).</p></a>
@@ -247,26 +249,36 @@
 <a class="type-item" href="ElectricStove.html"><span class="type-name">ElectricStove</span><p>The electric stove&#x27;s placement and power (CityRP2).</p></a>
 <a class="type-item" href="FireworkFacts.html"><span class="type-name">FireworkFacts</span><p>What the host measured about one launch attempt.</p></a>
 <a class="type-item" href="FireworkRules.html"><span class="type-name">FireworkRules</span><p>Firework rules (H-fireworks).</p></a>
+<a class="type-item" href="FoodUse.html"><span class="type-name">FoodUse</span><p>Alias so tests read FoodUse.Eat.</p></a>
+<a class="type-item" href="IdTerminalItem.html"><span class="type-name">IdTerminalItem</span><p>The placeable ID terminal item (CityRP2).</p></a>
 <a class="type-item" href="OpenClosedSign.html"><span class="type-name">OpenClosedSign</span><p>The open/closed sign&#x27;s wording, shared so clients draw what the host decided (CityRP2).</p></a>
 <a class="type-item" href="OpenClosedSignState.html"><span class="type-name">OpenClosedSignState</span><p>An open/closed sign&#x27;s host state.</p></a>
 <a class="type-item" href="PianoKeys.html"><span class="type-name">PianoKeys</span><p>The piano&#x27;s keyboard (CityRP2): the basic map (ENT.Keys, :20-40), the advanced map Ctrl switches to (ENT.AdvancedKeys, :42-179,…</p></a>
 <a class="type-item" href="PianoRules.html"><span class="type-name">PianoRules</span><p>The playable piano&#x27;s rules (CityRP2).</p></a>
 <a class="type-item" href="PianoSeat.html"><span class="type-name">PianoSeat</span><p>One piano&#x27;s stool: one player at a time, and the note window (CityRP2).</p></a>
+<a class="type-item" href="PlacedFood.html"><span class="type-name">PlacedFood</span><p>Placed food, rot and the sedative (CityRP2).</p></a>
 <a class="type-item" href="VapeJuices.html"><span class="type-name">VapeJuices</span><p>The juicy vape&#x27;s flavours (CityRP2); the juice number is added to the cloud&#x27;s vape ID.</p></a>
 <a class="type-item" href="VapeRules.html"><span class="type-name">VapeRules</span><p>The vape swep&#x27;s rules (CityRP2) and the seven vape items that give it.</p></a>
 <a class="type-item" href="VapeState.html"><span class="type-name">VapeState</span><p>A player&#x27;s vape state (ply.vapeCount, cantStartVape, client vapeHallucinogen).</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="CoffeePressResult.html"><span class="type-name">CoffeePressResult</span><p>The outcome of a press.</p></a>
+<a class="type-item" href="FoodUseResult.html"><span class="type-name">FoodUseResult</span><p>The result of using a food entity.</p></a>
+<a class="type-item" href="IdTerminalPlaceInput.html"><span class="type-name">IdTerminalPlaceInput</span><p>The facts of one placement attempt.</p></a>
 <a class="type-item" href="SignUse.html"><span class="type-name">SignUse</span><p>The outcome of using the sign.</p></a>
 <a class="type-item" href="VapeCloud.html"><span class="type-name">VapeCloud</span><p>A cloud to show.</p></a>
 <a class="type-item" href="VapeResult.html"><span class="type-name">VapeResult</span><p>What a puff or release did.</p></a>
+</div>
+<h2 id="Structs">Structs</h2><div class="type-list">
+<a class="type-item" href="IdTerminalPlaceResult.html"><span class="type-name">IdTerminalPlaceResult</span><p>The placement result.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="CoffeePress.html"><span class="type-name">CoffeePress</span><p>What a press on the coffee machine did.</p></a>
 <a class="type-item" href="DeployableKind.html"><span class="type-name">DeployableKind</span><p>The deployable entities this port gives a behaviour (CityRP2).</p></a>
 <a class="type-item" href="FireAlarmMode.html"><span class="type-name">FireAlarmMode</span><p>A fire alarm&#x27;s state (NWString FireAlarm).</p></a>
 <a class="type-item" href="FireworkKind.html"><span class="type-name">FireworkKind</span><p>The three firework items.</p></a>
+<a class="type-item" href="FoodState.html"><span class="type-name">FoodState</span><p>Freshness of a placed food entity.</p></a>
+<a class="type-item" href="FoodUseKind.html"><span class="type-name">FoodUseKind</span><p>What using a food entity did.</p></a>
 <a class="type-item" href="PianoPlay.html"><span class="type-name">PianoPlay</span><p>What playing a note did.</p></a>
 <a class="type-item" href="PianoSit.html"><span class="type-name">PianoSit</span><p>What sitting at the piano did.</p></a>
 </div>

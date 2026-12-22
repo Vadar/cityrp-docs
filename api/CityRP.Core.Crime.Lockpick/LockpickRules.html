@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h45c7164ef2.js">
+<body data-root="../../" data-search="search.h17d332a499.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">77</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -111,6 +111,7 @@
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
 <li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
 <li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Hud/index.html">CityRP.Core.Hud</a></li>
 <li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
 <li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
 <li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
@@ -244,7 +245,7 @@
 <p class="declared">Declared in <code>game/Code/Core/Crime/Lockpick/LockpickRules.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="LockpickRules.BreakScrap"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int BreakScrap(bool pickRemoved)</code><a class="anchor" href="#LockpickRules.BreakScrap" aria-label="Link to this member">#</a></div><div class="member-body"><p>Scrap a broken pick leaves: one, only when the pick was taken from the inventory. A pick moved out while the loot was written leaves none (security audit 7.4 A1).</p><h4>Parameters</h4><ul class="args"><li><code>pickRemoved</code><span>Whether the inventory removed the broken pick.</span></li></ul><h4>Returns</h4><p>The scrap to grant.</p></div></div>
-<div class="member" id="LockpickRules.ProfileFor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static LockpickProfile ProfileFor(LockpickTargetKind kind)</code><a class="anchor" href="#LockpickRules.ProfileFor" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lock's profile: doors and cars are standard, a clamp is easy (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>kind</code><span>The target.</span></li></ul><h4>Returns</h4><p>The profile.</p></div></div>
+<div class="member" id="LockpickRules.ProfileFor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static LockpickProfile ProfileFor(LockpickTargetKind kind, string grade = null)</code><a class="anchor" href="#LockpickRules.ProfileFor" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lock's profile: doors and cars are standard, a clamp is easy (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>kind</code><span>The target.</span></li><li><code>grade</code><span>The boosting contract grade (D to S) of a car that is a contract target, else null; CityRP2 <code>getDifficultyProfile</code> applies it for any picker (CityRP2).</span></li></ul><h4>Returns</h4><p>The profile.</p></div></div>
 <div class="member" id="LockpickRules.AlarmChance"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double AlarmChance(LockpickProfile profile, int snaps)</code><a class="anchor" href="#LockpickRules.AlarmChance" aria-label="Link to this member">#</a></div><div class="member-body"><p>Chance a snap sounds the car alarm (<code>attemptVehicleAlarm</code>): the profile's plus 0.2 per earlier snap, 0 to 1.</p><h4>Parameters</h4><ul class="args"><li><code>profile</code><span>The lock.</span></li><li><code>snaps</code><span>Snaps on this car including this one.</span></li></ul><h4>Returns</h4><p>The chance.</p></div></div>
 <div class="member" id="LockpickRules.Refusal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Refusal(LockpickTarget t, bool jammed)</code><a class="anchor" href="#LockpickRules.Refusal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Why an attempt may not begin (<code>CanBeginLockpick</code>), in CityRP2's order: null when it may; empty when refused without a word (out of reach, an unlocked car); else the line to show.</p><h4>Parameters</h4><ul class="args"><li><code>t</code><span>The lock.</span></li><li><code>jammed</code><span>The lock is jammed now.</span></li></ul><h4>Returns</h4><p>The refusal.</p></div></div>
 <div class="member" id="LockpickRules.Heading"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Heading(LockpickTarget t)</code><a class="anchor" href="#LockpickRules.Heading" aria-label="Link to this member">#</a></div><div class="member-body"><p>The minigame heading (<code>getTargetName</code>).</p><h4>Parameters</h4><ul class="args"><li><code>t</code><span>The lock.</span></li></ul><h4>Returns</h4><p>The heading.</p></div></div>

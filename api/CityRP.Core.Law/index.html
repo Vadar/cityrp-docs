@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h45c7164ef2.js">
+<body data-root="../../" data-search="search.h17d332a499.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -76,7 +76,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">77</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -113,6 +113,7 @@
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
 <li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
 <li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Hud/index.html">CityRP.Core.Hud</a></li>
 <li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
 <li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
 <li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
@@ -240,7 +241,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Law</h1><p class="page-meta">86 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Law</h1><p class="page-meta">88 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IFleetDirectory.html"><span class="type-name">IFleetDirectory</span><p>The spawned vehicles.</p></a>
 <a class="type-item" href="ILawRandom.html"><span class="type-name">ILawRandom</span><p>Randomness for the law rules (the cell pick).</p></a>
@@ -273,6 +274,7 @@
 <a class="type-item" href="LawNotice.html"><span class="type-name">LawNotice</span><p>One output of the law rules, in order.</p></a>
 <a class="type-item" href="LawPlayer.html"><span class="type-name">LawPlayer</span><p>What the law rules read and write about one online player.</p></a>
 <a class="type-item" href="LawRoster.html"><span class="type-name">LawRoster</span><p>The online players in join order; the first player of a job is its leader, as team.GetPlayers.</p></a>
+<a class="type-item" href="LawSections.html"><span class="type-name">LawSections</span><p>Turns the statute board&#x27;s flat list into the sections the Laws tab shows (CityRP2).</p></a>
 <a class="type-item" href="LawSettings.html"><span class="type-name">LawSettings</span><p>Tunables for warrants, arrest and delegation.</p></a>
 <a class="type-item" href="LawToolsSettings.html"><span class="type-name">LawToolsSettings</span><p>Tunables and data for the law-enforcement tools.</p></a>
 <a class="type-item" href="MarkResult.html"><span class="type-name">MarkResult</span><p>What a mark toggle did.</p></a>
@@ -308,6 +310,7 @@
 <a class="type-item" href="GovernmentNotice.html"><span class="type-name">GovernmentNotice</span><p>One line a government command produces: a notification to one player, or a server-wide broadcast from a speaker.</p></a>
 <a class="type-item" href="JailAlarmPlan.html"><span class="type-name">JailAlarmPlan</span><p>A map&#x27;s jail alarm from the alarm block of data/world/&lt;map&gt;/jail.json: the control panel button&#x27;s box, the speakers and the red lights (Evocity: the BSP&#x27;s alarm_trigger func_button, five alarms…</p></a>
 <a class="type-item" href="JailCellPoint.html"><span class="type-name">JailCellPoint</span><p>One jail cell from a map&#x27;s jail.json: where a prisoner stands, in map units.</p></a>
+<a class="type-item" href="LawSection.html"><span class="type-name">LawSection</span><p>One titled block of laws for the F1 Laws tab.</p></a>
 <a class="type-item" href="LawToolNotice.html"><span class="type-name">LawToolNotice</span><p>One output of the law tools, in order.</p></a>
 <a class="type-item" href="MapPoint.html"><span class="type-name">MapPoint</span><p>A point in map units.</p></a>
 <a class="type-item" href="PoliceDbActiveRow.html"><span class="type-name">PoliceDbActiveRow</span><p>One line of the active warrants overview.</p></a>

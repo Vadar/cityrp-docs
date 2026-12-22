@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h45c7164ef2.js">
+<body data-root="../../" data-search="search.h17d332a499.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,6 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#section-property">Properties (1)</a></li>
+<li><a href="#section-method">Methods (1)</a></li>
 <li><a href="#section-field">Fields (3)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
@@ -74,7 +76,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">77</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -111,6 +113,7 @@
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
 <li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
 <li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Hud/index.html">CityRP.Core.Hud</a></li>
 <li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
 <li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
 <li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
@@ -242,8 +245,14 @@
 <div class="sig"><pre><code>public static class MenuContent</code></pre></div>
 <p>Static text for the Laws and Credits tabs and the welcome screen's guide lines, embedded because the client file mount has no data folder. The laws mirror Assets/data/laws.json (keep the two in step). Sources: CityRP2 CityRP2, CityRP2, CityRP2 and CityRP2.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/UI/Menu/MenuContent.cs</code></p>
+<section class="members"><h2 id="section-property">Properties</h2>
+<div class="member" id="MenuContent.LawsRevision"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int LawsRevision</code><a class="anchor" href="#MenuContent.LawsRevision" aria-label="Link to this member">#</a></div><div class="member-body"><p>Moves each time a new synced list is built, so a tab showing the old one redraws.</p></div></div>
+</section>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="MenuContent.LiveLaws"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static ContentSection[] LiveLaws()</code><a class="anchor" href="#MenuContent.LiveLaws" aria-label="Link to this member">#</a></div><div class="member-body"><p>The Laws tab's content: the permanent laws, then the President's synced list once the host has sent it (CityRP2); the built-in defaults until then. Cached per received list so the tab only redraws on a change.</p></div></div>
+</section>
 <section class="members"><h2 id="section-field">Fields</h2>
-<div class="member" id="MenuContent.Laws"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly ContentSection[] Laws</code><a class="anchor" href="#MenuContent.Laws" aria-label="Link to this member">#</a></div><div class="member-body"><p>The city laws, read-only. CityRP2 lets the President edit them; that needs a host-owned law list and comes later.</p></div></div>
+<div class="member" id="MenuContent.Laws"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly ContentSection[] Laws</code><a class="anchor" href="#MenuContent.Laws" aria-label="Link to this member">#</a></div><div class="member-body"><p>The built-in city laws: the permanent block and the defaults shown before the host's synced list arrives (see <a href="#MenuContent.LiveLaws"><code>LiveLaws</code></a>).</p></div></div>
 <div class="member" id="MenuContent.Guide"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly ContentSection[] Guide</code><a class="anchor" href="#MenuContent.Guide" aria-label="Link to this member">#</a></div><div class="member-body"><p>The new-player guide, in our own wording (licence audit ticket E, hard rule 8). It covers the same ground as CityRP2's welcome page and top hints (the menu, jobs, the map, cash, out-of-character chat, staff and assistant help) without their text. The Guide tab that showed it was removed (the owner 2026-12-19: the replayable quests replace it); the welcome screen still reads two of its sections.</p></div></div>
 <div class="member" id="MenuContent.Credits"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly ContentSection[] Credits</code><a class="anchor" href="#MenuContent.Credits" aria-label="Link to this member">#</a></div><div class="member-body"><p>The credits, from CityRP2's credits table. Founders are listed by name only (the table also carried profile links). One misspelling in the intro is corrected.</p></div></div>
 </section>

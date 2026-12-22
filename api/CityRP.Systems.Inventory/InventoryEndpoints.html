@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h45c7164ef2.js">
+<body data-root="../../" data-search="search.h17d332a499.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-method">Methods (8)</a></li>
+<li><a href="#section-method">Methods (9)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">76</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">77</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -111,6 +111,7 @@
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
 <li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
 <li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Hud/index.html">CityRP.Core.Hud</a></li>
 <li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
 <li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
 <li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
@@ -253,6 +254,7 @@
 <div class="member" id="InventoryEndpoints.RequestDestroyItem"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestDestroyItem(string item, string meta, int amount, long serial)</code><a class="anchor" href="#InventoryEndpoints.RequestDestroyItem" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to destroy some of the calling player's items (unlike a drop, a parked car's item may be destroyed).</p><h4>Parameters</h4><ul class="args"><li><code>item</code><span>The item id.</span></li><li><code>meta</code><span>The stack's meta key.</span></li><li><code>amount</code><span>How many.</span></li><li><code>serial</code><span>A car's serial, as the host sent it with the row (a car never stacks); 0 for any other item.</span></li></ul></div></div>
 <div class="member" id="InventoryEndpoints.RequestTakeOffItem"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestTakeOffItem(string item, string meta, long serial)</code><a class="anchor" href="#InventoryEndpoints.RequestTakeOffItem" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to take off a worn item of the calling player's (a kevlar vest); the item stays in the inventory.</p><h4>Parameters</h4><ul class="args"><li><code>item</code><span>The item id.</span></li><li><code>meta</code><span>The stack's meta key.</span></li><li><code>serial</code><span>A car's serial, as the host sent it with the row (a car never stacks); 0 for any other item.</span></li></ul></div></div>
 <div class="member" id="InventoryEndpoints.RequestPickUpItem"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPickUpItem(Guid stack, bool one)</code><a class="anchor" href="#InventoryEndpoints.RequestPickUpItem" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to pick up as much of a dropped stack as fits in the calling player's inventory (E), or one of it (Shift+E).</p><h4>Parameters</h4><ul class="args"><li><code>stack</code><span>The stack's object id.</span></li><li><code>one</code><span>True to take one item, false to take all that fit.</span></li></ul></div></div>
+<div class="member" id="InventoryEndpoints.RequestUsePlacedFood"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestUsePlacedFood(Guid food)</code><a class="anchor" href="#InventoryEndpoints.RequestUsePlacedFood" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to use a food entity lying in the world; the host finds what it is and checks reach and life.</p><h4>Parameters</h4><ul class="args"><li><code>food</code><span>The food object's id.</span></li></ul></div></div>
 <div class="member" id="InventoryEndpoints.RequestMoveItem"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestMoveItem(string item, string meta, int slot, long serial)</code><a class="anchor" href="#InventoryEndpoints.RequestMoveItem" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to move one of the calling player's stacks to a grid slot.</p><h4>Parameters</h4><ul class="args"><li><code>item</code><span>The item id.</span></li><li><code>meta</code><span>The stack's meta key.</span></li><li><code>slot</code><span>The slot, from 0.</span></li><li><code>serial</code><span>A car's serial, as the host sent it with the row (a car never stacks); 0 for any other item.</span></li></ul></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
