@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h99b17b8b18.js">
+<body data-root="../../" data-search="search.hfa284f2583.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -77,7 +77,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">77</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">78</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -112,6 +112,7 @@
 <li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
 <li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Fire/index.html">CityRP.Core.Fire</a></li>
 <li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
 <li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
 <li><a href="../../api/CityRP.Core.Hud/index.html">CityRP.Core.Hud</a></li>
@@ -243,7 +244,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Casino</h1><p class="page-meta">78 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Casino</h1><p class="page-meta">85 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="ICasinoPrizes.html"><span class="type-name">ICasinoPrizes</span><p>Grants casino item prizes into a player&#x27;s inventory.</p></a>
 <a class="type-item" href="ICasinoRandom.html"><span class="type-name">ICasinoRandom</span><p>The casino&#x27;s randomness.</p></a>
@@ -255,6 +256,7 @@
 <a class="type-item" href="BlackjackTable.html"><span class="type-name">BlackjackTable</span><p>A blackjack table&#x27;s round (G4 profit multipliers; the blackjack rate on any 21 that beats the dealer, as pCasino, owner 2026-11-22).</p></a>
 <a class="type-item" href="CasinoAccounts.html"><span class="type-name">CasinoAccounts</span><p>The casino&#x27;s ledger accounts (architect decision Q5, Q7).</p></a>
 <a class="type-item" href="CasinoBank.html"><span class="type-name">CasinoBank</span><p>Every casino cash move: stakes and payouts are ledger transfers between the player and House, pots and escrow are their own accounts, and the only new money is the named jackpot seed and the house…</p></a>
+<a class="type-item" href="CasinoChairHold.html"><span class="type-name">CasinoChairHold</span><p>Holding E to leave a casino seat (playtest 23 Dec K1, K2, K3).</p></a>
 <a class="type-item" href="CasinoChips.html"><span class="type-name">CasinoChips</span><p>pCasino&#x27;s chip set: the denominations, how an amount breaks into them, and which converted material each wears.</p></a>
 <a class="type-item" href="CasinoData.html"><span class="type-name">CasinoData</span><p>Reads the extracted casino data.</p></a>
 <a class="type-item" href="CasinoLayout.html"><span class="type-name">CasinoLayout</span><p>The seat layouts the converter&#x27;s stools were placed on (tools/mapconvert casino.py), so each seat&#x27;s panel sits in front of its stool.</p></a>
@@ -269,7 +271,9 @@
 <a class="type-item" href="CasinoResyncRequest.html"><span class="type-name">CasinoResyncRequest</span><p>Everything Decide needs; all of it host-supplied.</p></a>
 <a class="type-item" href="CasinoResyncResult.html"><span class="type-name">CasinoResyncResult</span><p>The outcome of a resync.</p></a>
 <a class="type-item" href="CasinoRounds.html"><span class="type-name">CasinoRounds</span><p>The reference a CasinoStake and a CasinoWin carry, so the backend can tie each payout to the stakes of its round and cap it (architect, backend-14 (a)).</p></a>
+<a class="type-item" href="CasinoSeatView.html"><span class="type-name">CasinoSeatView</span><p>The seated view at a casino table (playtest 23 Dec K1: the torso blocked the Hold&#x27;em camera).</p></a>
 <a class="type-item" href="CasinoStools.html"><span class="type-name">CasinoStools</span><p>The map&#x27;s casino stools and the tables they stand at (engine check 22h, PT22-CASINO-02).</p></a>
+<a class="type-item" href="CasinoUseRay.html"><span class="type-name">CasinoUseRay</span><p>The use ray a casino press is aimed along (playtest 23 Dec K2, K3).</p></a>
 <a class="type-item" href="ExclusionText.html"><span class="type-name">ExclusionText</span><p>The denial text for a player without gambling access (rule 2; CityRP2 ExclusionMessage).</p></a>
 <a class="type-item" href="FreeSpinBook.html"><span class="type-name">FreeSpinBook</span><p>Pending free Mystery Wheel spins (the community system persists them; C14).</p></a>
 <a class="type-item" href="JackpotRules.html"><span class="type-name">JackpotRules</span><p>Jackpot pot arithmetic (G1.2, G1.5, rule 19).</p></a>
@@ -289,6 +293,8 @@
 <a class="type-item" href="SlotMachine.html"><span class="type-name">SlotMachine</span><p>A basic slot or wheel slot machine (G1, G2).</p></a>
 <a class="type-item" href="SlotMath.html"><span class="type-name">SlotMath</span><p>Slot reels and combo selection (G1, G2).</p></a>
 <a class="type-item" href="SlotPresentation.html"><span class="type-name">SlotPresentation</span><p>Presentation maths for the slot machines and the wheels.</p></a>
+<a class="type-item" href="SlotStake.html"><span class="type-name">SlotStake</span><p>Whether a wallet covers a slot stake, checked before the lever moves (playtest 23 Dec K4).</p></a>
+<a class="type-item" href="StoolChairRules.html"><span class="type-name">StoolChairRules</span><p>The rules of a pCasino stool&#x27;s chair (playtest 23 Dec K2, K3: the roulette and blackjack seats did not work).</p></a>
 <a class="type-item" href="WheelMotion.html"><span class="type-name">WheelMotion</span><p>A wheel&#x27;s spin: runs fast, then decelerates to rest on the host&#x27;s segment, counting the pointer ticks on the way.</p></a>
 <a class="type-item" href="WheelRules.html"><span class="type-name">WheelRules</span><p>Wheel draws, grouping and Mystery Wheel maths (G2.5, G3).</p></a>
 </div>
@@ -314,6 +320,7 @@
 <a class="type-item" href="SlotExact.html"><span class="type-name">SlotExact</span><p>The exact maths of a slot preset, enumerated over every reel triple (brief G7, with the live wheel-slot selection rule G2.3).</p></a>
 <a class="type-item" href="SlotSymbol.html"><span class="type-name">SlotSymbol</span><p>One reel symbol and its weight in the bag.</p></a>
 <a class="type-item" href="SpinResult.html"><span class="type-name">SpinResult</span><p>The outcome of a slot spin.</p></a>
+<a class="type-item" href="StoolChairState.html"><span class="type-name">StoolChairState</span><p>A pCasino stool&#x27;s chair as the host sees it.</p></a>
 <a class="type-item" href="WheelResult.html"><span class="type-name">WheelResult</span><p>The outcome of a wheel spin.</p></a>
 <a class="type-item" href="WheelRow.html"><span class="type-name">WheelRow</span><p>One wheel row for display grouping (CityRP2).</p></a>
 <a class="type-item" href="WheelSegment.html"><span class="type-name">WheelSegment</span><p>One wheel segment.</p></a>
@@ -331,6 +338,7 @@
 <a class="type-item" href="SafeguardActionKind.html"><span class="type-name">SafeguardActionKind</span><p>What the session monitor asks the caller to do.</p></a>
 <a class="type-item" href="SegmentKind.html"><span class="type-name">SegmentKind</span><p>What a wheel segment awards.</p></a>
 <a class="type-item" href="SelfExcludeOutcome.html"><span class="type-name">SelfExcludeOutcome</span><p>What one /selfexclude call does.</p></a>
+<a class="type-item" href="StoolChairFate.html"><span class="type-name">StoolChairFate</span><p>What happens to a stool&#x27;s chair this frame.</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-23.</footer>
 </main>

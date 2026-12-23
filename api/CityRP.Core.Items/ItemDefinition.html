@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h99b17b8b18.js">
+<body data-root="../../" data-search="search.hfa284f2583.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">77</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">78</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -109,6 +109,7 @@
 <li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
 <li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Fire/index.html">CityRP.Core.Fire</a></li>
 <li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
 <li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
 <li><a href="../../api/CityRP.Core.Hud/index.html">CityRP.Core.Hud</a></li>
@@ -248,7 +249,7 @@
 <div class="member" id="ItemDefinition.Id"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Id</code><a class="anchor" href="#ItemDefinition.Id" aria-label="Link to this member">#</a></div><div class="member-body"><p>The unique id.</p></div></div>
 <div class="member" id="ItemDefinition.Category"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Category</code><a class="anchor" href="#ItemDefinition.Category" aria-label="Link to this member">#</a></div><div class="member-body"><p>The category file's id, for example <code>weapons</code>; null for a base.</p></div></div>
 <div class="member" id="ItemDefinition.DisplayCategory"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string DisplayCategory</code><a class="anchor" href="#ItemDefinition.DisplayCategory" aria-label="Link to this member">#</a></div><div class="member-body"><p>The item's own CityRP2 category (<code>ITEM.category</code>, such as <code>Food &amp; Drinks - Food</code>), or null.</p></div></div>
-<div class="member" id="ItemDefinition.StoreCategory"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string StoreCategory</code><a class="anchor" href="#ItemDefinition.StoreCategory" aria-label="Link to this member">#</a></div><div class="member-body"><p>The category a store and a department read: the item's own category when it has one (<code>Vehicles - Police Department</code>), else the file's id.</p></div></div>
+<div class="member" id="ItemDefinition.StoreCategory"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string StoreCategory</code><a class="anchor" href="#ItemDefinition.StoreCategory" aria-label="Link to this member">#</a></div><div class="member-body"><p>The category a store and a department read: the item's own category when it has one (<code>Vehicles - Police Department</code>), else the file's id as a display name (<code>food_drinks</code> gives "Food &amp; Drinks"), so one category never shows under two spellings.</p></div></div>
 <div class="member" id="ItemDefinition.Base"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Base</code><a class="anchor" href="#ItemDefinition.Base" aria-label="Link to this member">#</a></div><div class="member-body"><p>The base id, or null when the item has none (or its temporary base was flattened into it).</p></div></div>
 <div class="member" id="ItemDefinition.Name"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Name</code><a class="anchor" href="#ItemDefinition.Name" aria-label="Link to this member">#</a></div><div class="member-body"><p>The display name.</p></div></div>
 <div class="member" id="ItemDefinition.Plural"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Plural</code><a class="anchor" href="#ItemDefinition.Plural" aria-label="Link to this member">#</a></div><div class="member-body"><p>The plural name; the name when the data has none (CityRP2).</p></div></div>

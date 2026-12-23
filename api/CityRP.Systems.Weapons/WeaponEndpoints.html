@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h99b17b8b18.js">
+<body data-root="../../" data-search="search.hfa284f2583.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-method">Methods (17)</a></li>
+<li><a href="#section-method">Methods (18)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">77</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">78</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -109,6 +109,7 @@
 <li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
 <li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Fire/index.html">CityRP.Core.Fire</a></li>
 <li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
 <li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
 <li><a href="../../api/CityRP.Core.Hud/index.html">CityRP.Core.Hud</a></li>
@@ -256,6 +257,7 @@
 <div class="member" id="WeaponEndpoints.RequestPressEffects"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPressEffects(bool secondary)</code><a class="anchor" href="#WeaponEndpoints.RequestPressEffects" aria-label="Link to this member">#</a></div><div class="member-body"><p>The owner pressed a drawn tool and has shown the press (playtest 22 Dec, lane pt22-police-weapons): the host relays the presentation (gesture and sound) to every other peer. Nothing is named but the button: the host reads the tool in hand from its own record. Presentation only; the tool's own press endpoint decides what the press does.</p><h4>Parameters</h4><ul class="args"><li><code>secondary</code><span>True for the secondary button.</span></li></ul></div></div>
 <div class="member" id="WeaponEndpoints.RequestVapePress"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestVapePress(bool down, bool secondary)</code><a class="anchor" href="#WeaponEndpoints.RequestVapePress" aria-label="Link to this member">#</a></div><div class="member-body"><p>The primary or secondary key of a drawn vape (CityRP2). Nothing is named: the host reads the vape in hand from its own loadout record, counts the puffs on its own clock and sends nothing back to the caller that it did not already show.</p><h4>Parameters</h4><ul class="args"><li><code>down</code><span>True while the primary key is held, false when it is let go.</span></li><li><code>secondary</code><span>True for the secondary key (the Juicy Vape's juice).</span></li></ul></div></div>
 <div class="member" id="WeaponEndpoints.RequestRetrieveCracker"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestRetrieveCracker(Guid device)</code><a class="anchor" href="#WeaponEndpoints.RequestRetrieveCracker" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to pick up a finished keypad cracker device the caller is pressing (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>device</code><span>The device object.</span></li></ul></div></div>
+<div class="member" id="WeaponEndpoints.RequestTaserTrigger"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestTaserTrigger(bool down)</code><a class="anchor" href="#WeaponEndpoints.RequestTaserTrigger" aria-label="Link to this member">#</a></div><div class="member-body"><p>The drawn taser's trigger went down or came up (playtest 23 Dec W2: CityRP2's primary was automatic, so a held trigger drains the battery). Only the trigger's state is sent: the host reads the taser and its battery from its own record, spends the charges on its own clock and traces from the caller's eye. The client sends a change only, paced to the endpoint's class (core <code>PressPacer</code>).</p><h4>Parameters</h4><ul class="args"><li><code>down</code><span>True when the trigger went down, false when it came up.</span></li></ul></div></div>
 <div class="member" id="WeaponEndpoints.RequestTaserReload"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestTaserReload()</code><a class="anchor" href="#WeaponEndpoints.RequestTaserReload" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to charge a fresh battery into the drawn taser from the reserve.</p></div></div>
 <div class="member" id="WeaponEndpoints.RequestHolster"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestHolster()</code><a class="anchor" href="#WeaponEndpoints.RequestHolster" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to holster the weapon in the caller's hands (<code>/holster</code>).</p></div></div>
 <div class="member" id="WeaponEndpoints.RequestFireMode"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestFireMode()</code><a class="anchor" href="#WeaponEndpoints.RequestFireMode" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to move the caller's drawn weapon to its next fire mode.</p></div></div>

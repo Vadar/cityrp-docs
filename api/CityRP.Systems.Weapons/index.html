@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h99b17b8b18.js">
+<body data-root="../../" data-search="search.hfa284f2583.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,6 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#Classes">Classes</a></li>
+<li><a href="#Enums">Enums</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -73,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">77</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">78</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -108,6 +109,7 @@
 <li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
 <li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Fire/index.html">CityRP.Core.Fire</a></li>
 <li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
 <li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
 <li><a href="../../api/CityRP.Core.Hud/index.html">CityRP.Core.Hud</a></li>
@@ -239,12 +241,14 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Systems.Weapons</h1><p class="page-meta">12 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Systems.Weapons</h1><p class="page-meta">15 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="DroppedShieldComponent.html"><span class="type-name">DroppedShieldComponent</span><p>A ballistic shield that fell out of someone&#x27;s hands (CityRP2): a host-spawned prop, never a client&#x27;s.</p></a>
 <a class="type-item" href="HeldPropViewModel.html"><span class="type-name">HeldPropViewModel</span><p>The first-person view of a held tool with no original viewmodel (in-game check 22 Dec: the keypad cracker showed empty hands; CityRP2 drew a hand holding the device, CityRP2…</p></a>
 <a class="type-item" href="KeypadCrackerComponent.html"><span class="type-name">KeypadCrackerComponent</span><p>A placed keypad cracker device (CityRP2): stuck on a keypad while it cracks, left lying when done until someone picks it up, and dropped with a spark when it is shot to pieces.</p></a>
 <a class="type-item" href="OriginalViewModel.html"><span class="type-name">OriginalViewModel</span><p>Shows an original first-person model on a native template viewmodel ((redacted)).</p></a>
+<a class="type-item" href="TaserBuzzStop.html"><span class="type-name">TaserBuzzStop</span><p>Stops a taser buzz after Life seconds and removes itself (local effects only).</p></a>
+<a class="type-item" href="TaserFx.html"><span class="type-name">TaserFx</span><p>Client-only looks and sounds of the taser (playtest 23 Dec W2: &quot;no fire sound&quot;, &quot;bigger spray&quot;), built from the engine&#x27;s particle components and the fire system&#x27;s spark sprite (FireFx), with engine…</p></a>
 <a class="type-item" href="ThrownWeapon.html"><span class="type-name">ThrownWeapon</span><p>Client half of a thrown object: a flare glows red with a spark trail from the shot and, once lit, carries a red point light at its synced brightness and the burn sound (CityRP2 ent_mad_flare&#x27;s…</p></a>
 <a class="type-item" href="WeaponBodyConsole.html"><span class="type-name">WeaponBodyConsole</span><p>CityRP2&#x27;s two body-cosmetic console commands, for any player.</p></a>
 <a class="type-item" href="WeaponEndpoints.html"><span class="type-name">WeaponEndpoints</span><p>Every client-callable weapons method.</p></a>
@@ -253,6 +257,9 @@
 <a class="type-item" href="WeaponsSystem.html"><span class="type-name">WeaponsSystem</span><p>The weapons chat commands, registered into chat&#x27;s registry: /holster (CityRP2), which runs the same core BeginHolster as the holster endpoint (cooldown, wait and replies are…</p></a>
 <a class="type-item" href="WeaponTint.html"><span class="type-name">WeaponTint</span><p>Puts a class&#x27;s data look (weapon-models.json) on the weapon&#x27;s world and view models: the tint, an original world model, and an original viewmodel bone-merged onto the template&#x27;s native one…</p></a>
 <a class="type-item" href="WeaponToolCommands.html"><span class="type-name">WeaponToolCommands</span><p>The client&#x27;s way to take out a held tool until the law and restraint UI exists: cityrp_tool cityrp_handcuffs, bindable to a key.</p></a>
+</div>
+<h2 id="Enums">Enums</h2><div class="type-list">
+<a class="type-item" href="TaserEffectKind.html"><span class="type-name">TaserEffectKind</span><p>A one-shot taser effect the host sends to the clients in reach (WeaponsSystem.ReceiveTaserEffect carries it as an int).</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-23.</footer>
 </main>

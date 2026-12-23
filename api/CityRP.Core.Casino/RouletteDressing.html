@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h99b17b8b18.js">
+<body data-root="../../" data-search="search.hfa284f2583.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-const">Constants (14)</a></li>
+<li><a href="#section-const">Constants (22)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -73,7 +73,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">77</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">78</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -108,6 +108,7 @@
 <li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
 <li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Fire/index.html">CityRP.Core.Fire</a></li>
 <li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
 <li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
 <li><a href="../../api/CityRP.Core.Hud/index.html">CityRP.Core.Hud</a></li>
@@ -254,6 +255,14 @@
 <div class="member" id="RouletteDressing.ChipsX1"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ChipsX1</code><a class="anchor" href="#RouletteDressing.ChipsX1" aria-label="Link to this member">#</a></div><div class="member-body"><p>The baked chip stacks' footprint (objects <code>rchips_0</code> to <code>rchips_5</code>).</p></div></div>
 <div class="member" id="RouletteDressing.ChipsY0"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ChipsY0</code><a class="anchor" href="#RouletteDressing.ChipsY0" aria-label="Link to this member">#</a></div><div class="member-body"><p>The baked chip stacks' footprint (objects <code>rchips_0</code> to <code>rchips_5</code>).</p></div></div>
 <div class="member" id="RouletteDressing.ChipsY1"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ChipsY1</code><a class="anchor" href="#RouletteDressing.ChipsY1" aria-label="Link to this member">#</a></div><div class="member-body"><p>The baked chip stacks' footprint (objects <code>rchips_0</code> to <code>rchips_5</code>).</p></div></div>
+<div class="member" id="RouletteDressing.FeltVisibleX"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double FeltVisibleX</code><a class="anchor" href="#RouletteDressing.FeltVisibleX" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far from the centre line the felt shows past the padded rail, inches: the rail's tube (object <code>rail</code>, radius 2 round x 23.4) covers the felt from x 21.4 outward, on both long sides.</p></div></div>
+<div class="member" id="RouletteDressing.RailApexX"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double RailApexX</code><a class="anchor" href="#RouletteDressing.RailApexX" aria-label="Link to this member">#</a></div><div class="member-body"><p>The near rail's crown along X: the top of its tube (object <code>rail</code>, x 21.4 to 25.4, z 29.1 to 32.9, centre line x 23.4).</p></div></div>
+<div class="member" id="RouletteDressing.RailTopZ"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double RailTopZ</code><a class="anchor" href="#RouletteDressing.RailTopZ" aria-label="Link to this member">#</a></div><div class="member-body"><p>The crown's top, Z.</p></div></div>
+<div class="member" id="RouletteDressing.RailCrown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double RailCrown</code><a class="anchor" href="#RouletteDressing.RailCrown" aria-label="Link to this member">#</a></div><div class="member-body"><p>Half the width of the crown the even-money row is played and labelled on, inches (the tube stays within 0.3 in of its top there).</p></div></div>
+<div class="member" id="RouletteDressing.PrintX0"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double PrintX0</code><a class="anchor" href="#RouletteDressing.PrintX0" aria-label="Link to this member">#</a></div><div class="member-body"><p>The printed name on the far strip (<code>mapconvert/casino.py</code> <code>tex_felt</code>: "Izzi's Palace" at (-19, 20), measured in its own font).</p></div></div>
+<div class="member" id="RouletteDressing.PrintX1"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double PrintX1</code><a class="anchor" href="#RouletteDressing.PrintX1" aria-label="Link to this member">#</a></div><div class="member-body"><p>The printed name on the far strip (<code>mapconvert/casino.py</code> <code>tex_felt</code>: "Izzi's Palace" at (-19, 20), measured in its own font).</p></div></div>
+<div class="member" id="RouletteDressing.PrintY0"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double PrintY0</code><a class="anchor" href="#RouletteDressing.PrintY0" aria-label="Link to this member">#</a></div><div class="member-body"><p>The printed name on the far strip (<code>mapconvert/casino.py</code> <code>tex_felt</code>: "Izzi's Palace" at (-19, 20), measured in its own font).</p></div></div>
+<div class="member" id="RouletteDressing.PrintY1"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double PrintY1</code><a class="anchor" href="#RouletteDressing.PrintY1" aria-label="Link to this member">#</a></div><div class="member-body"><p>The printed name on the far strip (<code>mapconvert/casino.py</code> <code>tex_felt</code>: "Izzi's Palace" at (-19, 20), measured in its own font).</p></div></div>
 <div class="member" id="RouletteDressing.WheelX"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double WheelX</code><a class="anchor" href="#RouletteDressing.WheelX" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the set's wheel foot stands, X.</p></div></div>
 <div class="member" id="RouletteDressing.WheelY"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double WheelY</code><a class="anchor" href="#RouletteDressing.WheelY" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the set's wheel foot stands, Y.</p></div></div>
 <div class="member" id="RouletteDressing.WheelZ"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double WheelZ</code><a class="anchor" href="#RouletteDressing.WheelZ" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the set's wheel foot stands, Z: just over the baked rotor disc.</p></div></div>

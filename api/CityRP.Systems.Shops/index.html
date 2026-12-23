@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h99b17b8b18.js">
+<body data-root="../../" data-search="search.hfa284f2583.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">77</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">78</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -109,6 +109,7 @@
 <li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
 <li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Fire/index.html">CityRP.Core.Fire</a></li>
 <li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
 <li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
 <li><a href="../../api/CityRP.Core.Hud/index.html">CityRP.Core.Hud</a></li>
@@ -240,12 +241,13 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Systems.Shops</h1><p class="page-meta">5 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Systems.Shops</h1><p class="page-meta">6 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="ShopComponent.html"><span class="type-name">ShopComponent</span><p>A world shop: an NPC vendor (pressing opens its rows) or a vending machine (pressing buys one drawn row, as CityRP2&#x27;s cityrp_nommachine did).</p></a>
 <a class="type-item" href="ShopEndpoints.html"><span class="type-name">ShopEndpoints</span><p>Every client-callable shop method.</p></a>
 <a class="type-item" href="ShopsModule.html"><span class="type-name">ShopsModule</span><p>Manifest of the shops module: NPC vendors and vending machines, priced by data/shops/shops.json and charged by the backend.</p></a>
 <a class="type-item" href="ShopsSystem.html"><span class="type-name">ShopsSystem</span><p>Client half: results as toasts; a vendor&#x27;s rows open in that NPC&#x27;s own pop-up, as the ore buyer&#x27;s sale rows do.</p></a>
+<a class="type-item" href="VendingGlassComponent.html"><span class="type-name">VendingGlassComponent</span><p>Runs on every peer (only a client draws): makes a vending machine&#x27;s window clear (playtest 23 Dec, M2: the glass read as a tint).</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="ShopsSystem.Row.html"><span class="type-name">ShopsSystem.Row</span><p>One row as the client shows it.</p></a>

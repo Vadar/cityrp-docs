@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CasinoChair · CityRP Documentation</title>
-<meta name="description" content="The seat a Hold&#x27;em player is put in when the host seats them at a table (pt22-casino: the host recorded the seat but left the player standing).">
+<meta name="description" content="The seat a casino player is put in by the host: at a Hold&#x27;em table when the host seats them (pt22-casino: the host recorded the seat but left the player standing; CityRP2 seats…">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h99b17b8b18.js">
+<body data-root="../../" data-search="search.hfa284f2583.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">77</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">78</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -109,6 +109,7 @@
 <li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
 <li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Fire/index.html">CityRP.Core.Fire</a></li>
 <li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
 <li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
 <li><a href="../../api/CityRP.Core.Hud/index.html">CityRP.Core.Hud</a></li>
@@ -241,13 +242,13 @@
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Casino</a></div>
 <div class="page-header"><h1>CasinoChair</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
-<div class="sig"><pre><code>public sealed class CasinoChair : BaseChair</code></pre></div>
-<p>The seat a Hold'em player is put in when the host seats them at a table (pt22-casino: the host recorded the seat but left the player standing). CityRP2 seats the player in a hidden prisoner pod at the table (CityRP2); this is the engine's chair made by the host on the seat's stool. Only the player it was made for may take it, from within reach and in sight as a /sit spot is (<code>SeatReach.SpotRefusal</code>), and the host decides (<a href="#CasinoChair.CanEnter"><code>CanEnter</code></a>). Pressing E at a seat panel while sitting presses the table (the engine leaves a chair only on a press that hits nothing); a press at nothing asks to stand, which the host answers in <a href="#CasinoChair.CanLeave"><code>CanLeave</code></a>: not mid-hand (the panel's Leave folds), and between hands only on a second press, which leaves the table and cashes out (CityRP2).</p>
+<div class="sig"><pre><code>public sealed class CasinoChair : BaseChair, ISeatEyeView</code></pre></div>
+<p>The seat a casino player is put in by the host: at a Hold'em table when the host seats them (CityRP2), or on a roulette or blackjack stool the player pressed (CityRP2). Only the player it was made for may take it, from within reach and in sight as a /sit spot is (<code>SeatReach.SpotRefusal</code>), and the host decides (<a href="#CasinoChair.CanEnter"><code>CanEnter</code></a>). Seated, a tap of E uses what the player aims at (pCasino's <code>SpoofUse</code>) and holding E a second stands them up (CityRP2); a tap at nothing does not stand them (<a href="#CasinoChair.CanLeave"><code>CanLeave</code></a>). The view is the seat's eye point in first person with no body drawn (<code>ISeatEyeView</code>, pt23-casino K1).</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Casino/CasinoChair.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="CasinoChair.ForConnection"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Guid ForConnection</code><a class="anchor" href="#CasinoChair.ForConnection" aria-label="Link to this member">#</a></div><div class="member-body"><p>The connection the seat was made for.</p></div></div>
 <div class="member" id="CasinoChair.Table"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Guid Table</code><a class="anchor" href="#CasinoChair.Table" aria-label="Link to this member">#</a></div><div class="member-body"><p>The table object the seat belongs to.</p></div></div>
-<div class="member" id="CasinoChair.Seat"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int Seat</code><a class="anchor" href="#CasinoChair.Seat" aria-label="Link to this member">#</a></div><div class="member-body"><p>The seat index at the table.</p></div></div>
+<div class="member" id="CasinoChair.Seat"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int Seat</code><a class="anchor" href="#CasinoChair.Seat" aria-label="Link to this member">#</a></div><div class="member-body"><p>The seat index at a Hold'em table, or -1 for a stool.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="CasinoChair.CanEnter"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public override bool CanEnter(PlayerController player)</code><a class="anchor" href="#CasinoChair.CanEnter" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
