@@ -242,7 +242,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-22 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-23 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › <a href="index.html">Design</a></div><div class="page-header"><h1>Target platform: S&amp;amp;Box</h1><p class="page-meta"><span class="badge">Design</span> Last updated <time datetime="2026-11-15">15 November 2026</time></p></div><article class="prose"><p>What the engine provides, how an agent drives it, and where its limits are. Facts were read from the
@@ -277,7 +277,7 @@ warrants, clans, any external persistence.</p>
 after each engine update that touches networking.</p>
 <h2 id="limits-that-shape-the-design">Limits that shape the design</h2>
 <ul><li>No SQL or arbitrary sockets from game code: persistence goes through HTTP or WebSocket to a backend.</li><li>Whitelisted code: the core library must compile under the whitelist, so it avoids <code>System.IO</code>, reflection, threads and unsafe code. <code>[V]</code> P0-2 list in <span class="unlinked">an internal document</span>: <code>Task.Run</code>, <code>Task.WhenAll</code>/<code>WhenAny</code>, HMAC and crypto RNG are refused.</li><li>Owner-authoritative <code>[Sync]</code> by default: every gameplay property states <code>SyncFlags.FromHost</code> explicitly.</li><li>RPCs reach culled objects: private data is never sent in a broadcast and never stored on a widely visible object.</li><li>Code is hotloaded: static state and registrations must survive or rebuild on hotload.</li></ul></article>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-23.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

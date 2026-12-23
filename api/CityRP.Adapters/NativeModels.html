@@ -235,7 +235,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-22 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-23 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Adapters</a></div>
@@ -250,7 +250,7 @@
 <div class="member" id="NativeModels.LoadPreviewAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static async Task&lt;Model&gt; LoadPreviewAsync(string reference)</code><a class="anchor" href="#NativeModels.LoadPreviewAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>An item thumbnail's or preview's model (security review 2026-12-17): the reference the host sent, else the box a dropped item draws (<a href="../CityRP.Core.Content/NativeModelMap.html#NativeModelMap.PreviewOrder"><code>PreviewOrder</code></a>), so a withdrawn package shows the box as the world does rather than nothing. Null when neither loads.</p><h4>Parameters</h4><ul class="args"><li><code>reference</code><span>The reference the host sent.</span></li></ul></div></div>
 <div class="member" id="NativeModels.ApplyTint"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void ApplyTint(ModelRenderer renderer, ModelTint? tint)</code><a class="anchor" href="#NativeModels.ApplyTint" aria-label="Link to this member">#</a></div><div class="member-body"><p>Puts a row's static colour (data <code>tint</code>, core <a href="../CityRP.Core.Content/ModelTint.html"><code>ModelTint</code></a>; ticket D-model-tint) on the renderer that draws its model, keeping the renderer's alpha. Call on the host before the object is network-spawned, as the skin is, so the colour arrives with the renderer (the building tool's saved prop tints take the same route, <code>BuildingSystem.PropSave.Server.cs</code>). Does nothing for null: the model keeps its own colours. An <code>fx</code> on the same row (<a href="RgbPulseComponent.html"><code>RgbPulseComponent</code></a>) remembers this colour and puts it back when it stops.</p><h4>Parameters</h4><ul class="args"><li><code>renderer</code><span>The renderer with the row's model.</span></li><li><code>tint</code><span>The colour, or null.</span></li></ul></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-22.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-23.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>
