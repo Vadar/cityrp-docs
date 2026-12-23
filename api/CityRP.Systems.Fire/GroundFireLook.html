@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hfa284f2583.js">
+<body data-root="../../" data-search="search.h91f5aa311e.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -74,10 +74,11 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">78</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">79</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Audio/index.html">CityRP.Core.Audio</a></li>
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
 <li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
@@ -250,7 +251,7 @@
 <div class="member" id="GroundFireLook.UseSheets"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool UseSheets</code><a class="anchor" href="#GroundFireLook.UseSheets" aria-label="Link to this member">#</a></div><div class="member-body"><p>Trial: 1 draws the flames and smoke with the engine's animated sprite sheets (<code>flame_01_side</code>, <code>smoke_loop_d</code>) in place of the generated sheet-free sprites. Off by default: the engine's sheet cache flooded with a car fire's sheets in view (PT22-PERF-02). Read when a fire is first drawn.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
-<div class="member" id="GroundFireLook.BurnSound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BurnSound</code><a class="anchor" href="#GroundFireLook.BurnSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The engine's burn recording (the sound the engine's ignite effect loops).</p></div></div>
+<div class="member" id="GroundFireLook.BurnSound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BurnSound</code><a class="anchor" href="#GroundFireLook.BurnSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The burn loop: a real large roaring fire (freesound 483323, craigsmith, CC0; card <code>sound-pt22:fire-loop</code>, the owner 23 Dec), a 5 s seamless loop.</p></div></div>
 <div class="member" id="GroundFireLook.FlameSheet"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string FlameSheet</code><a class="anchor" href="#GroundFireLook.FlameSheet" aria-label="Link to this member">#</a></div><div class="member-body"><p>The engine's animated flame sheet, drawn only with <a href="#GroundFireLook.UseSheets"><code>UseSheets</code></a>.</p></div></div>
 <div class="member" id="GroundFireLook.SmokeSheet"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string SmokeSheet</code><a class="anchor" href="#GroundFireLook.SmokeSheet" aria-label="Link to this member">#</a></div><div class="member-body"><p>The engine's animated smoke sheet, drawn only with <a href="#GroundFireLook.UseSheets"><code>UseSheets</code></a>.</p></div></div>
 <div class="member" id="GroundFireLook.EmberTexture"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string EmberTexture</code><a class="anchor" href="#GroundFireLook.EmberTexture" aria-label="Link to this member">#</a></div><div class="member-body"><p>The engine's single-image ember.</p></div></div>

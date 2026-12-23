@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hfa284f2583.js">
+<body data-root="../../" data-search="search.h91f5aa311e.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (1)</a></li>
-<li><a href="#section-method">Methods (3)</a></li>
+<li><a href="#section-method">Methods (4)</a></li>
 <li><a href="#section-const">Constants (4)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -75,10 +75,11 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">78</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">79</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Audio/index.html">CityRP.Core.Audio</a></li>
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
 <li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
@@ -250,6 +251,7 @@
 <div class="member" id="MaintenanceFx.SplashLoads"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool SplashLoads</code><a class="anchor" href="#MaintenanceFx.SplashLoads" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the engine splash loads, so a water leak splashes every <a href="#MaintenanceFx.SplashEverySeconds"><code>SplashEverySeconds</code></a> instead of spraying.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="MaintenanceFx.FailSound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string FailSound(OneShot kind)</code><a class="anchor" href="#MaintenanceFx.FailSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>A failed repair's sound, played with its look (CityRP2): real recordings the owner approved on 23 Dec (cards <code>art-gaps:spark</code> pick #3, <code>art-gaps:water-spray</code> and <code>art-gaps:rockfall</code>; <code>tools/audio/approved_sounds_23.py</code>).</p><h4>Parameters</h4><ul class="args"><li><code>kind</code><span>The effect.</span></li></ul><h4>Returns</h4><p>The sound event, or null for an effect CityRP2 played no sound with (the periodic sparks).</p></div></div>
 <div class="member" id="MaintenanceFx.Leak"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static GameObject Leak(Scene scene, GameObject parent, string kind)</code><a class="anchor" href="#MaintenanceFx.Leak" aria-label="Link to this member">#</a></div><div class="member-body"><p>Builds the looping effect for a leak, under <code class="parameter">parent</code>; null for a kind that has none (rockfall, electric).</p><h4>Parameters</h4><ul class="args"><li><code>scene</code><span>The scene.</span></li><li><code>parent</code><span>The job's object.</span></li><li><code>kind</code><span>The job type's name ("Water", "Petrol", "Gas").</span></li></ul><h4>Returns</h4><p>The emitter's object, enabled, or null.</p></div></div>
 <div class="member" id="MaintenanceFx.Play"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void Play(Scene scene, OneShot kind, Vector3 at)</code><a class="anchor" href="#MaintenanceFx.Play" aria-label="Link to this member">#</a></div><div class="member-body"><p>Plays a one-shot effect at a point.</p><h4>Parameters</h4><ul class="args"><li><code>scene</code><span>The scene.</span></li><li><code>kind</code><span>The effect.</span></li><li><code>at</code><span>Where.</span></li></ul></div></div>
 <div class="member" id="MaintenanceFx.Splash"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void Splash(Scene scene, Vector3 at)</code><a class="anchor" href="#MaintenanceFx.Splash" aria-label="Link to this member">#</a></div><div class="member-body"><p>A water leak's splash at a point (the engine splash; nothing when it does not load or the point is far away).</p><h4>Parameters</h4><ul class="args"><li><code>scene</code><span>The scene.</span></li><li><code>at</code><span>Where.</span></li></ul></div></div>
