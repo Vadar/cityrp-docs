@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7665205fa5.js">
+<body data-root="../../" data-search="search.h186cc86143.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (5)</a></li>
+<li><a href="#section-property">Properties (7)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -248,6 +248,8 @@
 <div class="member" id="CommandResult.Command"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Command</code><a class="anchor" href="#CommandResult.Command" aria-label="Link to this member">#</a></div><div class="member-body"><p>The command's own name (an alias resolves to it); empty when no command was found.</p></div></div>
 <div class="member" id="CommandResult.Messages"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;string&gt; Messages</code><a class="anchor" href="#CommandResult.Messages" aria-label="Link to this member">#</a></div><div class="member-body"><p>Messages for the caller, in order: notices, then the handler's replies.</p></div></div>
 <div class="member" id="CommandResult.Decision"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public AccessDecision Decision</code><a class="anchor" href="#CommandResult.Decision" aria-label="Link to this member">#</a></div><div class="member-body"><p>The access decision behind a refusal; allowed otherwise.</p></div></div>
+<div class="member" id="CommandResult.Refused"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Refused</code><a class="anchor" href="#CommandResult.Refused" aria-label="Link to this member">#</a></div><div class="member-body"><p>True when the handler ran but refused the action itself (see <code>Refuse</code>).</p></div></div>
+<div class="member" id="CommandResult.Completed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Completed</code><a class="anchor" href="#CommandResult.Completed" aria-label="Link to this member">#</a></div><div class="member-body"><p>True when the command ran and did what it was asked: <a href="CommandStatus.html#CommandStatus.Ran"><code>Ran</code></a> and not <a href="#CommandResult.Refused"><code>Refused</code></a>.</p></div></div>
 <div class="member" id="CommandResult.Error"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Exception Error</code><a class="anchor" href="#CommandResult.Error" aria-label="Link to this member">#</a></div><div class="member-body"><p>The handler's exception when it threw; for the server log, never shown to the caller.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-23.</footer>

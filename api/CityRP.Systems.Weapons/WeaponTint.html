@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7665205fa5.js">
+<body data-root="../../" data-search="search.h186cc86143.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (9)</a></li>
+<li><a href="#section-property">Properties (10)</a></li>
 <li><a href="#section-method">Methods (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -254,6 +254,7 @@
 <div class="member" id="WeaponTint.ViewAimDrop"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float ViewAimDrop</code><a class="anchor" href="#WeaponTint.ViewAimDrop" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far the view prop lowers at full aim so its sights meet the template's aim line (data <code>viewAimDrop</code>), set by the host.</p></div></div>
 <div class="member" id="WeaponTint.LightMaterials"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string LightMaterials</code><a class="anchor" href="#WeaponTint.LightMaterials" aria-label="Link to this member">#</a></div><div class="member-body"><p>Material file stems, comma separated, whose slots get a white colour texture so the tint reads on a near-black gun (data <code>lightMaterials</code>, engine sweep T23), set by the host; empty lightens nothing.</p></div></div>
 <div class="member" id="WeaponTint.HoldTypeText"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string HoldTypeText</code><a class="anchor" href="#WeaponTint.HoldTypeText" aria-label="Link to this member">#</a></div><div class="member-body"><p>The hold type a template weapon takes in place of its prefab's (CityRP2), or empty to keep the prefab's. Set by the host; each peer applies it to its own copy.</p></div></div>
+<div class="member" id="WeaponTint.HandednessText"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string HandednessText</code><a class="anchor" href="#WeaponTint.HandednessText" aria-label="Link to this member">#</a></div><div class="member-body"><p>The hand a template weapon is held in place of its prefab's (core <code>HeldUseRules.TemplateHandednessFor</code>, a <code>WeaponHandedness</code> name: the MAC-11 one-handed, as the smg template's prefab holds with both), or empty to keep the prefab's. Set by the host; each peer applies it.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="WeaponTint.Dress"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void Dress(GameObject model, string hex, IReadOnlyList&lt;string&gt; light)</code><a class="anchor" href="#WeaponTint.Dress" aria-label="Link to this member">#</a></div><div class="member-body"><p>Dresses a copy of a class's world model drawn elsewhere (the holstered gun on a player's back, <code>WeaponsSystem.Gear.Client.cs</code>) with the class's tint and light materials, as the held gun has them. No valid tint leaves it plain.</p><h4>Parameters</h4><ul class="args"><li><code>model</code><span>The copy's object.</span></li><li><code>hex</code><span>The <code>#rrggbb</code> tint, or null.</span></li><li><code>light</code><span>The light material stems.</span></li></ul></div></div>
