@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7a12ed5fa1.js">
+<body data-root="../../" data-search="search.h99b17b8b18.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -242,12 +242,12 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.UI.Menu</a></div>
 <div class="page-header"><h1>MenuWebContent</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public static class MenuWebContent</code></pre></div>
-<p>The menu's run-time content (owner answer 3, 2026-12-10): <code>menu.json</code> and <code>updates.json</code> from the public cityrp-web site, fetched once per launch and read through core's validation (<code>MenuWeb</code>). Fails soft: until a fetch succeeds, and whenever the site is unreachable, the last good copy kept in this PC's data folder is used, then the content built into the game. Data only; nothing fetched is ever run (S11). [U: Http allows https://vadar.github.io from a client on the menu scene.]</p>
+<p>The menu's run-time content (owner answer 3, 2026-12-10): <code>menu.json</code> and <code>updates.json</code> from the public cityrp-web site, fetched once per launch and read through core's validation (<code>MenuWeb</code>). Fails soft: until a fetch succeeds, and whenever the site is unreachable, the menu's manifest falls back to its last good copy and then the built-in section. The updates feed has no cached or built-in fallback (owner 2026-12-23): without the site's feed the card shows just the CityRP3 logo (<a href="../CityRP.Core.Menu/UpdatesFeed.html#UpdatesFeed.ShowsCard"><code>ShowsCard</code></a>). Data only; nothing fetched is ever run (S11). [U: Http allows https://vadar.github.io from a client on the menu scene.]</p>
 <p class="declared">Declared in <code>game/Code/CityRP/UI/Menu/MenuWebContent.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="MenuWebContent.Revision"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int Revision</code><a class="anchor" href="#MenuWebContent.Revision" aria-label="Link to this member">#</a></div><div class="member-body"><p>Rises whenever the content changes, for panels' build hashes.</p></div></div>
 <div class="member" id="MenuWebContent.Manifest"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static MenuManifest Manifest</code><a class="anchor" href="#MenuWebContent.Manifest" aria-label="Link to this member">#</a></div><div class="member-body"><p>The content now in use: each section from the site (or its cached copy) where it has one, else the built-in section.</p></div></div>
-<div class="member" id="MenuWebContent.Updates"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;UpdateEntry&gt; Updates</code><a class="anchor" href="#MenuWebContent.Updates" aria-label="Link to this member">#</a></div><div class="member-body"><p>The updates feed now in use: the site's (or its cached copy), else the file in the package.</p></div></div>
+<div class="member" id="MenuWebContent.Updates"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;UpdateEntry&gt; Updates</code><a class="anchor" href="#MenuWebContent.Updates" aria-label="Link to this member">#</a></div><div class="member-body"><p>The updates feed fetched from the site this launch; empty when it could not be had or did not parse.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="MenuWebContent.Start"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void Start()</code><a class="anchor" href="#MenuWebContent.Start" aria-label="Link to this member">#</a></div><div class="member-body"><p>Loads the cached copy and starts the one fetch of this launch. Safe to call every frame.</p></div></div>
