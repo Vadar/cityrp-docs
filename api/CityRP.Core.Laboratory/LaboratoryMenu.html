@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VialUse · CityRP Documentation</title>
-<meta name="description" content="A vial used from the inventory: which unit of the aimed food pile it laces.">
+<title>LaboratoryMenu · CityRP Documentation</title>
+<meta name="description" content="The laboratory&#x27;s recipe menu as the host sends it to one player (CityRP2 CityRP2, ENT:OpenMenu: the buffer went by net.Send(ply) to the player…">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hae40b044df.js">
+<body data-root="../../" data-search="search.h11d452075a.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (2)</a></li>
-<li><a href="#section-const">Constants (3)</a></li>
+<li><a href="#section-method">Methods (4)</a></li>
+<li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">79</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -117,10 +117,10 @@
 <li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
 <li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
 <li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
-<li><strong>CityRP.Core.Items.Deployables</strong></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
 <li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
 <li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
-<li><a href="../../api/CityRP.Core.Laboratory/index.html">CityRP.Core.Laboratory</a></li>
+<li><strong>CityRP.Core.Laboratory</strong></li>
 <li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
 <li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
 <li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
@@ -154,7 +154,6 @@
 <li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
-<li><a href="../../api/global/index.html">global</a></li>
 </ul></details>
 <details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
@@ -242,19 +241,20 @@
 <div class="sidebar-footer"><p>Generated 2026-12-24 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
-<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Items.Deployables</a></div>
-<div class="page-header"><h1>VialUse</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
-<div class="sig"><pre><code>public static class VialUse</code></pre></div>
-<p>A vial used from the inventory: which unit of the aimed food pile it laces. CityRP2 laces the one <code>cityrp_food</code> entity under the eye trace and keeps the vial on any other aim (CityRP2). The port's food lies as a pile of serial units, so the rule picks the unit too: the lowest serial, which is the one a take of one picks first. Pure: the host traces the aim itself, then calls <a href="SpikedUnits.html#SpikedUnits.Spike"><code>Spike</code></a> with the unit's decay state and spends the vial only when that takes.</p>
-<p class="declared">Declared in <code>game/Code/Core/Items/Deployables/VialUse.cs</code></p>
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Laboratory</a></div>
+<div class="page-header"><h1>LaboratoryMenu</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public static class LaboratoryMenu</code></pre></div>
+<p>The laboratory's recipe menu as the host sends it to one player (CityRP2). The buffer is never a synced value: only that player learns what is in the machine (security delta audit 22 Dec, D-lab-4).</p>
+<p class="declared">Declared in <code>game/Code/Core/Laboratory/LaboratoryMenu.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
-<div class="member" id="VialUse.TryVial"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool TryVial(string item, out SpikeVial vial)</code><a class="anchor" href="#VialUse.TryVial" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether an item is a vial, and which.</p><h4>Parameters</h4><ul class="args"><li><code>item</code><span>The item id.</span></li><li><code>vial</code><span>The vial.</span></li></ul><h4>Returns</h4><p>True for the two vials.</p></div></div>
-<div class="member" id="VialUse.Decide"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static VialUseDecision Decide(string item, bool userAlive, bool aimedIsFood, double distance, IReadOnlyList&lt;long&gt; pile, SpikedUnits book)</code><a class="anchor" href="#VialUse.Decide" aria-label="Link to this member">#</a></div><div class="member-body"><p>Decides one vial use. Changes nothing.</p><h4>Parameters</h4><ul class="args"><li><code>item</code><span>The item used.</span></li><li><code>userAlive</code><span>The user is a living player.</span></li><li><code>aimedIsFood</code><span>The host's aim trace hit a pile of food.</span></li><li><code>distance</code><span>The host's own distance from the user's eye to the hit.</span></li><li><code>pile</code><span>The serials of the pile's units, from the host's table.</span></li><li><code>book</code><span>The host's record of laced units.</span></li></ul><h4>Returns</h4><p>The unit to lace, or a refusal that keeps the vial.</p></div></div>
+<div class="member" id="LaboratoryMenu.Opens"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Opens(bool running, bool hasOutput, bool busy)</code><a class="anchor" href="#LaboratoryMenu.Opens" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a use press opens the menu: only an idle laboratory with no output waiting (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>running</code><span>A recipe is running (use vents or reports the time).</span></li><li><code>hasOutput</code><span>Output waits (use collects).</span></li><li><code>busy</code><span>A load, empty or collect is being saved; the buffer shown is still the committed one, so the menu may open.</span></li></ul><h4>Returns</h4><p>True when the host sends the menu.</p></div></div>
+<div class="member" id="LaboratoryMenu.ResentAfterLoad"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool ResentAfterLoad(LoadResult result)</code><a class="anchor" href="#LaboratoryMenu.ResentAfterLoad" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the menu is sent again after a load request (CityRP2): always once the load was attempted, also when nothing was carried, and never for a request refused before it (bad recipe, running, output waiting, or a write still being saved).</p><h4>Parameters</h4><ul class="args"><li><code>result</code><span>What core answered to the load.</span></li></ul><h4>Returns</h4><p>True when the host re-sends the menu to the player.</p></div></div>
+<div class="member" id="LaboratoryMenu.Pack"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Pack(IReadOnlyDictionary&lt;string, int&gt; buffer)</code><a class="anchor" href="#LaboratoryMenu.Pack" aria-label="Link to this member">#</a></div><div class="member-body"><p>The buffer as <code>item=amount;item=amount</code> in item-id order, skipping amounts not above zero (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>buffer</code><span>The laboratory's buffer; null packs as empty.</span></li></ul><h4>Returns</h4><p>The text, empty for an empty buffer.</p></div></div>
+<div class="member" id="LaboratoryMenu.Read"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static Dictionary&lt;string, int&gt; Read(string text)</code><a class="anchor" href="#LaboratoryMenu.Read" aria-label="Link to this member">#</a></div><div class="member-body"><p>Reads a packed buffer on the client. Never throws: a malformed entry, an amount not above zero and a repeated item are dropped, an oversized text reads as empty, and at most <a href="#LaboratoryMenu.MaxEntries"><code>MaxEntries</code></a> entries are kept.</p><h4>Parameters</h4><ul class="args"><li><code>text</code><span>The text the host sent; may be null.</span></li></ul><h4>Returns</h4><p>Item id to amount.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
-<div class="member" id="VialUse.SedativeItem"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string SedativeItem</code><a class="anchor" href="#VialUse.SedativeItem" aria-label="Link to this member">#</a></div><div class="member-body"><p>The sedative vial's item id (CityRP2).</p></div></div>
-<div class="member" id="VialUse.PoisonItem"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string PoisonItem</code><a class="anchor" href="#VialUse.PoisonItem" aria-label="Link to this member">#</a></div><div class="member-body"><p>The poison vial's item id (CityRP2).</p></div></div>
-<div class="member" id="VialUse.MaxAim"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MaxAim</code><a class="anchor" href="#VialUse.MaxAim" aria-label="Link to this member">#</a></div><div class="member-body"><p>Furthest aim that laces: the host's aim trace length. The port's addition; CityRP2's eye trace has no reach of its own.</p></div></div>
+<div class="member" id="LaboratoryMenu.MaxLength"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxLength</code><a class="anchor" href="#LaboratoryMenu.MaxLength" aria-label="Link to this member">#</a></div><div class="member-body"><p>The longest buffer text a client reads; a longer one is dropped whole.</p></div></div>
+<div class="member" id="LaboratoryMenu.MaxEntries"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxEntries</code><a class="anchor" href="#LaboratoryMenu.MaxEntries" aria-label="Link to this member">#</a></div><div class="member-body"><p>The most buffer entries a client reads (CityRP2).</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>

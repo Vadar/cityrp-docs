@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hae40b044df.js">
+<body data-root="../../" data-search="search.h11d452075a.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">79</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -154,7 +154,6 @@
 <li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
-<li><a href="../../api/global/index.html">global</a></li>
 </ul></details>
 <details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
@@ -248,7 +247,7 @@
 <p>Whether something stands between a player's eyes and the casino pad they pressed (engine re-check 24 Dec, CASINO-02: the seated player's own stool was the first hit on the line to the blackjack panel, so Place bet was refused "Something is in the way."). pCasino's seated use is an eye trace that the chair never takes (CityRP2); here the host walks the hits nearest first: the table is the target, the player's own seat and its stool are seen through, and anything else before the pad, less <a href="#CasinoSight.Slack"><code>Slack</code></a>, is in the way.</p>
 <p class="declared">Declared in <code>game/Code/Core/Casino/CasinoSeating.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
-<div class="member" id="CasinoSight.Blocked"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Blocked(IEnumerable&lt;(CasinoSightHit Kind, double Distance)&gt; hits, double padDistance)</code><a class="anchor" href="#CasinoSight.Blocked" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the sight line is blocked.</p><h4>Parameters</h4><ul class="args"><li><code>hits</code><span>What the line meets and how far from the eyes, in any order; the caller may stop collecting after <a href="#CasinoSight.MaxHits"><code>MaxHits</code></a> plus one.</span></li><li><code>padDistance</code><span>The pad's distance from the eyes.</span></li></ul><h4>Returns</h4><p>True when something other than the table or the player's own seat comes first, before the pad, or when there are more than <a href="#CasinoSight.MaxHits"><code>MaxHits</code></a> hits.</p></div></div>
+<div class="member" id="CasinoSight.Blocked"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Blocked(IEnumerable&lt;(CasinoSightHit Kind, double Distance)&gt; hits, double padDistance)</code><a class="anchor" href="#CasinoSight.Blocked" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the sight line is blocked.</p><h4>Parameters</h4><ul class="args"><li><code>hits</code><span>What the line meets and how far from the eyes, in any order; the caller may stop collecting after <a href="#CasinoSight.MaxHits"><code>MaxHits</code></a> plus one.</span></li><li><code>padDistance</code><span>The pad's distance from the eyes.</span></li></ul><h4>Returns</h4><p>True when something other than the table, the player's own seat or a map stool comes first, before the pad, or when there are more than <a href="#CasinoSight.MaxHits"><code>MaxHits</code></a> hits.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="CasinoSight.Slack"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double Slack</code><a class="anchor" href="#CasinoSight.Slack" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far short of the pad a hit must be to block it, inches (the pad floats on its table's surface).</p></div></div>

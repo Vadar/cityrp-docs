@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hae40b044df.js">
+<body data-root="../../" data-search="search.h11d452075a.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">79</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -154,7 +154,6 @@
 <li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
-<li><a href="../../api/global/index.html">global</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
@@ -248,9 +247,9 @@
 <p>Client half: the laboratory's sounds (CityRP2). From the synced state, core <a href="../CityRP.Core.Laboratory/LaboratorySounds.html"><code>LaboratorySounds</code></a> picks the loops: the lab loop while producing, the hum from the elevated stage or once damaged enough to spark, and the alarm layered on it from critical. The host's cues add the vent zap with its sparks and the finish zap. Purely local presentation: nothing here is sent anywhere.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Laboratory/LaboratoryComponent.Client.cs</code>, <code>game/Code/CityRP/Systems/Laboratory/LaboratoryComponent.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
-<div class="member" id="LaboratoryComponent.Buffer"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Buffer</code><a class="anchor" href="#LaboratoryComponent.Buffer" aria-label="Link to this member">#</a></div><div class="member-body"><p>The buffer as <code>item=amount;item=amount</code>, in item-id order.</p></div></div>
 <div class="member" id="LaboratoryComponent.Recipe"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Recipe</code><a class="anchor" href="#LaboratoryComponent.Recipe" aria-label="Link to this member">#</a></div><div class="member-body"><p>The running recipe's id, or empty when idle.</p></div></div>
-<div class="member" id="LaboratoryComponent.SecondsLeft"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float SecondsLeft</code><a class="anchor" href="#LaboratoryComponent.SecondsLeft" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds left on the running recipe.</p></div></div>
+<div class="member" id="LaboratoryComponent.SecondsLeft"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float SecondsLeft</code><a class="anchor" href="#LaboratoryComponent.SecondsLeft" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds left on the running recipe when the host last sent it: a key frame at the start, every <a href="../CityRP.Core.Laboratory/LabCountdown.html#LabCountdown.KeyFrameSeconds"><code>KeyFrameSeconds</code></a> seconds and at the end, not a value that changes every tick. Read <a href="#LaboratoryComponent.TimeLeft"><code>TimeLeft</code></a> for the time to show.</p></div></div>
+<div class="member" id="LaboratoryComponent.TimeLeft"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double TimeLeft</code><a class="anchor" href="#LaboratoryComponent.TimeLeft" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds left as this peer shows them: the last key frame, counted down locally since it arrived.</p></div></div>
 <div class="member" id="LaboratoryComponent.PressurePercent"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int PressurePercent</code><a class="anchor" href="#LaboratoryComponent.PressurePercent" aria-label="Link to this member">#</a></div><div class="member-body"><p>Instability as a whole percent (0 to 100); the host keeps the exact value.</p></div></div>
 <div class="member" id="LaboratoryComponent.Stage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int Stage</code><a class="anchor" href="#LaboratoryComponent.Stage" aria-label="Link to this member">#</a></div><div class="member-body"><p>The stage label: 0 nominal, 1 elevated, 2 critical, 3 imminent.</p></div></div>
 <div class="member" id="LaboratoryComponent.HasOutput"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool HasOutput</code><a class="anchor" href="#LaboratoryComponent.HasOutput" aria-label="Link to this member">#</a></div><div class="member-body"><p>Output is waiting to be collected.</p></div></div>

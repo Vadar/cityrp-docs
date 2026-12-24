@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VialUseDecision · CityRP Documentation</title>
-<meta name="description" content="What one use of a vial does.">
+<title>RadarGunRules · CityRP Documentation</title>
+<meta name="description" content="The radar gun (CityRP2).">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hae40b044df.js">
+<body data-root="../../" data-search="search.h11d452075a.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -19,6 +19,10 @@
 <div class="layout">
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#section-method">Methods (7)</a></li>
+<li><a href="#section-const">Constants (5)</a></li>
+</ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
 <li><a href="../../topics/players/index.html">Overview of Players</a></li>
@@ -70,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">79</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -113,7 +117,7 @@
 <li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
 <li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
 <li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
-<li><strong>CityRP.Core.Items.Deployables</strong></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
 <li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
 <li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
 <li><a href="../../api/CityRP.Core.Laboratory/index.html">CityRP.Core.Laboratory</a></li>
@@ -148,9 +152,8 @@
 <li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
 <li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
 <li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
-<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><strong>CityRP.Core.Weapons</strong></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
-<li><a href="../../api/global/index.html">global</a></li>
 </ul></details>
 <details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
@@ -238,11 +241,27 @@
 <div class="sidebar-footer"><p>Generated 2026-12-24 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
-<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Items.Deployables</a></div>
-<div class="page-header"><h1>VialUseDecision</h1><p class="page-meta"><span class="badge">record struct</span> <span class="badge badge-shared">Shared</span></p></div>
-<div class="sig"><pre><code>public readonly record struct VialUseDecision(bool Laces, long Serial, SpikeVial Vial)</code></pre></div>
-<p>What one use of a vial does.</p>
-<p class="declared">Declared in <code>game/Code/Core/Items/Deployables/VialUse.cs</code></p>
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Weapons</a></div>
+<div class="page-header"><h1>RadarGunRules</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public static class RadarGunRules</code></pre></div>
+<p>The radar gun (CityRP2). In a car it needs Run held and traces from 150 to 10,000 units ahead; it reads speed in MPH and KPH and the plate, and records a pursuit scan when a plate exists.</p>
+<p class="declared">Declared in <code>game/Code/Core/Weapons/RadarGunRules.cs</code></p>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="RadarGunRules.Reading"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Reading(double mph, string plate)</code><a class="anchor" href="#RadarGunRules.Reading" aria-label="Link to this member">#</a></div><div class="member-body"><p>The centre-screen reading. Speeds are floored to whole numbers (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>mph</code><span>Speed in MPH.</span></li><li><code>plate</code><span>The plate, or empty.</span></li></ul><h4>Returns</h4><p>The reading.</p></div></div>
+<div class="member" id="RadarGunRules.PlateChat"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string PlateChat(string plate)</code><a class="anchor" href="#RadarGunRules.PlateChat" aria-label="Link to this member">#</a></div><div class="member-body"><p>The plate chat line.</p><h4>Parameters</h4><ul class="args"><li><code>plate</code><span>The plate.</span></li></ul><h4>Returns</h4><p>The line.</p></div></div>
+<div class="member" id="RadarGunRules.PlateChatDue"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool PlateChatDue(double secondsSinceLast)</code><a class="anchor" href="#RadarGunRules.PlateChatDue" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the plate chat line may show again.</p><h4>Parameters</h4><ul class="args"><li><code>secondsSinceLast</code><span>Seconds since the last one.</span></li></ul><h4>Returns</h4><p>True when due.</p></div></div>
+<div class="member" id="RadarGunRules.CanFire"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool CanFire(bool inCar, bool runHeld)</code><a class="anchor" href="#RadarGunRules.CanFire" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the radar fires: in a car it needs Run held.</p><h4>Parameters</h4><ul class="args"><li><code>inCar</code><span>The user is in a car.</span></li><li><code>runHeld</code><span>Run is held.</span></li></ul><h4>Returns</h4><p>True when it fires.</p></div></div>
+<div class="member" id="RadarGunRules.IsValidTarget"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsValidTarget(bool hitEntity, bool isOwnCar)</code><a class="anchor" href="#RadarGunRules.IsValidTarget" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the hit counts: a non-world entity that is not the user's own car.</p><h4>Parameters</h4><ul class="args"><li><code>hitEntity</code><span>The trace hit an entity.</span></li><li><code>isOwnCar</code><span>It is the user's car.</span></li></ul><h4>Returns</h4><p>True for a valid target.</p></div></div>
+<div class="member" id="RadarGunRules.TraceStart"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double TraceStart(bool inCar)</code><a class="anchor" href="#RadarGunRules.TraceStart" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the trace starts.</p><h4>Parameters</h4><ul class="args"><li><code>inCar</code><span>The user is in a car.</span></li></ul><h4>Returns</h4><p>Units ahead.</p></div></div>
+<div class="member" id="RadarGunRules.ShouldRecordScan"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool ShouldRecordScan(string plate)</code><a class="anchor" href="#RadarGunRules.ShouldRecordScan" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether to record a pursuit scan: only a plate gives one.</p><h4>Parameters</h4><ul class="args"><li><code>plate</code><span>The plate.</span></li></ul><h4>Returns</h4><p>True to record.</p></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="RadarGunRules.CarMinTrace"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double CarMinTrace</code><a class="anchor" href="#RadarGunRules.CarMinTrace" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the trace starts when the user sits in a car, past their own car.</p></div></div>
+<div class="member" id="RadarGunRules.MaxTrace"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MaxTrace</code><a class="anchor" href="#RadarGunRules.MaxTrace" aria-label="Link to this member">#</a></div><div class="member-body"><p>The trace length; on foot the same value is used <code>[U]</code> (CityRP2).</p></div></div>
+<div class="member" id="RadarGunRules.ChatInterval"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ChatInterval</code><a class="anchor" href="#RadarGunRules.ChatInterval" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between plate chat lines.</p></div></div>
+<div class="member" id="RadarGunRules.KphPerMph"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double KphPerMph</code><a class="anchor" href="#RadarGunRules.KphPerMph" aria-label="Link to this member">#</a></div><div class="member-body"><p>Kilometres per hour for one mile per hour.</p></div></div>
+<div class="member" id="RadarGunRules.Sound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Sound</code><a class="anchor" href="#RadarGunRules.Sound" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client sound on a scan.</p></div></div>
+</section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>
 </div>

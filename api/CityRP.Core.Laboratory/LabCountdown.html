@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SpikedAction · CityRP Documentation</title>
-<meta name="description" content="What a due timer does.">
+<title>LabCountdown · CityRP Documentation</title>
+<meta name="description" content="The running recipe&#x27;s time left, sent as key frames (security delta audit 22 Dec, D-lab-5).">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hae40b044df.js">
+<body data-root="../../" data-search="search.h11d452075a.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-value">Values (2)</a></li>
+<li><a href="#section-method">Methods (2)</a></li>
+<li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -73,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">79</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -116,10 +117,10 @@
 <li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
 <li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
 <li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
-<li><strong>CityRP.Core.Items.Deployables</strong></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
 <li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
 <li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
-<li><a href="../../api/CityRP.Core.Laboratory/index.html">CityRP.Core.Laboratory</a></li>
+<li><strong>CityRP.Core.Laboratory</strong></li>
 <li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
 <li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
 <li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
@@ -153,7 +154,6 @@
 <li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
-<li><a href="../../api/global/index.html">global</a></li>
 </ul></details>
 <details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
@@ -241,14 +241,17 @@
 <div class="sidebar-footer"><p>Generated 2026-12-24 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
-<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Items.Deployables</a></div>
-<div class="page-header"><h1>SpikedAction</h1><p class="page-meta"><span class="badge">enum</span> <span class="badge badge-shared">Shared</span></p></div>
-<div class="sig"><pre><code>public enum SpikedAction</code></pre></div>
-<p>What a due timer does.</p>
-<p class="declared">Declared in <code>game/Code/Core/Items/Deployables/SpikedFood.cs</code></p>
-<section class="members"><h2 id="section-value">Values</h2>
-<div class="member" id="SpikedAction.Sedate"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Sedate</code><a class="anchor" href="#SpikedAction.Sedate" aria-label="Link to this member">#</a></div><div class="member-body"><p>Knock the eater out for <a href="SpikedFood.html#SpikedFood.SedativeSleepSeconds"><code>SedativeSleepSeconds</code></a>.</p></div></div>
-<div class="member" id="SpikedAction.Poison"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Poison</code><a class="anchor" href="#SpikedAction.Poison" aria-label="Link to this member">#</a></div><div class="member-body"><p>The poison's fatal hit (applied by the drug effects system).</p></div></div>
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Laboratory</a></div>
+<div class="page-header"><h1>LabCountdown</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public static class LabCountdown</code></pre></div>
+<p>The running recipe's time left, sent as key frames (security delta audit 22 Dec, D-lab-5). CityRP2 networked <code>FinishTime</code> once (CityRP2) against a shared clock; the port has no clock a client can trust to match the host's, so the host sends the seconds left when the run starts, every <a href="#LabCountdown.KeyFrameSeconds"><code>KeyFrameSeconds</code></a> while it runs and when it ends, and each client counts down from the last value it saw.</p>
+<p class="declared">Declared in <code>game/Code/Core/Laboratory/LaboratoryMenu.cs</code></p>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="LabCountdown.Send"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Send(double sent, double sentAgo, double left)</code><a class="anchor" href="#LabCountdown.Send" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the host sends the time left now.</p><h4>Parameters</h4><ul class="args"><li><code>sent</code><span>The seconds left last sent (0 when idle).</span></li><li><code>sentAgo</code><span>Seconds since that send.</span></li><li><code>left</code><span>The seconds left now (0 when idle).</span></li></ul><h4>Returns</h4><p>True at the start of a run, at its end and once per key frame; true for any non-finite value, so a fault is never silent.</p></div></div>
+<div class="member" id="LabCountdown.Shown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double Shown(double synced, double since)</code><a class="anchor" href="#LabCountdown.Shown" aria-label="Link to this member">#</a></div><div class="member-body"><p>The seconds left a client shows.</p><h4>Parameters</h4><ul class="args"><li><code>synced</code><span>The last value the host sent.</span></li><li><code>since</code><span>Seconds since this client saw that value change.</span></li></ul><h4>Returns</h4><p>The synced value less the time since, never below zero and never above the synced value; zero for a non-finite or negative input.</p></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="LabCountdown.KeyFrameSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int KeyFrameSeconds</code><a class="anchor" href="#LabCountdown.KeyFrameSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between two key frames of a running recipe; also the most a client that has just joined can be out by.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>

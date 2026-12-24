@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hae40b044df.js">
+<body data-root="../../" data-search="search.h11d452075a.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (3)</a></li>
-<li><a href="#section-const">Constants (5)</a></li>
+<li><a href="#section-method">Methods (4)</a></li>
+<li><a href="#section-const">Constants (6)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">79</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -154,7 +154,6 @@
 <li><strong>CityRP.Core.Vehicles</strong></li>
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
-<li><a href="../../api/global/index.html">global</a></li>
 </ul></details>
 <details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
@@ -248,12 +247,14 @@
 <p>Hotwire rules that need no state: when it fires, when it stops, the alarm gap and the messages.</p>
 <p class="declared">Declared in <code>game/Code/Core/Vehicles/Hotwire.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="HotwireRules.AlarmHeard"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool AlarmHeard(double distance)</code><a class="anchor" href="#HotwireRules.AlarmHeard" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a client at this distance from the car is sent the alarm.</p><h4>Parameters</h4><ul class="args"><li><code>distance</code><span>World units from the car to the client's pawn.</span></li></ul><h4>Returns</h4><p>True within <a href="#HotwireRules.AlarmHearing"><code>AlarmHearing</code></a>; false for a negative or non-finite distance.</p></div></div>
 <div class="member" id="HotwireRules.Applies"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Applies(bool hasAccess, bool engineOn, bool spawnedCar)</code><a class="anchor" href="#HotwireRules.Applies" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a start request goes to the hotwire panel: the seated driver has no access to the car, the engine is stopped, and it is a spawned car (CityRP2). Any car: a player's, owner online or offline, a boosting target or a bot's (the owner 2026-12-18).</p><h4>Parameters</h4><ul class="args"><li><code>hasAccess</code><span>Owner, co-driver or shared team or clan access (<a href="VehicleAccess.html#VehicleAccess.HasKeyAccess"><code>HasKeyAccess</code></a>).</span></li><li><code>engineOn</code><span>The engine is already running.</span></li><li><code>spawnedCar</code><span>The car is a live spawned car.</span></li></ul></div></div>
 <div class="member" id="HotwireRules.InterruptMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string? InterruptMessage(bool alive, bool arrested, bool hostaged, bool driver, bool engineOn)</code><a class="anchor" href="#HotwireRules.InterruptMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>The message when the session must end (checked every 0.25 s), or null while it may go on.</p><h4>Parameters</h4><ul class="args"><li><code>alive</code><span>The actor is alive.</span></li><li><code>arrested</code><span>The actor is arrested.</span></li><li><code>hostaged</code><span>The actor is a hostage.</span></li><li><code>driver</code><span>The actor still sits in the driver's seat.</span></li><li><code>engineOn</code><span>The engine started.</span></li></ul></div></div>
 <div class="member" id="HotwireRules.AlarmDue"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool AlarmDue(double now, double lastAlarm)</code><a class="anchor" href="#HotwireRules.AlarmDue" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a new alarm may sound.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>Seconds on the host clock.</span></li><li><code>lastAlarm</code><span>When the last alarm sounded (negative infinity for none).</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="HotwireRules.AlarmGapSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double AlarmGapSeconds</code><a class="anchor" href="#HotwireRules.AlarmGapSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds before a second alarm may sound.</p></div></div>
+<div class="member" id="HotwireRules.AlarmHearing"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double AlarmHearing</code><a class="anchor" href="#HotwireRules.AlarmHearing" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far from the car a client's pawn may stand and still be sent the alarm: the sound event's 1250 unit reach plus a margin. CityRP2 played it at the car (CityRP2), so it never told the whole map where a hotwire failed.</p></div></div>
 <div class="member" id="HotwireRules.WrongWiring"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string WrongWiring</code><a class="anchor" href="#HotwireRules.WrongWiring" aria-label="Link to this member">#</a></div><div class="member-body"><p>Shown when a wiring is wrong.</p></div></div>
 <div class="member" id="HotwireRules.Bypassed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Bypassed</code><a class="anchor" href="#HotwireRules.Bypassed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Shown when the wiring is right.</p></div></div>
 <div class="member" id="HotwireRules.Cancelled"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Cancelled</code><a class="anchor" href="#HotwireRules.Cancelled" aria-label="Link to this member">#</a></div><div class="member-body"><p>Shown when the player cancels.</p></div></div>

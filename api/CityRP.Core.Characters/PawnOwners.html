@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SpikedFood · CityRP Documentation</title>
-<meta name="description" content="Rules of spiked placed food: the sedative&#x27;s tell and timers, and the poison&#x27;s delay.">
+<title>PawnOwners · CityRP Documentation</title>
+<meta name="description" content="Which player a struck pawn belongs to (engine re-check 2026-12-24b, ticket fix-recheck2-tranq-beanbag-no-effect).">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hae40b044df.js">
+<body data-root="../../" data-search="search.h11d452075a.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,9 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (1)</a></li>
-<li><a href="#section-method">Methods (5)</a></li>
-<li><a href="#section-const">Constants (4)</a></li>
+<li><a href="#section-method">Methods (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -75,7 +73,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">79</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -86,7 +84,7 @@
 <li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
 <li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
 <li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
-<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><strong>CityRP.Core.Characters</strong></li>
 <li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
 <li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
 <li><a href="../../api/CityRP.Core.Clothing/index.html">CityRP.Core.Clothing</a></li>
@@ -118,7 +116,7 @@
 <li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
 <li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
 <li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
-<li><strong>CityRP.Core.Items.Deployables</strong></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
 <li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
 <li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
 <li><a href="../../api/CityRP.Core.Laboratory/index.html">CityRP.Core.Laboratory</a></li>
@@ -155,7 +153,6 @@
 <li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
-<li><a href="../../api/global/index.html">global</a></li>
 </ul></details>
 <details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
@@ -243,26 +240,13 @@
 <div class="sidebar-footer"><p>Generated 2026-12-24 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
-<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Items.Deployables</a></div>
-<div class="page-header"><h1>SpikedFood</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
-<div class="sig"><pre><code>public static class SpikedFood</code></pre></div>
-<p>Rules of spiked placed food: the sedative's tell and timers, and the poison's delay. Pure; the host owns the timers and the knockout (CityRP2). Rot and the vial's "fresh food only" check are in <a href="../CityRP.Core.Items/DecayRule.html"><code>DecayRule</code></a>.</p>
-<p class="declared">Declared in <code>game/Code/Core/Items/Deployables/SpikedFood.cs</code></p>
-<section class="members"><h2 id="section-property">Properties</h2>
-<div class="member" id="SpikedFood.StrongTasteNames"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlySet&lt;string&gt; StrongTasteNames</code><a class="anchor" href="#SpikedFood.StrongTasteNames" aria-label="Link to this member">#</a></div><div class="member-body"><p>Names whose strong taste hides a sedative (CityRP2); matched exactly.</p></div></div>
-</section>
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Characters</a></div>
+<div class="page-header"><h1>PawnOwners</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public static class PawnOwners</code></pre></div>
+<p>Which player a struck pawn belongs to (engine re-check 2026-12-24b, ticket fix-recheck2-tranq-beanbag-no-effect). Each session is asked for the pawn it plays through the caller's own lookup, which answers a bot's pawn as well (a bot has no connection), so a dart, a beanbag round or any other hit on a bot finds its player as CityRP2's bots are found (<code>player.CreateNextBot</code> makes a player).</p>
+<p class="declared">Declared in <code>game/Code/Core/Characters/PawnOwners.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
-<div class="member" id="SpikedFood.HasStrongTaste"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool HasStrongTaste(string name)</code><a class="anchor" href="#SpikedFood.HasStrongTaste" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a sedative in this food goes unnoticed.</p><h4>Parameters</h4><ul class="args"><li><code>name</code><span>The food's display name.</span></li></ul><h4>Returns</h4><p>True for the eight strong-tasting names.</p></div></div>
-<div class="member" id="SpikedFood.OddTasteNotice"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string OddTasteNotice(string name)</code><a class="anchor" href="#SpikedFood.OddTasteNotice" aria-label="Link to this member">#</a></div><div class="member-body"><p>The line the eater sees after eating sedated food, or null for a strong-tasting one (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>name</code><span>The food's display name.</span></li></ul><h4>Returns</h4><p>The notice text, or null.</p></div></div>
-<div class="member" id="SpikedFood.OnsetApplies"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool OnsetApplies(bool alive, bool fatallyInjured)</code><a class="anchor" href="#SpikedFood.OnsetApplies" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the sedative takes hold when the onset timer ends (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>alive</code><span>The eater is alive.</span></li><li><code>fatallyInjured</code><span>The eater is fatally injured.</span></li></ul><h4>Returns</h4><p>True when they fall asleep.</p></div></div>
-<div class="member" id="SpikedFood.WakeApplies"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool WakeApplies(bool alive, bool knockedOut, bool fatallyInjured)</code><a class="anchor" href="#SpikedFood.WakeApplies" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the sedated sleep ends by the timer (CityRP2): an injury removes the timer's say.</p><h4>Parameters</h4><ul class="args"><li><code>alive</code><span>The eater is alive.</span></li><li><code>knockedOut</code><span>The eater is still knocked out.</span></li><li><code>fatallyInjured</code><span>The eater is fatally injured.</span></li></ul><h4>Returns</h4><p>True when the timer wakes them.</p></div></div>
-<div class="member" id="SpikedFood.PoisonApplies"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool PoisonApplies(bool alive)</code><a class="anchor" href="#SpikedFood.PoisonApplies" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the poison's fatal hit lands (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>alive</code><span>The eater is still alive.</span></li></ul><h4>Returns</h4><p>True when they are alive.</p></div></div>
-</section>
-<section class="members"><h2 id="section-const">Constants</h2>
-<div class="member" id="SpikedFood.SedativeOnsetSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int SedativeOnsetSeconds</code><a class="anchor" href="#SpikedFood.SedativeOnsetSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds from eating to falling asleep (CityRP2).</p></div></div>
-<div class="member" id="SpikedFood.SedativeSleepSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int SedativeSleepSeconds</code><a class="anchor" href="#SpikedFood.SedativeSleepSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds the eater stays out (CityRP2).</p></div></div>
-<div class="member" id="SpikedFood.SedativeFlagSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int SedativeFlagSeconds</code><a class="anchor" href="#SpikedFood.SedativeFlagSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds the sedative flag lasts once asleep (CityRP2).</p></div></div>
-<div class="member" id="SpikedFood.PoisonDelaySeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int PoisonDelaySeconds</code><a class="anchor" href="#SpikedFood.PoisonDelaySeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds from eating poisoned food to the fatal hit (CityRP2).</p></div></div>
+<div class="member" id="PawnOwners.Find"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static TSession Find&lt;TSession, TPawn&gt;(IEnumerable&lt;TSession&gt; sessions, Func&lt;TSession, TPawn&gt; pawnOf, TPawn pawn) where TSession : class where TPawn : class</code><a class="anchor" href="#PawnOwners.Find" aria-label="Link to this member">#</a></div><div class="member-body"><p>The first session whose pawn is this very pawn, compared by reference; null when nobody plays it.</p><h4>Parameters</h4><ul class="args"><li><code>sessions</code><span>The sessions to search; null entries are skipped.</span></li><li><code>pawnOf</code><span>A session's pawn, or null when it has none.</span></li><li><code>pawn</code><span>The struck pawn.</span></li></ul><h4>Returns</h4><p>The session, or null.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>

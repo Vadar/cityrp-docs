@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hae40b044df.js">
+<body data-root="../../" data-search="search.h11d452075a.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (12)</a></li>
+<li><a href="#section-property">Properties (13)</a></li>
 <li><a href="#section-method">Methods (18)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -75,7 +75,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">79</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -155,7 +155,6 @@
 <li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
-<li><a href="../../api/global/index.html">global</a></li>
 </ul></details>
 <details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
@@ -263,6 +262,7 @@
 <div class="member" id="LaboratoryState.Stage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public LabStage Stage</code><a class="anchor" href="#LaboratoryState.Stage" aria-label="Link to this member">#</a></div><div class="member-body"><p>Current pressure band.</p></div></div>
 <div class="member" id="LaboratoryState.Busy"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Busy</code><a class="anchor" href="#LaboratoryState.Busy" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether an item move is staged while its backend write is in flight; every other change is refused until <a href="#LaboratoryState.Commit"><code>Commit</code></a> or <a href="#LaboratoryState.Abort"><code>Abort</code></a>.</p></div></div>
 <div class="member" id="LaboratoryState.DetonatedBy"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string DetonatedBy</code><a class="anchor" href="#LaboratoryState.DetonatedBy" aria-label="Link to this member">#</a></div><div class="member-body"><p>The player whose damage detonated it, or null (instability, or an unknown source).</p></div></div>
+<div class="member" id="LaboratoryState.StartedBy"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string StartedBy</code><a class="anchor" href="#LaboratoryState.StartedBy" aria-label="Link to this member">#</a></div><div class="member-body"><p>Who started the latest batch (anyone in reach may), or null; the detonation audit names them.</p></div></div>
 <div class="member" id="LaboratoryState.Removed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Removed</code><a class="anchor" href="#LaboratoryState.Removed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a committed pickup took the laboratory back into an inventory; it accepts nothing more.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
@@ -271,7 +271,7 @@
 <div class="member" id="LaboratoryState.BeginLoad"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public LoadOutcome BeginLoad(int recipe, IReadOnlyDictionary&lt;string, int&gt; carried)</code><a class="anchor" href="#LaboratoryState.BeginLoad" aria-label="Link to this member">#</a></div><div class="member-body"><p>Stages a load: works out what the recipe still needs from what the player carries; the buffer changes only on <a href="#LaboratoryState.Commit"><code>Commit</code></a>.</p><h4>Parameters</h4><ul class="args"><li><code>recipe</code><span>Recipe index (range-checked here).</span></li><li><code>carried</code><span>The actor's own inventory counts, read by the host.</span></li></ul></div></div>
 <div class="member" id="LaboratoryState.TryAddDropped"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool TryAddDropped(string item)</code><a class="anchor" href="#LaboratoryState.TryAddDropped" aria-label="Link to this member">#</a></div><div class="member-body"><p>Adds one dropped ingredient at once when idle, not busy, and the item is a buffer item.</p><h4>Parameters</h4><ul class="args"><li><code>item</code><span>The item id.</span></li></ul></div></div>
 <div class="member" id="LaboratoryState.BeginAdd"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool BeginAdd(string item)</code><a class="anchor" href="#LaboratoryState.BeginAdd" aria-label="Link to this member">#</a></div><div class="member-body"><p>Stages one ingredient (water or salt used at the laboratory); it reaches the buffer on <a href="#LaboratoryState.Commit"><code>Commit</code></a>.</p><h4>Parameters</h4><ul class="args"><li><code>item</code><span>The item id.</span></li></ul></div></div>
-<div class="member" id="LaboratoryState.Start"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public StartResult Start(int recipe, double now)</code><a class="anchor" href="#LaboratoryState.Start" aria-label="Link to this member">#</a></div><div class="member-body"><p>Starts a recipe, spending its inputs from the buffer.</p><h4>Parameters</h4><ul class="args"><li><code>recipe</code><span>Recipe index.</span></li><li><code>now</code><span>Host time in seconds.</span></li></ul></div></div>
+<div class="member" id="LaboratoryState.Start"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public StartResult Start(int recipe, double now, string startedBy = null)</code><a class="anchor" href="#LaboratoryState.Start" aria-label="Link to this member">#</a></div><div class="member-body"><p>Starts a recipe, spending its inputs from the buffer.</p><h4>Parameters</h4><ul class="args"><li><code>recipe</code><span>Recipe index.</span></li><li><code>now</code><span>Host time in seconds.</span></li><li><code>startedBy</code><span>Who pressed start, for the audit; kept only when the batch starts.</span></li></ul></div></div>
 <div class="member" id="LaboratoryState.Step"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;LabEvent&gt; Step(double now)</code><a class="anchor" href="#LaboratoryState.Step" aria-label="Link to this member">#</a></div><div class="member-body"><p>Advances to <code class="parameter">now</code>: pressure ticks, warnings, detonation or finish.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>Host time in seconds.</span></li></ul></div></div>
 <div class="member" id="LaboratoryState.Vent"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public VentOutcome Vent(double now)</code><a class="anchor" href="#LaboratoryState.Vent" aria-label="Link to this member">#</a></div><div class="member-body"><p>The use key on a running volatile batch.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>Host time in seconds.</span></li></ul></div></div>
 <div class="member" id="LaboratoryState.Collect"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public CollectOutcome Collect(Func&lt;string, int, int&gt; give)</code><a class="anchor" href="#LaboratoryState.Collect" aria-label="Link to this member">#</a></div><div class="member-body"><p>Hands the output over at once, stopping at the first item that does not fit.</p><h4>Parameters</h4><ul class="args"><li><code>give</code><span>Offers (item, count) to the player's inventory and returns how many were taken.</span></li></ul></div></div>
