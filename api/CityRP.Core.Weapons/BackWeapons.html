@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h51f25d2eb4.js">
+<body data-root="../../" data-search="search.hc93a343cc1.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (2)</a></li>
+<li><a href="#section-property">Properties (3)</a></li>
 <li><a href="#section-method">Methods (17)</a></li>
 <li><a href="#section-const">Constants (8)</a></li>
 </ul></details>
@@ -250,6 +250,7 @@
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="BackWeapons.Classes"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;string&gt; Classes</code><a class="anchor" href="#BackWeapons.Classes" aria-label="Link to this member">#</a></div><div class="member-body"><p>The classes shown on the body: CityRP2's in its order, then the owner's additions.</p></div></div>
 <div class="member" id="BackWeapons.Slots"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;BackSlotPose&gt; Slots</code><a class="anchor" href="#BackWeapons.Slots" aria-label="Link to this member">#</a></div><div class="member-body"><p>The eight slots with their Normal poses.</p></div></div>
+<div class="member" id="BackWeapons.HipGrip"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (double X, double Y, double Z) HipGrip</code><a class="anchor" href="#BackWeapons.HipGrip" aria-label="Link to this member">#</a></div><div class="member-body"><p>The grip the hip slots were posed for: the P250's (CityRP2), in its world-model frame (the Sketchfab <code>w_p250</code> placed in CityRP2's <code>w_cw_p250</code> box), read from the compiled LOD0 triangles. A hip gun in another frame takes the body fit that moves its grip here (<code>ToolViewOffset.Gripping</code>; ticket fix-itemfails-worn-weapon-fit).</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="BackWeapons.IsListed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsListed(string weaponClass)</code><a class="anchor" href="#BackWeapons.IsListed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a class is on CityRP2's list.</p><h4>Parameters</h4><ul class="args"><li><code>weaponClass</code><span>The class.</span></li></ul><h4>Returns</h4><p>True when listed.</p></div></div>
