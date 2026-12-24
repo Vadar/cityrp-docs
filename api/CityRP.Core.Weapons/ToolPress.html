@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h63f5c803ad.js">
+<body data-root="../../" data-search="search.h9ca8ff8369.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,8 +21,8 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (2)</a></li>
-<li><a href="#section-method">Methods (5)</a></li>
-<li><a href="#section-const">Constants (4)</a></li>
+<li><a href="#section-method">Methods (6)</a></li>
+<li><a href="#section-const">Constants (5)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -255,6 +255,7 @@
 <div class="member" id="ToolPress.Text"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Text</code><a class="anchor" href="#ToolPress.Text" aria-label="Link to this member">#</a></div><div class="member-body"><p>The press as the host syncs it: swing, secondary (1 or 0), delay, reach and sound (empty for none), comma separated.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="ToolPress.RelayReaches"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool RelayReaches(double distance)</code><a class="anchor" href="#ToolPress.RelayReaches" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a player at this distance from the presser is sent the press; a negative or non-finite distance is not.</p><h4>Parameters</h4><ul class="args"><li><code>distance</code><span>Units from the player to the presser.</span></li></ul><h4>Returns</h4><p>True within <a href="#ToolPress.RelayRange"><code>RelayRange</code></a>.</p></div></div>
 <div class="member" id="ToolPress.ShowsOn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool ShowsOn(bool secondary)</code><a class="anchor" href="#ToolPress.ShowsOn" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the press shows on a button.</p><h4>Parameters</h4><ul class="args"><li><code>secondary</code><span>True for the secondary button.</span></li></ul><h4>Returns</h4><p>True for primary, and for secondary when the entry names it.</p></div></div>
 <div class="member" id="ToolPress.Hits"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Hits(bool hit, double distance)</code><a class="anchor" href="#ToolPress.Hits" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the owner's cosmetic trace counts as a hit.</p><h4>Parameters</h4><ul class="args"><li><code>hit</code><span>The trace hit something.</span></li><li><code>distance</code><span>Distance from the eye to the hit, in units.</span></li></ul><h4>Returns</h4><p>True when it hit within the reach.</p></div></div>
 <div class="member" id="ToolPress.ShowsWithCharge"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool ShowsWithCharge(string weaponClass, int charge)</code><a class="anchor" href="#ToolPress.ShowsWithCharge" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a tool with this charge presents a press at all (security delta audit Low 39). A tool that spends no charge always does; a charged tool (the taser's battery, a kit) does only while it has some, as CityRP2 returns before any sound when the clip is empty (CityRP2). A negative reading on one of those is no charge and shows nothing.</p><h4>Parameters</h4><ul class="args"><li><code>weaponClass</code><span>The tool's class. Only the taser and the two kits spend their charge on a press; for any other tool the carrier's charge is a clip of another kind (placed breaching charges, cuffs, zip ties) and never hides the press.</span></li><li><code>charge</code><span>The carrier's charge as the host holds it.</span></li></ul><h4>Returns</h4><p>True when the press may be shown and relayed.</p></div></div>
@@ -266,6 +267,7 @@
 <div class="member" id="ToolPress.MinDelay"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MinDelay</code><a class="anchor" href="#ToolPress.MinDelay" aria-label="Link to this member">#</a></div><div class="member-body"><p>The shortest delay a carrier may name.</p></div></div>
 <div class="member" id="ToolPress.MaxDelay"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MaxDelay</code><a class="anchor" href="#ToolPress.MaxDelay" aria-label="Link to this member">#</a></div><div class="member-body"><p>The longest delay a carrier may name.</p></div></div>
 <div class="member" id="ToolPress.MaxReach"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MaxReach</code><a class="anchor" href="#ToolPress.MaxReach" aria-label="Link to this member">#</a></div><div class="member-body"><p>The longest reach a carrier may name (the taser's 400 is the longest CityRP2 tool trace).</p></div></div>
+<div class="member" id="ToolPress.RelayRange"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double RelayRange</code><a class="anchor" href="#ToolPress.RelayRange" aria-label="Link to this member">#</a></div><div class="member-body"><p>Units from the presser within which the host relays a press (a gesture and a swing sound; a port bound [E]).</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>
