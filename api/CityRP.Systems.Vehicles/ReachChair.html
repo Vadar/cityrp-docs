@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hd4e3cbb4f4.js">
+<body data-root="../../" data-search="search.hb2a7ca4f99.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -73,10 +73,11 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Apartments/index.html">CityRP.Core.Apartments</a></li>
 <li><a href="../../api/CityRP.Core.Audio/index.html">CityRP.Core.Audio</a></li>
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
@@ -244,7 +245,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Vehicles</a></div>
 <div class="page-header"><h1>ReachChair</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class ReachChair : BaseChair</code></pre></div>
-<p>A plain chair (the Sandbox chair props and the buggy's seat) that the host seats only from within reach and in sight (engine sweep T59, Wave 6): the engine's <code>EnterChair</code> checks only who sent it, and <code>CanEnter</code> runs on the host inside it, so a far or replayed press is refused here, as is a press from a player already seated, either side of an escort or carrying a courier parcel (<code>EntryRefusal</code>, security review 2b M1: a cuffed player held in a police car could press a chair prop to leave it). It is the engine's chair otherwise; the prefabs that used <code>BaseChair</code> use this type.</p>
+<p>A plain chair (the Sandbox chair props and the buggy's seat) that the host seats only from within reach and in sight (engine sweep T59, Wave 6): the engine's <code>EnterChair</code> checks only who sent it, and <code>CanEnter</code> runs on the host inside it, so a far or replayed press is refused here, as is a press from a player already seated, either side of an escort or carrying a courier parcel (<a href="../CityRP.Core.Apartments/EntryRefusal.html"><code>EntryRefusal</code></a>, security review 2b M1: a cuffed player held in a police car could press a chair prop to leave it). It is the engine's chair otherwise; the prefabs that used <code>BaseChair</code> use this type.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Vehicles/ReachChair.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="ReachChair.CanEnter"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public override bool CanEnter(PlayerController player)</code><a class="anchor" href="#ReachChair.CanEnter" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>

@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hd4e3cbb4f4.js">
+<body data-root="../../" data-search="search.hb2a7ca4f99.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -75,10 +75,11 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Apartments/index.html">CityRP.Core.Apartments</a></li>
 <li><a href="../../api/CityRP.Core.Audio/index.html">CityRP.Core.Audio</a></li>
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
@@ -255,14 +256,14 @@
 <div class="member" id="LawSystem.AlarmPlan"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public JailAlarmPlan AlarmPlan</code><a class="anchor" href="#LawSystem.AlarmPlan" aria-label="Link to this member">#</a></div><div class="member-body"><p>The map's alarm, or null when its <code>jail.json</code> has none.</p></div></div>
 <div class="member" id="LawSystem.LocalAlarmUntil"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double LocalAlarmUntil</code><a class="anchor" href="#LawSystem.LocalAlarmUntil" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: when the alarm stops on this client's clock; at or before now when silent.</p></div></div>
 <div class="member" id="LawSystem.LocalAlarmSounding"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LocalAlarmSounding</code><a class="anchor" href="#LawSystem.LocalAlarmSounding" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: whether the alarm sounds now.</p></div></div>
-<div class="member" id="LawSystem.LocalHoldsBreathalyser"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LocalHoldsBreathalyser</code><a class="anchor" href="#LawSystem.LocalHoldsBreathalyser" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: whether the local player holds the breathalyser out, as the host last said.</p></div></div>
+<div class="member" id="LawSystem.LocalHoldsBreathalyser"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LocalHoldsBreathalyser</code><a class="anchor" href="#LawSystem.LocalHoldsBreathalyser" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the local player holds the breathalyser out, from the host's drawn-class feed.</p></div></div>
 <div class="member" id="LawSystem.LocalReleaseAt"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double LocalReleaseAt</code><a class="anchor" href="#LawSystem.LocalReleaseAt" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: when the local sentence ends on this client's clock, or -1 when not arrested.</p></div></div>
 <div class="member" id="LawSystem.LocalSecondsLeft"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int? LocalSecondsLeft</code><a class="anchor" href="#LawSystem.LocalSecondsLeft" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: whole seconds of the local sentence left, or null when not arrested.</p></div></div>
 <div class="member" id="LawSystem.LastResult"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string LastResult</code><a class="anchor" href="#LawSystem.LastResult" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the last notice, for the verification scripts.</p></div></div>
 <div class="member" id="LawSystem.LocalLaws"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;CityRP.Core.Law.LawSection&gt; LocalLaws</code><a class="anchor" href="#LawSystem.LocalLaws" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the synced law list and whether the local player numbers laws (CityRP2).</p></div></div>
 <div class="member" id="LawSystem.HasLocalLaws"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool HasLocalLaws</code><a class="anchor" href="#LawSystem.HasLocalLaws" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a synced list has arrived; until then the tab shows the built-in text.</p></div></div>
 <div class="member" id="LawSystem.LocalCallMarks"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;CallMark&gt; LocalCallMarks</code><a class="anchor" href="#LawSystem.LocalCallMarks" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the call markers still showing, newest last.</p></div></div>
-<div class="member" id="LawSystem.LocalHoldsTracker"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LocalHoldsTracker</code><a class="anchor" href="#LawSystem.LocalHoldsTracker" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: whether the local player holds the vehicle tracker out, as the host last said.</p></div></div>
+<div class="member" id="LawSystem.LocalHoldsTracker"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LocalHoldsTracker</code><a class="anchor" href="#LawSystem.LocalHoldsTracker" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the local player holds the vehicle tracker out, from the host's drawn-class feed.</p></div></div>
 <div class="member" id="LawSystem.LocalTrackedVehicle"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Guid LocalTrackedVehicle</code><a class="anchor" href="#LawSystem.LocalTrackedVehicle" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the vehicle the local player's tracker is on, or <code>Empty</code> for none.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>

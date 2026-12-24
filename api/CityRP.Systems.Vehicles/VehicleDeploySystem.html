@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hd4e3cbb4f4.js">
+<body data-root="../../" data-search="search.hb2a7ca4f99.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -76,10 +76,11 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Apartments/index.html">CityRP.Core.Apartments</a></li>
 <li><a href="../../api/CityRP.Core.Audio/index.html">CityRP.Core.Audio</a></li>
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
@@ -262,9 +263,9 @@
 <div class="member" id="VehicleDeploySystem.LastResult"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string LastResult</code><a class="anchor" href="#VehicleDeploySystem.LastResult" aria-label="Link to this member">#</a></div><div class="member-body"><p>The last store result this client was sent, for a smoke check to read: "ok: ..." or "refused: ...".</p></div></div>
 <div class="member" id="VehicleDeploySystem.LastPumpPrompt"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string LastPumpPrompt</code><a class="anchor" href="#VehicleDeploySystem.LastPumpPrompt" aria-label="Link to this member">#</a></div><div class="member-body"><p>The last pump prompt this client was sent, for a smoke check to read: "car tick full".</p></div></div>
 <div class="member" id="VehicleDeploySystem.LocalFuelCan"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int LocalFuelCan</code><a class="anchor" href="#VehicleDeploySystem.LocalFuelCan" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the can's contents in whole percent while the local player holds it out, else -1.</p></div></div>
-<div class="member" id="VehicleDeploySystem.LocalHoldsWrench"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool LocalHoldsWrench</code><a class="anchor" href="#VehicleDeploySystem.LocalHoldsWrench" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the local player holds the wrench out, as the host last said.</p></div></div>
-<div class="member" id="VehicleDeploySystem.LocalHoldsSpikeStrip"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool LocalHoldsSpikeStrip</code><a class="anchor" href="#VehicleDeploySystem.LocalHoldsSpikeStrip" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the local player holds the spike strip out, as the host last said.</p></div></div>
-<div class="member" id="VehicleDeploySystem.LocalHoldsWheelClamp"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool LocalHoldsWheelClamp</code><a class="anchor" href="#VehicleDeploySystem.LocalHoldsWheelClamp" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the local player holds the wheel clamp out, as the host last said.</p></div></div>
+<div class="member" id="VehicleDeploySystem.LocalHoldsWrench"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool LocalHoldsWrench</code><a class="anchor" href="#VehicleDeploySystem.LocalHoldsWrench" aria-label="Link to this member">#</a></div><div class="member-body"><p>The local player holds the wrench out, from the host's drawn-class feed.</p></div></div>
+<div class="member" id="VehicleDeploySystem.LocalHoldsSpikeStrip"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool LocalHoldsSpikeStrip</code><a class="anchor" href="#VehicleDeploySystem.LocalHoldsSpikeStrip" aria-label="Link to this member">#</a></div><div class="member-body"><p>The local player holds the spike strip out, from the host's drawn-class feed.</p></div></div>
+<div class="member" id="VehicleDeploySystem.LocalHoldsWheelClamp"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool LocalHoldsWheelClamp</code><a class="anchor" href="#VehicleDeploySystem.LocalHoldsWheelClamp" aria-label="Link to this member">#</a></div><div class="member-body"><p>The local player holds the wheel clamp out, from the host's drawn-class feed.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="VehicleDeploySystem.LocalChargerView"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public ChargerView LocalChargerView(Guid post)</code><a class="anchor" href="#VehicleDeploySystem.LocalChargerView" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client: the local player's own view of a post, or null when they are not a party to it.</p><h4>Parameters</h4><ul class="args"><li><code>post</code><span>The post object's id.</span></li></ul><h4>Returns</h4><p>The view, or null.</p></div></div>

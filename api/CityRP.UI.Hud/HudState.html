@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hd4e3cbb4f4.js">
+<body data-root="../../" data-search="search.hb2a7ca4f99.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (34)</a></li>
+<li><a href="#section-property">Properties (35)</a></li>
 <li><a href="#section-method">Methods (8)</a></li>
 <li><a href="#section-field">Fields (54)</a></li>
 <li><a href="#section-const">Constants (2)</a></li>
@@ -76,10 +76,11 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Apartments/index.html">CityRP.Core.Apartments</a></li>
 <li><a href="../../api/CityRP.Core.Audio/index.html">CityRP.Core.Audio</a></li>
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
@@ -265,6 +266,7 @@
 <div class="member" id="HudState.CardTopFromBottom"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float CardTopFromBottom</code><a class="anchor" href="#HudState.CardTopFromBottom" aria-label="Link to this member">#</a></div><div class="member-body"><p>Distance from the screen bottom to the top of the bottom-left card in screen pixels; 0 until it has been laid out.</p></div></div>
 <div class="member" id="HudState.ReadoutShown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool ReadoutShown</code><a class="anchor" href="#HudState.ReadoutShown" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the bottom-right weapon or vehicle readout is drawn: the HUD is up and no window covers it, except the phone, which docks beside it (owner 2026-12-24). Written by CityHud, read by the phone.</p></div></div>
 <div class="member" id="HudState.ReadoutWidth"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float ReadoutWidth</code><a class="anchor" href="#HudState.ReadoutWidth" aria-label="Link to this member">#</a></div><div class="member-body"><p>On-screen width of the bottom-right weapon or vehicle readout in screen pixels; 0 while none shows. Written by CityHud, read by the phone.</p></div></div>
+<div class="member" id="HudState.PhoneTopFromBottom"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float PhoneTopFromBottom</code><a class="anchor" href="#HudState.PhoneTopFromBottom" aria-label="Link to this member">#</a></div><div class="member-body"><p>Distance from the screen bottom to the top edge of the phone (closed peek or open handset) in screen pixels; 0 while no phone shows. Written by the phone, read by the voice list.</p></div></div>
 <div class="member" id="HudState.ReadoutRight"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float ReadoutRight</code><a class="anchor" href="#HudState.ReadoutRight" aria-label="Link to this member">#</a></div><div class="member-body"><p>Right edge of the bottom-right readout in screen pixels, valid while <a href="#HudState.ReadoutWidth"><code>ReadoutWidth</code></a> is above 0.</p></div></div>
 <div class="member" id="HudState.TopLeftBottom"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float TopLeftBottom</code><a class="anchor" href="#HudState.TopLeftBottom" aria-label="Link to this member">#</a></div><div class="member-body"><p>On-screen bottom of the top-left section (clock chip, objective, props) in screen pixels; 0 while the HUD is hidden. Written by CityHud, read by the tool panel.</p></div></div>
 <div class="member" id="HudState.RightBoxesBottom"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float RightBoxesBottom</code><a class="anchor" href="#HudState.RightBoxesBottom" aria-label="Link to this member">#</a></div><div class="member-body"><p>On-screen bottom of the right-side boxes (minimap, compass, maintenance jobs, boosting) in screen pixels; 0 while the HUD is hidden. Written by CityHud, read by the toast stack so toasts stay below them (sweep T22).</p></div></div>
