@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h898d84a97f.js">
+<body data-root="../../" data-search="search.h959a88a503.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (3)</a></li>
-<li><a href="#section-const">Constants (1)</a></li>
+<li><a href="#section-method">Methods (4)</a></li>
+<li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -247,12 +247,14 @@
 <p>The geometry of an in-world screen (lane EV2: the Lodestar post's screen, an ATM next). A screen lies in its object's local Y-Z plane, centred on the object's origin and facing +X, as the engine lays a world panel out: panel right is local +Y, panel down is local -Z. Shared, so the client's cursor and any host check agree.</p>
 <p class="declared">Declared in <code>game/Code/Core/World/WorldScreenGeometry.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="WorldScreenGeometry.PanelPixels"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double PanelPixels(double layoutPixels, double rootScale)</code><a class="anchor" href="#WorldScreenGeometry.PanelPixels" aria-label="Link to this member">#</a></div><div class="member-body"><p>The panel size in engine pixels that lays out <code class="parameter">layoutPixels</code> style pixels at a root scale.</p><h4>Parameters</h4><ul class="args"><li><code>layoutPixels</code><span>The layout size the content is styled for.</span></li><li><code>rootScale</code><span>The root panel's scale (<a href="#WorldScreenGeometry.EngineRootScale"><code>EngineRootScale</code></a>); not above 0 is taken as 1.</span></li></ul><h4>Returns</h4><p>The panel size to give the world panel.</p></div></div>
 <div class="member" id="WorldScreenGeometry.Cursor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static ScreenCursor? Cursor(Point3 origin, Point3 direction, double width, double height)</code><a class="anchor" href="#WorldScreenGeometry.Cursor" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where a ray, in the screen's local space, crosses the screen; null when it comes from behind, runs away from it or misses it.</p><h4>Parameters</h4><ul class="args"><li><code>origin</code><span>The ray's start in the screen's local space.</span></li><li><code>direction</code><span>The ray's direction in the screen's local space (any length).</span></li><li><code>width</code><span>The screen's width, units (along local Y).</span></li><li><code>height</code><span>The screen's height, units (along local Z).</span></li></ul><h4>Returns</h4><p>The cursor, or null.</p></div></div>
 <div class="member" id="WorldScreenGeometry.InFront"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool InFront(Point3 local)</code><a class="anchor" href="#WorldScreenGeometry.InFront" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a point, in the screen's local space, is on the side the screen faces.</p><h4>Parameters</h4><ul class="args"><li><code>local</code><span>The point.</span></li></ul><h4>Returns</h4><p>True in front of the screen.</p></div></div>
 <div class="member" id="WorldScreenGeometry.PanelScale"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double PanelScale(double widthUnits, double panelPixels, double unitsPerPixel)</code><a class="anchor" href="#WorldScreenGeometry.PanelScale" aria-label="Link to this member">#</a></div><div class="member-body"><p>The object scale that makes a panel <code class="parameter">panelPixels</code> wide exactly <code class="parameter">widthUnits</code> wide in the world.</p><h4>Parameters</h4><ul class="args"><li><code>widthUnits</code><span>The screen's width, units.</span></li><li><code>panelPixels</code><span>The panel's width, pixels.</span></li><li><code>unitsPerPixel</code><span>Units per pixel at scale 1 (<a href="#WorldScreenGeometry.UnitsPerPixel"><code>UnitsPerPixel</code></a>).</span></li></ul><h4>Returns</h4><p>The scale.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="WorldScreenGeometry.UnitsPerPixel"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double UnitsPerPixel</code><a class="anchor" href="#WorldScreenGeometry.UnitsPerPixel" aria-label="Link to this member">#</a></div><div class="member-body"><p>World units one panel pixel covers before the object's scale (the engine's <code>ScenePanelObject.ScreenToWorldScale</code>).</p></div></div>
+<div class="member" id="WorldScreenGeometry.EngineRootScale"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double EngineRootScale</code><a class="anchor" href="#WorldScreenGeometry.EngineRootScale" aria-label="Link to this member">#</a></div><div class="member-body"><p>The scale the engine's world panel root draws at (<code>Sandbox.UI.WorldPanel</code>'s constructor sets <code>RootPanel.Scale</code> to 2, read from <code>Sandbox.Engine.dll</code>; the <code>Sandbox.WorldPanel</code> component never changes it). A panel of N pixels lays out N / 2 style pixels across, so the Lodestar screen's 768 x 1024 layout clipped as 384 x 512 (recheck 2026-12-24c CHARGER-TITLE-02).</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>

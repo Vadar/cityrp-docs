@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h898d84a97f.js">
+<body data-root="../../" data-search="search.h959a88a503.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (5)</a></li>
+<li><a href="#section-property">Properties (6)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -251,6 +251,7 @@
 <div class="member" id="ToolCarrier.ViewBone"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string ViewBone</code><a class="anchor" href="#ToolCarrier.ViewBone" aria-label="Link to this member">#</a></div><div class="member-body"><p>The bone of <a href="#ToolCarrier.ViewArms"><code>ViewArms</code></a> the prop goes on (data <code>viewBone</code>), or null for <code>hold_R</code>.</p></div></div>
 <div class="member" id="ToolCarrier.Press"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public ToolPress Press</code><a class="anchor" href="#ToolCarrier.Press" aria-label="Link to this member">#</a></div><div class="member-body"><p>What a press of the tool shows (data <code>press</code>, playtest 22 Dec), or null for nothing.</p></div></div>
 <div class="member" id="ToolCarrier.WorldOffset"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public ToolViewOffset? WorldOffset</code><a class="anchor" href="#ToolCarrier.WorldOffset" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the prop sits on the holder's third-person hold bone (data <code>worldOffset</code>, ticket held-tool-fits-22h), or null for the bone itself. The world model is cloned onto the citizen's <code>hold_R</code> at zero; with the pistol hold that bone points +x forward and +z up (the CSS frame the rifle fits use), so a prop authored another way (the taser's barrel along -x, the original tools' Y-up import) needs a turn and a grip shift. Positions up to <a href="ToolViewOffset.html#ToolViewOffset.MaxCarrierDistance"><code>MaxCarrierDistance</code></a>; its scale multiplies <code>Scale</code>.</p></div></div>
+<div class="member" id="ToolCarrier.ViewArmsOffset"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public ToolViewOffset? ViewArmsOffset</code><a class="anchor" href="#ToolCarrier.ViewArmsOffset" aria-label="Link to this member">#</a></div><div class="member-body"><p>A shift of the whole native arms (<a href="#ToolCarrier.ViewArms"><code>ViewArms</code></a>), and so of the prop in their hand, in view space: x forward, y left, z up (data <code>viewArmsOffset</code>, no scale, positions up to <a href="ToolViewOffset.html#ToolViewOffset.MaxArmsShift"><code>MaxArmsShift</code></a>), or null to leave them where the arms' clips put them. Recheck 2026-12-24c FIREAXE-1P-02: the crowbar arms' idle hand sat under the bottom of the view, so the fire axe showed no hand until the swing.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>
