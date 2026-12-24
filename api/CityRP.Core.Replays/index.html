@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h526e26bd71.js">
+<body data-root="../../" data-search="search.ha08a73b0a9.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -245,7 +245,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Replays</h1><p class="page-meta">55 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Replays</h1><p class="page-meta">61 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="ReplayAccess.html"><span class="type-name">ReplayAccess</span><p>Who may watch a replay.</p></a>
 <a class="type-item" href="ReplayArchive.html"><span class="type-name">ReplayArchive</span><p>Where a recorded minute lives: &lt;server&gt;/&lt;YYYY-MM-DD&gt;/&lt;HHMM&gt;.dat in UTC, under the replay root (CityRP2).</p></a>
@@ -278,6 +278,9 @@
 <a class="type-item" href="ReplayTimeline.html"><span class="type-name">ReplayTimeline</span><p>What the timeline shows (CityRP2): loaded minutes shaded, ticks, event and death marks and the open mark.</p></a>
 <a class="type-item" href="ReplayTrack.html"><span class="type-name">ReplayTrack</span><p>The samples of one player, car or ragdoll over the minute, as segments (CityRP2).</p></a>
 <a class="type-item" href="ReplayWanted.html"><span class="type-name">ReplayWanted</span><p>Plans which minute to ask for next (CityRP2): the play head&#x27;s minute, then up to three either side; one request a quarter second; never a minute past the live one; the minute still…</p></a>
+<a class="type-item" href="ReplayWatchJoining.html"><span class="type-name">ReplayWatchJoining</span><p>The order of a join: both permissions, the audit, then the cooldown.</p></a>
+<a class="type-item" href="ReplayWatchRooms.html"><span class="type-name">ReplayWatchRooms</span><p>Rooms where staff watch one record in step.</p></a>
+<a class="type-item" href="ReplayWatchRules.html"><span class="type-name">ReplayWatchRules</span><p>Numbers of the shared replay room (CityRP2).</p></a>
 <a class="type-item" href="ReplayWindow.html"><span class="type-name">ReplayWindow</span><p>The stretch being played, in absolute Unix seconds: 60 s wide to begin with, growing by a minute each time play reaches its end up to 600 s, after which the far end is let go…</p></a>
 <a class="type-item" href="ReplayWindowRules.html"><span class="type-name">ReplayWindowRules</span><p>Numbers of playing a stretch of recording that spans many minutes.</p></a>
 </div>
@@ -291,6 +294,7 @@
 <a class="type-item" href="ReplayMarker.html"><span class="type-name">ReplayMarker</span><p>A damage event placed on the viewer&#x27;s timeline.</p></a>
 <a class="type-item" href="ReplayRecord.html"><span class="type-name">ReplayRecord</span><p>One replay: the frames around one damage log row.</p></a>
 <a class="type-item" href="ReplayShot.html"><span class="type-name">ReplayShot</span><p>A shot: frame, shooter (string index of the player key), from, to, time in hundredths.</p></a>
+<a class="type-item" href="ReplayWatchState.html"><span class="type-name">ReplayWatchState</span><p>The shared clock of a room at one moment.</p></a>
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
 <a class="type-item" href="ReplayEntityPose.html"><span class="type-name">ReplayEntityPose</span><p>A car or prop at an instant.</p></a>
@@ -308,6 +312,8 @@
 <a class="type-item" href="ReplayMarkKind.html"><span class="type-name">ReplayMarkKind</span><p>What a timeline mark is.</p></a>
 <a class="type-item" href="ReplayMinuteState.html"><span class="type-name">ReplayMinuteState</span><p>What the client knows of a minute.</p></a>
 <a class="type-item" href="ReplayOpenResult.html"><span class="type-name">ReplayOpenResult</span><p>Why an open was refused, or that it may go ahead.</p></a>
+<a class="type-item" href="ReplayWatchAction.html"><span class="type-name">ReplayWatchAction</span><p>What the opener of a room can do.</p></a>
+<a class="type-item" href="ReplayWatchResult.html"><span class="type-name">ReplayWatchResult</span><p>The outcome of a room request.</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>

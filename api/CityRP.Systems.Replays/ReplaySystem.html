@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h526e26bd71.js">
+<body data-root="../../" data-search="search.ha08a73b0a9.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (2)</a></li>
+<li><a href="#section-property">Properties (4)</a></li>
 <li><a href="#section-method">Methods (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -254,6 +254,8 @@
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="ReplaySystem.LocalRecord"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public ReplayRecord LocalRecord</code><a class="anchor" href="#ReplaySystem.LocalRecord" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the record the host last sent this player, or null.</p></div></div>
 <div class="member" id="ReplaySystem.LocalVersion"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int LocalVersion</code><a class="anchor" href="#ReplaySystem.LocalVersion" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: bumped on every record received.</p></div></div>
+<div class="member" id="ReplaySystem.LocalRoom"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public (int Room, long Key, double Cursor, double Speed, bool Playing, int Members, bool Owner) LocalRoom</code><a class="anchor" href="#ReplaySystem.LocalRoom" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the shared room this player is in (room 0 for none), bumped on every message.</p></div></div>
+<div class="member" id="ReplaySystem.LocalRoomVersion"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int LocalRoomVersion</code><a class="anchor" href="#ReplaySystem.LocalRoomVersion" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: bumped on every room message.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="ReplaySystem.ForgetLocal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void ForgetLocal()</code><a class="anchor" href="#ReplaySystem.ForgetLocal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: drops the received record and any half-received one (the viewer closed or asked for another).</p></div></div>

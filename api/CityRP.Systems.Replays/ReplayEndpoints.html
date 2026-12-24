@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h526e26bd71.js">
+<body data-root="../../" data-search="search.ha08a73b0a9.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-method">Methods (1)</a></li>
+<li><a href="#section-method">Methods (5)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -252,6 +252,10 @@
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="ReplayEndpoints.RequestReplayOpen"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestReplayOpen(long key)</code><a class="anchor" href="#ReplayEndpoints.RequestReplayOpen" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host for one replay; the record comes to the caller alone, in chunks.</p><h4>Parameters</h4><ul class="args"><li><code>key</code><span>The record key the host put on the damage log row (random, this boot only).</span></li></ul></div></div>
+<div class="member" id="ReplayEndpoints.RequestReplayWatchOpen"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestReplayWatchOpen(long key)</code><a class="anchor" href="#ReplayEndpoints.RequestReplayWatchOpen" aria-label="Link to this member">#</a></div><div class="member-body"><p>Opens a shared room on a record the caller may open; the others join by its number.</p><h4>Parameters</h4><ul class="args"><li><code>key</code><span>The record key from the damage log row.</span></li></ul></div></div>
+<div class="member" id="ReplayEndpoints.RequestReplayWatchJoin"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestReplayWatchJoin(int room)</code><a class="anchor" href="#ReplayEndpoints.RequestReplayWatchJoin" aria-label="Link to this member">#</a></div><div class="member-body"><p>Joins an open room.</p><h4>Parameters</h4><ul class="args"><li><code>room</code><span>The room number from the staff feed.</span></li></ul></div></div>
+<div class="member" id="ReplayEndpoints.RequestReplayWatchControl"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestReplayWatchControl(int action, double value)</code><a class="anchor" href="#ReplayEndpoints.RequestReplayWatchControl" aria-label="Link to this member">#</a></div><div class="member-body"><p>A control from the room's opener: 0 play, 1 pause, 2 seek (seconds), 3 speed.</p><h4>Parameters</h4><ul class="args"><li><code>action</code><span>The action number.</span></li><li><code>value</code><span>Seconds or rate.</span></li></ul></div></div>
+<div class="member" id="ReplayEndpoints.RequestReplayWatchLeave"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestReplayWatchLeave()</code><a class="anchor" href="#ReplayEndpoints.RequestReplayWatchLeave" aria-label="Link to this member">#</a></div><div class="member-body"><p>Leaves the room the caller is in.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>

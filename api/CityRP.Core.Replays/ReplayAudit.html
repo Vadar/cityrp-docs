@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h526e26bd71.js">
+<body data-root="../../" data-search="search.ha08a73b0a9.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (1)</a></li>
-<li><a href="#section-const">Constants (1)</a></li>
+<li><a href="#section-method">Methods (2)</a></li>
+<li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -248,10 +248,12 @@
 <p>The audit entry for an open (security review finding 4): who watched which record, kept in <code>audit_log</code> beside the hub line.</p>
 <p class="declared">Declared in <code>game/Code/Core/Replays/Replays.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="ReplayAudit.Watch"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static AuditEntry Watch(string actor, long recordKey, string server, long now)</code><a class="anchor" href="#ReplayAudit.Watch" aria-label="Link to this member">#</a></div><div class="member-body"><p>Builds the entry for a staff member who opened or joined a shared room on a record.</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The member's SteamID64; anything else is written as <code>SYSTEM</code>.</span></li><li><code>recordKey</code><span>The record's random key.</span></li><li><code>server</code><span>The server code.</span></li><li><code>now</code><span>Unix seconds.</span></li></ul><h4>Returns</h4><p>The entry.</p></div></div>
 <div class="member" id="ReplayAudit.Open"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static AuditEntry Open(string actor, long recordKey, string server, long now)</code><a class="anchor" href="#ReplayAudit.Open" aria-label="Link to this member">#</a></div><div class="member-body"><p>Builds the entry.</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The opener's SteamID64; anything else is written as <code>SYSTEM</code> so no free text reaches the log.</span></li><li><code>recordKey</code><span>The record's random key.</span></li><li><code>server</code><span>The server code.</span></li><li><code>now</code><span>Unix seconds.</span></li></ul><h4>Returns</h4><p>The entry.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="ReplayAudit.OpenKind"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string OpenKind</code><a class="anchor" href="#ReplayAudit.OpenKind" aria-label="Link to this member">#</a></div><div class="member-body"><p>The entry kind; the backend stores it as <code>game.staff.replay_open</code>.</p></div></div>
+<div class="member" id="ReplayAudit.WatchKind"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string WatchKind</code><a class="anchor" href="#ReplayAudit.WatchKind" aria-label="Link to this member">#</a></div><div class="member-body"><p>The entry kind for joining a shared room; the backend stores it as <code>game.staff.replay_watch</code>.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>
