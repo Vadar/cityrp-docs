@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h315dfae4e6.js">
+<body data-root="../../" data-search="search.h0e25f43092.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (1)</a></li>
+<li><a href="#section-property">Properties (2)</a></li>
+<li><a href="#section-method">Methods (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -245,7 +246,12 @@
 <div class="sig"><pre><code>public static class WardrobeHidden</code></pre></div>
 <p>Pieces the wardrobe does not list, as the host last told this player (owner-only message, core <code>WardrobeHiddenList</code>): blocked pieces, pieces an accessory item wears, and item-only pieces the player may not pick now (owner 2026-12-18, allow by default). A <code>+connect</code> client has none of the files behind it (they are not in the package), so the host sends only this list (fix/client-data-and-harness-create, 2026-12-20). Display only: the host refuses the same pieces. Until a list from this host arrives nothing is hidden here, and the host still refuses (S10).</p>
 <p class="declared">Declared in <code>game/Code/CityRP/UI/Menu/WardrobeHidden.cs</code></p>
+<section class="members"><h2 id="section-property">Properties</h2>
+<div class="member" id="WardrobeHidden.Version"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int Version</code><a class="anchor" href="#WardrobeHidden.Version" aria-label="Link to this member">#</a></div><div class="member-body"><p>Counts the lists kept, so a wardrobe already drawn redraws its rows when one arrives.</p></div></div>
+<div class="member" id="WardrobeHidden.Has"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Has</code><a class="anchor" href="#WardrobeHidden.Has" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a list from the current host has arrived (engine re-check 24 Dec: the one sent at join never did, so the wardrobe asks until it has one).</p></div></div>
+</section>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="WardrobeHidden.AskIfDue"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void AskIfDue()</code><a class="anchor" href="#WardrobeHidden.AskIfDue" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host for the list when one is due (core <code>WardrobeHiddenAsk</code>): one clock for every wardrobe panel, backing off while unanswered, so reopening the menu never asks faster than the host's rate (security review L2).</p></div></div>
 <div class="member" id="WardrobeHidden.Hides"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Hides(string piece)</code><a class="anchor" href="#WardrobeHidden.Hides" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the wardrobe hides the piece.</p><h4>Parameters</h4><ul class="args"><li><code>piece</code><span>The clothing resource path.</span></li></ul><h4>Returns</h4><p>True when the current host's list names it.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>

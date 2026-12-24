@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h315dfae4e6.js">
+<body data-root="../../" data-search="search.h0e25f43092.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,6 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (7)</a></li>
+<li><a href="#section-method">Methods (1)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -254,6 +255,9 @@
 <div class="member" id="RouletteTableComponent.Spins"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int Spins</code><a class="anchor" href="#RouletteTableComponent.Spins" aria-label="Link to this member">#</a></div><div class="member-body"><p>Counts spins, so each machine's dealer gestures once per spin.</p></div></div>
 <div class="member" id="RouletteTableComponent.Countdown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int Countdown</code><a class="anchor" href="#RouletteTableComponent.Countdown" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whole seconds until the bets close, or -1 before the round's first chip.</p></div></div>
 <div class="member" id="RouletteTableComponent.ChipDefault"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long ChipDefault</code><a class="anchor" href="#RouletteTableComponent.ChipDefault" aria-label="Link to this member">#</a></div><div class="member-body"><p>The chip a player starts from, from the casino settings (the host publishes it once).</p></div></div>
+</section>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="RouletteTableComponent.PadAimed"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public bool PadAimed(Vector3 from, Vector3 along, float reach)</code><a class="anchor" href="#RouletteTableComponent.PadAimed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a use ray meets a pad of this table within reach (engine re-check 24 Dec: a standing press at 0 from the player side hit a stool and sat the player down; core <a href="../CityRP.Core.Casino/CasinoStools.html#CasinoStools.Press"><code>Press</code></a>). The host still decides.</p><h4>Parameters</h4><ul class="args"><li><code>from</code><span>The ray start, world.</span></li><li><code>along</code><span>The ray direction, world, unit length.</span></li><li><code>reach</code><span>The reach from the ray start.</span></li></ul><h4>Returns</h4><p>True when a pad is aimed within reach.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="RouletteTableComponent.FeltZ"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const float FeltZ</code><a class="anchor" href="#RouletteTableComponent.FeltZ" aria-label="Link to this member">#</a></div><div class="member-body"><p>Table-local height of the felt, inches: the map table's cloth (<a href="../CityRP.Core.Casino/RouletteDressing.html#RouletteDressing.FeltZ"><code>FeltZ</code></a>; it was read as the collider's 32, which put chips 2 inches over the cloth and moved each bet off the number aimed at).</p></div></div>

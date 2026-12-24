@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h315dfae4e6.js">
+<body data-root="../../" data-search="search.h0e25f43092.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -245,7 +245,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Casino</h1><p class="page-meta">85 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Casino</h1><p class="page-meta">88 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="ICasinoPrizes.html"><span class="type-name">ICasinoPrizes</span><p>Grants casino item prizes into a player&#x27;s inventory.</p></a>
 <a class="type-item" href="ICasinoRandom.html"><span class="type-name">ICasinoRandom</span><p>The casino&#x27;s randomness.</p></a>
@@ -273,6 +273,7 @@
 <a class="type-item" href="CasinoResyncResult.html"><span class="type-name">CasinoResyncResult</span><p>The outcome of a resync.</p></a>
 <a class="type-item" href="CasinoRounds.html"><span class="type-name">CasinoRounds</span><p>The reference a CasinoStake and a CasinoWin carry, so the backend can tie each payout to the stakes of its round and cap it (architect, backend-14 (a)).</p></a>
 <a class="type-item" href="CasinoSeatView.html"><span class="type-name">CasinoSeatView</span><p>The seated view at a casino table (playtest 23 Dec K1: the torso blocked the Hold&#x27;em camera).</p></a>
+<a class="type-item" href="CasinoSight.html"><span class="type-name">CasinoSight</span><p>Whether something stands between a player&#x27;s eyes and the casino pad they pressed (engine re-check 24 Dec, CASINO-02: the seated player&#x27;s own stool was the first hit on the line to the blackjack…</p></a>
 <a class="type-item" href="CasinoStools.html"><span class="type-name">CasinoStools</span><p>The map&#x27;s casino stools and the tables they stand at (engine check 22h, PT22-CASINO-02).</p></a>
 <a class="type-item" href="CasinoUseRay.html"><span class="type-name">CasinoUseRay</span><p>The use ray a casino press is aimed along (playtest 23 Dec K2, K3).</p></a>
 <a class="type-item" href="ExclusionText.html"><span class="type-name">ExclusionText</span><p>The denial text for a player without gambling access (rule 2; CityRP2 ExclusionMessage).</p></a>
@@ -333,6 +334,7 @@
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="CasinoRefusal.html"><span class="type-name">CasinoRefusal</span><p>Why the casino refused.</p></a>
+<a class="type-item" href="CasinoSightHit.html"><span class="type-name">CasinoSightHit</span><p>What the sight line from a player&#x27;s eyes to a casino pad meets.</p></a>
 <a class="type-item" href="MachineKind.html"><span class="type-name">MachineKind</span><p>What kind of machine a preset drives.</p></a>
 <a class="type-item" href="PrizeAudience.html"><span class="type-name">PrizeAudience</span><p>Who hears about an item prize.</p></a>
 <a class="type-item" href="RouletteBetKind.html"><span class="type-name">RouletteBetKind</span><p>A roulette bet shape.</p></a>
@@ -340,6 +342,7 @@
 <a class="type-item" href="SegmentKind.html"><span class="type-name">SegmentKind</span><p>What a wheel segment awards.</p></a>
 <a class="type-item" href="SelfExcludeOutcome.html"><span class="type-name">SelfExcludeOutcome</span><p>What one /selfexclude call does.</p></a>
 <a class="type-item" href="StoolChairFate.html"><span class="type-name">StoolChairFate</span><p>What happens to a stool&#x27;s chair this frame.</p></a>
+<a class="type-item" href="StoolPress.html"><span class="type-name">StoolPress</span><p>Who takes a press on a casino stool.</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>

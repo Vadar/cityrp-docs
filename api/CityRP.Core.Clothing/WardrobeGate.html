@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h315dfae4e6.js">
+<body data-root="../../" data-search="search.h0e25f43092.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (2)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
 <li><a href="#section-const">Constants (3)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -248,6 +248,7 @@
 <p class="declared">Declared in <code>game/Code/Core/Clothing/WardrobeGate.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="WardrobeGate.Refusal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Refusal(WardrobeBlocklist blocked, ISet&lt;string&gt; itemPieces, IEnumerable&lt;string&gt; pieces)</code><a class="anchor" href="#WardrobeGate.Refusal" aria-label="Link to this member">#</a></div><div class="member-body"><p>The first refusal for a requested set of pieces, or null.</p><h4>Parameters</h4><ul class="args"><li><code>blocked</code><span>The block-list; null when it did not load, which refuses any look with pieces.</span></li><li><code>itemPieces</code><span>Pieces an accessory item wears (from the accessories native map).</span></li><li><code>pieces</code><span>The pieces the look asks for.</span></li></ul><h4>Returns</h4><p>The refusal text, or null.</p></div></div>
+<div class="member" id="WardrobeGate.OutsideWorn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static CharacterAppearance OutsideWorn(CharacterAppearance look, ISet&lt;string&gt; wornThroughItems)</code><a class="anchor" href="#WardrobeGate.OutsideWorn" aria-label="Link to this member">#</a></div><div class="member-body"><p>The look without the pieces the player wears through an item (engine re-check 24 Dec, WV-HIDDEN: a player wearing an accessory's beard or glasses could save no look, because the wardrobe sent the worn piece with the rest). Those pieces stay worn through their item, outside the saved look; any other hidden piece stays in the look and the chain still refuses it.</p><h4>Parameters</h4><ul class="args"><li><code>look</code><span>The look to save, or null.</span></li><li><code>wornThroughItems</code><span>The pieces the player's worn items put on now, from the host's own record; null for none.</span></li></ul><h4>Returns</h4><p>The look without those pieces; the same object when none is in it.</p></div></div>
 <div class="member" id="WardrobeGate.Visible"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;string&gt; Visible(WardrobeBlocklist blocked, ISet&lt;string&gt; itemPieces, IEnumerable&lt;string&gt; pieces)</code><a class="anchor" href="#WardrobeGate.Visible" aria-label="Link to this member">#</a></div><div class="member-body"><p>The pieces the wardrobe lists: everything not blocked and not worn through an item.</p><h4>Parameters</h4><ul class="args"><li><code>blocked</code><span>The block-list.</span></li><li><code>itemPieces</code><span>Pieces an accessory item wears.</span></li><li><code>pieces</code><span>The candidates.</span></li></ul><h4>Returns</h4><p>The pieces to list.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
