@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h959a88a503.js">
+<body data-root="../../" data-search="search.h16af89c63c.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (2)</a></li>
+<li><a href="#section-method">Methods (4)</a></li>
 <li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -248,6 +248,8 @@
 <p class="declared">Declared in <code>game/Code/Core/Vehicles/VehicleWreck.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="VehicleWreck.IsDead"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsDead(bool wreckBurning, bool burnt)</code><a class="anchor" href="#VehicleWreck.IsDead" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the car is a dead wreck: burning towards its explosion, or a burnt-out shell. A wreck the hose put out is a disabled car again.</p><h4>Parameters</h4><ul class="args"><li><code>wreckBurning</code><span>The wreck is burning.</span></li><li><code>burnt</code><span>The car exploded and is a shell.</span></li></ul><h4>Returns</h4><p>True when dead.</p></div></div>
+<div class="member" id="VehicleWreck.SeatRefusal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string? SeatRefusal(bool wreckBurning, bool burnt)</code><a class="anchor" href="#VehicleWreck.SeatRefusal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Why nobody may take a seat of this car, or null when its state lets them: a dead wreck has no seats left (security delta audit Low 47: the chair refused only the burnt-out shell, so a burning wreck could be entered until it exploded).</p><h4>Parameters</h4><ul class="args"><li><code>wreckBurning</code><span>The wreck is burning.</span></li><li><code>burnt</code><span>The car exploded and is a shell.</span></li></ul><h4>Returns</h4><p>The log reason, or null.</p></div></div>
+<div class="member" id="VehicleWreck.HasLockToPick"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool HasLockToPick(bool locked, bool wreckBurning, bool burnt)</code><a class="anchor" href="#VehicleWreck.HasLockToPick" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the car has a lock a lockpick can work: locked and not a dead wreck (security delta audit Low 48: a dead wreck has no lock left, so to the pick it reads as an unlocked car, which CityRP2 refuses without a word, <code>CanBeginLockpick</code>).</p><h4>Parameters</h4><ul class="args"><li><code>locked</code><span>The car's lock flag.</span></li><li><code>wreckBurning</code><span>The wreck is burning.</span></li><li><code>burnt</code><span>The car exploded and is a shell.</span></li></ul><h4>Returns</h4><p>True when a pick may start, or go on, against it.</p></div></div>
 <div class="member" id="VehicleWreck.Scorch"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double Scorch(bool wreckBurning, bool burnt, double burningSeconds)</code><a class="anchor" href="#VehicleWreck.Scorch" aria-label="Link to this member">#</a></div><div class="member-body"><p>How charred the car looks, 0 (paint) to 1 (the burnt shell): a burning wreck darkens with the time it has burned.</p><h4>Parameters</h4><ul class="args"><li><code>wreckBurning</code><span>The wreck is burning.</span></li><li><code>burnt</code><span>The car is a burnt-out shell.</span></li><li><code>burningSeconds</code><span>How long this machine has seen it burn.</span></li></ul><h4>Returns</h4><p>0 to 1.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>

@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MemoryStatuteStore · CityRP Documentation</title>
-<meta name="description" content="Saved law sets kept in memory for the session (a host with no backend route for them yet).">
+<meta name="description" content="Saved law sets the board reads and writes synchronously.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h959a88a503.js">
+<body data-root="../../" data-search="search.h16af89c63c.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (3)</a></li>
+<li><a href="#section-method">Methods (5)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -243,11 +243,13 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Law</a></div>
 <div class="page-header"><h1>MemoryStatuteStore</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class MemoryStatuteStore : IStatuteStore</code></pre></div>
-<p>Saved law sets kept in memory for the session (a host with no backend route for them yet).</p>
+<p>Saved law sets the board reads and writes synchronously. The host mirrors them through the backend (<code>PoliceRecordRoutes.LawSetSave</code> and <code>LawSetLoad</code>): <a href="#MemoryStatuteStore.Remember"><code>Remember</code></a> puts the backend's answer here before a command runs, <a href="#MemoryStatuteStore.Forget"><code>Forget</code></a> takes back a save the backend refused.</p>
 <p class="declared">Declared in <code>game/Code/Core/Law/MemoryStatuteStore.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="MemoryStatuteStore.Save"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void Save(string ownerId, string name, IReadOnlyList&lt;string&gt; laws)</code><a class="anchor" href="#MemoryStatuteStore.Save" aria-label="Link to this member">#</a></div><div class="member-body"><p>Saves a set under a name, replacing one of the same name.</p></div></div>
 <div class="member" id="MemoryStatuteStore.Load"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;string&gt; Load(string ownerId, string name)</code><a class="anchor" href="#MemoryStatuteStore.Load" aria-label="Link to this member">#</a></div><div class="member-body"><p>A saved set, or null.</p></div></div>
+<div class="member" id="MemoryStatuteStore.Remember"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void Remember(string ownerId, string name, IReadOnlyList&lt;string&gt; laws, int backendCount)</code><a class="anchor" href="#MemoryStatuteStore.Remember" aria-label="Link to this member">#</a></div><div class="member-body"><p>Records what the backend holds for a player: one set (or null when it has none by that name) and how many sets the player keeps there.</p><h4>Parameters</h4><ul class="args"><li><code>ownerId</code><span>The player.</span></li><li><code>name</code><span>The set name asked about.</span></li><li><code>laws</code><span>The backend's lines for that name, or null.</span></li><li><code>backendCount</code><span>How many sets the backend holds for the player.</span></li></ul></div></div>
+<div class="member" id="MemoryStatuteStore.Forget"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void Forget(string ownerId, string name)</code><a class="anchor" href="#MemoryStatuteStore.Forget" aria-label="Link to this member">#</a></div><div class="member-body"><p>Drops a set the backend did not keep, and the count read before it, so the next command reads the backend again.</p><h4>Parameters</h4><ul class="args"><li><code>ownerId</code><span>The player.</span></li><li><code>name</code><span>The set name.</span></li></ul></div></div>
 <div class="member" id="MemoryStatuteStore.Count"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int Count(string ownerId)</code><a class="anchor" href="#MemoryStatuteStore.Count" aria-label="Link to this member">#</a></div><div class="member-body"><p>How many sets the player has saved.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>

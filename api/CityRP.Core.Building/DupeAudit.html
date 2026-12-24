@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h959a88a503.js">
+<body data-root="../../" data-search="search.h16af89c63c.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (2)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -248,6 +248,7 @@
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="DupeAudit.Upload"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static AuditEntry Upload(string actor, string name, int bytes, string hash, int objects, int joints, string outcome, string server, long time)</code><a class="anchor" href="#DupeAudit.Upload" aria-label="Link to this member">#</a></div><div class="member-body"><p>An upload's row.</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The uploader's identity.</span></li><li><code>name</code><span>The dupe's clean name.</span></li><li><code>bytes</code><span>UTF-8 size.</span></li><li><code>hash</code><span>SHA-256, or empty when refused before hashing.</span></li><li><code>objects</code><span>Objects counted.</span></li><li><code>joints</code><span>Joints counted.</span></li><li><code>outcome</code><span>The outcome's name.</span></li><li><code>server</code><span>The server code.</span></li><li><code>time</code><span>Unix seconds.</span></li></ul><h4>Returns</h4><p>The entry.</p></div></div>
 <div class="member" id="DupeAudit.Paste"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static AuditEntry Paste(string actor, string name, int bytes, string hash, int objects, int joints, int created, float x, float y, float z, string outcome, string server, long time, int skipped = 0)</code><a class="anchor" href="#DupeAudit.Paste" aria-label="Link to this member">#</a></div><div class="member-body"><p>A paste's row.</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The paster's identity.</span></li><li><code>name</code><span>The dupe's name.</span></li><li><code>bytes</code><span>UTF-8 size.</span></li><li><code>hash</code><span>SHA-256.</span></li><li><code>objects</code><span>Objects in the dupe.</span></li><li><code>joints</code><span>Joints in the dupe.</span></li><li><code>created</code><span>Objects left in the world (0 when refused or rolled back).</span></li><li><code>x</code><span>Origin x.</span></li><li><code>y</code><span>Origin y.</span></li><li><code>z</code><span>Origin z.</span></li><li><code>outcome</code><span>The outcome's name.</span></li><li><code>server</code><span>The server code.</span></li><li><code>time</code><span>Unix seconds.</span></li><li><code>skipped</code><span>Top-level objects left out because they failed a per-object check (owner 2026-12-11).</span></li></ul><h4>Returns</h4><p>The entry.</p></div></div>
+<div class="member" id="DupeAudit.Redo"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static AuditEntry Redo(string actor, string model, string className, string server, long time)</code><a class="anchor" href="#DupeAudit.Redo" aria-label="Link to this member">#</a></div><div class="member-body"><p>One redone object's row (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The player's identity.</span></li><li><code>model</code><span>The object's model path.</span></li><li><code>className</code><span>What kind of object it is.</span></li><li><code>server</code><span>The server code.</span></li><li><code>time</code><span>Unix seconds.</span></li></ul><h4>Returns</h4><p>The entry.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>

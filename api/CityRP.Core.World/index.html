@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h959a88a503.js">
+<body data-root="../../" data-search="search.h16af89c63c.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -245,7 +245,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.World</h1><p class="page-meta">162 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.World</h1><p class="page-meta">165 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPermanentEntitySpawner.html"><span class="type-name">IPermanentEntitySpawner</span><p>Creates one entity in the scene; the adapter implements it.</p></a>
 <a class="type-item" href="IWorldEvents.html"><span class="type-name">IWorldEvents</span> <span class="badge badge-hook">Hook</span><p>Lifecycle events the world raises.</p></a>
@@ -311,6 +311,7 @@
 <a class="type-item" href="RoadRoute.html"><span class="type-name">RoadRoute</span><p>A road route: points from start to destination, and whether the leg into each point is off road.</p></a>
 <a class="type-item" href="RouteSmoothing.html"><span class="type-name">RouteSmoothing</span><p>Rounds the bends of a route polyline for drawing without ever leaving the road: each bend gets one tangent circular arc, straight runs stay exactly as routed.</p></a>
 <a class="type-item" href="Seasons.html"><span class="type-name">Seasons</span><p>The shared season calendar: the plates&#x27; seasonal style (CityRP2) and the weather&#x27;s winter window read the host&#x27;s real-world date (UTC) through here, so a forced season moves both.</p></a>
+<a class="type-item" href="SightLine.html"><span class="type-name">SightLine</span><p>Whether a player sees a world object well enough to press it (security delta audit Low 52).</p></a>
 <a class="type-item" href="SnowCover.html"><span class="type-name">SnowCover</span><p>[E] Snow lying on the ground (owner, 2026-11-22): 0 bare to 1 fully covered.</p></a>
 <a class="type-item" href="SpawnBoxes.html"><span class="type-name">SpawnBoxes</span><p>CityRP2 CityRP2 registering the spawns builder point kind: every spawn point boxed in red for builders, so nobody builds over the freshly spawned.</p></a>
 <a class="type-item" href="SpawnPoint.html"><span class="type-name">SpawnPoint</span><p>A saved spawn point (brief rule 34).</p></a>
@@ -393,6 +394,7 @@
 <a class="type-item" href="Rgb.html"><span class="type-name">Rgb</span><p>A colour, red, green and blue from 0 to 1 (CityRP2).</p></a>
 <a class="type-item" href="ScreenCursor.html"><span class="type-name">ScreenCursor</span><p>Where a look ray lands on a world screen: 0 to 1 across from the left edge and down from the top edge.</p></a>
 <a class="type-item" href="ScreenDrop.html"><span class="type-name">ScreenDrop</span><p>One raindrop on the screen: where it landed (0 to 1 across and down), its size in pixels at 1080 lines, whether it runs, its life.</p></a>
+<a class="type-item" href="SightLeg.html"><span class="type-name">SightLeg</span><p>One ray: what it met, how far along, and how long the ray was.</p></a>
 <a class="type-item" href="SignalSite.html"><span class="type-name">SignalSite</span><p>Where one signal lamp stands, in map units.</p></a>
 <a class="type-item" href="SkyLook.html"><span class="type-name">SkyLook</span><p>One frame of the city sky, everything the sky shader (shaders/city_sky.shader) draws: a gradient from Horizon (the fog colour, so the ground meets the sky without a seam) to Zenith, a warm skyglow…</p></a>
 <a class="type-item" href="UseRay.html"><span class="type-name">UseRay</span><p>A use ray: where it starts, its unit direction, and how far it reaches.</p></a>
@@ -410,6 +412,7 @@
 <a class="type-item" href="ProbeKind.html"><span class="type-name">ProbeKind</span><p>What one openness probe hit.</p></a>
 <a class="type-item" href="RoadLoadResult.html"><span class="type-name">RoadLoadResult</span><p>Why road data did not load.</p></a>
 <a class="type-item" href="Season.html"><span class="type-name">Season</span><p>A season of the real-world calendar.</p></a>
+<a class="type-item" href="SightRay.html"><span class="type-name">SightRay</span><p>What one ray of a line-of-sight check met.</p></a>
 <a class="type-item" href="SignKind.html"><span class="type-name">SignKind</span><p>What an editable world sign shows.</p></a>
 <a class="type-item" href="SpawnSource.html"><span class="type-name">SpawnSource</span><p>Where a spawn put the player.</p></a>
 <a class="type-item" href="TrafficSignalMode.html"><span class="type-name">TrafficSignalMode</span><p>How the traffic signals run.</p></a>
