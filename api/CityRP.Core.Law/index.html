@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.ha641a86a37.js">
+<body data-root="../../" data-search="search.hd4e3cbb4f4.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -245,7 +245,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Law</h1><p class="page-meta">90 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Law</h1><p class="page-meta">95 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IFleetDirectory.html"><span class="type-name">IFleetDirectory</span><p>The spawned vehicles.</p></a>
 <a class="type-item" href="ILawRandom.html"><span class="type-name">ILawRandom</span><p>Randomness for the law rules (the cell pick).</p></a>
@@ -293,10 +293,12 @@
 <a class="type-item" href="PursuitReporter.html"><span class="type-name">PursuitReporter</span><p>When the host re-records an officer&#x27;s radar lock (reportPursuitScan): on a new car, or every ResendSeconds.</p></a>
 <a class="type-item" href="ReleaseResult.html"><span class="type-name">ReleaseResult</span><p>The outcome of a release; the adapter applies the engine half.</p></a>
 <a class="type-item" href="SearchAction.html"><span class="type-name">SearchAction</span><p>A search in progress.</p></a>
+<a class="type-item" href="SearchCard.html"><span class="type-name">SearchCard</span><p>The driver licence card at the top of the restrained search menu (CityRP2).</p></a>
 <a class="type-item" href="SearchOfficer.html"><span class="type-name">SearchOfficer</span><p>The officer searching.</p></a>
 <a class="type-item" href="SearchStart.html"><span class="type-name">SearchStart</span><p>What starting a search did.</p></a>
 <a class="type-item" href="SearchStep.html"><span class="type-name">SearchStep</span><p>What a search step did.</p></a>
 <a class="type-item" href="SearchSubject.html"><span class="type-name">SearchSubject</span><p>A search target.</p></a>
+<a class="type-item" href="SearchSubjects.html"><span class="type-name">SearchSubjects</span><p>Maps a tracked restraint player onto a SearchSubject so the host adapter holds no rule of its own.</p></a>
 <a class="type-item" href="SearchView.html"><span class="type-name">SearchView</span><p>The search menu, sent to the searching officer only.</p></a>
 <a class="type-item" href="Sentence.html"><span class="type-name">Sentence</span><p>Sentence length rules: the /warrant parse, the clamp and the member halving.</p></a>
 <a class="type-item" href="SuspectFacts.html"><span class="type-name">SuspectFacts</span><p>A character as the police computer sees them.</p></a>
@@ -319,6 +321,7 @@
 <a class="type-item" href="LawSection.html"><span class="type-name">LawSection</span><p>One titled block of laws for the F1 Laws tab.</p></a>
 <a class="type-item" href="LawToolNotice.html"><span class="type-name">LawToolNotice</span><p>One output of the law tools, in order.</p></a>
 <a class="type-item" href="MapPoint.html"><span class="type-name">MapPoint</span><p>A point in map units.</p></a>
+<a class="type-item" href="PinnedIdCard.html"><span class="type-name">PinnedIdCard</span><p>The strings Take ID pins on the officer&#x27;s screen, taken from the search view alone.</p></a>
 <a class="type-item" href="PoliceDbActiveRow.html"><span class="type-name">PoliceDbActiveRow</span><p>One line of the active warrants overview.</p></a>
 <a class="type-item" href="PoliceDbDecision.html"><span class="type-name">PoliceDbDecision</span><p>The gate&#x27;s answer.</p></a>
 <a class="type-item" href="PoliceDbFleetRow.html"><span class="type-name">PoliceDbFleetRow</span><p>One line of the fleet tracker.</p></a>
@@ -329,6 +332,8 @@
 <a class="type-item" href="RadarCar.html"><span class="type-name">RadarCar</span><p>A car as the police car radar sees it.</p></a>
 <a class="type-item" href="SearchAmmo.html"><span class="type-name">SearchAmmo</span><p>Rounds loaded in the listed weapons, by ammo type (never reserve ammo).</p></a>
 <a class="type-item" href="SearchAttachments.html"><span class="type-name">SearchAttachments</span><p>Attachments fitted to one listed weapon.</p></a>
+<a class="type-item" href="SearchCardField.html"><span class="type-name">SearchCardField</span><p>One label and value row on the licence card.</p></a>
+<a class="type-item" href="SearchIdentity.html"><span class="type-name">SearchIdentity</span><p>The licence card facts the host reads from other systems for a search target (CityRP2).</p></a>
 <a class="type-item" href="SearchSession.html"><span class="type-name">SearchSession</span><p>An open search: the officer, the target and when marks stop being accepted (L14).</p></a>
 <a class="type-item" href="SearchWeapon.html"><span class="type-name">SearchWeapon</span><p>One weapon row of the search menu.</p></a>
 <a class="type-item" href="WarrantRecord.html"><span class="type-name">WarrantRecord</span><p>One persisted warrant row.</p></a>
