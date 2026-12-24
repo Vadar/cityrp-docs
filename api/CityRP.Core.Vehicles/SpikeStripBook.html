@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.ha63b6678a1.js">
+<body data-root="../../" data-search="search.h6049ec7cf4.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (1)</a></li>
-<li><a href="#section-method">Methods (4)</a></li>
+<li><a href="#section-method">Methods (5)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -244,7 +244,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Vehicles</a></div>
 <div class="page-header"><h1>SpikeStripBook</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class SpikeStripBook</code></pre></div>
-<p>The host's record of placed strips: who placed each and on which job, oldest first per placer. A placer keeps at most <a href="SpikeStrip.html#SpikeStrip.MaxPerPlacer"><code>MaxPerPlacer</code></a>; their strips go when they leave or change job (CityRP2).</p>
+<p>The host's record of placed strips: who placed each and on which job, oldest first per placer. A placer keeps at most <a href="SpikeStrip.html#SpikeStrip.MaxPerPlacer"><code>MaxPerPlacer</code></a>; their strips go when they leave (CityRP2) and stay through a job change, as CityRP2's do (CityRP2).</p>
 <p class="declared">Declared in <code>game/Code/Core/Vehicles/SpikeStrip.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="SpikeStripBook.Count"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int Count</code><a class="anchor" href="#SpikeStripBook.Count" aria-label="Link to this member">#</a></div><div class="member-body"><p>Strips in the world.</p></div></div>
@@ -253,7 +253,8 @@
 <div class="member" id="SpikeStripBook.Place"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;string&gt; Place(string placer, string strip, string job)</code><a class="anchor" href="#SpikeStripBook.Place" aria-label="Link to this member">#</a></div><div class="member-body"><p>Records a new strip and returns the placer's strips that must go to stay within the cap, oldest first.</p><h4>Parameters</h4><ul class="args"><li><code>placer</code><span>The placer's id.</span></li><li><code>strip</code><span>The strip's id.</span></li><li><code>job</code><span>The placer's job when placing.</span></li></ul><h4>Returns</h4><p>Strips to remove.</p></div></div>
 <div class="member" id="SpikeStripBook.PlacerOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string? PlacerOf(string strip)</code><a class="anchor" href="#SpikeStripBook.PlacerOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>Who placed a strip, or null when it is not recorded.</p><h4>Parameters</h4><ul class="args"><li><code>strip</code><span>The strip's id.</span></li></ul></div></div>
 <div class="member" id="SpikeStripBook.Remove"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Remove(string strip)</code><a class="anchor" href="#SpikeStripBook.Remove" aria-label="Link to this member">#</a></div><div class="member-body"><p>Forgets a strip (picked up or gone).</p><h4>Parameters</h4><ul class="args"><li><code>strip</code><span>The strip's id.</span></li></ul><h4>Returns</h4><p>Whether it was recorded.</p></div></div>
-<div class="member" id="SpikeStripBook.Stale"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;string&gt; Stale(Func&lt;string, string?&gt; jobOf)</code><a class="anchor" href="#SpikeStripBook.Stale" aria-label="Link to this member">#</a></div><div class="member-body"><p>Forgets and returns the strips whose placer is gone (job null) or on another job now.</p><h4>Parameters</h4><ul class="args"><li><code>jobOf</code><span>A placer's current job, or null when they are not loaded.</span></li></ul><h4>Returns</h4><p>Strips to remove.</p></div></div>
+<div class="member" id="SpikeStripBook.Left"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;string&gt; Left(string placer)</code><a class="anchor" href="#SpikeStripBook.Left" aria-label="Link to this member">#</a></div><div class="member-body"><p>Forgets and returns one placer's strips, oldest first: their session ended (they left or switched character).</p><h4>Parameters</h4><ul class="args"><li><code>placer</code><span>The placer's id.</span></li></ul><h4>Returns</h4><p>Strips to remove.</p></div></div>
+<div class="member" id="SpikeStripBook.Stale"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;string&gt; Stale(Func&lt;string, string?&gt; jobOf)</code><a class="anchor" href="#SpikeStripBook.Stale" aria-label="Link to this member">#</a></div><div class="member-body"><p>Forgets and returns the strips whose placer is gone (job null). A placer on another job now keeps theirs.</p><h4>Parameters</h4><ul class="args"><li><code>jobOf</code><span>A placer's current job, or null when they are not loaded.</span></li></ul><h4>Returns</h4><p>Strips to remove.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>

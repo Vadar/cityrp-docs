@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.ha63b6678a1.js">
+<body data-root="../../" data-search="search.h6049ec7cf4.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (7)</a></li>
-<li><a href="#section-method">Methods (1)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -245,7 +245,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.BuildTools</a></div>
 <div class="page-header"><h1>WeightTool</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class WeightTool : ToolMode</code></pre></div>
-<p>CityRP2's weight tool (CityRP2): left click sets a prop's total weight, right click copies its weight into the setting, reload restores the original. The weight is entered in kilograms or pounds; notices show both units with the player's rounding and decimals. The host decides (<a href="BuildToolsEndpoints.html#BuildToolsEndpoints.RequestSetWeight"><code>RequestSetWeight</code></a>): prop protection, and 0.1 to 50,000 kg (core <a href="../CityRP.Core.Building/WeightRules.html"><code>WeightRules</code></a>). Replaces Sandbox's mass tool, which is hidden and refused. Not ported: the halo colour ramp; the tooltip's original is read on this client and shows N/A once a prop carries a set weight.</p>
+<p>CityRP2's weight tool (CityRP2): left click sets a prop's total weight, right click copies its weight into the setting, reload restores the original. The weight is entered in kilograms or pounds; notices show both units with the player's rounding and decimals. The host decides (<a href="BuildToolsEndpoints.html#BuildToolsEndpoints.RequestSetWeight"><code>RequestSetWeight</code></a>): prop protection, and 0.1 to 50,000 kg (core <a href="../CityRP.Core.Building/WeightRules.html"><code>WeightRules</code></a>). Replaces Sandbox's mass tool, which is hidden and refused. Not ported: the halo colour ramp; the tooltip's original comes from the host (`RequestWeightAim`) and shows N/A for a pasted prop with no recorded original.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/BuildTools/WeightTool.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="WeightTool.Amount"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float Amount</code><a class="anchor" href="#WeightTool.Amount" aria-label="Link to this member">#</a></div><div class="member-body"><p>The weight, in <a href="#WeightTool.Unit"><code>Unit</code></a>; the host refuses one outside 0.1 to 50,000 kg.</p></div></div>
@@ -257,6 +257,8 @@
 <div class="member" id="WeightTool.Status"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public override ToolStatus? Status</code><a class="anchor" href="#WeightTool.Status" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="WeightTool.ApplyAim"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void ApplyAim(Guid prop, float original, float current)</code><a class="anchor" href="#WeightTool.ApplyAim" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client: the host's aim answer. An empty id clears it.</p><h4>Parameters</h4><ul class="args"><li><code>prop</code><span>The prop, or empty.</span></li><li><code>original</code><span>Its original total in kilograms.</span></li><li><code>current</code><span>Its current total in kilograms (unused: the tooltip reads the body).</span></li></ul></div></div>
+<div class="member" id="WeightTool.OnControl"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public override void OnControl()</code><a class="anchor" href="#WeightTool.OnControl" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
 <div class="member" id="WeightTool.ApplyCopied"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void ApplyCopied(float kilograms)</code><a class="anchor" href="#WeightTool.ApplyCopied" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client: the host's copied weight, in kilograms, shown in the tool's unit.</p><h4>Parameters</h4><ul class="args"><li><code>kilograms</code><span>The copied total.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>

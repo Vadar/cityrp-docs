@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.ha63b6678a1.js">
+<body data-root="../../" data-search="search.h6049ec7cf4.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -246,7 +246,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">196 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">199 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPlayerPresence.html"><span class="type-name">IPlayerPresence</span><p>Who is online, as prop protection needs it.</p></a>
 </div>
@@ -308,6 +308,7 @@
 <a class="type-item" href="MirrorRules.html"><span class="type-name">MirrorRules</span><p>The scale a Magic Mirror request gives a prop (engine sweep T39).</p></a>
 <a class="type-item" href="OneWayProps.html"><span class="type-name">OneWayProps</span><p>The one-way props warning (CityRP2): a player putting a material on a prop that becomes see-through from one side is told that shooting through it is against…</p></a>
 <a class="type-item" href="OneWayWarnings.html"><span class="type-name">OneWayWarnings</span><p>Who was warned when, so a player sees the one-way warning at most once per CooldownSeconds (CityRP2).</p></a>
+<a class="type-item" href="OwnerNameRestamp.html"><span class="type-name">OwnerNameRestamp</span><p>Finds the owners whose shown name changed since the last look, so the stamp on their props can be rewritten.</p></a>
 <a class="type-item" href="PoseRules.html"><span class="type-name">PoseRules</span><p>Values the posing tools (face poser, finger poser, inflator, eye poser) accept.</p></a>
 <a class="type-item" href="PrecisionRules.html"><span class="type-name">PrecisionRules</span><p>Precision tool nudge and rotate amounts (CityRP2).</p></a>
 <a class="type-item" href="PropCleanup.html"><span class="type-name">PropCleanup</span><p>Who may clean up whose objects, and which objects (spp_cleanupprops, spp_cdp).</p></a>
@@ -358,6 +359,7 @@
 <a class="type-item" href="TouchActor.html"><span class="type-name">TouchActor</span><p>The player doing the touching.</p></a>
 <a class="type-item" href="TouchTarget.html"><span class="type-name">TouchTarget</span><p>The object being touched, as the adapter reads it.</p></a>
 <a class="type-item" href="WaterizerRules.html"><span class="type-name">WaterizerRules</span><p>The Waterizer&#x27;s settings and its prop motion (addons/waterizer_stool_1_1_140687545/lua).</p></a>
+<a class="type-item" href="WeightAim.html"><span class="type-name">WeightAim</span><p>One holder&#x27;s aim updates (CityRP2): the tooltip&#x27;s original weight is host state, so the host sends it, at most once per…</p></a>
 <a class="type-item" href="WeightFormat.html"><span class="type-name">WeightFormat</span><p>Weight formatting for notices and the tooltip (CityRP2).</p></a>
 <a class="type-item" href="WeightRules.html"><span class="type-name">WeightRules</span><p>Weight tool limits and kg/lb conversion (CityRP2).</p></a>
 <a class="type-item" href="WeightText.html"><span class="type-name">WeightText</span><p>The weight tool&#x27;s notices (CityRP2) and its tooltip line (CityRP2).</p></a>
@@ -393,6 +395,7 @@
 <a class="type-item" href="StackerPlan.html"><span class="type-name">StackerPlan</span><p>How much of a stack may spawn.</p></a>
 <a class="type-item" href="ToolSpawnCheck.html"><span class="type-name">ToolSpawnCheck</span><p>The decision on a tool spawn.</p></a>
 <a class="type-item" href="WaterSettings.html"><span class="type-name">WaterSettings</span><p>A waterized prop&#x27;s settings.</p></a>
+<a class="type-item" href="WeightAimUpdate.html"><span class="type-name">WeightAimUpdate</span><p>What a holder of the weight tool is told about the prop they aim at: its original and current total in kilograms.</p></a>
 <a class="type-item" href="WeightPlan.html"><span class="type-name">WeightPlan</span><p>What setting a total weight would do: every part&#x27;s new mass, or the refusal and nothing changed.</p></a>
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">

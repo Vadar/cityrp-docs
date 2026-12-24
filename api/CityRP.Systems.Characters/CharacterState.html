@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.ha63b6678a1.js">
+<body data-root="../../" data-search="search.h6049ec7cf4.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (40)</a></li>
-<li><a href="#section-method">Methods (3)</a></li>
+<li><a href="#section-method">Methods (5)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -290,6 +290,8 @@
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="CharacterState.ShownSteamName"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string ShownSteamName(string displayName)</code><a class="anchor" href="#CharacterState.ShownSteamName" aria-label="Link to this member">#</a></div><div class="member-body"><p>The Steam name to show: the fake name when one is set, otherwise the connection's.</p><h4>Parameters</h4><ul class="args"><li><code>displayName</code><span>The connection's display name.</span></li></ul></div></div>
+<div class="member" id="CharacterState.ShownSteamNameOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string ShownSteamNameOf(Connection connection)</code><a class="anchor" href="#CharacterState.ShownSteamNameOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The Steam name to show for a connection: its owner's <code>!fakename</code> when one is set (CityRP2), else the connection's own; never null.</p><h4>Parameters</h4><ul class="args"><li><code>connection</code><span>The connection, or null.</span></li></ul></div></div>
+<div class="member" id="CharacterState.IsCovered"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsCovered(Connection connection)</code><a class="anchor" href="#CharacterState.IsCovered" aria-label="Link to this member">#</a></div><div class="member-body"><p>True when the connection's owner has a <code>!fakename</code> set, so a client must not draw their real Steam avatar (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>connection</code><span>The connection, or null.</span></li></ul></div></div>
 <div class="member" id="CharacterState.For"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static CharacterState For(Guid connectionId)</code><a class="anchor" href="#CharacterState.For" aria-label="Link to this member">#</a></div><div class="member-body"><p>The enabled state a connection owns, or null. Answers what a scan of the scene's states by owner answers, from an index rebuilt at most once per time step.</p><h4>Parameters</h4><ul class="args"><li><code>connectionId</code><span>The owner's connection id.</span></li></ul></div></div>
 <div class="member" id="CharacterState.ForBotPawn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static CharacterState ForBotPawn(Guid pawnObjectId)</code><a class="anchor" href="#CharacterState.ForBotPawn" aria-label="Link to this member">#</a></div><div class="member-body"><p>The enabled state of the bot whose pawn is this object, or null.</p><h4>Parameters</h4><ul class="args"><li><code>pawnObjectId</code><span>The pawn's object id.</span></li></ul></div></div>
 </section>

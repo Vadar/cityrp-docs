@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.ha63b6678a1.js">
+<body data-root="../../" data-search="search.h6049ec7cf4.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -22,7 +22,7 @@
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
 <li><a href="#section-property">Properties (1)</a></li>
-<li><a href="#section-method">Methods (3)</a></li>
+<li><a href="#section-method">Methods (5)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -257,6 +257,8 @@
 <div class="member" id="WeedMarketBook.For"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public WeedMarket For(long day)</code><a class="anchor" href="#WeedMarketBook.For" aria-label="Link to this member">#</a></div><div class="member-body"><p>The market for this restart, rolled the first time it is asked for and kept until the book is rebuilt (CityRP2). A later in-game day neither re-rolls it nor clears the reveals.</p><h4>Parameters</h4><ul class="args"><li><code>day</code><span>The in-game day it is first asked on; recorded on the market.</span></li></ul><h4>Returns</h4><p>The market.</p></div></div>
 <div class="member" id="WeedMarketBook.Reveal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Reveal(string playerId, string strain)</code><a class="anchor" href="#WeedMarketBook.Reveal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Marks a strain known to a player; true when newly revealed.</p><h4>Parameters</h4><ul class="args"><li><code>playerId</code><span>The player.</span></li><li><code>strain</code><span>The strain.</span></li></ul><h4>Returns</h4><p>Whether it is new.</p></div></div>
 <div class="member" id="WeedMarketBook.Revealed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double? Revealed(string playerId, string strain)</code><a class="anchor" href="#WeedMarketBook.Revealed" aria-label="Link to this member">#</a></div><div class="member-body"><p>The multiplier a player may see, or null while unknown (owner-private).</p><h4>Parameters</h4><ul class="args"><li><code>playerId</code><span>The player.</span></li><li><code>strain</code><span>The strain.</span></li></ul><h4>Returns</h4><p>The multiplier.</p></div></div>
+<div class="member" id="WeedMarketBook.KnowsAll"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool KnowsAll(string playerId)</code><a class="anchor" href="#WeedMarketBook.KnowsAll" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a player knows every strain's demand (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>playerId</code><span>The player.</span></li></ul><h4>Returns</h4><p>Whether nothing is left to learn.</p></div></div>
+<div class="member" id="WeedMarketBook.RevealAll"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int RevealAll(string playerId)</code><a class="anchor" href="#WeedMarketBook.RevealAll" aria-label="Link to this member">#</a></div><div class="member-body"><p>Marks every strain known to a player (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>playerId</code><span>The player.</span></li></ul><h4>Returns</h4><p>How many strains were new to them.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>

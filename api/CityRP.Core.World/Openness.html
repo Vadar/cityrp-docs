@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.ha63b6678a1.js">
+<body data-root="../../" data-search="search.h6049ec7cf4.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (3)</a></li>
+<li><a href="#section-method">Methods (4)</a></li>
 <li><a href="#section-const">Constants (5)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -248,6 +248,7 @@
 <p class="declared">Declared in <code>game/Code/Core/World/WeatherVisuals.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="Openness.Directions"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;ProbeDirection&gt; Directions()</code><a class="anchor" href="#Openness.Directions" aria-label="Link to this member">#</a></div><div class="member-body"><p>The 24 probe directions: 15, 45 and 75 degrees up, at 8 compass points each.</p><h4>Returns</h4><p>The directions.</p></div></div>
+<div class="member" id="Openness.InArea"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double InArea(bool noWeatherArea, double openness)</code><a class="anchor" href="#Openness.InArea" aria-label="Link to this member">#</a></div><div class="member-body"><p>The openness once the area the listener stands in is counted: a zone flagged <code>noWeather</code> forces it to 0 whatever the geometry says, so a soundproofed room stays silent under a skylight (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>noWeatherArea</code><span>Whether the listener is in a <code>noWeather</code> area.</span></li><li><code>openness</code><span>The measured openness.</span></li></ul><h4>Returns</h4><p>The openness to use.</p></div></div>
 <div class="member" id="Openness.Score"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double Score(IReadOnlyList&lt;ProbeHit&gt; hits)</code><a class="anchor" href="#Openness.Score" aria-label="Link to this member">#</a></div><div class="member-body"><p>The openness, 0 enclosed to 1 open: a miss counts 1, a sky hit counts how near it is (<code>1 - fraction</code>), a solid hit 0.</p><h4>Parameters</h4><ul class="args"><li><code>hits</code><span>One result per probe.</span></li></ul><h4>Returns</h4><p>The mean.</p></div></div>
 <div class="member" id="Openness.AmbientVolume"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double AmbientVolume(double openness, double userVolume, bool outside = true)</code><a class="anchor" href="#Openness.AmbientVolume" aria-label="Link to this member">#</a></div><div class="member-body"><p>The rain or wind loop's volume. In the open: the square root of the openness, times the open-air volume and the player's setting (0.25 to 1). Under a roof [E]: the openness itself (not its root, which kept tunnels loud) times <a href="#Openness.CoveredScale"><code>CoveredScale</code></a>.</p><h4>Parameters</h4><ul class="args"><li><code>openness</code><span>The openness.</span></li><li><code>userVolume</code><span>The player's weather volume.</span></li><li><code>outside</code><span>Open sky straight above the listener.</span></li></ul><h4>Returns</h4><p>The volume.</p></div></div>
 </section>

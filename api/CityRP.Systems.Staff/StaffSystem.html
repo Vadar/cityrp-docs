@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.ha63b6678a1.js">
+<body data-root="../../" data-search="search.h6049ec7cf4.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -22,7 +22,7 @@
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
 <li><a href="#section-property">Properties (12)</a></li>
-<li><a href="#section-method">Methods (4)</a></li>
+<li><a href="#section-method">Methods (5)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -268,6 +268,7 @@
 <div class="member" id="StaffSystem.IsPhased"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool IsPhased(Guid connectionId)</code><a class="anchor" href="#StaffSystem.IsPhased" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a player is phased as far as this machine may know: the host's store on the host, the sent view elsewhere.</p><h4>Parameters</h4><ul class="args"><li><code>connectionId</code><span>The player's connection id.</span></li></ul></div></div>
 <div class="member" id="StaffSystem.HiddenFromLocal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool HiddenFromLocal(Guid connectionId)</code><a class="anchor" href="#StaffSystem.HiddenFromLocal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether this machine does not draw a player's body: the host's view names other phased players to a viewer who is not staff, as CityRP2's <code>!phase</code> drew them for nobody (render mode none). Staff are told the phase instead and draw a ghost.</p><h4>Parameters</h4><ul class="args"><li><code>connectionId</code><span>The player's connection id.</span></li></ul></div></div>
 <div class="member" id="StaffSystem.ListsOnScoreboard"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool ListsOnScoreboard(Guid connectionId)</code><a class="anchor" href="#StaffSystem.ListsOnScoreboard" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether this machine's scoreboard lists a player: its own row always, others only when the host's roster names them.</p><h4>Parameters</h4><ul class="args"><li><code>connectionId</code><span>The row's connection id.</span></li></ul></div></div>
+<div class="member" id="StaffSystem.ListedForLocal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool ListedForLocal(Guid connectionId)</code><a class="anchor" href="#StaffSystem.ListedForLocal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a client-side player list may name a connection: the scoreboard's rule, so a stealthed or fake-disconnected admin stays off every list that draws players (gap-fakename-display item 9). True when the staff module is not loaded, as there is then nobody to hide.</p><h4>Parameters</h4><ul class="args"><li><code>connectionId</code><span>The listed player's connection id.</span></li></ul></div></div>
 <div class="member" id="StaffSystem.PawnSentTo"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool PawnSentTo(Guid owner, Connection viewer)</code><a class="anchor" href="#StaffSystem.PawnSentTo" aria-label="Link to this member">#</a></div><div class="member-body"><p>Host: whether a pawn's network updates go to a connection (core <code>StaffLookRules.PawnSentTo</code>); true where the host has no store.</p><h4>Parameters</h4><ul class="args"><li><code>owner</code><span>The pawn owner's connection id.</span></li><li><code>viewer</code><span>The receiving connection.</span></li></ul></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>

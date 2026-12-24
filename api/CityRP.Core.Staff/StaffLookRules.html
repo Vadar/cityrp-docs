@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.ha63b6678a1.js">
+<body data-root="../../" data-search="search.h6049ec7cf4.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-method">Methods (9)</a></li>
-<li><a href="#section-field">Fields (1)</a></li>
+<li><a href="#section-field">Fields (2)</a></li>
 <li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -260,6 +260,7 @@
 </section>
 <section class="members"><h2 id="section-field">Fields</h2>
 <div class="member" id="StaffLookRules.PhasePassesThrough"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlyList&lt;string&gt; PhasePassesThrough</code><a class="anchor" href="#StaffLookRules.PhasePassesThrough" aria-label="Link to this member">#</a></div><div class="member-body"><p>The tags a phased pawn passes through: other players' bodies and controllers, and spawned props.</p></div></div>
+<div class="member" id="StaffLookRules.ClientToolTraceExclusions"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlyList&lt;string&gt; ClientToolTraceExclusions</code><a class="anchor" href="#StaffLookRules.ClientToolTraceExclusions" aria-label="Link to this member">#</a></div><div class="member-body"><p>The tags a client-only tool's aim trace skips (the measure tool): a phased pawn's colliders, so nothing the tool draws to the crosshair stops on an invisible staff member and shows where one stands. Visible players and props stay hittable.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="StaffLookRules.PhaseTag"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string PhaseTag</code><a class="anchor" href="#StaffLookRules.PhaseTag" aria-label="Link to this member">#</a></div><div class="member-body"><p>The tag every machine sets on a phased pawn's colliders (CityRP2); <code>ProjectSettings/Collision.config</code> sets it to Ignore against each of <a href="#StaffLookRules.PhasePassesThrough"><code>PhasePassesThrough</code></a>, and leaves the world solid.</p></div></div>
