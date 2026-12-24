@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h3492a90253.js">
+<body data-root="../../" data-search="search.hf27e921579.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -76,10 +76,11 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">81</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">82</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Animations.Keyframes/index.html">CityRP.Core.Animations.Keyframes</a></li>
 <li><a href="../../api/CityRP.Core.Apartments/index.html">CityRP.Core.Apartments</a></li>
 <li><a href="../../api/CityRP.Core.Audio/index.html">CityRP.Core.Audio</a></li>
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
@@ -270,7 +271,7 @@
 <div class="member" id="CarBoostingSystem.ChallengeMode"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string ChallengeMode</code><a class="anchor" href="#CarBoostingSystem.ChallengeMode" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the open challenge's mode (sequence, frequency, checksum, reverse), or empty.</p></div></div>
 <div class="member" id="CarBoostingSystem.ChallengeText"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string ChallengeText</code><a class="anchor" href="#CarBoostingSystem.ChallengeText" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: what the open challenge shows.</p></div></div>
 <div class="member" id="CarBoostingSystem.ChallengeLeft"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int ChallengeLeft</code><a class="anchor" href="#CarBoostingSystem.ChallengeLeft" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: challenges left including the open one.</p></div></div>
-<div class="member" id="CarBoostingSystem.LocalHoldsTablet"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LocalHoldsTablet</code><a class="anchor" href="#CarBoostingSystem.LocalHoldsTablet" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: whether the host says the local player has the Boosting Tablet drawn (primary fire then asks to open it).</p></div></div>
+<div class="member" id="CarBoostingSystem.LocalHoldsTablet"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LocalHoldsTablet</code><a class="anchor" href="#CarBoostingSystem.LocalHoldsTablet" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the local player has the Boosting Tablet drawn, from the host's drawn-class feed (primary fire then asks to open it). <code>TabletItem</code> is host-only, so a literal.</p></div></div>
 <div class="member" id="CarBoostingSystem.Crew"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public BoostingCrewView Crew</code><a class="anchor" href="#CarBoostingSystem.Crew" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the local player's crew page, or null before the host has sent it.</p></div></div>
 <div class="member" id="CarBoostingSystem.CrewAt"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double CrewAt</code><a class="anchor" href="#CarBoostingSystem.CrewAt" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: <code>RealTime.Now</code> when the crew page arrived, so the invitation counts down.</p></div></div>
 <div class="member" id="CarBoostingSystem.StoreItems"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;BoostingStoreItemView&gt; StoreItems</code><a class="anchor" href="#CarBoostingSystem.StoreItems" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the parts store as the host listed it.</p></div></div>

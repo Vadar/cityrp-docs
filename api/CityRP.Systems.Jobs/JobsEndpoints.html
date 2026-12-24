@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h3492a90253.js">
+<body data-root="../../" data-search="search.hf27e921579.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-method">Methods (3)</a></li>
+<li><a href="#section-method">Methods (4)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -74,10 +74,11 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">81</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">82</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Animations.Keyframes/index.html">CityRP.Core.Animations.Keyframes</a></li>
 <li><a href="../../api/CityRP.Core.Apartments/index.html">CityRP.Core.Apartments</a></li>
 <li><a href="../../api/CityRP.Core.Audio/index.html">CityRP.Core.Audio</a></li>
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
@@ -254,6 +255,7 @@
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="JobsEndpoints.RequestJobRefusals"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestJobRefusals()</code><a class="anchor" href="#JobsEndpoints.RequestJobRefusals" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host for why each job is closed to the calling player now; the host keeps them fresh for a few seconds.</p></div></div>
 <div class="member" id="JobsEndpoints.RequestLeaveAfk"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestLeaveAfk()</code><a class="anchor" href="#JobsEndpoints.RequestLeaveAfk" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to return the calling AFK player as a Citizen, after they held left click (owner 2026-12-22). Takes no argument.</p></div></div>
+<div class="member" id="JobsEndpoints.RequestLeaderAnswer"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestLeaderAnswer(int offerId, bool accept)</code><a class="anchor" href="#JobsEndpoints.RequestLeaderAnswer" aria-label="Link to this member">#</a></div><div class="member-body"><p>The <code>/makeleader</code> popup's Accept or Decline: asks the host to answer the caller's own open leadership offer that carries <code class="parameter">offerId</code>. The caller is the target by their connection; the host refuses any other offer.</p><h4>Parameters</h4><ul class="args"><li><code>offerId</code><span>The id the host sent with the popup.</span></li><li><code>accept</code><span>Whether the caller accepts.</span></li></ul></div></div>
 <div class="member" id="JobsEndpoints.RequestChangeJob"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestChangeJob(string jobKey)</code><a class="anchor" href="#JobsEndpoints.RequestChangeJob" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to change the calling player's job.</p><h4>Parameters</h4><ul class="args"><li><code>jobKey</code><span>The job key.</span></li></ul></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>

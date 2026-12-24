@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h3492a90253.js">
+<body data-root="../../" data-search="search.hf27e921579.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-field">Fields (2)</a></li>
-<li><a href="#section-const">Constants (36)</a></li>
+<li><a href="#section-const">Constants (40)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -74,10 +74,11 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">81</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">82</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Animations.Keyframes/index.html">CityRP.Core.Animations.Keyframes</a></li>
 <li><a href="../../api/CityRP.Core.Apartments/index.html">CityRP.Core.Apartments</a></li>
 <li><a href="../../api/CityRP.Core.Audio/index.html">CityRP.Core.Audio</a></li>
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
@@ -277,6 +278,10 @@
 <div class="member" id="QuestEvents.PropertyBought"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string PropertyBought</code><a class="anchor" href="#QuestEvents.PropertyBought" aria-label="Link to this member">#</a></div><div class="member-body"><p>The character bought a property and the debit settled (host event).</p></div></div>
 <div class="member" id="QuestEvents.ContrabandPlaced"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ContrabandPlaced</code><a class="anchor" href="#QuestEvents.ContrabandPlaced" aria-label="Link to this member">#</a></div><div class="member-body"><p>The character placed a money printer or drug lab inside a property they own (host event).</p></div></div>
 <div class="member" id="QuestEvents.CraftingCrafted"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string CraftingCrafted</code><a class="anchor" href="#QuestEvents.CraftingCrafted" aria-label="Link to this member">#</a></div><div class="member-body"><p>The character finished a craft and it was saved (host event).</p></div></div>
+<div class="member" id="QuestEvents.CookingCollected"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string CookingCollected</code><a class="anchor" href="#QuestEvents.CookingCollected" aria-label="Link to this member">#</a></div><div class="member-body"><p>The character collected cooked food from a stove and the food was saved to the inventory (host event).</p></div></div>
+<div class="member" id="QuestEvents.TaxiFareCollected"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string TaxiFareCollected</code><a class="anchor" href="#QuestEvents.TaxiFareCollected" aria-label="Link to this member">#</a></div><div class="member-body"><p>A chauffeur's taxi fare was paid by the passenger and the invoice closed (host event, raised on the driver).</p></div></div>
+<div class="member" id="QuestEvents.VehicleRepaired"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string VehicleRepaired</code><a class="anchor" href="#QuestEvents.VehicleRepaired" aria-label="Link to this member">#</a></div><div class="member-body"><p>A Mechanic's wrench repair ran to the end with work paid for and landed on the car (host event, raised on the Mechanic).</p></div></div>
+<div class="member" id="QuestEvents.MaintenanceFixed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string MaintenanceFixed</code><a class="anchor" href="#QuestEvents.MaintenanceFixed" aria-label="Link to this member">#</a></div><div class="member-body"><p>A Maintenance Worker finished a work order and the payout landed (host event, raised on the worker; not on a duplicate credit).</p></div></div>
 <div class="member" id="QuestEvents.ContrabandHeld"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ContrabandHeld</code><a class="anchor" href="#QuestEvents.ContrabandHeld" aria-label="Link to this member">#</a></div><div class="member-body"><p>The character bought contraband on the black market (host event).</p></div></div>
 <div class="member" id="QuestEvents.WeedIngredient"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string WeedIngredient</code><a class="anchor" href="#QuestEvents.WeedIngredient" aria-label="Link to this member">#</a></div><div class="member-body"><p>The character picked up a weed ingredient (host event).</p></div></div>
 <div class="member" id="QuestEvents.MethIngredient"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string MethIngredient</code><a class="anchor" href="#QuestEvents.MethIngredient" aria-label="Link to this member">#</a></div><div class="member-body"><p>The character added a meth ingredient (host event).</p></div></div>
