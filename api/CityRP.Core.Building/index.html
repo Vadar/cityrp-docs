@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h11d452075a.js">
+<body data-root="../../" data-search="search.h898d84a97f.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -246,7 +246,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">179 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">182 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPlayerPresence.html"><span class="type-name">IPlayerPresence</span><p>Who is online, as prop protection needs it.</p></a>
 </div>
@@ -258,6 +258,8 @@
 <a class="type-item" href="BuildPermissions.html"><span class="type-name">BuildPermissions</span><p>The ADR 0015 permissions building and property read ((redacted) section 4).</p></a>
 <a class="type-item" href="BuildWeapons.html"><span class="type-name">BuildWeapons</span><p>Weapon classes the protection rules name.</p></a>
 <a class="type-item" href="BuildZones.html"><span class="type-name">BuildZones</span><p>A map&#x27;s build zones (data/world/&lt;map&gt;/build_zones.json), for the dupe paste (coordinator 2026-12-11: with no reach or sight rule on the anchor, the anchor and every object must lie where the paster…</p></a>
+<a class="type-item" href="CallPacer.html"><span class="type-name">CallPacer</span><p>One client&#x27;s pacing of one call against a host token bucket: a bucket of its own, a little under the host&#x27;s (ClientRate).</p></a>
+<a class="type-item" href="CallPacers.html"><span class="type-name">CallPacers</span><p>One client&#x27;s pacers, one per RPC id, as the host keeps one bucket per player and id: two buttons, or two tools, that send the same RPC share one.</p></a>
 <a class="type-item" href="ContraptionSpawnerLimits.html"><span class="type-name">ContraptionSpawnerLimits</span><p>Contraption spawner numbers (CityRP2).</p></a>
 <a class="type-item" href="ContraptionSpawnerRules.html"><span class="type-name">ContraptionSpawnerRules</span><p>The contraption spawner&#x27;s rules ((redacted) rule 13 and DP-6; CityRP2 gmod_contr_spawner): a small dupe kept in a placed spawner and pasted again each time its owner works it, no faster…</p></a>
 <a class="type-item" href="ContraptionSpawnerTimer.html"><span class="type-name">ContraptionSpawnerTimer</span><p>One spawner&#x27;s spawn pacing (CityRP2): a spawn, then none until the delay has passed.</p></a>
@@ -338,6 +340,7 @@
 <a class="type-item" href="ToolNames.html"><span class="type-name">ToolNames</span><p>Tool names.</p></a>
 <a class="type-item" href="ToolPolicy.html"><span class="type-name">ToolPolicy</span><p>CityRP2 GM:CanTool (CityRP2) as a ToolCarveOut: register Decide on ToolCarveOuts so an abstain leaves prop protection the final say.</p></a>
 <a class="type-item" href="ToolPolicySettings.html"><span class="type-name">ToolPolicySettings</span><p>Tool policy data, with CityRP2&#x27;s defaults.</p></a>
+<a class="type-item" href="ToolPrefabRules.html"><span class="type-name">ToolPrefabRules</span><p>What the host accepts from a tool that places an entity from a prefab (button, thruster, emitter, hoverball, balloon).</p></a>
 <a class="type-item" href="ToolRequest.html"><span class="type-name">ToolRequest</span><p>A toolgun use, with what the trace found.</p></a>
 <a class="type-item" href="ToolSearchRules.html"><span class="type-name">ToolSearchRules</span><p>The tool menu&#x27;s search box and favourites.</p></a>
 <a class="type-item" href="ToolSpawnKinds.html"><span class="type-name">ToolSpawnKinds</span><p>What a tool mode spawns, as the adapter names it.</p></a>

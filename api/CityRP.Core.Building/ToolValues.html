@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h11d452075a.js">
+<body data-root="../../" data-search="search.h898d84a97f.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (1)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
+<li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -247,6 +248,12 @@
 <p class="declared">Declared in <code>game/Code/Core/Building/ToolValues.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="ToolValues.Bound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float Bound(float value, float min, float max, float fallback)</code><a class="anchor" href="#ToolValues.Bound" aria-label="Link to this member">#</a></div><div class="member-body"><p>A value clamped to its declared range; a value that is not finite is the property's default.</p><h4>Parameters</h4><ul class="args"><li><code>value</code><span>The value the client set or sent.</span></li><li><code>min</code><span>The range's low end.</span></li><li><code>max</code><span>The range's high end.</span></li><li><code>fallback</code><span>The property's default, used for NaN and infinity.</span></li></ul><h4>Returns</h4><p>The bounded value.</p></div></div>
+<div class="member" id="ToolValues.Angle"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float Angle(float degrees)</code><a class="anchor" href="#ToolValues.Angle" aria-label="Link to this member">#</a></div><div class="member-body"><p>An angle in degrees that came with a call (a decal's rotation, a rotated weld's angle): within a turn either way. An angle that is not finite, or is too large to wrap, is zero.</p><h4>Parameters</h4><ul class="args"><li><code>degrees</code><span>The angle the client sent.</span></li></ul><h4>Returns</h4><p>The angle the host uses, from -360 to 360.</p></div></div>
+<div class="member" id="ToolValues.Configured"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float Configured(float value, bool ranged, float min, float max, float current)</code><a class="anchor" href="#ToolValues.Configured" aria-label="Link to this member">#</a></div><div class="member-body"><p>A placed entity's setting as the host stores it (security audit full M-toolconfig-1): the settings arrive as the client's JSON. A value that is not finite keeps what the entity had (0 when that is not finite either); a setting with a declared range is clamped to it; one without is clamped to <a href="#ToolValues.UnrangedLimit"><code>UnrangedLimit</code></a> either side of zero. A range that is not finite, or whose ends are the wrong way round, counts as none.</p><h4>Parameters</h4><ul class="args"><li><code>value</code><span>The value in the client's configuration.</span></li><li><code>ranged</code><span>Whether the property declares a range.</span></li><li><code>min</code><span>The range's low end.</span></li><li><code>max</code><span>The range's high end.</span></li><li><code>current</code><span>The entity's value before the configuration.</span></li></ul><h4>Returns</h4><p>The value to store; always finite.</p></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="ToolValues.MaxWrappedAngle"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float MaxWrappedAngle</code><a class="anchor" href="#ToolValues.MaxWrappedAngle" aria-label="Link to this member">#</a></div><div class="member-body"><p>The largest angle, in degrees either side of zero, that is still wrapped into a turn; a larger one has lost its fraction and is treated as none.</p></div></div>
+<div class="member" id="ToolValues.UnrangedLimit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float UnrangedLimit</code><a class="anchor" href="#ToolValues.UnrangedLimit" aria-label="Link to this member">#</a></div><div class="member-body"><p>The widest value a setting with no declared range may take, either side of zero.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>
