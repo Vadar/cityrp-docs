@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h25360cb3dd.js">
+<body data-root="../../" data-search="search.ha63b6678a1.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (9)</a></li>
+<li><a href="#section-property">Properties (10)</a></li>
 <li><a href="#section-method">Methods (8)</a></li>
 <li><a href="#section-const">Constants (7)</a></li>
 </ul></details>
@@ -258,6 +258,7 @@
 <div class="member" id="CommunicationSystem.HearFrom"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyCollection&lt;Guid&gt; HearFrom</code><a class="anchor" href="#CommunicationSystem.HearFrom" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the connections whose voice this client may play.</p></div></div>
 <div class="member" id="CommunicationSystem.OwnOutput"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public RadioChannel OwnOutput</code><a class="anchor" href="#CommunicationSystem.OwnOutput" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: this client's own radio output (<code>/voice</code>) as the host last sent it; team until then.</p></div></div>
 <div class="member" id="CommunicationSystem.OwnInput"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public RadioInput OwnInput</code><a class="anchor" href="#CommunicationSystem.OwnInput" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: this client's own radio input (<code>/listen</code>) as the host last sent it; all until then.</p></div></div>
+<div class="member" id="CommunicationSystem.OwnVolume"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public VoiceVolumeSlider OwnVolume</code><a class="anchor" href="#CommunicationSystem.OwnVolume" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: this client's own voice volume slider (<code>/volume</code>), holding the level the host last sent; the default until then. CityRP2 reads the networked <code>GetVoiceScale</code> (CityRP2); here only the owner is told their own level.</p></div></div>
 <div class="member" id="CommunicationSystem.OwnMegaphone"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool OwnMegaphone</code><a class="anchor" href="#CommunicationSystem.OwnMegaphone" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: whether the host says this client's own megaphone is on (the HUD icon).</p></div></div>
 <div class="member" id="CommunicationSystem.StatusLines"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public IReadOnlyDictionary&lt;Guid, StatusLine&gt; StatusLines</code><a class="anchor" href="#CommunicationSystem.StatusLines" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: each player's overhead status, keyed by their connection.</p></div></div>
 <div class="member" id="CommunicationSystem.StatusVersion"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public int StatusVersion</code><a class="anchor" href="#CommunicationSystem.StatusVersion" aria-label="Link to this member">#</a></div><div class="member-body"><p>Changes when a player's line is added or dropped, for the overlay's build hash.</p></div></div>

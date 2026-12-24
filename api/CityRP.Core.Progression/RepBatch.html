@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h25360cb3dd.js">
+<body data-root="../../" data-search="search.ha63b6678a1.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (1)</a></li>
-<li><a href="#section-const">Constants (1)</a></li>
+<li><a href="#section-method">Methods (5)</a></li>
+<li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -247,10 +247,15 @@
 <p>The checks on how many players one give may reach (CityRP2).</p>
 <p class="declared">Declared in <code>game/Code/Core/Progression/RepAnnouncement.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="RepBatch.JoinTargets"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (string Typed, int Consumed) JoinTargets(IReadOnlyList&lt;string&gt; words)</code><a class="anchor" href="#RepBatch.JoinTargets" aria-label="Link to this member">#</a></div><div class="member-body"><p>Takes the players off the front of a give's words. A comma on either side of a space carries the list on, so "23, 14", "23 ,14" and "23 , 14" all name two players (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>words</code><span>The command's words.</span></li></ul><h4>Returns</h4><p>What was typed for the players (null for none) and how many words it used.</p></div></div>
+<div class="member" id="RepBatch.SplitTargets"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;string&gt; SplitTargets(string typed)</code><a class="anchor" href="#RepBatch.SplitTargets" aria-label="Link to this member">#</a></div><div class="member-body"><p>Splits what was typed for the players on commas: trimmed, non-empty, at most <a href="#RepBatch.MaximumTokens"><code>MaximumTokens</code></a> (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>typed</code><span>What was typed.</span></li></ul><h4>Returns</h4><p>The names.</p></div></div>
+<div class="member" id="RepBatch.IsExact"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsExact(string token, string playerId, string steamId, string name)</code><a class="anchor" href="#RepBatch.IsExact" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a typed name names a player outright: by id, SteamID or their whole name, any case; a number only by id (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>token</code><span>What was typed.</span></li><li><code>playerId</code><span>The player's id on this server.</span></li><li><code>steamId</code><span>Their SteamID64.</span></li><li><code>name</code><span>Their name.</span></li></ul><h4>Returns</h4><p>False for part of a name.</p></div></div>
+<div class="member" id="RepBatch.InexactRefusal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string InexactRefusal(string token, string name, string playerId)</code><a class="anchor" href="#RepBatch.InexactRefusal" aria-label="Link to this member">#</a></div><div class="member-body"><p>The answer to a give that names a player by part of a name. CityRP2 holds such a REP in its menu for one click to confirm, since a part-typed name can land on the wrong player (CityRP2); the port has no REP menu, so it gives nothing and says who was matched.</p><h4>Parameters</h4><ul class="args"><li><code>token</code><span>What was typed.</span></li><li><code>name</code><span>The matched player's name.</span></li><li><code>playerId</code><span>Their id on this server.</span></li></ul><h4>Returns</h4><p>The line.</p></div></div>
 <div class="member" id="RepBatch.Refusal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Refusal(int count, bool includesGiver, bool giverMayTargetSelf)</code><a class="anchor" href="#RepBatch.Refusal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Why a batch is refused as a whole, or null. One refused player stops the lot, so a batch is never given in part.</p><h4>Parameters</h4><ul class="args"><li><code>count</code><span>How many players are named.</span></li><li><code>includesGiver</code><span>Whether the giver is among them.</span></li><li><code>giverMayTargetSelf</code><span>Whether the giver may give themself a REP (CityRP2).</span></li></ul><h4>Returns</h4><p>The refusal text, or null.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="RepBatch.Maximum"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int Maximum</code><a class="anchor" href="#RepBatch.Maximum" aria-label="Link to this member">#</a></div><div class="member-body"><p>The most players one give may reach.</p></div></div>
+<div class="member" id="RepBatch.MaximumTokens"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaximumTokens</code><a class="anchor" href="#RepBatch.MaximumTokens" aria-label="Link to this member">#</a></div><div class="member-body"><p>The most typed names one give reads, so a long list does a bounded number of lookups (CityRP2).</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>

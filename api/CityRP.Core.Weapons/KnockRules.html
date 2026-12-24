@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h25360cb3dd.js">
+<body data-root="../../" data-search="search.ha63b6678a1.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (1)</a></li>
-<li><a href="#section-const">Constants (4)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
+<li><a href="#section-const">Constants (5)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -248,10 +248,13 @@
 <p class="declared">Declared in <code>game/Code/Core/Weapons/KnockRules.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="KnockRules.Resolve"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static KnockResult Resolve(KnockInput input)</code><a class="anchor" href="#KnockRules.Resolve" aria-label="Link to this member">#</a></div><div class="member-body"><p>Resolves one secondary fire.</p><h4>Parameters</h4><ul class="args"><li><code>input</code><span>The facts.</span></li></ul><h4>Returns</h4><p>The outcome.</p></div></div>
+<div class="member" id="KnockRules.PressTarget"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static KnockTarget? PressTarget(bool runHeld, bool aimsDoor, bool aimsCar)</code><a class="anchor" href="#KnockRules.PressTarget" aria-label="Link to this member">#</a></div><div class="member-body"><p>Which knock a secondary press of the hands asks the host for (CityRP2): a door or a car under the crosshair, and none with Run held, which is the unlock. Anything else is the pick-up, never a knock.</p><h4>Parameters</h4><ul class="args"><li><code>runHeld</code><span>Run is held.</span></li><li><code>aimsDoor</code><span>A door is aimed at.</span></li><li><code>aimsCar</code><span>A car is aimed at.</span></li></ul><h4>Returns</h4><p>The target to knock on, or null to send nothing.</p></div></div>
+<div class="member" id="KnockRules.MayPress"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool MayPress(string activeClass, bool seated)</code><a class="anchor" href="#KnockRules.MayPress" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the host takes a knock from this player: the knock is the hands' own secondary (CityRP2), so another weapon in hand does not knock, and a seated player does not either. No active class at all (no weapons module) counts as the hands.</p><h4>Parameters</h4><ul class="args"><li><code>activeClass</code><span>The weapon class the host holds as the player's active one.</span></li><li><code>seated</code><span>The player sits in a seat or drives.</span></li></ul><h4>Returns</h4><p>True when the press may go on to <a href="#KnockRules.Resolve"><code>Resolve</code></a>.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="KnockRules.Reach"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double Reach</code><a class="anchor" href="#KnockRules.Reach" aria-label="Link to this member">#</a></div><div class="member-body"><p>Reach in units (CityRP2).</p></div></div>
 <div class="member" id="KnockRules.Refire"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double Refire</code><a class="anchor" href="#KnockRules.Refire" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between knocks (CityRP2).</p></div></div>
+<div class="member" id="KnockRules.ClientPace"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ClientPace</code><a class="anchor" href="#KnockRules.ClientPace" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds the client leaves between its own knock presses: a little over <a href="#KnockRules.Refire"><code>Refire</code></a>, so a press that arrives early over a jittery link is rare.</p></div></div>
 <div class="member" id="KnockRules.SuperKeysRefire"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double SuperKeysRefire</code><a class="anchor" href="#KnockRules.SuperKeysRefire" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between knocks with the staff super keys.</p></div></div>
 <div class="member" id="KnockRules.Sound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Sound</code><a class="anchor" href="#KnockRules.Sound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The knock sound.</p></div></div>
 </section>

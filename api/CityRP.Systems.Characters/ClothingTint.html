@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h25360cb3dd.js">
+<body data-root="../../" data-search="search.ha63b6678a1.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -243,7 +243,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Characters</a></div>
 <div class="page-header"><h1>ClothingTint</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class ClothingTint : Component</code></pre></div>
-<p>Tints a player's recoloured clothing items (clothing groups, the owner 2026-12-19: one colour per CityRP2 look) and worn accessories' native pieces (native-map <code>tint</code>, ticket D-model-tint). The host works the tints out from item data and the items the player holds (core <a href="../CityRP.Core.Clothing/ItemOnlyClothing.html#ItemOnlyClothing.Colours"><code>Colours</code></a>, <code>NativeClothingMap.TintOf</code>) and sets <a href="#ClothingTint.Packed"><code>Packed</code></a>; every peer unpacks it with limits and tints the clothing renderers whose model is the piece's (<code>Tint</code>, as the staff look tint does). A client never sets a tint.</p>
+<p>Tints a player's recoloured clothing items (clothing groups, the owner 2026-12-19: one colour per CityRP2 look) and worn accessories' native pieces (native-map <code>tint</code>, ticket D-model-tint). The host works the tints out from item data and the items the player holds (core <a href="../CityRP.Core.Clothing/ItemOnlyClothing.html#ItemOnlyClothing.Colours"><code>Colours</code></a>, <code>NativeClothingMap.TintOf</code>) and sets <a href="#ClothingTint.Packed"><code>Packed</code></a>; every peer unpacks it with limits and tints the clothing renderers whose model is the piece's (<code>Tint</code>, as the staff look tint does). A client never sets a tint. A retextured piece (core <a href="../CityRP.Core.Clothing/ClothingRetexture.html"><code>ClothingRetexture</code></a>: an own .clothing on an engine mesh, ticket xmas-scarves-3) is drawn with its material on every peer from the dresser's own synced entries, so it needs no packed field.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Characters/ClothingTint.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="ClothingTint.Packed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Packed</code><a class="anchor" href="#ClothingTint.Packed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Piece tints, <code>piece=#rrggbb;...</code> (<a href="../CityRP.Core.Clothing/ClothingColours.html"><code>ClothingColours</code></a>), set by the host; empty tints nothing.</p></div></div>

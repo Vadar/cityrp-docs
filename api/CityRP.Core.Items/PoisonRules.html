@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h25360cb3dd.js">
+<body data-root="../../" data-search="search.ha63b6678a1.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (4)</a></li>
+<li><a href="#section-method">Methods (5)</a></li>
 <li><a href="#section-const">Constants (3)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -247,6 +247,7 @@
 <p>The poison vial (CityRP2) and poisoned food (CityRP2).</p>
 <p class="declared">Declared in <code>game/Code/Core/Items/DrugEffects.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="PoisonRules.TintStage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int TintStage(double elapsed)</code><a class="anchor" href="#PoisonRules.TintStage" aria-label="Link to this member">#</a></div><div class="member-body"><p>The shade of the poison flash <code class="parameter">elapsed</code> seconds after dosing (CityRP2): 1 the strong green for the first second, 2 the pale green for the next, 0 none.</p><h4>Parameters</h4><ul class="args"><li><code>elapsed</code><span>Seconds since the food was poisoned.</span></li></ul><h4>Returns</h4><p>The stage; 0 for a negative or non-finite time.</p></div></div>
 <div class="member" id="PoisonRules.CanPoison"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool CanPoison(PlacedFoodState food)</code><a class="anchor" href="#PoisonRules.CanPoison" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the vial works on this target. CityRP2 refuses silently (item kept, no message) on rotten food or a non-food aim (CityRP2); already poisoned food is accepted again.</p><h4>Parameters</h4><ul class="args"><li><code>food</code><span>The aimed placed food, or null when the aim is anything else.</span></li></ul><h4>Returns</h4><p>True when the vial is spent.</p></div></div>
 <div class="member" id="PoisonRules.Apply"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static void Apply(PlacedFoodState food)</code><a class="anchor" href="#PoisonRules.Apply" aria-label="Link to this member">#</a></div><div class="member-body"><p>Poisons the food (the caller has checked <a href="#PoisonRules.CanPoison"><code>CanPoison</code></a>).</p><h4>Parameters</h4><ul class="args"><li><code>food</code><span>The food.</span></li></ul></div></div>
 <div class="member" id="PoisonRules.OnEaten"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static PoisonPlan OnEaten(PlacedFoodState food, double now, bool ownerOnline)</code><a class="anchor" href="#PoisonRules.OnEaten" aria-label="Link to this member">#</a></div><div class="member-body"><p>What eating the food does; null when it is clean. No warning is shown to the eater.</p><h4>Parameters</h4><ul class="args"><li><code>food</code><span>The food eaten.</span></li><li><code>now</code><span>Game seconds.</span></li><li><code>ownerOnline</code><span>The food's owner is still on the server (else the world is credited).</span></li></ul><h4>Returns</h4><p>The plan, or null.</p></div></div>

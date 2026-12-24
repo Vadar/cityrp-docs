@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h25360cb3dd.js">
+<body data-root="../../" data-search="search.ha63b6678a1.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -245,7 +245,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Property</h1><p class="page-meta">53 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Property</h1><p class="page-meta">56 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IOnlinePeople.html"><span class="type-name">IOnlinePeople</span><p>Looks up an online player; null when they are not connected.</p></a>
 <a class="type-item" href="IPropertyFileStore.html"><span class="type-name">IPropertyFileStore</span><p>Reads and writes this map&#x27;s property files (data folder copy and the committed seed).</p></a>
@@ -264,9 +264,11 @@
 <a class="type-item" href="KeypadBypassCooldown.html"><span class="type-name">KeypadBypassCooldown</span><p>Spaces out bypass grants on each keypad so a player whose flags let them in cannot pulse its Granted output, or a reader&#x27;s grant, faster than a result shows (review low 2).</p></a>
 <a class="type-item" href="KeypadConfig.html"><span class="type-name">KeypadConfig</span><p>A keypad&#x27;s configuration.</p></a>
 <a class="type-item" href="KeypadOutcome.html"><span class="type-name">KeypadOutcome</span><p>One outcome group of a keypad: which output it fires and how (CityRP2).</p></a>
+<a class="type-item" href="KeypadPulsePlayer.html"><span class="type-name">KeypadPulsePlayer</span><p>Plays keypad output schedules over time on the host (CityRP2).</p></a>
 <a class="type-item" href="KeypadResult.html"><span class="type-name">KeypadResult</span><p>A press&#x27;s answer.</p></a>
 <a class="type-item" href="KeypadService.html"><span class="type-name">KeypadService</span><p>In-house keypads keyed by a stable id, validated on the host only (K1-K6).</p></a>
 <a class="type-item" href="KeypadSettings.html"><span class="type-name">KeypadSettings</span><p>Keypad tunables.</p></a>
+<a class="type-item" href="KeypadTimingRules.html"><span class="type-name">KeypadTimingRules</span><p>What an owner may set for a keypad&#x27;s granted and denied output (CityRP2): how long the output holds, the wait…</p></a>
 <a class="type-item" href="MtlDoors.html"><span class="type-name">MtlDoors</span><p>!mtldoors (CityRP2): close the MTL company&#x27;s doors, then tell the caller.</p></a>
 <a class="type-item" href="PropertyCatalog.html"><span class="type-name">PropertyCatalog</span><p>This map&#x27;s property definitions.</p></a>
 <a class="type-item" href="PropertyEditContext.html"><span class="type-name">PropertyEditContext</span><p>Who owns properties and whether the caller may force an edit past them; the host fills it from the doors system.</p></a>
@@ -297,6 +299,7 @@
 <a class="type-item" href="DoorCardKeys.html"><span class="type-name">DoorCardKeys</span><p>The viewer&#x27;s live binds a door card names.</p></a>
 <a class="type-item" href="DoorCardState.html"><span class="type-name">DoorCardState</span><p>What a viewer can see of a door, all of it public (synced from the host) or the viewer&#x27;s own.</p></a>
 <a class="type-item" href="KeypadPulse.html"><span class="type-name">KeypadPulse</span><p>One output change, in seconds after the submit.</p></a>
+<a class="type-item" href="KeypadPulseDue.html"><span class="type-name">KeypadPulseDue</span><p>One output change that is due.</p></a>
 <a class="type-item" href="PropertyAim.html"><span class="type-name">PropertyAim</span><p>What the host&#x27;s eye trace found for a !property subcommand (CityRP2).</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
