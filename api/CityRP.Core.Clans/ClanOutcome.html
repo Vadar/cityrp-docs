@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h005f5551dd.js">
+<body data-root="../../" data-search="search.h315dfae4e6.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (5)</a></li>
+<li><a href="#section-property">Properties (9)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -251,6 +251,10 @@
 <div class="member" id="ClanOutcome.DeleteCode"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int DeleteCode</code><a class="anchor" href="#ClanOutcome.DeleteCode" aria-label="Link to this member">#</a></div><div class="member-body"><p>The delete code issued, or 0.</p></div></div>
 <div class="member" id="ClanOutcome.Moves"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;Contracts.ItemMove&gt; Moves</code><a class="anchor" href="#ClanOutcome.Moves" aria-label="Link to this member">#</a></div><div class="member-body"><p>The caller's inventory moves of a stash write (empty otherwise), for the host to apply.</p></div></div>
 <div class="member" id="ClanOutcome.PayeeId"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string PayeeId</code><a class="anchor" href="#ClanOutcome.PayeeId" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whose inventory <a href="#ClanOutcome.Moves"><code>Moves</code></a> belong to when it is not the caller's: the Leader paid by a delete; null otherwise.</p></div></div>
+<div class="member" id="ClanOutcome.BankTaken"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long BankTaken</code><a class="anchor" href="#ClanOutcome.BankTaken" aria-label="Link to this member">#</a></div><div class="member-body"><p>What the caller deposited into the clan bank in this request (the ledger debited them for it); 0 otherwise.</p></div></div>
+<div class="member" id="ClanOutcome.BankPaid"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long BankPaid</code><a class="anchor" href="#ClanOutcome.BankPaid" aria-label="Link to this member">#</a></div><div class="member-body"><p>What the clan bank paid in this request: a withdrawal's amount to the caller, or a deleted clan's balance to <a href="#ClanOutcome.PayeeId"><code>PayeeId</code></a>; 0 when the bank paid nobody (holdings removed by staff included). The bank was debited for it in the same ledger operation.</p></div></div>
+<div class="member" id="ClanOutcome.Refunded"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long Refunded</code><a class="anchor" href="#ClanOutcome.Refunded" aria-label="Link to this member">#</a></div><div class="member-body"><p>The most this request refunded the caller with no other account debited: an undo's fee, a delete's refund; 0 otherwise.</p></div></div>
+<div class="member" id="ClanOutcome.Charged"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long Charged</code><a class="anchor" href="#ClanOutcome.Charged" aria-label="Link to this member">#</a></div><div class="member-body"><p>What this request charged the caller that a later request may refund: the founding fee; 0 otherwise.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>

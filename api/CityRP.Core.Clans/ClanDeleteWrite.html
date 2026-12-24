@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h005f5551dd.js">
+<body data-root="../../" data-search="search.h315dfae4e6.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (4)</a></li>
+<li><a href="#section-property">Properties (6)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -249,6 +249,8 @@
 <div class="member" id="ClanDeleteWrite.PaidMoney"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long PaidMoney</code><a class="anchor" href="#ClanDeleteWrite.PaidMoney" aria-label="Link to this member">#</a></div><div class="member-body"><p>What the bank paid the Leader, or removed.</p></div></div>
 <div class="member" id="ClanDeleteWrite.LeaderId"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string LeaderId</code><a class="anchor" href="#ClanDeleteWrite.LeaderId" aria-label="Link to this member">#</a></div><div class="member-body"><p>The Leader paid, or null when nothing was paid to anyone.</p></div></div>
 <div class="member" id="ClanDeleteWrite.LeaderCharacterId"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long LeaderCharacterId</code><a class="anchor" href="#ClanDeleteWrite.LeaderCharacterId" aria-label="Link to this member">#</a></div><div class="member-body"><p>The Leader's character paid; 0 when not known.</p></div></div>
+<div class="member" id="ClanDeleteWrite.RefundAmount"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long RefundAmount</code><a class="anchor" href="#ClanDeleteWrite.RefundAmount" aria-label="Link to this member">#</a></div><div class="member-body"><p>What the refund's ledger entry paid (the backend caps a delete's refund at the fee the clan was founded for), or 0.</p></div></div>
+<div class="member" id="ClanDeleteWrite.Duplicate"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Duplicate</code><a class="anchor" href="#ClanDeleteWrite.Duplicate" aria-label="Link to this member">#</a></div><div class="member-body"><p>The store's stored answer to an earlier request under the same key: it moved nothing now.</p></div></div>
 <div class="member" id="ClanDeleteWrite.LeaderMoves"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;Contracts.ItemMove&gt; LeaderMoves</code><a class="anchor" href="#ClanDeleteWrite.LeaderMoves" aria-label="Link to this member">#</a></div><div class="member-body"><p>The Leader's inventory moves of the stash payout; empty otherwise.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
