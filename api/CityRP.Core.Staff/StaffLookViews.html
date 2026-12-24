@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h821348d48f.js">
+<body data-root="../../" data-search="search.h02bac59e20.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (6)</a></li>
+<li><a href="#section-property">Properties (1)</a></li>
+<li><a href="#section-method">Methods (7)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -73,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -130,6 +131,7 @@
 <li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
 <li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
 <li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Network/index.html">CityRP.Core.Network</a></li>
 <li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
 <li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
 <li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
@@ -245,6 +247,9 @@
 <div class="sig"><pre><code>public sealed class StaffLookViews</code></pre></div>
 <p>The host's own record of who is phased (<code>!phase</code>) and who is in stealth (<code>!stealth</code>), and the per-viewer views built from it. The flags are never broadcast: CityRP2 networked them to everyone as NSVars (CityRP2) and dropped stealthed rows on the client (CityRP2); here the host leaves a stealthed player's row and every other player's flags out of a non-staff viewer's view. Host only in use; holds no engine type.</p>
 <p class="declared">Declared in <code>game/Code/Core/Staff/StaffLookViews.cs</code></p>
+<section class="members"><h2 id="section-property">Properties</h2>
+<div class="member" id="StaffLookViews.Version"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int Version</code><a class="anchor" href="#StaffLookViews.Version" aria-label="Link to this member">#</a></div><div class="member-body"><p>Rises whenever a phase or stealth flag really changes, so the host can skip a rebuild while it and the roster hold still.</p></div></div>
+</section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="StaffLookViews.SetPhased"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void SetPhased(string id, bool on)</code><a class="anchor" href="#StaffLookViews.SetPhased" aria-label="Link to this member">#</a></div><div class="member-body"><p>Sets or clears a player's phase.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The player id.</span></li><li><code>on</code><span>Phased.</span></li></ul></div></div>
 <div class="member" id="StaffLookViews.SetStealth"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void SetStealth(string id, bool on)</code><a class="anchor" href="#StaffLookViews.SetStealth" aria-label="Link to this member">#</a></div><div class="member-body"><p>Sets or clears a player's stealth.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The player id.</span></li><li><code>on</code><span>In stealth.</span></li></ul></div></div>
@@ -252,6 +257,7 @@
 <div class="member" id="StaffLookViews.IsStealthed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool IsStealthed(string id)</code><a class="anchor" href="#StaffLookViews.IsStealthed" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a player is in stealth.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The player id.</span></li></ul></div></div>
 <div class="member" id="StaffLookViews.Forget"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void Forget(string id)</code><a class="anchor" href="#StaffLookViews.Forget" aria-label="Link to this member">#</a></div><div class="member-body"><p>Drops a player who left.</p><h4>Parameters</h4><ul class="args"><li><code>id</code><span>The player id.</span></li></ul></div></div>
 <div class="member" id="StaffLookViews.ViewFor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public StaffLookView ViewFor(StaffLookViewer viewer, IEnumerable&lt;string&gt; present)</code><a class="anchor" href="#StaffLookViews.ViewFor" aria-label="Link to this member">#</a></div><div class="member-body"><p>Builds one viewer's view over the players present: the scoreboard lists a stealthed player only to staff and to themselves (<a href="StaffLookRules.html#StaffLookRules.ListsOnScoreboard"><code>ListsOnScoreboard</code></a>); staff are told every present phased and stealthed player, anyone else only themselves, and a viewer who is not staff is told which other phased bodies not to draw.</p><h4>Parameters</h4><ul class="args"><li><code>viewer</code><span>The viewer.</span></li><li><code>present</code><span>The player ids present, in the order rows are sent.</span></li></ul></div></div>
+<div class="member" id="StaffLookViews.ViewsFor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;StaffLookView&gt; ViewsFor(IReadOnlyList&lt;StaffLookViewer&gt; viewers, IReadOnlyList&lt;string&gt; present, List&lt;StaffLookView&gt; into)</code><a class="anchor" href="#StaffLookViews.ViewsFor" aria-label="Link to this member">#</a></div><div class="member-body"><p>Builds every viewer's view at once. A staff viewer, and a non-staff viewer with no flag of their own, each get one shared view object (their own id adds nothing to either); a flagged non-staff viewer goes through <a href="#StaffLookViews.ViewFor"><code>ViewFor</code></a>. Each view equals what <a href="#StaffLookViews.ViewFor"><code>ViewFor</code></a> gives that viewer.</p><h4>Parameters</h4><ul class="args"><li><code>viewers</code><span>The viewers, in the order the views are returned.</span></li><li><code>present</code><span>The player ids present, in the order rows are sent.</span></li><li><code>into</code><span>The list to fill, cleared first; returned.</span></li></ul></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>
