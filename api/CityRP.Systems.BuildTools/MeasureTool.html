@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MeasureTool · CityRP Documentation</title>
-<meta name="description" content="CityRP2&#x27;s measuring tools, CityRP2 and CityRP2, in one client-only tool: nothing goes to the host (CityRP2 allowed…">
+<meta name="description" content="CityRP2&#x27;s measuring tools, CityRP2 and CityRP2, in one client-only tool: no point or measure goes to the host…">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h16af89c63c.js">
+<body data-root="../../" data-search="search.h4ee37cc627.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,9 +20,9 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (5)</a></li>
+<li><a href="#section-property">Properties (9)</a></li>
 <li><a href="#section-method">Methods (2)</a></li>
-<li><a href="#section-const">Constants (3)</a></li>
+<li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -245,22 +245,24 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.BuildTools</a></div>
 <div class="page-header"><h1>MeasureTool</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class MeasureTool : ToolMode</code></pre></div>
-<p>CityRP2's measuring tools, <code>CityRP2</code> and <code>CityRP2</code>, in one client-only tool: nothing goes to the host (CityRP2). The readout is in metres, engine units and feet, with one engine unit an inch [U] (CityRP2).</p>
+<p>CityRP2's measuring tools, <code>CityRP2</code> and <code>CityRP2</code>, in one client-only tool: no point or measure goes to the host (CityRP2); only the tool gun's own beam effect is broadcast, as for every tool. Modes, units, rounding, map scale and the lines are g-rule's, held in <a href="../CityRP.Core.Building/MeasureRules.html"><code>MeasureRules</code></a>; one engine unit is an inch [U] (S&amp;Box's convention and g-rule's player scale). Left click sets point 1, right click point 2, reload clears (CityRP2).</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/BuildTools/MeasureTool.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
-<div class="member" id="MeasureTool.Mode"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public MeasureMode Mode</code><a class="anchor" href="#MeasureTool.Mode" aria-label="Link to this member">#</a></div><div class="member-body"><p>How clicks measure.</p></div></div>
-<div class="member" id="MeasureTool.Decimals"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int Decimals</code><a class="anchor" href="#MeasureTool.Decimals" aria-label="Link to this member">#</a></div><div class="member-body"><p>Decimal places in the readout (g-rule <code>roundcount</code>).</p></div></div>
+<div class="member" id="MeasureTool.Mode"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public MeasureMode Mode</code><a class="anchor" href="#MeasureTool.Mode" aria-label="Link to this member">#</a></div><div class="member-body"><p>How clicks measure (g-rule <code>mode</code>).</p></div></div>
+<div class="member" id="MeasureTool.Unit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public MeasureUnitChoice Unit</code><a class="anchor" href="#MeasureTool.Unit" aria-label="Link to this member">#</a></div><div class="member-body"><p>The unit of the readout (g-rule <code>unit</code>).</p></div></div>
+<div class="member" id="MeasureTool.Decimals"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int Decimals</code><a class="anchor" href="#MeasureTool.Decimals" aria-label="Link to this member">#</a></div><div class="member-body"><p>Decimal places in the readout (g-rule <code>roundcount</code>, 0 to 11).</p></div></div>
+<div class="member" id="MeasureTool.MapScale"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool MapScale</code><a class="anchor" href="#MeasureTool.MapScale" aria-label="Link to this member">#</a></div><div class="member-body"><p>One unit is 0.75 inch, never for Hammer units (g-rule <code>mapscale</code>).</p></div></div>
+<div class="member" id="MeasureTool.FullName"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool FullName</code><a class="anchor" href="#MeasureTool.FullName" aria-label="Link to this member">#</a></div><div class="member-body"><p>The unit's long name after the number (g-rule <code>longname</code>).</p></div></div>
+<div class="member" id="MeasureTool.AttachToProps"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool AttachToProps</code><a class="anchor" href="#MeasureTool.AttachToProps" aria-label="Link to this member">#</a></div><div class="member-body"><p>A point set on a prop moves with it (g-rule <code>posparent</code>; Basic and Snap modes).</p></div></div>
 <div class="member" id="MeasureTool.Description"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public override string Description</code><a class="anchor" href="#MeasureTool.Description" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
 <div class="member" id="MeasureTool.TraceIgnoreTags"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public override IEnumerable&lt;string&gt; TraceIgnoreTags</code><a class="anchor" href="#MeasureTool.TraceIgnoreTags" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
 <div class="member" id="MeasureTool.Status"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public override ToolStatus? Status</code><a class="anchor" href="#MeasureTool.Status" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
-<div class="member" id="MeasureTool.Format"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Format(float units)</code><a class="anchor" href="#MeasureTool.Format" aria-label="Link to this member">#</a></div><div class="member-body"><p>A distance in every unit the readout shows.</p><h4>Parameters</h4><ul class="args"><li><code>units</code><span>Engine units.</span></li></ul><h4>Returns</h4><p>The text.</p></div></div>
+<div class="member" id="MeasureTool.Format"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Format(float units)</code><a class="anchor" href="#MeasureTool.Format" aria-label="Link to this member">#</a></div><div class="member-body"><p>A distance as the readout shows it.</p><h4>Parameters</h4><ul class="args"><li><code>units</code><span>Engine units.</span></li></ul><h4>Returns</h4><p>The text.</p></div></div>
 <div class="member" id="MeasureTool.OnControl"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public override void OnControl()</code><a class="anchor" href="#MeasureTool.OnControl" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
-<div class="member" id="MeasureTool.MetresPerUnit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float MetresPerUnit</code><a class="anchor" href="#MeasureTool.MetresPerUnit" aria-label="Link to this member">#</a></div><div class="member-body"><p>Metres per engine unit (one inch).</p></div></div>
-<div class="member" id="MeasureTool.AcrossLength"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float AcrossLength</code><a class="anchor" href="#MeasureTool.AcrossLength" aria-label="Link to this member">#</a></div><div class="member-body"><p>The longest straight-out trace in <a href="MeasureMode.html#MeasureMode.Across"><code>Across</code></a>.</p></div></div>
 <div class="member" id="MeasureTool.MaxPathPoints"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxPathPoints</code><a class="anchor" href="#MeasureTool.MaxPathPoints" aria-label="Link to this member">#</a></div><div class="member-body"><p>Points kept in <a href="MeasureMode.html#MeasureMode.Path"><code>Path</code></a>.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>

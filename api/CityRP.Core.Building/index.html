@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h16af89c63c.js">
+<body data-root="../../" data-search="search.h4ee37cc627.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -246,13 +246,15 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">185 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">196 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPlayerPresence.html"><span class="type-name">IPlayerPresence</span><p>Who is online, as prop protection needs it.</p></a>
 </div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="AdvMaterialRules.html"><span class="type-name">AdvMaterialRules</span><p>Advanced Material texture scale and offset (CityRP2).</p></a>
+<a class="type-item" href="AlignAnchors.html"><span class="type-name">AlignAnchors</span><p>Magic Align&#x27;s anchors: the point of a picked set (P1, P2, P3, a point along a side, or the middle) that lands on the chosen point of the target set.</p></a>
 <a class="type-item" href="AlignLinkRules.html"><span class="type-name">AlignLinkRules</span><p>Magic Align&#x27;s linked props: props that move with the main prop and keep their pose relative to it.</p></a>
+<a class="type-item" href="AlignRounding.html"><span class="type-name">AlignRounding</span><p>Magic Align&#x27;s display rounding: how many decimals the tool&#x27;s numbers show.</p></a>
 <a class="type-item" href="BuildingProps.html"><span class="type-name">BuildingProps</span><p>Whole-building props, which fire and breaching charges leave standing (CityRP2 CityRP2; read at CityRP2, CityRP2 and…</p></a>
 <a class="type-item" href="BuildNotices.html"><span class="type-name">BuildNotices</span><p>The build profile&#x27;s one-time notices for one player (CityRP2).</p></a>
 <a class="type-item" href="BuildPermissions.html"><span class="type-name">BuildPermissions</span><p>The ADR 0015 permissions building and property read ((redacted) section 4).</p></a>
@@ -298,8 +300,11 @@
 <a class="type-item" href="DupeUploadSession.html"><span class="type-name">DupeUploadSession</span><p>One player&#x27;s chunked upload ((redacted) &quot;Intake&quot;): a start declaring the size and chunk count, then each chunk in order, then a finish.</p></a>
 <a class="type-item" href="DupeValues.html"><span class="type-name">DupeValues</span><p>The per-prop values a pasted dupe carries, bounded on the host before any object is created ((redacted) &quot;Component forging&quot;).</p></a>
 <a class="type-item" href="ElevatorFloorRules.html"><span class="type-name">ElevatorFloorRules</span><p>Easy Elevator floors (addons/easy_elevator_tool): systems, floor numbers, radius and travel time.</p></a>
+<a class="type-item" href="EntityInspectorRules.html"><span class="type-name">EntityInspectorRules</span><p>The value rules of the Easy Entity Inspector, CityRP2 CityRP2 (gap gap-entity-inspector-tool): unit conversion, the mode…</p></a>
 <a class="type-item" href="HullClip.html"><span class="type-name">HullClip</span><p>CityRP2&#x27;s physical clip (CityRP2): every convex of the body is cut by each plane in turn, keeping the side the normal points to…</p></a>
 <a class="type-item" href="MaterialUrlRules.html"><span class="type-name">MaterialUrlRules</span><p>Material URL rules (CityRP2), on the shared image-host allow-list (ImageHosts).</p></a>
+<a class="type-item" href="MeasureRules.html"><span class="type-name">MeasureRules</span><p>The G-Rule measuring tool&#x27;s arithmetic and text, engine-free: the readout, map scale, the snap points of a prop, the leg along a surface normal and the angle line.</p></a>
+<a class="type-item" href="MeasureUnits.html"><span class="type-name">MeasureUnits</span><p>The G-Rule tool&#x27;s unit table, in its picker order (CityRP2).</p></a>
 <a class="type-item" href="MirrorRules.html"><span class="type-name">MirrorRules</span><p>The scale a Magic Mirror request gives a prop (engine sweep T39).</p></a>
 <a class="type-item" href="OneWayProps.html"><span class="type-name">OneWayProps</span><p>The one-way props warning (CityRP2): a player putting a material on a prop that becomes see-through from one side is told that shooting through it is against…</p></a>
 <a class="type-item" href="OneWayWarnings.html"><span class="type-name">OneWayWarnings</span><p>Who was warned when, so a player sees the one-way warning at most once per CooldownSeconds (CityRP2).</p></a>
@@ -375,6 +380,7 @@
 <a class="type-item" href="DupeSkipApplied.html"><span class="type-name">DupeSkipApplied</span><p>What Apply took out of a dupe.</p></a>
 <a class="type-item" href="HullClipResult.html"><span class="type-name">HullClipResult</span><p>The outcome of Clip.</p></a>
 <a class="type-item" href="MaterialUrlCheck.html"><span class="type-name">MaterialUrlCheck</span><p>The decision on a Material URL request.</p></a>
+<a class="type-item" href="MeasureUnit.html"><span class="type-name">MeasureUnit</span><p>One unit the G-Rule tool can read in (CityRP2).</p></a>
 <a class="type-item" href="PaidEntryDecision.html"><span class="type-name">PaidEntryDecision</span><p>A paid-entry decision.</p></a>
 <a class="type-item" href="PasteChargerCap.html"><span class="type-name">PasteChargerCap</span><p>The combined charger cap a paste meets: the cap and the chargers the player owns in the world now (CityRP2).</p></a>
 <a class="type-item" href="PresenceChange.html"><span class="type-name">PresenceChange</span><p>What one Observe saw change.</p></a>
@@ -390,6 +396,7 @@
 <a class="type-item" href="WeightPlan.html"><span class="type-name">WeightPlan</span><p>What setting a total weight would do: every part&#x27;s new mass, or the refusal and nothing changed.</p></a>
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
+<a class="type-item" href="AlignAnchorOptions.html"><span class="type-name">AlignAnchorOptions</span><p>How far along each side of the picked triangle its mid anchors sit, in percent (CityRP2).</p></a>
 <a class="type-item" href="DupeSpread.html"><span class="type-name">DupeSpread</span><p>How far a serialized object and its children reach from the paste origin, and how large they are in the world.</p></a>
 <a class="type-item" href="FadeStep.html"><span class="type-name">FadeStep</span><p>A fade call&#x27;s answer.</p></a>
 <a class="type-item" href="HullPlane.html"><span class="type-name">HullPlane</span><p>A clip plane in the prop&#x27;s model space: a point on it and a normal pointing to the side that is kept.</p></a>
@@ -424,6 +431,10 @@
 <a class="type-item" href="DupeUploadOutcome.html"><span class="type-name">DupeUploadOutcome</span><p>Why an upload step was taken or refused.</p></a>
 <a class="type-item" href="FadeAction.html"><span class="type-name">FadeAction</span><p>What a fade call did.</p></a>
 <a class="type-item" href="HullClipVerdict.html"><span class="type-name">HullClipVerdict</span><p>Why a physical clip was refused, or that it was made.</p></a>
+<a class="type-item" href="InspectorBox.html"><span class="type-name">InspectorBox</span><p>Which box of the selection a mode draws.</p></a>
+<a class="type-item" href="InspectorCorner.html"><span class="type-name">InspectorCorner</span><p>Which point of a bounding box a label names (CityRP2).</p></a>
+<a class="type-item" href="InspectorPoint.html"><span class="type-name">InspectorPoint</span><p>Which point of the World To Local mode a label names.</p></a>
+<a class="type-item" href="InspectorUnit.html"><span class="type-name">InspectorUnit</span><p>The speed and length units of the Easy Entity Inspector (CityRP2).</p></a>
 <a class="type-item" href="PaidEntryOutcome.html"><span class="type-name">PaidEntryOutcome</span><p>A paid-entry answer&#x27;s kind.</p></a>
 <a class="type-item" href="PropCleanupOutcome.html"><span class="type-name">PropCleanupOutcome</span><p>What spp_cleanupprops does for one caller.</p></a>
 <a class="type-item" href="PropOwnerKind.html"><span class="type-name">PropOwnerKind</span><p>Who an object belongs to, as CityRP2&#x27;s Owner/OwnerSID pair.</p></a>

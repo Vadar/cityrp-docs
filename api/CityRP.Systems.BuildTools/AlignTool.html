@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AlignTool · CityRP Documentation</title>
-<meta name="description" content="CityRP2&#x27;s Magic Align (addons/magic_align), its core move: pick up to three points on a prop, then as many target points anywhere, and the prop moves so its points land on the…">
+<meta name="description" content="Documentation for the CityRP gamemode on s&amp;box.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h16af89c63c.js">
+<body data-root="../../" data-search="search.h4ee37cc627.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (3)</a></li>
+<li><a href="#section-property">Properties (8)</a></li>
 <li><a href="#section-method">Methods (1)</a></li>
 <li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
@@ -245,10 +245,15 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.BuildTools</a></div>
 <div class="page-header"><h1>AlignTool</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class AlignTool : ToolMode</code></pre></div>
-<p>CityRP2's Magic Align (<code>addons/magic_align</code>), its core move: pick up to three points on a prop, then as many target points anywhere, and the prop moves so its points land on the targets (one point moves it, two also turn it along the line, three match the plane). Right click on another prop links it (CityRP2): linked props move with the main prop and keep their pose relative to it. Reload starts over. The host computes the placement and checks every prop (<code>BuildToolsEndpoints.Align.Server.cs</code>). Not ported: the gizmo, offsets and formulas, weld and no-collide on commit. Magic Mirror is <a href="MirrorTool.html"><code>MirrorTool</code></a>.</p>
+<p>No description.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/BuildTools/AlignTool.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="AlignTool.PointCount"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int PointCount</code><a class="anchor" href="#AlignTool.PointCount" aria-label="Link to this member">#</a></div><div class="member-body"><p>Points per side: 1 moves, 2 also turns along a line, 3 matches a plane.</p></div></div>
+<div class="member" id="AlignTool.SourceAnchor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public AlignAnchor SourceAnchor</code><a class="anchor" href="#AlignTool.SourceAnchor" aria-label="Link to this member">#</a></div><div class="member-body"><p>The point of the prop's set that lands on the target anchor (CityRP2).</p></div></div>
+<div class="member" id="AlignTool.TargetAnchor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public AlignAnchor TargetAnchor</code><a class="anchor" href="#AlignTool.TargetAnchor" aria-label="Link to this member">#</a></div><div class="member-body"><p>The point of the target set it lands on (CityRP2).</p></div></div>
+<div class="member" id="AlignTool.SourceMidPercent"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float SourceMidPercent</code><a class="anchor" href="#AlignTool.SourceMidPercent" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far along a side the prop's mid anchors sit, in percent; snaps to 5 (CityRP2).</p></div></div>
+<div class="member" id="AlignTool.TargetMidPercent"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float TargetMidPercent</code><a class="anchor" href="#AlignTool.TargetMidPercent" aria-label="Link to this member">#</a></div><div class="member-body"><p>The same for the target's mid anchors (CityRP2).</p></div></div>
+<div class="member" id="AlignTool.DisplayRounding"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int DisplayRounding</code><a class="anchor" href="#AlignTool.DisplayRounding" aria-label="Link to this member">#</a></div><div class="member-body"><p>Decimals of the anchor read-out: 0 to 10, 11 shows full precision (CityRP2).</p></div></div>
 <div class="member" id="AlignTool.Description"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public override string Description</code><a class="anchor" href="#AlignTool.Description" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
 <div class="member" id="AlignTool.Status"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public override ToolStatus? Status</code><a class="anchor" href="#AlignTool.Status" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
 </section>
