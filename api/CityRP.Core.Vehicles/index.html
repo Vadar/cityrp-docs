@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.ha8ebd01600.js">
+<body data-root="../../" data-search="search.h821348d48f.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -245,7 +245,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Vehicles</h1><p class="page-meta">256 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Vehicles</h1><p class="page-meta">258 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPlateItems.html"><span class="type-name">IPlateItems</span><p>Item meta schemas, for reading and writing the vin and plate fields.</p></a>
 <a class="type-item" href="IPlateRandom.html"><span class="type-name">IPlateRandom</span><p>Randomness for plates and VIN stamps, in CityRP2&#x27;s math.random(min, max) form.</p></a>
@@ -335,6 +335,7 @@
 <a class="type-item" href="VehicleDisplayPacket.html"><span class="type-name">VehicleDisplayPacket</span><p>A moving car&#x27;s display state packed for the clients near it (lane OPT 2026-12-10).</p></a>
 <a class="type-item" href="VehicleDoorLatch.html"><span class="type-name">VehicleDoorLatch</span><p>Host side of one car&#x27;s open state: the vendor&#x27;s ToggleAnimation with CityRP2&#x27;s speed wrapper (PLUGIN.WrapToggles) and the auto-close sweep (PLUGIN.CloseDoorsAtSpeed).</p></a>
 <a class="type-item" href="VehicleDoors.html"><span class="type-name">VehicleDoors</span><p>The door rules of CityRP2&#x27;s glide_extra plugin (CityRP2) over the vendored toggle (CityRP2).</p></a>
+<a class="type-item" href="VehicleDoorShift.html"><span class="type-name">VehicleDoorShift</span><p>The sprint-key door toggle of CityRP2 CityRP2 (PLUGIN.doors at 22-38, PLUGIN:ToggleDoors at 43-73): 13 models, found by model path.</p></a>
 <a class="type-item" href="VehicleEntrySeat.html"><span class="type-name">VehicleEntrySeat</span><p>Which seat use enters on a car, as CityRP2&#x27;s cityrp.glide.PickEntrySeat and EntrySeat (CityRP2): the free seat nearest where the player&#x27;s aim meets the…</p></a>
 <a class="type-item" href="VehicleExit.html"><span class="type-name">VehicleExit</span><p>Where a player leaving a car seat goes, as Glide&#x27;s ENT:GetSeatExitPos (CityRP2): the seat&#x27;s own exit offset, then the same on the other side, then a ring round the car every 15…</p></a>
 <a class="type-item" href="VehicleGears.html"><span class="type-name">VehicleGears</span><p>Per-gear ratio overrides the TCU unlocks (ParseGears, EncodeGears, SanitizeGears, LiveGearTable).</p></a>
@@ -425,6 +426,7 @@
 <a class="type-item" href="VehicleDisplayFrame.html"><span class="type-name">VehicleDisplayFrame</span><p>One car&#x27;s display state as a client draws it: what TryDecode gives back.</p></a>
 <a class="type-item" href="VehicleDoorConfig.html"><span class="type-name">VehicleDoorConfig</span><p>One car&#x27;s door, hood and trunk animations, CityRP2&#x27;s Glide Extra Functions config (ENT:GetAnimationConfig and ENT:GetAdvancedAnimationConfig, read by the vendored GetVehicleAnimConfig in…</p></a>
 <a class="type-item" href="VehicleDoorOverride.html"><span class="type-name">VehicleDoorOverride</span><p>One GetAdvancedAnimationConfig entry; a null field falls back to the car&#x27;s.</p></a>
+<a class="type-item" href="VehicleDoorShiftEntry.html"><span class="type-name">VehicleDoorShiftEntry</span><p>How one model opens its doors with the sprint key (CityRP2): Bodygroup or PoseParameters, never both.</p></a>
 <a class="type-item" href="VehicleGate.html"><span class="type-name">VehicleGate</span><p>Who may buy a vehicle and what refuses them (CityRP2).</p></a>
 <a class="type-item" href="VehicleLightLook.ElsLightGroup.html"><span class="type-name">VehicleLightLook.ElsLightGroup</span><p>The heads of one colour, which share one world light.</p></a>
 <a class="type-item" href="VehicleLook.html"><span class="type-name">VehicleLook</span><p>Paint, skin and bodygroups, as CityRP2&#x27;s hidden color, skin and bodygroups meta.</p></a>
