@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h91f5aa311e.js">
+<body data-root="../../" data-search="search.h0f46e35551.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (31)</a></li>
+<li><a href="#section-method">Methods (32)</a></li>
 <li><a href="#section-const">Constants (5)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -238,7 +238,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-23 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-24 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Crime.Boosting</a></div>
@@ -278,6 +278,7 @@
 <div class="member" id="BoostingTablet.ParseStore"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;BoostingStoreItemView&gt; ParseStore(string text)</code><a class="anchor" href="#BoostingTablet.ParseStore" aria-label="Link to this member">#</a></div><div class="member-body"><p>Parses the parts store; a short row is skipped.</p><h4>Parameters</h4><ul class="args"><li><code>text</code><span>The text.</span></li></ul><h4>Returns</h4><p>The items.</p></div></div>
 <div class="member" id="BoostingTablet.PackSplit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string PackSplit(IEnumerable&lt;(long Member, int Percent)&gt; split)</code><a class="anchor" href="#BoostingTablet.PackSplit" aria-label="Link to this member">#</a></div><div class="member-body"><p>Packs a split for <code>RequestCrewSplit</code>: <code>id:percent</code> pairs joined by commas.</p><h4>Parameters</h4><ul class="args"><li><code>split</code><span>The pairs.</span></li></ul><h4>Returns</h4><p>The text.</p></div></div>
 <div class="member" id="BoostingTablet.ParseSplit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;(long Member, int Percent)&gt; ParseSplit(string text)</code><a class="anchor" href="#BoostingTablet.ParseSplit" aria-label="Link to this member">#</a></div><div class="member-body"><p>Parses a split from a client: at most <a href="#BoostingTablet.MaxSplitLength"><code>MaxSplitLength</code></a> characters, digits only, each pair <code>id:percent</code> with a positive id. Null when any part is malformed (the host refuses the request); the rules (members, minimum, total) are the service's.</p><h4>Parameters</h4><ul class="args"><li><code>text</code><span>The text.</span></li></ul><h4>Returns</h4><p>The pairs, or null.</p></div></div>
+<div class="member" id="BoostingTablet.TabletGone"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool TabletGone(bool wasDrawn, bool drawn, bool wasCarried, bool carried)</code><a class="anchor" href="#BoostingTablet.TabletGone" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the tablet window must close: it was put away (drawn, now not) or it is no longer carried (sold, dropped, destroyed, or lost with a job change or a death). Opening it from a carried but holstered tablet is allowed, so only these two changes close it. CityRP2 closed its windows when the player was no longer available (CityRP2); a SWEP there left with the weapon, so the port closes with the item.</p><h4>Parameters</h4><ul class="args"><li><code>wasDrawn</code><span>The tablet was drawn at the last check.</span></li><li><code>drawn</code><span>The tablet is drawn now.</span></li><li><code>wasCarried</code><span>The tablet was carried at the last check.</span></li><li><code>carried</code><span>The tablet is carried now.</span></li></ul><h4>Returns</h4><p>True when the window closes.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="BoostingTablet.MaxOffers"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxOffers</code><a class="anchor" href="#BoostingTablet.MaxOffers" aria-label="Link to this member">#</a></div><div class="member-body"><p>Most offers parsed from one board.</p></div></div>
@@ -286,7 +287,7 @@
 <div class="member" id="BoostingTablet.MaxCrewRows"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxCrewRows</code><a class="anchor" href="#BoostingTablet.MaxCrewRows" aria-label="Link to this member">#</a></div><div class="member-body"><p>Most crew rows (members and candidates) parsed from one crew line.</p></div></div>
 <div class="member" id="BoostingTablet.MaxSplitLength"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxSplitLength</code><a class="anchor" href="#BoostingTablet.MaxSplitLength" aria-label="Link to this member">#</a></div><div class="member-body"><p>Longest packed split the host reads (four members of <code>17-digit-id:percent</code>).</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-23.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

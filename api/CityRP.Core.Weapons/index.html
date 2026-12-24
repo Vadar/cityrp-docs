@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h91f5aa311e.js">
+<body data-root="../../" data-search="search.h0f46e35551.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -241,11 +241,11 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-23 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-24 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Weapons</h1><p class="page-meta">143 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Weapons</h1><p class="page-meta">146 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IWeaponInventory.html"><span class="type-name">IWeaponInventory</span><p>The inventory as the weapon verbs see it; the adapter implements it over Core.Inventory.</p></a>
 </div>
@@ -255,7 +255,7 @@
 <a class="type-item" href="AttachmentChat.html"><span class="type-name">AttachmentChat</span><p>CityRP2 CityRP2: the single combined /me a player emotes when they finish customising a gun, e.g.</p></a>
 <a class="type-item" href="AttachmentChatSession.html"><span class="type-name">AttachmentChatSession</span><p>One customisation session on one gun (CityRP2): per slot, what was fitted when the session first touched it and what is fitted now, in the order the slots were first touched.</p></a>
 <a class="type-item" href="AttachmentMenu.html"><span class="type-name">AttachmentMenu</span><p>The attachment menu the host sends a gun&#x27;s owner (CW&#x27;s customisation menu, behaviour only): every slot, each with the attachments the player has for it.</p></a>
-<a class="type-item" href="AttachmentRules.html"><span class="type-name">AttachmentRules</span><p>Re-fitting attachments to a weapon handed back.</p></a>
+<a class="type-item" href="AttachmentRules.html"><span class="type-name">AttachmentRules</span><p>The attachments that count on a gun.</p></a>
 <a class="type-item" href="BackWeaponLayout.html"><span class="type-name">BackWeaponLayout</span><p>One player&#x27;s choice of what is worn where (CityRP2), with the assign rules of bwep.assignSlot and autoFillLongSlots.</p></a>
 <a class="type-item" href="BackWeaponMenu.html"><span class="type-name">BackWeaponMenu</span><p>The /weppos menu (CityRP2): every held gun on CityRP2&#x27;s list with its slot, built by the host from its own record and sent to the…</p></a>
 <a class="type-item" href="BackWeapons.html"><span class="type-name">BackWeapons</span><p>The CityRP2 back-weapon table: classes, slots and offsets (CityRP2), extended by the owner on 2026-12-22 (ticket fix-weapons-worn-22f: &quot;weapons should be placeable…</p></a>
@@ -281,6 +281,7 @@
 <a class="type-item" href="JammerRules.html"><span class="type-name">JammerRules</span><p>The makeshift ECM jammer (CityRP2) and the identical breakout tool issued to the Rebel Leader and Mafia Boss (CityRP2),…</p></a>
 <a class="type-item" href="KitCharge.html"><span class="type-name">KitCharge</span><p>The charge of the Medic Kit and the first aid kit as the holder sees it (CityRP2).</p></a>
 <a class="type-item" href="KnockRules.html"><span class="type-name">KnockRules</span><p>Knock and unlock (CityRP2): secondary fire on a door or car within 128 units plays the knock sound; with Run held it unlocks instead and needs…</p></a>
+<a class="type-item" href="MeleeDamage.html"><span class="type-name">MeleeDamage</span><p>Every melee item&#x27;s damage per hit in CityRP2.</p></a>
 <a class="type-item" href="OpticsRules.html"><span class="type-name">OpticsRules</span><p>The rules of the two optical tools (CityRP2).</p></a>
 <a class="type-item" href="PendingBox.html"><span class="type-name">PendingBox</span><p>A draw waiting for its ammo box to leave the inventory (security review 2026-11-19, H1): the box&#x27;s rounds are credited, and the weapon given, only once the removal is saved.</p></a>
 <a class="type-item" href="PhysgunColourBook.html"><span class="type-name">PhysgunColourBook</span><p>Each player&#x27;s saved physgun colour name, keyed by 17-digit Steam id (CityRP2).</p></a>
@@ -329,6 +330,8 @@
 <a class="type-item" href="HitResult.html"><span class="type-name">HitResult</span><p>A resolved hit.</p></a>
 <a class="type-item" href="InventoryChange.html"><span class="type-name">InventoryChange</span><p>The result of an inventory change.</p></a>
 <a class="type-item" href="KnockInput.html"><span class="type-name">KnockInput</span><p>The facts of one secondary fire of the hands, read by the host.</p></a>
+<a class="type-item" href="LiveWeaponNumbers.html"><span class="type-name">LiveWeaponNumbers</span><p>The numbers a live weapon carries on the host&#x27;s copy and on the owner&#x27;s copy alike (engine sweep 2026-12-23, ticket fix-sweep-weapons).</p></a>
+<a class="type-item" href="MeleeHit.html"><span class="type-name">MeleeHit</span><p>A melee item&#x27;s CityRP2 damage.</p></a>
 <a class="type-item" href="PendingDraw.html"><span class="type-name">PendingDraw</span><p>A draw in flight.</p></a>
 <a class="type-item" href="PendingDrop.html"><span class="type-name">PendingDrop</span><p>A /drop in flight.</p></a>
 <a class="type-item" href="PendingHolster.html"><span class="type-name">PendingHolster</span><p>A /holster in flight.</p></a>
@@ -399,7 +402,7 @@
 <a class="type-item" href="TranqOutcome.html"><span class="type-name">TranqOutcome</span><p>How a tranquilliser dart hit ended.</p></a>
 <a class="type-item" href="WeaponEventKind.html"><span class="type-name">WeaponEventKind</span><p>What the adapter must show or do.</p></a>
 </div>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-23.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

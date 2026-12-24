@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h91f5aa311e.js">
+<body data-root="../../" data-search="search.h0f46e35551.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -238,7 +238,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-23 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-24 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Vehicles</a></div>
@@ -248,7 +248,7 @@
 <p class="declared">Declared in <code>game/Code/Core/Vehicles/SpikeStrip.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="SpikeStrip.UnrollScale"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double UnrollScale(double elapsed)</code><a class="anchor" href="#SpikeStrip.UnrollScale" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far the strip has unrolled, as a fraction of its length: it starts at 0.3 and grows 0.1 every tenth of a second, then the full strip shows at 0.7 s (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>elapsed</code><span>Seconds since it was placed.</span></li></ul></div></div>
-<div class="member" id="SpikeStrip.DistanceToStrip"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double DistanceToStrip(double x, double y, double z)</code><a class="anchor" href="#SpikeStrip.DistanceToStrip" aria-label="Link to this member">#</a></div><div class="member-body"><p>Distance from a point, in the strip's own frame (x along its length from the near end, y across it), to the nearest point of the strip's footprint.</p><h4>Parameters</h4><ul class="args"><li><code>x</code><span>Along the length.</span></li><li><code>y</code><span>Across.</span></li><li><code>z</code><span>Ignored: the pickup reach is measured on the ground plane.</span></li></ul></div></div>
+<div class="member" id="SpikeStrip.DistanceToStrip"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double DistanceToStrip(double x, double y, double z)</code><a class="anchor" href="#SpikeStrip.DistanceToStrip" aria-label="Link to this member">#</a></div><div class="member-body"><p>Distance from a point, in the strip's own frame (x along its length from the near end, y across it), to the nearest point of the pickup zone: the strip's footprint plus the <a href="#SpikeStrip.SpawnForward"><code>SpawnForward</code></a> gap back to where it was placed from. The strip appears that far ahead of the placer, so without the gap the placer's own spot was 68 units from it and a pickup begun there cancelled at once against the 50-unit range (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>x</code><span>Along the length.</span></li><li><code>y</code><span>Across.</span></li><li><code>z</code><span>Ignored: the pickup reach is measured on the ground plane.</span></li></ul></div></div>
 <div class="member" id="SpikeStrip.Target"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int? Target(IReadOnlyList&lt;bool&gt; blown, IReadOnlyList&lt;double&gt; distanceToStrip, int? touching, bool spikeProof)</code><a class="anchor" href="#SpikeStrip.Target" aria-label="Link to this member">#</a></div><div class="member-body"><p>The wheel a strip blows: a touching wheel, else the nearest wheel not yet blown; none for a spike-proof car.</p><h4>Parameters</h4><ul class="args"><li><code>blown</code><span>Per wheel, whether it is already blown.</span></li><li><code>distanceToStrip</code><span>Per wheel, its distance to the strip.</span></li><li><code>touching</code><span>The index of a wheel touching the strip, if any.</span></li><li><code>spikeProof</code><span>The car is spike-proof.</span></li></ul><h4>Returns</h4><p>The wheel index, or null for none.</p></div></div>
 <div class="member" id="SpikeStrip.PickupSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double PickupSeconds(bool isPlacer)</code><a class="anchor" href="#SpikeStrip.PickupSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds a pickup takes.</p><h4>Parameters</h4><ul class="args"><li><code>isPlacer</code><span>The picker placed the strip.</span></li></ul></div></div>
 <div class="member" id="SpikeStrip.PickupContinues"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool PickupContinues(bool alive, double distance)</code><a class="anchor" href="#SpikeStrip.PickupContinues" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a running pickup goes on: the picker is alive and within 50 units.</p><h4>Parameters</h4><ul class="args"><li><code>alive</code><span>The picker is alive.</span></li><li><code>distance</code><span>The picker's distance from the strip.</span></li></ul></div></div>
@@ -276,7 +276,7 @@
 <div class="member" id="SpikeStrip.LockerPrice"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int LockerPrice</code><a class="anchor" href="#SpikeStrip.LockerPrice" aria-label="Link to this member">#</a></div><div class="member-body"><p>The locker price.</p></div></div>
 <div class="member" id="SpikeStrip.MaxPerPlacer"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxPerPlacer</code><a class="anchor" href="#SpikeStrip.MaxPerPlacer" aria-label="Link to this member">#</a></div><div class="member-body"><p>Strips one placer keeps in the world; placing another removes their oldest (<code>[U]</code> CityRP2 has no cap: availability bound, security review 2026-12-17).</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-23.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

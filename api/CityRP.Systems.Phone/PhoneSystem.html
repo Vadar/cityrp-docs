@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h91f5aa311e.js">
+<body data-root="../../" data-search="search.h0f46e35551.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,10 +21,10 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (59)</a></li>
+<li><a href="#section-property">Properties (61)</a></li>
 <li><a href="#section-method">Methods (58)</a></li>
 <li><a href="#section-field">Fields (1)</a></li>
-<li><a href="#section-const">Constants (6)</a></li>
+<li><a href="#section-const">Constants (7)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -241,7 +241,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-23 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-24 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Phone</a></div>
@@ -286,6 +286,8 @@
 <div class="member" id="PhoneSystem.SelfieViewActive"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static bool SelfieViewActive</code><a class="anchor" href="#PhoneSystem.SelfieViewActive" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the local selfie view is on: the host said so, and the view has not been left. Read by the HUD (<code>PhoneSelfieView</code>, through <code>IHudEvents</code>).</p></div></div>
 <div class="member" id="PhoneSystem.SelfieFov"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static float SelfieFov</code><a class="anchor" href="#PhoneSystem.SelfieFov" aria-label="Link to this member">#</a></div><div class="member-body"><p>The view's field of view and roll, client only.</p></div></div>
 <div class="member" id="PhoneSystem.SelfieRoll"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static float SelfieRoll</code><a class="anchor" href="#PhoneSystem.SelfieRoll" aria-label="Link to this member">#</a></div><div class="member-body"><p>The view's roll, client only.</p></div></div>
+<div class="member" id="PhoneSystem.SelfieCamYaw"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static float SelfieCamYaw</code><a class="anchor" href="#PhoneSystem.SelfieCamYaw" aria-label="Link to this member">#</a></div><div class="member-body"><p>The view's own yaw and pitch offsets from straight back at the player, client only (CityRP2).</p></div></div>
+<div class="member" id="PhoneSystem.SelfieCamPitch"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static float SelfieCamPitch</code><a class="anchor" href="#PhoneSystem.SelfieCamPitch" aria-label="Link to this member">#</a></div><div class="member-body"><p>The view's pitch offset, client only.</p></div></div>
 <div class="member" id="PhoneSystem.HeldPose"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static PhoneSelfiePose HeldPose</code><a class="anchor" href="#PhoneSystem.HeldPose" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client UI state: the arm pose the player is holding; sent to the host, which clamps it.</p></div></div>
 <div class="member" id="PhoneSystem.SelfieOn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool SelfieOn</code><a class="anchor" href="#PhoneSystem.SelfieOn" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: whether this player's own selfie is on, as the host last said.</p></div></div>
 <div class="member" id="PhoneSystem.NearbyArms"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Dictionary&lt;Guid, PhoneSelfiePose&gt; NearbyArms</code><a class="anchor" href="#PhoneSystem.NearbyArms" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the arms other players have raised near this player, by pawn object id.</p></div></div>
@@ -380,11 +382,12 @@
 <div class="member" id="PhoneSystem.Key"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const string Key</code><a class="anchor" href="#PhoneSystem.Key" aria-label="Link to this member">#</a></div><div class="member-body"><p>The input action that opens and closes the phone.</p></div></div>
 <div class="member" id="PhoneSystem.NoServiceSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float NoServiceSeconds</code><a class="anchor" href="#PhoneSystem.NoServiceSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds a "No service" answer keeps the status bar's signal off; any later good answer from the host clears it at once.</p></div></div>
 <div class="member" id="PhoneSystem.DirectoryMessageMax"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const int DirectoryMessageMax</code><a class="anchor" href="#PhoneSystem.DirectoryMessageMax" aria-label="Link to this member">#</a></div><div class="member-body"><p>The longest message the white pages send as a PM.</p></div></div>
+<div class="member" id="PhoneSystem.ShutterSound"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const string ShutterSound</code><a class="anchor" href="#PhoneSystem.ShutterSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The shutter (CityRP2): Facepunch's own Sandbox camera sound, a real recording (<code>weapons/Camera/Sounds/camera.shoot.sound</code>).</p></div></div>
 <div class="member" id="PhoneSystem.AppColumns"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const int AppColumns</code><a class="anchor" href="#PhoneSystem.AppColumns" aria-label="Link to this member">#</a></div><div class="member-body"><p>Tiles in one row of the home grid.</p></div></div>
 <div class="member" id="PhoneSystem.AppRows"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const int AppRows</code><a class="anchor" href="#PhoneSystem.AppRows" aria-label="Link to this member">#</a></div><div class="member-body"><p>Rows of tiles in one home page. Mirrors <code>$phone-app-grid-height</code> / <code>$phone-app-cell-height</code> in <code>_tokens.scss</code> (four rows fit under the notices card).</p></div></div>
 <div class="member" id="PhoneSystem.AppsPerPage"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const int AppsPerPage</code><a class="anchor" href="#PhoneSystem.AppsPerPage" aria-label="Link to this member">#</a></div><div class="member-body"><p>Tiles in one home page; more apps than this split into pages with dots.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-23.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

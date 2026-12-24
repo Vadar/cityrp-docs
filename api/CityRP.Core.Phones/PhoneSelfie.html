@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h91f5aa311e.js">
+<body data-root="../../" data-search="search.h0f46e35551.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-method">Methods (5)</a></li>
-<li><a href="#section-const">Constants (13)</a></li>
+<li><a href="#section-const">Constants (14)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -238,7 +238,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-23 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-24 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Phones</a></div>
@@ -254,6 +254,7 @@
 <div class="member" id="PhoneSelfie.Quantise"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float Quantise(float v)</code><a class="anchor" href="#PhoneSelfie.Quantise" aria-label="Link to this member">#</a></div><div class="member-body"><p>Rounds an angle to a tenth of a degree, so a wire value is stable and a tiny wobble is not a change.</p><h4>Parameters</h4><ul class="args"><li><code>v</code><span>A clamped angle.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="PhoneSelfie.ItemId"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ItemId</code><a class="anchor" href="#PhoneSelfie.ItemId" aria-label="Link to this member">#</a></div><div class="member-body"><p>The held camera's weapon class (CityRP2); drawing it starts the selfie.</p></div></div>
 <div class="member" id="PhoneSelfie.ArmValues"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int ArmValues</code><a class="anchor" href="#PhoneSelfie.ArmValues" aria-label="Link to this member">#</a></div><div class="member-body"><p>How many arm values the host shares (CityRP2).</p></div></div>
 <div class="member" id="PhoneSelfie.MaxAngle"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float MaxAngle</code><a class="anchor" href="#PhoneSelfie.MaxAngle" aria-label="Link to this member">#</a></div><div class="member-body"><p>The largest arm angle, in degrees, either way.</p></div></div>
 <div class="member" id="PhoneSelfie.PoseInterval"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double PoseInterval</code><a class="anchor" href="#PhoneSelfie.PoseInterval" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between two arm pose updates the host forwards; faster ones are dropped, not forwarded. Not a CityRP2 rule (its pose is a networked variable sent with the server's tick): it bounds the host's fan-out (one pose to up to <a href="#PhoneSelfie.MaxViewers"><code>MaxViewers</code></a> viewers) at the client's own send rate, half the <code>Fast</code> endpoint class (S2, docs/plan/04-security.md "Automation and spam").</p></div></div>
@@ -268,7 +269,7 @@
 <div class="member" id="PhoneSelfie.MaxAspect"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float MaxAspect</code><a class="anchor" href="#PhoneSelfie.MaxAspect" aria-label="Link to this member">#</a></div><div class="member-body"><p>The widest screen shape <a href="#PhoneSelfie.SafeZNear"><code>SafeZNear</code></a> allows for (width over height); a wider or unknown screen is treated as this.</p></div></div>
 <div class="member" id="PhoneSelfie.MinZNear"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float MinZNear</code><a class="anchor" href="#PhoneSelfie.MinZNear" aria-label="Link to this member">#</a></div><div class="member-body"><p>The smallest near clip plane <a href="#PhoneSelfie.SafeZNear"><code>SafeZNear</code></a> returns, in world units.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-23.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

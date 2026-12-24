@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h91f5aa311e.js">
+<body data-root="../../" data-search="search.h0f46e35551.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -237,7 +237,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-23 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-24 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Staff</a></div>
@@ -250,7 +250,7 @@
 <div class="member" id="IBanStore.InsertAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Task&lt;long&gt; InsertAsync(BanRecord record, string kickText, string idempotencyKey)</code><a class="anchor" href="#IBanStore.InsertAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>Writes a ban row and, in the same transaction, queues the kick that removes the player from any server; answers its id.</p><h4>Parameters</h4><ul class="args"><li><code>record</code><span>The row, id 0.</span></li><li><code>kickText</code><span>What the kicked player reads (<a href="BanRules.html#BanRules.BannedMessage"><code>BannedMessage</code></a>).</span></li><li><code>idempotencyKey</code><span>1 to 128 printable ASCII characters, scoped to this server.</span></li></ul></div></div>
 <div class="member" id="IBanStore.LiftAsync"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Task&lt;int&gt; LiftAsync(string steamId, long now, string actorId, string actorName, string idempotencyKey)</code><a class="anchor" href="#IBanStore.LiftAsync" aria-label="Link to this member">#</a></div><div class="member-body"><p>Lifts every active ban on a SteamID64; answers how many rows it closed.</p><h4>Parameters</h4><ul class="args"><li><code>steamId</code><span>The SteamID64.</span></li><li><code>now</code><span>Unix seconds.</span></li><li><code>actorId</code><span>Who lifted them.</span></li><li><code>actorName</code><span>The lifter's name.</span></li><li><code>idempotencyKey</code><span>1 to 128 printable ASCII characters, scoped to this server.</span></li></ul></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-23.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

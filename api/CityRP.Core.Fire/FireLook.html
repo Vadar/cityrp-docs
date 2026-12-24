@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h91f5aa311e.js">
+<body data-root="../../" data-search="search.h0f46e35551.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,8 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-method">Methods (9)</a></li>
-<li><a href="#section-const">Constants (26)</a></li>
+<li><a href="#section-field">Fields (4)</a></li>
+<li><a href="#section-const">Constants (28)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -238,7 +239,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-23 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-24 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Fire</a></div>
@@ -257,6 +258,12 @@
 <div class="member" id="FireLook.Flicker"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double Flicker(double time, int seed)</code><a class="anchor" href="#FireLook.Flicker" aria-label="Link to this member">#</a></div><div class="member-body"><p>The light's flicker multiplier at a time: three slow, unrelated waves for the breathing of the flames plus a fast value-noise crackle, offset by the fire's seed so neighbouring fires do not pulse together. Deterministic.</p><h4>Parameters</h4><ul class="args"><li><code>time</code><span>Seconds.</span></li><li><code>seed</code><span>The fire's seed.</span></li></ul><h4>Returns</h4><p><a href="#FireLook.FlickerMin"><code>FlickerMin</code></a> to <a href="#FireLook.FlickerMax"><code>FlickerMax</code></a>.</p></div></div>
 <div class="member" id="FireLook.Drift"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (double X, double Y) Drift(bool roofed, double speed)</code><a class="anchor" href="#FireLook.Drift" aria-label="Link to this member">#</a></div><div class="member-body"><p>The sideways lean of the flames and smoke, units a second on x and y. Under open sky CityRP2 threw them toward -x +y; under a roof (a ceiling within 500 above) evenly (CityRP2), which is no lean.</p><h4>Parameters</h4><ul class="args"><li><code>roofed</code><span>Whether something solid is within 500 units above the fire.</span></li><li><code>speed</code><span>The lean along each axis, units a second.</span></li></ul><h4>Returns</h4><p>The lean.</p></div></div>
 </section>
+<section class="members"><h2 id="section-field">Fields</h2>
+<div class="member" id="FireLook.FlameTintA"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly (double R, double G, double B) FlameTintA</code><a class="anchor" href="#FireLook.FlameTintA" aria-label="Link to this member">#</a></div><div class="member-body"><p>Body flame colours (a per-particle range), saturated orange to red-orange (CityRP2). Sweep PT23-FIRE-01: flames drawn white with brightness 1.6 to 2.4, added up, clamped to pale beige.</p></div></div>
+<div class="member" id="FireLook.FlameTintB"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly (double R, double G, double B) FlameTintB</code><a class="anchor" href="#FireLook.FlameTintB" aria-label="Link to this member">#</a></div><div class="member-body"><p>The darker end of the body flame range.</p></div></div>
+<div class="member" id="FireLook.CoreTint"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly (double R, double G, double B) CoreTint</code><a class="anchor" href="#FireLook.CoreTint" aria-label="Link to this member">#</a></div><div class="member-body"><p>The hot heart: yellow-orange, not white.</p></div></div>
+<div class="member" id="FireLook.SmokeTintB"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly (double R, double G, double B) SmokeTintB</code><a class="anchor" href="#FireLook.SmokeTintB" aria-label="Link to this member">#</a></div><div class="member-body"><p>Smoke colour: dark neutral grey (the sprite shades it lighter on top; CityRP2 coloured smoke 100 of 255 (CityRP2)).</p></div></div>
+</section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="FireLook.NearDistance"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double NearDistance</code><a class="anchor" href="#FireLook.NearDistance" aria-label="Link to this member">#</a></div><div class="member-body"><p>Within this many units a fire draws every layer.</p></div></div>
 <div class="member" id="FireLook.MidDistance"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MidDistance</code><a class="anchor" href="#FireLook.MidDistance" aria-label="Link to this member">#</a></div><div class="member-body"><p>Within this many units a fire draws the mid layers.</p></div></div>
@@ -270,6 +277,8 @@
 <div class="member" id="FireLook.HeardFires"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int HeardFires</code><a class="anchor" href="#FireLook.HeardFires" aria-label="Link to this member">#</a></div><div class="member-body"><p>How many of the nearest fires play the burn loop.</p></div></div>
 <div class="member" id="FireLook.SoundReach"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double SoundReach</code><a class="anchor" href="#FireLook.SoundReach" aria-label="Link to this member">#</a></div><div class="member-body"><p>Beyond this many units a fire's burn loop is not played (the engine ignite effect's sound box reached 512).</p></div></div>
 <div class="member" id="FireLook.ParticleBudget"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int ParticleBudget</code><a class="anchor" href="#FireLook.ParticleBudget" aria-label="Link to this member">#</a></div><div class="member-body"><p>The most fire particles alive at once across every fire on a client.</p></div></div>
+<div class="member" id="FireLook.FlameBrightnessMax"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double FlameBrightnessMax</code><a class="anchor" href="#FireLook.FlameBrightnessMax" aria-label="Link to this member">#</a></div><div class="member-body"><p>Most the body flames are brightened by; kept low so orange stays orange when added up.</p></div></div>
+<div class="member" id="FireLook.CoreBrightnessMax"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double CoreBrightnessMax</code><a class="anchor" href="#FireLook.CoreBrightnessMax" aria-label="Link to this member">#</a></div><div class="member-body"><p>Most the core is brightened by.</p></div></div>
 <div class="member" id="FireLook.CoreLife"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double CoreLife</code><a class="anchor" href="#FireLook.CoreLife" aria-label="Link to this member">#</a></div><div class="member-body"><p>Longest life of a core flame, seconds.</p></div></div>
 <div class="member" id="FireLook.FlameLife"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double FlameLife</code><a class="anchor" href="#FireLook.FlameLife" aria-label="Link to this member">#</a></div><div class="member-body"><p>Longest life of a body flame, seconds.</p></div></div>
 <div class="member" id="FireLook.SmokeLife"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double SmokeLife</code><a class="anchor" href="#FireLook.SmokeLife" aria-label="Link to this member">#</a></div><div class="member-body"><p>Longest life of a smoke billow, seconds.</p></div></div>
@@ -285,7 +294,7 @@
 <div class="member" id="FireLook.FlickerMin"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double FlickerMin</code><a class="anchor" href="#FireLook.FlickerMin" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lowest light multiplier the flicker gives.</p></div></div>
 <div class="member" id="FireLook.FlickerMax"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double FlickerMax</code><a class="anchor" href="#FireLook.FlickerMax" aria-label="Link to this member">#</a></div><div class="member-body"><p>The highest light multiplier the flicker gives.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-23.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>
