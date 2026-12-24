@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IdTerminalPlaceInput · CityRP Documentation</title>
-<meta name="description" content="The facts of one placement attempt.">
+<title>RealityCheckRules · CityRP Documentation</title>
+<meta name="description" content="The reality check&#x27;s timings (CityRP2).">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h0e25f43092.js">
+<body data-root="../../" data-search="search.hae40b044df.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (3)</a></li>
+<li><a href="#section-field">Fields (1)</a></li>
+<li><a href="#section-const">Constants (3)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -73,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -82,7 +83,7 @@
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
 <li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
 <li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
-<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><strong>CityRP.Core.Casino</strong></li>
 <li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
 <li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
 <li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
@@ -116,7 +117,7 @@
 <li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
 <li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
 <li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
-<li><strong>CityRP.Core.Items.Deployables</strong></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
 <li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
 <li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
 <li><a href="../../api/CityRP.Core.Laboratory/index.html">CityRP.Core.Laboratory</a></li>
@@ -153,6 +154,7 @@
 <li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+<li><a href="../../api/global/index.html">global</a></li>
 </ul></details>
 <details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
@@ -240,15 +242,18 @@
 <div class="sidebar-footer"><p>Generated 2026-12-24 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
-<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Items.Deployables</a></div>
-<div class="page-header"><h1>IdTerminalPlaceInput</h1><p class="page-meta"><span class="badge">record</span> <span class="badge badge-shared">Shared</span></p></div>
-<div class="sig"><pre><code>public sealed record IdTerminalPlaceInput</code></pre></div>
-<p>The facts of one placement attempt.</p>
-<p class="declared">Declared in <code>game/Code/Core/Items/Deployables/IdTerminalItem.cs</code></p>
-<section class="members"><h2 id="section-property">Properties</h2>
-<div class="member" id="IdTerminalPlaceInput.Allowed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Allowed</code><a class="anchor" href="#IdTerminalPlaceInput.Allowed" aria-label="Link to this member">#</a></div><div class="member-body"><p>The player is government, mafia or admin.</p></div></div>
-<div class="member" id="IdTerminalPlaceInput.AlreadyPlaced"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int AlreadyPlaced</code><a class="anchor" href="#IdTerminalPlaceInput.AlreadyPlaced" aria-label="Link to this member">#</a></div><div class="member-body"><p>Terminals this player already has placed.</p></div></div>
-<div class="member" id="IdTerminalPlaceInput.Distance"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double Distance</code><a class="anchor" href="#IdTerminalPlaceInput.Distance" aria-label="Link to this member">#</a></div><div class="member-body"><p>Distance from the player to the aimed point.</p></div></div>
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Casino</a></div>
+<div class="page-header"><h1>RealityCheckRules</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public static class RealityCheckRules</code></pre></div>
+<p>The reality check's timings (CityRP2).</p>
+<p class="declared">Declared in <code>game/Code/Core/Casino/CasinoRules.cs</code></p>
+<section class="members"><h2 id="section-field">Fields</h2>
+<div class="member" id="RealityCheckRules.Breaks"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlyList&lt;long&gt; Breaks</code><a class="anchor" href="#RealityCheckRules.Breaks" aria-label="Link to this member">#</a></div><div class="member-body"><p>The real-time breaks the check offers, in seconds (CityRP2).</p></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="RealityCheckRules.PauseSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double PauseSeconds</code><a class="anchor" href="#RealityCheckRules.PauseSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds betting stays shut after a check opens, however soon it is answered.</p></div></div>
+<div class="member" id="RealityCheckRules.IntervalSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double IntervalSeconds</code><a class="anchor" href="#RealityCheckRules.IntervalSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds of casino play, from the sitting's start or the last answer, between timed checks.</p></div></div>
+<div class="member" id="RealityCheckRules.StaffHeadline"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string StaffHeadline</code><a class="anchor" href="#RealityCheckRules.StaffHeadline" aria-label="Link to this member">#</a></div><div class="member-body"><p>The headline staff open a check with (CityRP2).</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
 </main>

@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h0e25f43092.js">
+<body data-root="../../" data-search="search.hae40b044df.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -77,7 +77,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -157,6 +157,7 @@
 <li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+<li><a href="../../api/global/index.html">global</a></li>
 </ul></details>
 <details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
@@ -245,7 +246,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Casino</h1><p class="page-meta">88 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Casino</h1><p class="page-meta">91 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="ICasinoPrizes.html"><span class="type-name">ICasinoPrizes</span><p>Grants casino item prizes into a player&#x27;s inventory.</p></a>
 <a class="type-item" href="ICasinoRandom.html"><span class="type-name">ICasinoRandom</span><p>The casino&#x27;s randomness.</p></a>
@@ -255,6 +256,7 @@
 <a class="type-item" href="BlackjackHand.html"><span class="type-name">BlackjackHand</span><p>One blackjack hand.</p></a>
 <a class="type-item" href="BlackjackRules.html"><span class="type-name">BlackjackRules</span><p>Blackjack with an infinite shoe and a one-card dealer start (G4).</p></a>
 <a class="type-item" href="BlackjackTable.html"><span class="type-name">BlackjackTable</span><p>A blackjack table&#x27;s round (G4 profit multipliers; the blackjack rate on any 21 that beats the dealer, as pCasino, owner 2026-11-22).</p></a>
+<a class="type-item" href="BlackjackTurns.html"><span class="type-name">BlackjackTurns</span><p>Blackjack turn order: one hand acts at a time, the highest pad first, a split player&#x27;s hands in order (CityRP2).</p></a>
 <a class="type-item" href="CasinoAccounts.html"><span class="type-name">CasinoAccounts</span><p>The casino&#x27;s ledger accounts (architect decision Q5, Q7).</p></a>
 <a class="type-item" href="CasinoBank.html"><span class="type-name">CasinoBank</span><p>Every casino cash move: stakes and payouts are ledger transfers between the player and House, pots and escrow are their own accounts, and the only new money is the named jackpot seed and the house…</p></a>
 <a class="type-item" href="CasinoChairHold.html"><span class="type-name">CasinoChairHold</span><p>Holding E to leave a casino seat (playtest 23 Dec K1, K2, K3).</p></a>
@@ -279,7 +281,9 @@
 <a class="type-item" href="ExclusionText.html"><span class="type-name">ExclusionText</span><p>The denial text for a player without gambling access (rule 2; CityRP2 ExclusionMessage).</p></a>
 <a class="type-item" href="FreeSpinBook.html"><span class="type-name">FreeSpinBook</span><p>Pending free Mystery Wheel spins (the community system persists them; C14).</p></a>
 <a class="type-item" href="JackpotRules.html"><span class="type-name">JackpotRules</span><p>Jackpot pot arithmetic (G1.2, G1.5, rule 19).</p></a>
+<a class="type-item" href="MiniWheelLines.html"><span class="type-name">MiniWheelLines</span><p>The chat lines a wheel slot&#x27;s mini-wheel spin produces, worded as CityRP2&#x27;s pCasino: CityRP2 (the reward functions), CityRP2 (the two texts), CityRP2 (who hears…</p></a>
 <a class="type-item" href="MysteryWheel.html"><span class="type-name">MysteryWheel</span><p>The Mystery Wheel: free spins only, never sold (G3, feature rule 3).</p></a>
+<a class="type-item" href="RealityCheckRules.html"><span class="type-name">RealityCheckRules</span><p>The reality check&#x27;s timings (CityRP2).</p></a>
 <a class="type-item" href="ReelMotion.html"><span class="type-name">ReelMotion</span><p>One reel drum&#x27;s motion.</p></a>
 <a class="type-item" href="RouletteBallMotion.html"><span class="type-name">RouletteBallMotion</span><p>The roulette ball&#x27;s roll for one spin, against the turning rotor: it runs round the back track the other way, slows, drops and comes to rest exactly in the host&#x27;s pocket, then rides the rotor.</p></a>
 <a class="type-item" href="RouletteDressing.html"><span class="type-name">RouletteDressing</span><p>The map&#x27;s roulette table (tools/mapconvert casino_models/build_models.py, mesh tools/mapconvert/data/casino/table_roulette.obj) in its own local inches: its felt, the wheel bowl, rotor and turret it…</p></a>

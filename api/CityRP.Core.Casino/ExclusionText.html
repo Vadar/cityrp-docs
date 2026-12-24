@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h0e25f43092.js">
+<body data-root="../../" data-search="search.hae40b044df.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (2)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
 <li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -154,6 +154,7 @@
 <li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+<li><a href="../../api/global/index.html">global</a></li>
 </ul></details>
 <details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
@@ -248,7 +249,8 @@
 <p class="declared">Declared in <code>game/Code/Core/Casino/CasinoRules.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="ExclusionText.Message"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Message(IReadOnlyList&lt;long&gt; expiries, long playedNow)</code><a class="anchor" href="#ExclusionText.Message" aria-label="Link to this member">#</a></div><div class="member-body"><p>The message for the player's exclusion rows.</p><h4>Parameters</h4><ul class="args"><li><code>expiries</code><span>Each row's expiry in played seconds; 0 is permanent.</span></li><li><code>playedNow</code><span>The player's played seconds now.</span></li></ul></div></div>
-<div class="member" id="ExclusionText.FromDenials"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string FromDenials(IEnumerable&lt;CityRP.Core.Access.DenialInfo&gt; denials)</code><a class="anchor" href="#ExclusionText.FromDenials" aria-label="Link to this member">#</a></div><div class="member-body"><p>The line for the gambling denials among a snapshot's (a denial with no time left, permanent or session-bound, reads as permanent).</p><h4>Parameters</h4><ul class="args"><li><code>denials</code><span>The snapshot's denials.</span></li></ul></div></div>
+<div class="member" id="ExclusionText.Message-2"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Message(IReadOnlyList&lt;long&gt; expiries, long playedNow, long autoLeft)</code><a class="anchor" href="#ExclusionText.Message-2" aria-label="Link to this member">#</a></div><div class="member-body"><p>The message when an auto-exclusion or break is also running on the real clock (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>expiries</code><span>Each row's expiry in played seconds; 0 is permanent.</span></li><li><code>playedNow</code><span>The player's played seconds now.</span></li><li><code>autoLeft</code><span>Real seconds left on the auto-exclusion; 0 or less when none.</span></li></ul></div></div>
+<div class="member" id="ExclusionText.FromDenials"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string FromDenials(IEnumerable&lt;CityRP.Core.Access.DenialInfo&gt; denials, long autoLeft = 0)</code><a class="anchor" href="#ExclusionText.FromDenials" aria-label="Link to this member">#</a></div><div class="member-body"><p>The line for the gambling denials among a snapshot's (a denial with no time left, permanent or session-bound, reads as permanent).</p><h4>Parameters</h4><ul class="args"><li><code>denials</code><span>The snapshot's denials.</span></li><li><code>autoLeft</code><span>Real seconds left on a running automatic exclusion; 0 or less when none (CityRP2).</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="ExclusionText.NoAccess"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NoAccess</code><a class="anchor" href="#ExclusionText.NoAccess" aria-label="Link to this member">#</a></div><div class="member-body"><p>No exclusion row explains the missing access.</p></div></div>

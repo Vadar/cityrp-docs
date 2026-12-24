@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h0e25f43092.js">
+<body data-root="../../" data-search="search.hae40b044df.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -75,7 +75,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">79</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">80</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -155,6 +155,7 @@
 <li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+<li><a href="../../api/global/index.html">global</a></li>
 </ul></details>
 <details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
@@ -269,7 +270,7 @@
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="HoldemHand.Hole"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;Card&gt; Hole(int seat)</code><a class="anchor" href="#HoldemHand.Hole" aria-label="Link to this member">#</a></div><div class="member-body"><p>A seat's hole cards.</p><h4>Parameters</h4><ul class="args"><li><code>seat</code><span>The seat.</span></li></ul></div></div>
-<div class="member" id="HoldemHand.CanRaise"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool CanRaise(int seat)</code><a class="anchor" href="#HoldemHand.CanRaise" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the seat may raise now (has not acted since the last full raise).</p><h4>Parameters</h4><ul class="args"><li><code>seat</code><span>The seat.</span></li></ul></div></div>
+<div class="member" id="HoldemHand.CanRaise"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool CanRaise(int seat)</code><a class="anchor" href="#HoldemHand.CanRaise" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the seat may raise now: still in, not all-in, with chips beyond the bet. CityRP2 (CityRP2) does not stop a seat that already acted from re-raising over a short all-in.</p><h4>Parameters</h4><ul class="args"><li><code>seat</code><span>The seat.</span></li></ul></div></div>
 <div class="member" id="HoldemHand.Act"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Act(int seat, HoldemActionKind kind, long raiseTo = 0)</code><a class="anchor" href="#HoldemHand.Act" aria-label="Link to this member">#</a></div><div class="member-body"><p>Applies the acting seat's action; false (nothing changes) when illegal.</p><h4>Parameters</h4><ul class="args"><li><code>seat</code><span>The acting seat.</span></li><li><code>kind</code><span>The action.</span></li><li><code>raiseTo</code><span>For a raise, the street total to raise to.</span></li></ul></div></div>
 <div class="member" id="HoldemHand.Forfeit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long Forfeit(int seat)</code><a class="anchor" href="#HoldemHand.Forfeit" aria-label="Link to this member">#</a></div><div class="member-body"><p>A seat leaves mid-hand (CityRP2): it folds and takes back the chips behind it; what it already put in stays in the pot. If it was the seat to act the action moves on, and if one seat is left in the hand that seat wins it.</p><h4>Parameters</h4><ul class="args"><li><code>seat</code><span>The seat.</span></li></ul><h4>Returns</h4><p>The chips behind it, which the table pays out; 0 for a seat not dealt in or already gone.</p></div></div>
 </section>
