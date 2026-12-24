@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hf091176c91.js">
+<body data-root="../../" data-search="search.ha8ebd01600.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -245,7 +245,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Weapons</h1><p class="page-meta">153 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Weapons</h1><p class="page-meta">157 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IWeaponInventory.html"><span class="type-name">IWeaponInventory</span><p>The inventory as the weapon verbs see it; the adapter implements it over Core.Inventory.</p></a>
 </div>
@@ -266,6 +266,7 @@
 <a class="type-item" href="BluntRules.html"><span class="type-name">BluntRules</span><p>The baseball bat, blackjack and crowbar from CityRP2 (CityRP2), numbers in throwables.json (blunt).</p></a>
 <a class="type-item" href="BreachPress.html"><span class="type-name">BreachPress</span><p>The two breaching charge weapons&#x27; buttons (CityRP2 CityRP2: cityrp_swat_breach, the SWAT locker kit, and cityrp_bmd_charge, given by the bought breach…</p></a>
 <a class="type-item" href="CarryRules.html"><span class="type-name">CarryRules</span><p>Carrying a player&#x27;s ragdoll with secondary fire (CityRP2).</p></a>
+<a class="type-item" href="ChamberRules.html"><span class="type-name">ChamberRules</span><p>The chambered round (ticket weapons-remainder-08).</p></a>
 <a class="type-item" href="CrackerRules.html"><span class="type-name">CrackerRules</span><p>The keypad cracker (CityRP2).</p></a>
 <a class="type-item" href="DamageRules.html"><span class="type-name">DamageRules</span><p>Damage scaling over hit group, weapon and armour.</p></a>
 <a class="type-item" href="DisarmRules.html"><span class="type-name">DisarmRules</span><p>The player&#x27;s own /disarm (CityRP2): a stand-still wait of Disarm Waiting Time seconds, then WeaponService.Disarm if the player has not moved and CanBeDisarmed…</p></a>
@@ -278,7 +279,7 @@
 <a class="type-item" href="HeldThrowRules.html"><span class="type-name">HeldThrowRules</span><p>The checks a throw passes again after its inventory save (security review 2026-12-18 M3, M4).</p></a>
 <a class="type-item" href="HeldUseGate.html"><span class="type-name">HeldUseGate</span><p>Per-player press cooldowns, host side.</p></a>
 <a class="type-item" href="HeldUseRules.html"><span class="type-name">HeldUseRules</span><p>The press table of the held throwables and tools, with cooldowns and throw forces from throwables.json.</p></a>
-<a class="type-item" href="HitGroupRules.html"><span class="type-name">HitGroupRules</span><p>Body-part resolution for a hit whose model reports no hit group (CityRP2).</p></a>
+<a class="type-item" href="HitGroupRules.html"><span class="type-name">HitGroupRules</span><p>The body part of a claimed hit on a player, decided by the host (ticket weapons-remainder-04; design 5.3).</p></a>
 <a class="type-item" href="ItemModelParity.html"><span class="type-name">ItemModelParity</span><p>The rule that an item&#x27;s market and inventory icon, its turning preview and its dropped model show the same approved art as the weapon or tool in hand (ticket fix-item-world-drops: the AK-101 was held…</p></a>
 <a class="type-item" href="JammerRules.html"><span class="type-name">JammerRules</span><p>The makeshift ECM jammer (CityRP2) and the identical breakout tool issued to the Rebel Leader and Mafia Boss (CityRP2),…</p></a>
 <a class="type-item" href="KitCharge.html"><span class="type-name">KitCharge</span><p>The charge of the Medic Kit and the first aid kit as the holder sees it (CityRP2).</p></a>
@@ -297,6 +298,7 @@
 <a class="type-item" href="PressPacer.html"><span class="type-name">PressPacer</span><p>One client&#x27;s pacing of one press endpoint.</p></a>
 <a class="type-item" href="ProjectileRules.html"><span class="type-name">ProjectileRules</span><p>Flare gun and knife numbers from CityRP2 weapon_mad_flare, ent_mad_flare and weapon_mad_knife, read from throwables.json.</p></a>
 <a class="type-item" href="RadarGunRules.html"><span class="type-name">RadarGunRules</span><p>The radar gun (CityRP2).</p></a>
+<a class="type-item" href="RecoilModel.html"><span class="type-name">RecoilModel</span><p>How far a CW gun kicks the aim and the view per shot (ticket weapons-remainder-07).</p></a>
 <a class="type-item" href="RubberHit.html"><span class="type-name">RubberHit</span><p>One rubber round landing on a player, as the host sees it.</p></a>
 <a class="type-item" href="RubberPity.html"><span class="type-name">RubberPity</span><p>A target&#x27;s banked misses (CityRP2), pooled across shooters.</p></a>
 <a class="type-item" href="RubberRounds.html"><span class="type-name">RubberRounds</span><p>CityRP2 less_lethals (CityRP2): a rubber round that lands on a player disorients them and rolls for a knockout.</p></a>
@@ -364,6 +366,7 @@
 <a class="type-item" href="JamOutcome.html"><span class="type-name">JamOutcome</span><p>What one jam did, decided from the two rolls.</p></a>
 <a class="type-item" href="KnockResult.html"><span class="type-name">KnockResult</span><p>The outcome and the line to show.</p></a>
 <a class="type-item" href="PunchResult.html"><span class="type-name">PunchResult</span><p>What a punch does: its kind, damage, knock-out length and stamina cost.</p></a>
+<a class="type-item" href="RecoilModel.Result.html"><span class="type-name">RecoilModel.Result</span><p>One shot&#x27;s kick: eye pitch and yaw, and the view punch pitch, all in degrees.</p></a>
 <a class="type-item" href="RetrieveResult.html"><span class="type-name">RetrieveResult</span><p>Whether a retrieval is allowed.</p></a>
 <a class="type-item" href="RubberResult.html"><span class="type-name">RubberResult</span><p>What one rubber round did.</p></a>
 <a class="type-item" href="ShieldBlock.html"><span class="type-name">ShieldBlock</span><p>Whether a held shield stopped a shot, and the stamina it cost the holder.</p></a>
@@ -389,6 +392,7 @@
 <a class="type-item" href="BackStance.html"><span class="type-name">BackStance</span><p>The body&#x27;s stance, which moves the front slot while crouching (CityRP2).</p></a>
 <a class="type-item" href="CarryOutcome.html"><span class="type-name">CarryOutcome</span><p>What the release of secondary fire did about carrying a player&#x27;s ragdoll.</p></a>
 <a class="type-item" href="CrackerPickup.html"><span class="type-name">CrackerPickup</span><p>What a picked-up device gives back.</p></a>
+<a class="type-item" href="CrackerView.html"><span class="type-name">CrackerView</span><p>What a placed device shows: the synced state as a closed set.</p></a>
 <a class="type-item" href="DeployOutcome.html"><span class="type-name">DeployOutcome</span><p>What placing the device did.</p></a>
 <a class="type-item" href="DeviceStep.html"><span class="type-name">DeviceStep</span><p>What a device second brings.</p></a>
 <a class="type-item" href="DrawOutcome.html"><span class="type-name">DrawOutcome</span><p>Why a draw was refused, or that it may go ahead.</p></a>

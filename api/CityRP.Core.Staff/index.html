@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hf091176c91.js">
+<body data-root="../../" data-search="search.ha8ebd01600.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -245,12 +245,13 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Staff</h1><p class="page-meta">105 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Staff</h1><p class="page-meta">107 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IAccessRows.html"><span class="type-name">IAccessRows</span><p>What the staff access commands (!giveaccess, !takeaccess, !blacklist, !unblacklist) run against: the backend&#x27;s per-player rows and this server&#x27;s live players.</p></a>
 <a class="type-item" href="IAccessTakeEffects.html"><span class="type-name">IAccessTakeEffects</span><p>The host&#x27;s side of a staff take on a player on this server (CityRP2): what job they hold, and each AccessTakeEffect applied at once.</p></a>
 <a class="type-item" href="IBanStore.html"><span class="type-name">IBanStore</span><p>Ban rows, through the backend.</p></a>
 <a class="type-item" href="IHackCheckFacts.html"><span class="type-name">IHackCheckFacts</span><p>The host-side facts behind !hackcheck.</p></a>
+<a class="type-item" href="IHackerSanctions.html"><span class="type-name">IHackerSanctions</span><p>The sanctions !hacker adds to the flag (HackerSanctions), through the backend&#x27;s access-row and ban routes.</p></a>
 <a class="type-item" href="IJoinQueue.html"><span class="type-name">IJoinQueue</span><p>The join queue as !pq sees it; the host&#x27;s join gate implements it.</p></a>
 <a class="type-item" href="IStaffActions.html"><span class="type-name">IStaffActions</span><p>Engine effects and world queries.</p></a>
 <a class="type-item" href="IStaffCommandSink.html"><span class="type-name">IStaffCommandSink</span><p>Posts a StaffCommandRequest to Commands, so the action reaches the server holding the target.</p></a>
@@ -324,6 +325,7 @@
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="EspMark.html"><span class="type-name">EspMark</span><p>One marker of the staff overlay (CityRP2).</p></a>
 <a class="type-item" href="HackCheckMove.html"><span class="type-name">HackCheckMove</span><p>One refused movement report, for !hackcheck.</p></a>
+<a class="type-item" href="HackerBanPlan.html"><span class="type-name">HackerBanPlan</span><p>A !hacker ban: permanent (with &quot;AGAIN&quot;) on a repeat, else two weeks.</p></a>
 <a class="type-item" href="HubLine.html"><span class="type-name">HubLine</span><p>One admin hub line.</p></a>
 <a class="type-item" href="HubView.html"><span class="type-name">HubView</span><p>What the host sent one staff member: whether the hub is open, its look, and the lines (oldest first).</p></a>
 <a class="type-item" href="ModelRestriction.html"><span class="type-name">ModelRestriction</span><p>One model !setmodel may put on a player.</p></a>
