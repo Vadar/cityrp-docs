@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h07f592469d.js">
+<body data-root="../../" data-search="search.h80b56216a3.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (2)</a></li>
+<li><a href="#section-method">Methods (4)</a></li>
 <li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -160,13 +160,14 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><strong>CityRP.Core.World</strong></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">83</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">84</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
 <li><a href="../../api/CityRP.Systems.Accessories/index.html">CityRP.Systems.Accessories</a></li>
 <li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
 <li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Apartments/index.html">CityRP.Systems.Apartments</a></li>
 <li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
@@ -256,6 +257,8 @@
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="IdTerminalRules.ModeOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IdTarget ModeOf(string jobKey, Func&lt;string, string, bool&gt; inGroup)</code><a class="anchor" href="#IdTerminalRules.ModeOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The viewer's mode, in CityRP2's order (<code>ENT:GetIDMode</code>).</p><h4>Parameters</h4><ul class="args"><li><code>jobKey</code><span>The viewer's job.</span></li><li><code>inGroup</code><span>Whether a job is in a group: <code>(group, job)</code>.</span></li></ul><h4>Returns</h4><p>The mode; <a href="IdTarget.html#IdTarget.None"><code>None</code></a> refuses the terminal.</p></div></div>
 <div class="member" id="IdTerminalRules.CanSee"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool CanSee(IdTarget mode, bool isSelf, string targetJob, string targetPass, Func&lt;string, string, bool&gt; inGroup, out bool byPass)</code><a class="anchor" href="#IdTerminalRules.CanSee" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a mode lists a target (<code>ENT:PlyCanSee</code>), and whether by job or by pass.</p><h4>Parameters</h4><ul class="args"><li><code>mode</code><span>The viewer's mode.</span></li><li><code>isSelf</code><span>Whether the target is the viewer.</span></li><li><code>targetJob</code><span>The target's job.</span></li><li><code>targetPass</code><span>The target's pass, or null.</span></li><li><code>inGroup</code><span>Whether a job is in a group.</span></li><li><code>byPass</code><span>True when the pass, not the job, matched.</span></li></ul><h4>Returns</h4><p>True when listed.</p></div></div>
+<div class="member" id="IdTerminalRules.TabsOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IdTerminalTabs TabsOf(IdTarget mode, bool isPublic)</code><a class="anchor" href="#IdTerminalRules.TabsOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The tabs a viewer gets: the roster when their job has a mode, the citizen tab when the terminal is public. The citizen tab lists no other player.</p><h4>Parameters</h4><ul class="args"><li><code>mode</code><span>The viewer's mode from <a href="#IdTerminalRules.ModeOf"><code>ModeOf</code></a>.</span></li><li><code>isPublic</code><span>Whether the terminal is a public (town hall) one.</span></li></ul><h4>Returns</h4><p>The tabs.</p></div></div>
+<div class="member" id="IdTerminalRules.CanShow"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool CanShow(double distance)</code><a class="anchor" href="#IdTerminalRules.CanShow" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a person stands close enough to be shown the card (same reach as <code>/showid</code>).</p><h4>Parameters</h4><ul class="args"><li><code>distance</code><span>The distance in units.</span></li></ul><h4>Returns</h4><p>True when in reach.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="IdTerminalRules.EmergencyPass"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string EmergencyPass</code><a class="anchor" href="#IdTerminalRules.EmergencyPass" aria-label="Link to this member">#</a></div><div class="member-body"><p>The pass CityRP2 called <code>PASS_ORANGE</code>.</p></div></div>

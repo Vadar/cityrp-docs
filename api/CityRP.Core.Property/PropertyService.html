@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h07f592469d.js">
+<body data-root="../../" data-search="search.h80b56216a3.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -22,7 +22,7 @@
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
 <li><a href="#section-property">Properties (3)</a></li>
-<li><a href="#section-method">Methods (35)</a></li>
+<li><a href="#section-method">Methods (36)</a></li>
 <li><a href="#section-event">Events (2)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
@@ -163,13 +163,14 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">83</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">84</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
 <li><a href="../../api/CityRP.Systems.Accessories/index.html">CityRP.Systems.Accessories</a></li>
 <li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
 <li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Apartments/index.html">CityRP.Systems.Apartments</a></li>
 <li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
@@ -267,6 +268,7 @@
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="PropertyService.IsOwner"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsOwner(DoorActor actor, PropertyOwnership own)</code><a class="anchor" href="#PropertyService.IsOwner" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the actor owns the property: the owning account and, once the record names one, the owning character.</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The player.</span></li><li><code>own</code><span>The ownership.</span></li></ul><h4>Returns</h4><p>True for the owner.</p></div></div>
 <div class="member" id="PropertyService.IsCoOwner"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsCoOwner(DoorActor actor, PropertyOwnership own)</code><a class="anchor" href="#PropertyService.IsCoOwner" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the actor is on the property's access list: the account and, when the grant names one, the granted character.</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The player.</span></li><li><code>own</code><span>The ownership.</span></li></ul><h4>Returns</h4><p>True for a co-owner.</p></div></div>
+<div class="member" id="PropertyService.HeldOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;int&gt; HeldOf(int landlordMain)</code><a class="anchor" href="#PropertyService.HeldOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The properties a landlord's buyer receives with it (CityRP2); empty for a plain property.</p><h4>Parameters</h4><ul class="args"><li><code>landlordMain</code><span>The landlord's main door.</span></li></ul><h4>Returns</h4><p>The held properties' main doors.</p></div></div>
 <div class="member" id="PropertyService.OwnershipOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public PropertyOwnership OwnershipOf(int door)</code><a class="anchor" href="#PropertyService.OwnershipOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The ownership of a property, or null when the door is not in one.</p><h4>Parameters</h4><ul class="args"><li><code>door</code><span>Any door.</span></li></ul></div></div>
 <div class="member" id="PropertyService.Door"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public DoorState Door(int door)</code><a class="anchor" href="#PropertyService.Door" aria-label="Link to this member">#</a></div><div class="member-body"><p>One door's state.</p><h4>Parameters</h4><ul class="args"><li><code>door</code><span>The door.</span></li></ul></div></div>
 <div class="member" id="PropertyService.OwnedProperties"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;PropertyOwnership&gt; OwnedProperties()</code><a class="anchor" href="#PropertyService.OwnedProperties" aria-label="Link to this member">#</a></div><div class="member-body"><p>Every owned property's ownership, so the host can keep each owning character's clan current (<a href="PropertyOwnership.html#PropertyOwnership.OwnerClan"><code>OwnerClan</code></a>).</p><h4>Returns</h4><p>A snapshot of the owned properties.</p></div></div>

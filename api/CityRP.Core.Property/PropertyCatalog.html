@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h07f592469d.js">
+<body data-root="../../" data-search="search.h80b56216a3.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,8 +21,8 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (1)</a></li>
-<li><a href="#section-method">Methods (8)</a></li>
+<li><a href="#section-property">Properties (2)</a></li>
+<li><a href="#section-method">Methods (14)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -161,13 +161,14 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">83</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">84</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
 <li><a href="../../api/CityRP.Systems.Accessories/index.html">CityRP.Systems.Accessories</a></li>
 <li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
 <li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Apartments/index.html">CityRP.Systems.Apartments</a></li>
 <li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
@@ -258,9 +259,16 @@
 <div class="member" id="PropertyCatalog.PropertyCatalog"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public PropertyCatalog(IPropertyFileStore store)</code><a class="anchor" href="#PropertyCatalog.PropertyCatalog" aria-label="Link to this member">#</a></div><div class="member-body"><p>Creates an empty catalog over a store.</p><h4>Parameters</h4><ul class="args"><li><code>store</code><span>The files.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-property">Properties</h2>
+<div class="member" id="PropertyCatalog.Landlords"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyDictionary&lt;int, LandlordDefinition&gt; Landlords</code><a class="anchor" href="#PropertyCatalog.Landlords" aria-label="Link to this member">#</a></div><div class="member-body"><p>Every landlord by main door.</p></div></div>
 <div class="member" id="PropertyCatalog.All"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyDictionary&lt;int, PropertyDefinition&gt; All</code><a class="anchor" href="#PropertyCatalog.All" aria-label="Link to this member">#</a></div><div class="member-body"><p>Every property by main door.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="PropertyCatalog.SetLandlords"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;string&gt; SetLandlords(IEnumerable&lt;LandlordDefinition&gt; landlords)</code><a class="anchor" href="#PropertyCatalog.SetLandlords" aria-label="Link to this member">#</a></div><div class="member-body"><p>Sets this map's landlords, checked as CityRP2 loads them (CityRP2): a landlord needs a name and a door, may not share a door with a property (except a property keyed by its own main door, which it replaces), keeps only held doors that are the main door of a property no other landlord holds, and is skipped when none is left. The landlords are not written to the property file.</p><h4>Parameters</h4><ul class="args"><li><code>landlords</code><span>The landlords as read from the map data.</span></li></ul><h4>Returns</h4><p>One line per skipped landlord or door.</p></div></div>
+<div class="member" id="PropertyCatalog.LandlordAt"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public LandlordDefinition LandlordAt(int mainDoor)</code><a class="anchor" href="#PropertyCatalog.LandlordAt" aria-label="Link to this member">#</a></div><div class="member-body"><p>The landlord whose main door is this one, or null.</p><h4>Parameters</h4><ul class="args"><li><code>mainDoor</code><span>A main door.</span></li></ul></div></div>
+<div class="member" id="PropertyCatalog.LandlordOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public LandlordDefinition LandlordOf(int propertyMain)</code><a class="anchor" href="#PropertyCatalog.LandlordOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The landlord holding a property (CityRP2), or null.</p><h4>Parameters</h4><ul class="args"><li><code>propertyMain</code><span>The property's main door.</span></li></ul></div></div>
+<div class="member" id="PropertyCatalog.HeldOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;int&gt; HeldOf(int landlordMain)</code><a class="anchor" href="#PropertyCatalog.HeldOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The properties a landlord holds that still exist; a removed property leaves its landlord (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>landlordMain</code><span>The landlord's main door.</span></li></ul></div></div>
+<div class="member" id="PropertyCatalog.PublishSet"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;int&gt; PublishSet(int mainDoor)</code><a class="anchor" href="#PropertyCatalog.PublishSet" aria-label="Link to this member">#</a></div><div class="member-body"><p>The properties whose door state changes when this one's does: itself, plus every property it holds when it is a landlord (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>mainDoor</code><span>The property's main door.</span></li></ul><h4>Returns</h4><p>The main doors to re-publish, the property first.</p></div></div>
+<div class="member" id="PropertyCatalog.LandlordPrice"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long LandlordPrice(int landlordMain)</code><a class="anchor" href="#PropertyCatalog.LandlordPrice" aria-label="Link to this member">#</a></div><div class="member-body"><p>The price of a landlord: the price of every property it holds (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>landlordMain</code><span>The landlord's main door.</span></li></ul><h4>Returns</h4><p>The price, 0 when the door is no landlord.</p></div></div>
 <div class="member" id="PropertyCatalog.Load"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Load()</code><a class="anchor" href="#PropertyCatalog.Load" aria-label="Link to this member">#</a></div><div class="member-body"><p>Loads the live file, or the seed when there is none; neither leaves the catalog empty. Returns the source used, or null.</p></div></div>
 <div class="member" id="PropertyCatalog.Set"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public PropertyDefinition Set(string name, IReadOnlyList&lt;int&gt; doors, double price)</code><a class="anchor" href="#PropertyCatalog.Set" aria-label="Link to this member">#</a></div><div class="member-body"><p>Creates or replaces a property keyed by its first door, with its own copy of the list, and saves.</p><h4>Parameters</h4><ul class="args"><li><code>name</code><span>The name.</span></li><li><code>doors</code><span>Door map ids; the first is the main door.</span></li><li><code>price</code><span>The price.</span></li></ul></div></div>
 <div class="member" id="PropertyCatalog.Remove"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Remove(int mainDoor)</code><a class="anchor" href="#PropertyCatalog.Remove" aria-label="Link to this member">#</a></div><div class="member-body"><p>Removes a property and saves; false when none is keyed by that door.</p><h4>Parameters</h4><ul class="args"><li><code>mainDoor</code><span>The main door.</span></li></ul></div></div>

@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h07f592469d.js">
+<body data-root="../../" data-search="search.h80b56216a3.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -163,13 +163,14 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">83</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">84</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
 <li><a href="../../api/CityRP.Systems.Accessories/index.html">CityRP.Systems.Accessories</a></li>
 <li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
 <li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Apartments/index.html">CityRP.Systems.Apartments</a></li>
 <li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
 <li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
 <li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
@@ -252,7 +253,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Property</h1><p class="page-meta">56 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Property</h1><p class="page-meta">59 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IOnlinePeople.html"><span class="type-name">IOnlinePeople</span><p>Looks up an online player; null when they are not connected.</p></a>
 <a class="type-item" href="IPropertyFileStore.html"><span class="type-name">IPropertyFileStore</span><p>Reads and writes this map&#x27;s property files (data folder copy and the committed seed).</p></a>
@@ -276,6 +277,8 @@
 <a class="type-item" href="KeypadService.html"><span class="type-name">KeypadService</span><p>In-house keypads keyed by a stable id, validated on the host only (K1-K6).</p></a>
 <a class="type-item" href="KeypadSettings.html"><span class="type-name">KeypadSettings</span><p>Keypad tunables.</p></a>
 <a class="type-item" href="KeypadTimingRules.html"><span class="type-name">KeypadTimingRules</span><p>What an owner may set for a keypad&#x27;s granted and denied output (CityRP2): how long the output holds, the wait…</p></a>
+<a class="type-item" href="LandlordParse.html"><span class="type-name">LandlordParse</span><p>The landlords read from a world data file, with one line per skipped entry.</p></a>
+<a class="type-item" href="LandlordWorldData.html"><span class="type-name">LandlordWorldData</span><p>The world data system landlords (ADR 0024, keep-override): {&quot;landlords&quot;:[{&quot;name&quot;,&quot;doorHammerIds&quot;,&quot;properties&quot;}]}, a building&#x27;s front doors (the first is its main door) and the main doors of the…</p></a>
 <a class="type-item" href="MtlDoors.html"><span class="type-name">MtlDoors</span><p>!mtldoors (CityRP2): close the MTL company&#x27;s doors, then tell the caller.</p></a>
 <a class="type-item" href="PropertyCatalog.html"><span class="type-name">PropertyCatalog</span><p>This map&#x27;s property definitions.</p></a>
 <a class="type-item" href="PropertyEditContext.html"><span class="type-name">PropertyEditContext</span><p>Who owns properties and whether the caller may force an edit past them; the host fills it from the doors system.</p></a>
@@ -295,6 +298,7 @@
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="DoorOutcome.html"><span class="type-name">DoorOutcome</span><p>A door request&#x27;s answer.</p></a>
 <a class="type-item" href="FuelGrade.html"><span class="type-name">FuelGrade</span><p>One fuel grade on a price board: its name and the bounds and default of its price.</p></a>
+<a class="type-item" href="LandlordDefinition.html"><span class="type-name">LandlordDefinition</span><p>A landlord: a building whose front door owns every property it holds (CityRP2).</p></a>
 <a class="type-item" href="PropertyDefinition.html"><span class="type-name">PropertyDefinition</span><p>A property: a main door, its doors (the main one first) and a purchase price (CityRP2).</p></a>
 <a class="type-item" href="PropertyEditPlan.html"><span class="type-name">PropertyEditPlan</span><p>A save or delete the editor has checked, for the host to write to the backend before anything changes.</p></a>
 <a class="type-item" href="PropertyEditReply.html"><span class="type-name">PropertyEditReply</span><p>The editor&#x27;s answer: lines for the caller, whether they are errors, and a plan when the host must write.</p></a>
