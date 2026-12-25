@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ReplaySystem · CityRP Documentation</title>
-<meta name="description" content="Replay system shell.">
+<meta name="description" content="Host half of the minute flush (CityRP2).">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h27ff740eb4.js">
+<body data-root="../../" data-search="search.hc1322e5eb8.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -248,8 +248,8 @@
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Replays</a></div>
 <div class="page-header"><h1>ReplaySystem</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
-<div class="sig"><pre><code>public sealed partial class ReplaySystem : GameObjectSystem&lt;ReplaySystem&gt;</code></pre></div>
-<p>Replay system shell. The host records a ring of player positions (<code>ReplaySystem.Server.cs</code>), keeps one record per lethal damage log row, and sends a record to the one staff member who opened it, in chunks (S5). A client holds only the record it opened, never the ring.</p>
+<div class="sig"><pre><code>public sealed partial class ReplaySystem</code></pre></div>
+<p>Host half of the minute flush (CityRP2). A finished minute is encoded and written one step a tick: the main block, then the hidden block when it holds anyone. At most one flush runs; a second minute that finishes first forces the earlier one to the end (<code>:336</code>, <code>:386-388</code>). A write is checked by its size and a short file is deleted. A failed or over-budget write drops the minute and logs once a minute. Shutdown flushes the current minute at once (<code>:410-413</code>). Files older than 7 days are deleted at start and hourly, and the oldest day goes first when the folder passes the 4 GB budget. Paths come only from <a href="../CityRP.Core.Replays/ReplayArchive.html"><code>ReplayArchive</code></a>.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Replays/ReplaySystem.cs</code></p>
 <section class="members"><h2 id="section-constructor">Constructors</h2>
 <div class="member" id="ReplaySystem.ReplaySystem"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public ReplaySystem(Scene scene)</code><a class="anchor" href="#ReplaySystem.ReplaySystem" aria-label="Link to this member">#</a></div><div class="member-body"><p>Created by the engine for each scene.</p><h4>Parameters</h4><ul class="args"><li><code>scene</code><span>The scene.</span></li></ul></div></div>
