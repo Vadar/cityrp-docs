@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hcce0b52d24.js">
+<body data-root="../../" data-search="search.ha0cd87b5a0.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -253,7 +253,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Property</h1><p class="page-meta">59 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Property</h1><p class="page-meta">78 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IOnlinePeople.html"><span class="type-name">IOnlinePeople</span><p>Looks up an online player; null when they are not connected.</p></a>
 <a class="type-item" href="IPropertyFileStore.html"><span class="type-name">IPropertyFileStore</span><p>Reads and writes this map&#x27;s property files (data folder copy and the committed seed).</p></a>
@@ -261,6 +261,8 @@
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="CoOwnerMenu.html"><span class="type-name">CoOwnerMenu</span><p>The co-owner slot picker of the property menu (ADR 0017 Q8): a grant names the character the player plays (&lt;steamid&gt;) or one character of the account by slot (&lt;steamid&gt;:&lt;slot&gt;); the owner&#x27;s own…</p></a>
 <a class="type-item" href="DoorActor.html"><span class="type-name">DoorActor</span><p>A player as doors and keypads see them.</p></a>
+<a class="type-item" href="DoorModeContext.html"><span class="type-name">DoorModeContext</span><p>What the host knows when a mode click arrives; the host fills it from its own door data, never from the client.</p></a>
+<a class="type-item" href="DoorModeEditor.html"><span class="type-name">DoorModeEditor</span><p>The Property Tool&#x27;s Unownable and Team modes (CityRP2).</p></a>
 <a class="type-item" href="DoorState.html"><span class="type-name">DoorState</span><p>One door&#x27;s live state.</p></a>
 <a class="type-item" href="DoorUseHint.html"><span class="type-name">DoorUseHint</span><p>The look-at card for a door, as CityRP2&#x27;s door branch of GM:HUDDrawTargetID (CityRP2): the property&#x27;s name, &quot;Press F2 to buy.&quot; or &quot;...</p></a>
 <a class="type-item" href="FuelBoardMap.html"><span class="type-name">FuelBoardMap</span><p>Which price board belongs to which station property (data/world/&lt;map&gt;/fuel-boards.json), by the property&#x27;s main door.</p></a>
@@ -277,7 +279,10 @@
 <a class="type-item" href="KeypadService.html"><span class="type-name">KeypadService</span><p>In-house keypads keyed by a stable id, validated on the host only (K1-K6).</p></a>
 <a class="type-item" href="KeypadSettings.html"><span class="type-name">KeypadSettings</span><p>Keypad tunables.</p></a>
 <a class="type-item" href="KeypadTimingRules.html"><span class="type-name">KeypadTimingRules</span><p>What an owner may set for a keypad&#x27;s granted and denied output (CityRP2): how long the output holds, the wait…</p></a>
+<a class="type-item" href="LandlordEditContext.html"><span class="type-name">LandlordEditContext</span><p>What the host knows about the world when a landlord click arrives; the host fills it from the doors system.</p></a>
+<a class="type-item" href="LandlordEditor.html"><span class="type-name">LandlordEditor</span><p>The Property Tool&#x27;s landlord mode (CityRP2): left click starts a session or adds a front door or a held property depending on the step, right click removes, reload…</p></a>
 <a class="type-item" href="LandlordParse.html"><span class="type-name">LandlordParse</span><p>The landlords read from a world data file, with one line per skipped entry.</p></a>
+<a class="type-item" href="LandlordSession.html"><span class="type-name">LandlordSession</span><p>One staff member&#x27;s open landlord session (CityRP2).</p></a>
 <a class="type-item" href="LandlordWorldData.html"><span class="type-name">LandlordWorldData</span><p>The world data system landlords (ADR 0024, keep-override): {&quot;landlords&quot;:[{&quot;name&quot;,&quot;doorHammerIds&quot;,&quot;properties&quot;}]}, a building&#x27;s front doors (the first is its main door) and the main doors of the…</p></a>
 <a class="type-item" href="MtlDoors.html"><span class="type-name">MtlDoors</span><p>!mtldoors (CityRP2): close the MTL company&#x27;s doors, then tell the caller.</p></a>
 <a class="type-item" href="PropertyCatalog.html"><span class="type-name">PropertyCatalog</span><p>This map&#x27;s property definitions.</p></a>
@@ -290,20 +295,30 @@
 <a class="type-item" href="PropertyPricing.html"><span class="type-name">PropertyPricing</span><p>The purchase price of a property (CityRP2): the property&#x27;s stored rent, clamped at zero, where zero or a door in no…</p></a>
 <a class="type-item" href="PropertyService.html"><span class="type-name">PropertyService</span><p>Buying, selling, access, locking, naming and breaching properties (CityRP2).</p></a>
 <a class="type-item" href="PropertySettings.html"><span class="type-name">PropertySettings</span><p>Door and property tunables.</p></a>
+<a class="type-item" href="PropertyToolLook.html"><span class="type-name">PropertyToolLook</span><p>The Property Tool&#x27;s look-at box (CityRP2): what the map data says about one door, for the staff member aiming at it.</p></a>
 <a class="type-item" href="PropertyWorldData.html"><span class="type-name">PropertyWorldData</span><p>The world data system properties (ADR 0024, keep-override): a map&#x27;s property definitions in the shipped row shape of properties.json (name, price, doorHammerIds main door first, persistent).</p></a>
 <a class="type-item" href="RemoteDoorRules.html"><span class="type-name">RemoteDoorRules</span><p>CityRP2&#x27;s cityrp.remotedoor (CityRP2): a government player sitting in a car toggles the large doors within…</p></a>
 <a class="type-item" href="RentSettings.html"><span class="type-name">RentSettings</span><p>Rent: off by default, as CityRP2 never charges it (Q3, B4).</p></a>
 <a class="type-item" href="TeamAccessGroups.html"><span class="type-name">TeamAccessGroups</span><p>Job groups for door and keypad team access, keyed by the owner&#x27;s job (CityRP2).</p></a>
+<a class="type-item" href="TeamDoorParse.html"><span class="type-name">TeamDoorParse</span><p>The result of reading a map&#x27;s teams section: entries keyed by door map id, and one line per skipped entry.</p></a>
+<a class="type-item" href="TeamDoors.html"><span class="type-name">TeamDoors</span><p>Team doors: map doors a set of jobs may open or lock without owning them.</p></a>
+<a class="type-item" href="TeamDoorWorldData.html"><span class="type-name">TeamDoorWorldData</span><p>The world data system team-doors (ADR 0024, keep-override, fail closed): a map&#x27;s team doors in the row shape of CityRP2&#x27;s teams section (CityRP2: name, open, lock, show,…</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
+<a class="type-item" href="DoorModeAction.html"><span class="type-name">DoorModeAction</span><p>One checked change for the host to apply to the running map data (CityRP2).</p></a>
+<a class="type-item" href="DoorModeResult.html"><span class="type-name">DoorModeResult</span><p>A mode click&#x27;s answer: one line, whether it is a refusal, and the change to apply (null on a refusal).</p></a>
 <a class="type-item" href="DoorOutcome.html"><span class="type-name">DoorOutcome</span><p>A door request&#x27;s answer.</p></a>
 <a class="type-item" href="FuelGrade.html"><span class="type-name">FuelGrade</span><p>One fuel grade on a price board: its name and the bounds and default of its price.</p></a>
 <a class="type-item" href="LandlordDefinition.html"><span class="type-name">LandlordDefinition</span><p>A landlord: a building whose front door owns every property it holds (CityRP2).</p></a>
+<a class="type-item" href="LandlordEditPlan.html"><span class="type-name">LandlordEditPlan</span><p>A checked landlord save for the host to write to the world data system landlords (Upsert).</p></a>
+<a class="type-item" href="LandlordEditReply.html"><span class="type-name">LandlordEditReply</span><p>What the landlord tool says, and the save to write when there is one.</p></a>
 <a class="type-item" href="PropertyDefinition.html"><span class="type-name">PropertyDefinition</span><p>A property: a main door, its doors (the main one first) and a purchase price (CityRP2).</p></a>
 <a class="type-item" href="PropertyEditPlan.html"><span class="type-name">PropertyEditPlan</span><p>A save or delete the editor has checked, for the host to write to the backend before anything changes.</p></a>
 <a class="type-item" href="PropertyEditReply.html"><span class="type-name">PropertyEditReply</span><p>The editor&#x27;s answer: lines for the caller, whether they are errors, and a plan when the host must write.</p></a>
 <a class="type-item" href="PropertyPurchaseHold.html"><span class="type-name">PropertyPurchaseHold</span><p>A purchase waiting on its money debit (Reserve); the property is held for the buyer until it settles.</p></a>
 <a class="type-item" href="PropertySettingsChange.html"><span class="type-name">PropertySettingsChange</span><p>A property&#x27;s owner-set name, team access and clan access, checked by PlanSettings and written by the backend.</p></a>
+<a class="type-item" href="PropertyToolLine.html"><span class="type-name">PropertyToolLine</span><p>One line of the Property Tool&#x27;s look-at box.</p></a>
+<a class="type-item" href="TeamDoorEntry.html"><span class="type-name">TeamDoorEntry</span><p>A team door&#x27;s access: which jobs may open it and which may lock it, as the map data names them.</p></a>
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
 <a class="type-item" href="CoOwnerRow.html"><span class="type-name">CoOwnerRow</span><p>One row of the property menu&#x27;s co-owner list, as the host sent it to the owner.</p></a>
@@ -314,6 +329,8 @@
 <a class="type-item" href="PropertyAim.html"><span class="type-name">PropertyAim</span><p>What the host&#x27;s eye trace found for a !property subcommand (CityRP2).</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
+<a class="type-item" href="DoorMenuOpen.html"><span class="type-name">DoorMenuOpen</span><p>The result of the door menu&#x27;s Open option.</p></a>
+<a class="type-item" href="DoorModeKind.html"><span class="type-name">DoorModeKind</span><p>What a Property Tool door mode asks the host to do.</p></a>
 <a class="type-item" href="DoorResult.html"><span class="type-name">DoorResult</span><p>How a door request ended.</p></a>
 <a class="type-item" href="KeypadAccessRefusal.html"><span class="type-name">KeypadAccessRefusal</span><p>Why the host refused a keypad flag change.</p></a>
 <a class="type-item" href="KeypadAccessReply.html"><span class="type-name">KeypadAccessReply</span><p>How the host answers a request for a keypad&#x27;s flags.</p></a>
@@ -321,6 +338,8 @@
 <a class="type-item" href="KeypadPress.html"><span class="type-name">KeypadPress</span><p>Why a press was or was not taken.</p></a>
 <a class="type-item" href="KeypadSound.html"><span class="type-name">KeypadSound</span><p>The sound a press makes.</p></a>
 <a class="type-item" href="KeypadWriteOutcome.html"><span class="type-name">KeypadWriteOutcome</span><p>The outcome of a keypad flag write as the host saw it.</p></a>
+<a class="type-item" href="LandlordStep.html"><span class="type-name">LandlordStep</span><p>What step a landlord session is on (CityRP2).</p></a>
+<a class="type-item" href="PropertyToolLineKind.html"><span class="type-name">PropertyToolLineKind</span><p>How a look-at line is drawn (CityRP2).</p></a>
 <a class="type-item" href="RemoteOperator.html"><span class="type-name">RemoteOperator</span><p>Whose door remote and door access a RemoteDoor press uses.</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-25.</footer>

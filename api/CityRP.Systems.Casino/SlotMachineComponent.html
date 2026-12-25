@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hcce0b52d24.js">
+<body data-root="../../" data-search="search.ha0cd87b5a0.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (14)</a></li>
+<li><a href="#section-property">Properties (15)</a></li>
 <li><a href="#section-method">Methods (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -261,6 +261,7 @@
 <div class="member" id="SlotMachineComponent.Title"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Title</code><a class="anchor" href="#SlotMachineComponent.Title" aria-label="Link to this member">#</a></div><div class="member-body"><p>The preset's player-facing name, set by the host for the use hint.</p></div></div>
 <div class="member" id="SlotMachineComponent.Stake"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long Stake</code><a class="anchor" href="#SlotMachineComponent.Stake" aria-label="Link to this member">#</a></div><div class="member-body"><p>The stake of one spin, set by the host for the use hint (0 for the free Mystery Wheel).</p></div></div>
 <div class="member" id="SlotMachineComponent.WheelLabels"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string WheelLabels</code><a class="anchor" href="#SlotMachineComponent.WheelLabels" aria-label="Link to this member">#</a></div><div class="member-body"><p>The Mystery Wheel's segment labels in wheel order, joined with a pipe; set by the host. The labels are public, as on pCasino's wheel face.</p></div></div>
+<div class="member" id="SlotMachineComponent.PayText"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string PayText</code><a class="anchor" href="#SlotMachineComponent.PayText" aria-label="Link to this member">#</a></div><div class="member-body"><p>The amounts the glass shows, one per glass cell joined with a pipe (core <a href="../CityRP.Core.Casino/SlotPayRows.html#SlotPayRows.Encode"><code>Encode</code></a>), set by the host from the machine's preset.</p></div></div>
 <div class="member" id="SlotMachineComponent.Spinning"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Spinning</code><a class="anchor" href="#SlotMachineComponent.Spinning" aria-label="Link to this member">#</a></div><div class="member-body"><p>True while a spin is being settled.</p></div></div>
 <div class="member" id="SlotMachineComponent.FxSeq"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int FxSeq</code><a class="anchor" href="#SlotMachineComponent.FxSeq" aria-label="Link to this member">#</a></div><div class="member-body"><p>Counts each settled spin; clients start the reel-stop animation when it changes. Public result only, as the pot is.</p></div></div>
 <div class="member" id="SlotMachineComponent.FxReels"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string FxReels</code><a class="anchor" href="#SlotMachineComponent.FxReels" aria-label="Link to this member">#</a></div><div class="member-body"><p>The three symbols the host drew for the last spin, comma separated. Set with <a href="#SlotMachineComponent.FxSeq"><code>FxSeq</code></a>, after the draw.</p></div></div>

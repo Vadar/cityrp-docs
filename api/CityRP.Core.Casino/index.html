@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hcce0b52d24.js">
+<body data-root="../../" data-search="search.ha0cd87b5a0.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -253,7 +253,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Casino</h1><p class="page-meta">101 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Casino</h1><p class="page-meta">106 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="ICasinoPrizes.html"><span class="type-name">ICasinoPrizes</span><p>Grants casino item prizes into a player&#x27;s inventory.</p></a>
 <a class="type-item" href="ICasinoRandom.html"><span class="type-name">ICasinoRandom</span><p>The casino&#x27;s randomness.</p></a>
@@ -313,6 +313,8 @@
 <a class="type-item" href="SlotMachine.html"><span class="type-name">SlotMachine</span><p>A basic slot or wheel slot machine (G1, G2).</p></a>
 <a class="type-item" href="SlotMath.html"><span class="type-name">SlotMath</span><p>Slot reels and combo selection (G1, G2).</p></a>
 <a class="type-item" href="SlotMessages.html"><span class="type-name">SlotMessages</span><p>The chat lines a basic slot spin writes, as CityRP2 words them: CityRP2 with the texts in CityRP2.</p></a>
+<a class="type-item" href="SlotModelLayout.html"><span class="type-name">SlotModelLayout</span><p>Where the parts of Limelight&#x27;s own slot and stool models sit and how they turn (casino-furniture-r1, round 3; measured by tools/assets/casino_furniture/build_furniture.py, inches, +X front, +Y the…</p></a>
+<a class="type-item" href="SlotPayRows.html"><span class="type-name">SlotPayRows</span><p>The pay table the glass of Limelight&#x27;s own slot models shows (casino-furniture-r1).</p></a>
 <a class="type-item" href="SlotPresentation.html"><span class="type-name">SlotPresentation</span><p>Presentation maths for the slot machines and the wheels.</p></a>
 <a class="type-item" href="SlotStake.html"><span class="type-name">SlotStake</span><p>Whether a wallet covers a slot stake, checked before the lever moves (playtest 23 Dec K4).</p></a>
 <a class="type-item" href="StoolChairRules.html"><span class="type-name">StoolChairRules</span><p>The rules of a pCasino stool&#x27;s chair (playtest 23 Dec K2, K3: the roulette and blackjack seats did not work).</p></a>
@@ -332,6 +334,7 @@
 <a class="type-item" href="CasinoSettings.html"><span class="type-name">CasinoSettings</span><p>The casino settings from Assets/data/casino/casino.json.</p></a>
 <a class="type-item" href="HoldemSettings.html"><span class="type-name">HoldemSettings</span><p>Hold&#x27;em table settings.</p></a>
 <a class="type-item" href="JackpotSettings.html"><span class="type-name">JackpotSettings</span><p>A machine&#x27;s jackpot settings.</p></a>
+<a class="type-item" href="PayRow.html"><span class="type-name">PayRow</span><p>One row of a machine&#x27;s pay table, built from its preset&#x27;s combos.</p></a>
 <a class="type-item" href="RouletteBet.html"><span class="type-name">RouletteBet</span><p>A chip on a roulette pad.</p></a>
 <a class="type-item" href="RouletteLine.html"><span class="type-name">RouletteLine</span><p>One settled roulette chip.</p></a>
 <a class="type-item" href="RoulettePad.html"><span class="type-name">RoulettePad</span><p>One roulette pad.</p></a>
@@ -352,11 +355,13 @@
 <a class="type-item" href="CasinoDressing.html"><span class="type-name">CasinoDressing</span><p>A set piece&#x27;s intended place on a table (Dressing).</p></a>
 <a class="type-item" href="PadRect.html"><span class="type-name">PadRect</span><p>One button on an in-world casino panel, in pCasino&#x27;s panel units (x right, y up, the content sitting at y -11.7 to -0.4).</p></a>
 <a class="type-item" href="SeatSpot.html"><span class="type-name">SeatSpot</span><p>Where a seat&#x27;s panel and cards sit on a table, in the table model&#x27;s local inches (+X toward the players).</p></a>
+<a class="type-item" href="TopperLabel.html"><span class="type-name">TopperLabel</span><p>One prize label on the wheel slot&#x27;s topper face, in model inches from the model origin.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="CasinoRefusal.html"><span class="type-name">CasinoRefusal</span><p>Why the casino refused.</p></a>
 <a class="type-item" href="CasinoSightHit.html"><span class="type-name">CasinoSightHit</span><p>What the sight line from a player&#x27;s eyes to a casino pad meets.</p></a>
 <a class="type-item" href="MachineKind.html"><span class="type-name">MachineKind</span><p>What kind of machine a preset drives.</p></a>
+<a class="type-item" href="PayPattern.html"><span class="type-name">PayPattern</span><p>How many matching symbols a pay row needs.</p></a>
 <a class="type-item" href="PrizeAudience.html"><span class="type-name">PrizeAudience</span><p>Who hears about an item prize.</p></a>
 <a class="type-item" href="RouletteBetKind.html"><span class="type-name">RouletteBetKind</span><p>A roulette bet shape.</p></a>
 <a class="type-item" href="SafeguardActionKind.html"><span class="type-name">SafeguardActionKind</span><p>What the session monitor asks the caller to do.</p></a>

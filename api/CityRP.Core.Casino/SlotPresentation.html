@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hcce0b52d24.js">
+<body data-root="../../" data-search="search.ha0cd87b5a0.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -22,7 +22,7 @@
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (1)</a></li>
 <li><a href="#section-method">Methods (10)</a></li>
-<li><a href="#section-field">Fields (1)</a></li>
+<li><a href="#section-field">Fields (2)</a></li>
 <li><a href="#section-const">Constants (3)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -260,7 +260,7 @@
 <div class="member" id="SlotPresentation.Snap"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float Snap</code><a class="anchor" href="#SlotPresentation.Snap" aria-label="Link to this member">#</a></div><div class="member-body"><p>Degrees between two symbols on a drum.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
-<div class="member" id="SlotPresentation.IndexOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int IndexOf(string symbol)</code><a class="anchor" href="#SlotPresentation.IndexOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The drum index of a symbol id, or -1 when unknown.</p><h4>Parameters</h4><ul class="args"><li><code>symbol</code><span>The symbol id.</span></li></ul></div></div>
+<div class="member" id="SlotPresentation.IndexOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int IndexOf(string symbol)</code><a class="anchor" href="#SlotPresentation.IndexOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The drum index of a symbol id on either drum family (the two share no ids), or -1 when unknown.</p><h4>Parameters</h4><ul class="args"><li><code>symbol</code><span>The symbol id.</span></li></ul></div></div>
 <div class="member" id="SlotPresentation.AngleOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float AngleOf(string symbol)</code><a class="anchor" href="#SlotPresentation.AngleOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The drum angle, in degrees, that shows a symbol on the pay line.</p><h4>Parameters</h4><ul class="args"><li><code>symbol</code><span>The symbol id; unknown ids show the first.</span></li></ul></div></div>
 <div class="member" id="SlotPresentation.ReelStopDelay"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float ReelStopDelay(int reel, bool suspense, float sinceStart)</code><a class="anchor" href="#SlotPresentation.ReelStopDelay" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds from now until a reel should start braking so it rests on pCasino's schedule (CityRP2): reel 1, 2, 3 stop 1, 2, 3 seconds after the spin starts, the third at 5 when the first two match (the suspense). A result that arrives late stops the reels quickly, still one by one.</p><h4>Parameters</h4><ul class="args"><li><code>reel</code><span>The reel, 0 to 2.</span></li><li><code>suspense</code><span>Whether the first two symbols match.</span></li><li><code>sinceStart</code><span>Seconds since the spin started.</span></li></ul></div></div>
 <div class="member" id="SlotPresentation.EaseOut"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float EaseOut(float t)</code><a class="anchor" href="#SlotPresentation.EaseOut" aria-label="Link to this member">#</a></div><div class="member-body"><p>Ease-out cubic: 0 to 1, fast at first, settling at the end.</p><h4>Parameters</h4><ul class="args"><li><code>t</code><span>Progress, clamped to 0..1.</span></li></ul></div></div>
@@ -273,6 +273,7 @@
 </section>
 <section class="members"><h2 id="section-field">Fields</h2>
 <div class="member" id="SlotPresentation.DrumOrder"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlyList&lt;string&gt; DrumOrder</code><a class="anchor" href="#SlotPresentation.DrumOrder" aria-label="Link to this member">#</a></div><div class="member-body"><p>The symbols round a reel drum, in drum order (as CityRP2's reel model: dollar first, then bell, melon, cherry, seven, clover, diamond, berry).</p></div></div>
+<div class="member" id="SlotPresentation.AdvancedDrumOrder"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlyList&lt;string&gt; AdvancedDrumOrder</code><a class="anchor" href="#SlotPresentation.AdvancedDrumOrder" aria-label="Link to this member">#</a></div><div class="member-body"><p>The symbols round the wheel-topper machine's reel drum (the advanced presets); the eighth slot repeats gold, the commonest symbol.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="SlotPresentation.MachineScale"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float MachineScale</code><a class="anchor" href="#SlotPresentation.MachineScale" aria-label="Link to this member">#</a></div><div class="member-body"><p>The slot-machine size over the first build's, so the cabinets read bigger against the player (owner, 2026-11-22).</p></div></div>
