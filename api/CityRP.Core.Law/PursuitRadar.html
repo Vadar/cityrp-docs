@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hf2278f8f01.js">
+<body data-root="../../" data-search="search.hd918af356c.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">82</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">83</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -110,6 +110,7 @@
 <li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
 <li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Diagnostics/index.html">CityRP.Core.Diagnostics</a></li>
 <li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
 <li><a href="../../api/CityRP.Core.Fire/index.html">CityRP.Core.Fire</a></li>
@@ -250,8 +251,8 @@
 <p>The police car radar (CityRP2). The radar shows the nearest and the fastest car in its cone; the fastest one is the officer's scan, which <code>/pursuit</code> names. Shared: the host records scans, the client draws the same two plates.</p>
 <p class="declared">Declared in <code>game/Code/Core/Law/PursuitRadar.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
-<div class="member" id="PursuitRadar.Targets"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (RadarCar Nearest, RadarCar Fastest) Targets(string ownCarId, IEnumerable&lt;RadarCar&gt; cars)</code><a class="anchor" href="#PursuitRadar.Targets" aria-label="Link to this member">#</a></div><div class="member-body"><p>The nearest and the fastest car in the cone, never the radar's own car.</p><h4>Parameters</h4><ul class="args"><li><code>ownCarId</code><span>The radar's car.</span></li><li><code>cars</code><span>Cars around it.</span></li></ul><h4>Returns</h4><p>The nearest and the fastest, each null when the cone is empty.</p></div></div>
-<div class="member" id="PursuitRadar.Records"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Records(string ownCarId, RadarCar target)</code><a class="anchor" href="#PursuitRadar.Records" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a scanned car is recorded as the officer's scan (<code>RecordPursuitScan</code>): a car, not the officer's own, with a plate.</p><h4>Parameters</h4><ul class="args"><li><code>ownCarId</code><span>The officer's car, or null.</span></li><li><code>target</code><span>The scanned car, or null when the scan hit no car.</span></li></ul><h4>Returns</h4><p>True to record it.</p></div></div>
+<div class="member" id="PursuitRadar.Targets"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (RadarCar? Nearest, RadarCar? Fastest) Targets(int ownCarKey, IReadOnlyList&lt;RadarCar&gt; cars)</code><a class="anchor" href="#PursuitRadar.Targets" aria-label="Link to this member">#</a></div><div class="member-body"><p>The nearest and the fastest car in the cone, never the radar's own car.</p><h4>Parameters</h4><ul class="args"><li><code>ownCarKey</code><span>The radar's car.</span></li><li><code>cars</code><span>Cars around it.</span></li></ul><h4>Returns</h4><p>The nearest and the fastest, each null when the cone is empty.</p></div></div>
+<div class="member" id="PursuitRadar.Records"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Records(int ownCarKey, RadarCar? target)</code><a class="anchor" href="#PursuitRadar.Records" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a scanned car is recorded as the officer's scan (<code>RecordPursuitScan</code>): a car, not the officer's own, with a plate.</p><h4>Parameters</h4><ul class="args"><li><code>ownCarKey</code><span>The officer's car.</span></li><li><code>target</code><span>The scanned car, or null when the scan hit no car.</span></li></ul><h4>Returns</h4><p>True to record it.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="PursuitRadar.Range"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double Range</code><a class="anchor" href="#PursuitRadar.Range" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far the cone reaches (CityRP2).</p></div></div>

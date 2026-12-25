@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hf2278f8f01.js">
+<body data-root="../../" data-search="search.hd918af356c.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -76,7 +76,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">82</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">83</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -112,6 +112,7 @@
 <li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
 <li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Diagnostics/index.html">CityRP.Core.Diagnostics</a></li>
 <li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
 <li><a href="../../api/CityRP.Core.Fire/index.html">CityRP.Core.Fire</a></li>
@@ -247,13 +248,16 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Bots</h1><p class="page-meta">21 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Bots</h1><p class="page-meta">30 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IBotRandom.html"><span class="type-name">IBotRandom</span><p>Randomness for the bots rules.</p></a>
 </div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="BotActParser.html"><span class="type-name">BotActParser</span><p>Parsing of /botact (CityRP2).</p></a>
+<a class="type-item" href="BotControl.html"><span class="type-name">BotControl</span><p>The rules of !botdo (port-only, ticket bot-second-player): a developer puppets a bot so it can stand in for a second player in engine checks that test host logic.</p></a>
 <a class="type-item" href="BotIdentities.html"><span class="type-name">BotIdentities</span><p>The identities bots play under: SteamID64-shaped strings from a reserved block, BlockStart + slot.</p></a>
+<a class="type-item" href="BotInbox.html"><span class="type-name">BotInbox</span><p>A bounded record of what the host would send one bot (ticket bot-second-player).</p></a>
+<a class="type-item" href="BotInboxes.html"><span class="type-name">BotInboxes</span><p>The inboxes of every live bot, keyed by bot identity.</p></a>
 <a class="type-item" href="BotLoadTest.html"><span class="type-name">BotLoadTest</span><p>Load-test mode: not in CityRP2.</p></a>
 <a class="type-item" href="BotLooks.html"><span class="type-name">BotLooks</span><p>The look a bot wears when its job sets none (the free Citizen job): a bot has no platform avatar to fall back to, so without this it is drawn in its underwear.</p></a>
 <a class="type-item" href="BotMimic.html"><span class="type-name">BotMimic</span><p>Mimic rules (CityRP2).</p></a>
@@ -264,7 +268,10 @@
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="BotActParse.html"><span class="type-name">BotActParse</span><p>A parsed /botact line.</p></a>
+<a class="type-item" href="BotControlCommand.html"><span class="type-name">BotControlCommand</span><p>One parsed !botdo action and its checked arguments.</p></a>
+<a class="type-item" href="BotControlParse.html"><span class="type-name">BotControlParse</span><p>A !botdo parse: the bot named and the command, or the reply that refuses the line.</p></a>
 <a class="type-item" href="BotForcedLine.html"><span class="type-name">BotForcedLine</span><p>A forced line: its class and text.</p></a>
+<a class="type-item" href="BotInboxEntry.html"><span class="type-name">BotInboxEntry</span><p>One message the host would have sent a bot, had it a client.</p></a>
 <a class="type-item" href="BotMimicInput.html"><span class="type-name">BotMimicInput</span><p>One tick of a player&#x27;s input, as CityRP2 :1531-1553 records it.</p></a>
 <a class="type-item" href="BotMimicState.html"><span class="type-name">BotMimicState</span><p>A bot&#x27;s mimic: who it follows, whether reversed and who asked.</p></a>
 <a class="type-item" href="BotNameParse.html"><span class="type-name">BotNameParse</span><p>The result of reading a /bot name: the name, or null with a fault when one was given and refused.</p></a>
@@ -272,9 +279,12 @@
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="BotButtons.html"><span class="type-name">BotButtons</span><p>Input button bits a mimicking bot copies; only the pairs the reverse swap needs are named, others pass through untouched.</p></a>
+<a class="type-item" href="BotControlAction.html"><span class="type-name">BotControlAction</span><p>What a !botdo line asks a bot to do.</p></a>
 <a class="type-item" href="BotMimicRefusal.html"><span class="type-name">BotMimicRefusal</span><p>Why /botact mimic was refused.</p></a>
 <a class="type-item" href="BotSpawnRefusal.html"><span class="type-name">BotSpawnRefusal</span><p>What a /bot request was refused for, in CityRP2&#x27;s order of checks.</p></a>
 <a class="type-item" href="BotSpeech.html"><span class="type-name">BotSpeech</span><p>The speech class of a forced line.</p></a>
+<a class="type-item" href="BotTalkChannel.html"><span class="type-name">BotTalkChannel</span><p>Which voice a talk action keys.</p></a>
+<a class="type-item" href="BotWalkDirection.html"><span class="type-name">BotWalkDirection</span><p>A walking direction, relative to where the bot faces.</p></a>
 <a class="type-item" href="BotWanderAction.html"><span class="type-name">BotWanderAction</span><p>What a wandering bot does next.</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-25.</footer>

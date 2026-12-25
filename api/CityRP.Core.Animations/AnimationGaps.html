@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hf2278f8f01.js">
+<body data-root="../../" data-search="search.hd918af356c.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,8 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (2)</a></li>
-<li><a href="#section-method">Methods (2)</a></li>
+<li><a href="#section-method">Methods (4)</a></li>
+<li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -74,7 +75,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">82</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">83</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><strong>CityRP.Core.Animations</strong></li>
@@ -110,6 +111,7 @@
 <li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
 <li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Diagnostics/index.html">CityRP.Core.Diagnostics</a></li>
 <li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
 <li><a href="../../api/CityRP.Core.Fire/index.html">CityRP.Core.Fire</a></li>
@@ -256,6 +258,11 @@
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="AnimationGaps.Find"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static AnimationGap Find(string key)</code><a class="anchor" href="#AnimationGaps.Find" aria-label="Link to this member">#</a></div><div class="member-body"><p>The approximate or gap row of an animation, or null when it is native.</p><h4>Parameters</h4><ul class="args"><li><code>key</code><span>The catalog key.</span></li></ul><h4>Returns</h4><p>The row, or null.</p></div></div>
 <div class="member" id="AnimationGaps.Of"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static Fidelity Of(string key)</code><a class="anchor" href="#AnimationGaps.Of" aria-label="Link to this member">#</a></div><div class="member-body"><p>The grade of a catalog animation.</p><h4>Parameters</h4><ul class="args"><li><code>key</code><span>The catalog key.</span></li></ul><h4>Returns</h4><p>The grade.</p></div></div>
+<div class="member" id="AnimationGaps.Effective"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static EffectiveGrade Effective(string key, AnimationSources sources)</code><a class="anchor" href="#AnimationGaps.Effective" aria-label="Link to this member">#</a></div><div class="member-body"><p>The grade of a catalog animation once <code>sources.json</code> is applied.</p><h4>Parameters</h4><ul class="args"><li><code>key</code><span>The catalog key.</span></li><li><code>sources</code><span>The loaded sources, or null for none; a file that failed to load, or a row without <code>&quot;source&quot;: &quot;keyframes&quot;</code>, changes nothing.</span></li></ul><h4>Returns</h4><p>Native with <a href="#AnimationGaps.KeyframeNote"><code>KeyframeNote</code></a> for a keyframe-sourced key, else the graded row.</p></div></div>
+<div class="member" id="AnimationGaps.Counts"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static GradeCounts Counts(AnimationSources sources)</code><a class="anchor" href="#AnimationGaps.Counts" aria-label="Link to this member">#</a></div><div class="member-body"><p>Counts of the whole catalog by effective grade.</p><h4>Parameters</h4><ul class="args"><li><code>sources</code><span>The loaded sources, or null for none.</span></li></ul><h4>Returns</h4><p>The counts.</p></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="AnimationGaps.KeyframeNote"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string KeyframeNote</code><a class="anchor" href="#AnimationGaps.KeyframeNote" aria-label="Link to this member">#</a></div><div class="member-body"><p>Note on a keyframe-sourced animation (CityRP2).</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-25.</footer>
 </main>

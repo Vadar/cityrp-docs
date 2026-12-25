@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hf2278f8f01.js">
+<body data-root="../../" data-search="search.hd918af356c.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -23,6 +23,7 @@
 <li><a href="#Interfaces">Interfaces</a></li>
 <li><a href="#Classes">Classes</a></li>
 <li><a href="#Records">Records</a></li>
+<li><a href="#Structs">Structs</a></li>
 <li><a href="#Enums">Enums</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -76,7 +77,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">82</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">83</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -112,6 +113,7 @@
 <li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
 <li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
 <li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Diagnostics/index.html">CityRP.Core.Diagnostics</a></li>
 <li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
 <li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
 <li><a href="../../api/CityRP.Core.Fire/index.html">CityRP.Core.Fire</a></li>
@@ -247,7 +249,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Law</h1><p class="page-meta">95 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Law</h1><p class="page-meta">96 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IFleetDirectory.html"><span class="type-name">IFleetDirectory</span><p>The spawned vehicles.</p></a>
 <a class="type-item" href="ILawRandom.html"><span class="type-name">ILawRandom</span><p>Randomness for the law rules (the cell pick).</p></a>
@@ -293,6 +295,7 @@
 <a class="type-item" href="PoliceDbWire.html"><span class="type-name">PoliceDbWire</span><p>Text wire of the police computer&#x27;s answers (one RPC string each).</p></a>
 <a class="type-item" href="PursuitRadar.html"><span class="type-name">PursuitRadar</span><p>The police car radar (CityRP2).</p></a>
 <a class="type-item" href="PursuitReporter.html"><span class="type-name">PursuitReporter</span><p>When the host re-records an officer&#x27;s radar lock (reportPursuitScan): on a new car, or every ResendSeconds.</p></a>
+<a class="type-item" href="RadarReadoutLedger.html"><span class="type-name">RadarReadoutLedger</span><p>What radar readout each officer&#x27;s screen already shows, so the host sends one only when the nearest or fastest plate changes (or after the officer left the car and sat down again).</p></a>
 <a class="type-item" href="ReleaseResult.html"><span class="type-name">ReleaseResult</span><p>The outcome of a release; the adapter applies the engine half.</p></a>
 <a class="type-item" href="SearchAction.html"><span class="type-name">SearchAction</span><p>A search in progress.</p></a>
 <a class="type-item" href="SearchCard.html"><span class="type-name">SearchCard</span><p>The driver licence card at the top of the restrained search menu (CityRP2).</p></a>
@@ -331,7 +334,6 @@
 <a class="type-item" href="PoliceDbVehicle.html"><span class="type-name">PoliceDbVehicle</span><p>The vehicle a player sits in, as the police computer gate reads it.</p></a>
 <a class="type-item" href="PoliceDbWarrantRow.html"><span class="type-name">PoliceDbWarrantRow</span><p>One warrant history row as the panel shows it.</p></a>
 <a class="type-item" href="PropertyFacts.html"><span class="type-name">PropertyFacts</span><p>One property, as the address list reads it.</p></a>
-<a class="type-item" href="RadarCar.html"><span class="type-name">RadarCar</span><p>A car as the police car radar sees it.</p></a>
 <a class="type-item" href="SearchAmmo.html"><span class="type-name">SearchAmmo</span><p>Rounds loaded in the listed weapons, by ammo type (never reserve ammo).</p></a>
 <a class="type-item" href="SearchAttachments.html"><span class="type-name">SearchAttachments</span><p>Attachments fitted to one listed weapon.</p></a>
 <a class="type-item" href="SearchCardField.html"><span class="type-name">SearchCardField</span><p>One label and value row on the licence card.</p></a>
@@ -339,6 +341,9 @@
 <a class="type-item" href="SearchSession.html"><span class="type-name">SearchSession</span><p>An open search: the officer, the target and when marks stop being accepted (L14).</p></a>
 <a class="type-item" href="SearchWeapon.html"><span class="type-name">SearchWeapon</span><p>One weapon row of the search menu.</p></a>
 <a class="type-item" href="WarrantRecord.html"><span class="type-name">WarrantRecord</span><p>One persisted warrant row.</p></a>
+</div>
+<h2 id="Structs">Structs</h2><div class="type-list">
+<a class="type-item" href="RadarCar.html"><span class="type-name">RadarCar</span><p>A car as the police car radar sees it.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="ArrestRefusal.html"><span class="type-name">ArrestRefusal</span><p>Why an arrest did not happen.</p></a>
