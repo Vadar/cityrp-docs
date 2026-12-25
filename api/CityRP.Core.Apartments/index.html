@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h71b230b8c4.js">
+<body data-root="../../" data-search="search.h09b12ed66f.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -251,34 +251,49 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Apartments</h1><p class="page-meta">20 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Apartments</h1><p class="page-meta">35 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
+<a class="type-item" href="ApartmentBell.html"><span class="type-name">ApartmentBell</span><p>The doorbell state machine over a caller-supplied clock (seconds).</p></a>
 <a class="type-item" href="ApartmentCatalogue.html"><span class="type-name">ApartmentCatalogue</span><p>The apartment catalogue: tiers, buildings, the sell-back percentage, and the map&#x27;s entrance doors and pocket grid.</p></a>
 <a class="type-item" href="ApartmentEntry.html"><span class="type-name">ApartmentEntry</span><p>Who may walk into an apartment: the owner, a key holder or an accepted guest still has to pass these conditions, so a pocket space is no escape from the law, a fight or a body (design section 4,…</p></a>
+<a class="type-item" href="ApartmentFurnish.html"><span class="type-name">ApartmentFurnish</span><p>An apartment&#x27;s layout in memory and the furnish intents over it (design apartments.md section 6).</p></a>
 <a class="type-item" href="ApartmentInstances.html"><span class="type-name">ApartmentInstances</span><p>The occupancy book (design apartments.md sections 5 and 9): an instance exists only while someone is inside, a player is in at most one, the owner&#x27;s session ending sends everyone out, and the number…</p></a>
 <a class="type-item" href="ApartmentKeys.html"><span class="type-name">ApartmentKeys</span><p>Key holders of an apartment: the owner edits a list, as CityRP2&#x27;s door access list (CityRP2), but capped by tier (1, 2, 4, 6; design section 1 row 5).</p></a>
 <a class="type-item" href="ApartmentLabels.html"><span class="type-name">ApartmentLabels</span><p>Unit labels: the floor&#x27;s digit and the unit&#x27;s letter (&quot;1A&quot;, &quot;3C&quot;).</p></a>
+<a class="type-item" href="ApartmentLayout.html"><span class="type-name">ApartmentLayout</span><p>Validates an apartment layout as hostile input (design apartments.md section 6): from the database, from a dupe and from an intent.</p></a>
 <a class="type-item" href="ApartmentRules.html"><span class="type-name">ApartmentRules</span><p>The rules of owning an apartment (design apartments.md sections 1, 7 and 8).</p></a>
 <a class="type-item" href="ApartmentScope.html"><span class="type-name">ApartmentScope</span><p>Who is told about a pawn inside an apartment, where a spawn is refused, and what position everyone else reads (design apartments.md sections 5 and 8).</p></a>
 <a class="type-item" href="ApartmentSlots.html"><span class="type-name">ApartmentSlots</span><p>The pocket space&#x27;s slot table (design apartments.md section 5): which apartment holds which slot of the grid.</p></a>
+<a class="type-item" href="BellRing.html"><span class="type-name">BellRing</span><p>Who to prompt for one ring.</p></a>
+<a class="type-item" href="BellTarget.html"><span class="type-name">BellTarget</span><p>What the host knows about a unit when someone rings it (read on the host, never sent by the client).</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="ApartmentBuilding.html"><span class="type-name">ApartmentBuilding</span><p>One building that sells apartments.</p></a>
 <a class="type-item" href="ApartmentTier.html"><span class="type-name">ApartmentTier</span><p>One tier of apartment: how much it holds and what it costs by default (design apartments.md section 1, owner 2026-12-10).</p></a>
+<a class="type-item" href="LayoutResult.html"><span class="type-name">LayoutResult</span><p>The outcome of validating a layout.</p></a>
 <a class="type-item" href="PocketGrid.html"><span class="type-name">PocketGrid</span><p>The pocket space&#x27;s grid (design section 5): slots in rows and columns at a fixed pitch from an origin.</p></a>
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
 <a class="type-item" href="ApartmentCommand.html"><span class="type-name">ApartmentCommand</span><p>One thing for the adapter to do.</p></a>
+<a class="type-item" href="DupeImportItem.html"><span class="type-name">DupeImportItem</span><p>One object of a dupe offered to Import: its prop reading and whether it is a plain prop (no constraint, no component beyond the model).</p></a>
 <a class="type-item" href="EnterRequest.html"><span class="type-name">EnterRequest</span><p>An entry request.</p></a>
 <a class="type-item" href="EnterResult.html"><span class="type-name">EnterResult</span><p>The answer to an entry.</p></a>
 <a class="type-item" href="EntryFacts.html"><span class="type-name">EntryFacts</span><p>What the adapter knows about a player at the door; every field is a fact the host read, never a client&#x27;s claim.</p></a>
+<a class="type-item" href="FurnishDelta.html"><span class="type-name">FurnishDelta</span><p>The delta to send to the occupants.</p></a>
+<a class="type-item" href="FurnishResult.html"><span class="type-name">FurnishResult</span><p>The answer to a furnish intent.</p></a>
+<a class="type-item" href="ImportResult.html"><span class="type-name">ImportResult</span><p>The outcome of a dupe import.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="ApartmentCommandKind.html"><span class="type-name">ApartmentCommandKind</span><p>What the adapter must do after a book call.</p></a>
 <a class="type-item" href="ApartmentKeyRefusal.html"><span class="type-name">ApartmentKeyRefusal</span><p>Why a key grant was refused.</p></a>
 <a class="type-item" href="ApartmentRefusal.html"><span class="type-name">ApartmentRefusal</span><p>Why an apartment purchase or sale was refused.</p></a>
+<a class="type-item" href="BellAnswer.html"><span class="type-name">BellAnswer</span><p>The result of an occupant&#x27;s answer.</p></a>
+<a class="type-item" href="BellOutcome.html"><span class="type-name">BellOutcome</span><p>What a ringer is told.</p></a>
 <a class="type-item" href="EnterRefusal.html"><span class="type-name">EnterRefusal</span><p>Why an entry was refused.</p></a>
 <a class="type-item" href="EntryRefusal.html"><span class="type-name">EntryRefusal</span><p>Why a player may not walk in.</p></a>
+<a class="type-item" href="FurnishChange.html"><span class="type-name">FurnishChange</span><p>What a furnish intent changed.</p></a>
+<a class="type-item" href="FurnishRefusal.html"><span class="type-name">FurnishRefusal</span><p>Why a furnish intent was refused.</p></a>
+<a class="type-item" href="LoadState.html"><span class="type-name">LoadState</span><p>How an apartment&#x27;s stored layout read (design apartments.md section 7: fail closed).</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-25.</footer>
 </main>
