@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hf5deac8667.js">
+<body data-root="../../" data-search="search.h982ac8f932.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -249,7 +249,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Bots</h1><p class="page-meta">35 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Bots</h1><p class="page-meta">37 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IBotRandom.html"><span class="type-name">IBotRandom</span><p>Randomness for the bots rules.</p></a>
 </div>
@@ -278,11 +278,13 @@
 <a class="type-item" href="BotNameParse.html"><span class="type-name">BotNameParse</span><p>The result of reading a /bot name: the name, or null with a fault when one was given and refused.</p></a>
 <a class="type-item" href="BotPose.html"><span class="type-name">BotPose</span><p>A parsed pose value.</p></a>
 <a class="type-item" href="BotPoseDecision.html"><span class="type-name">BotPoseDecision</span><p>A !botpose decision: the pose, or the refusal and its reply.</p></a>
+<a class="type-item" href="BotShot.html"><span class="type-name">BotShot</span><p>The last shot a bot was told to fire: whom at and when (host seconds).</p></a>
 <a class="type-item" href="BotSpawnDecision.html"><span class="type-name">BotSpawnDecision</span><p>A /bot decision: the slot and tagged name, or the refusal and its reply.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="BotButtons.html"><span class="type-name">BotButtons</span><p>Input button bits a mimicking bot copies; only the pairs the reverse swap needs are named, others pass through untouched.</p></a>
 <a class="type-item" href="BotControlAction.html"><span class="type-name">BotControlAction</span><p>What a !botdo line asks a bot to do.</p></a>
+<a class="type-item" href="BotFireBlock.html"><span class="type-name">BotFireBlock</span><p>Why the weapon in a bot&#x27;s hand did not fire, in the order the engine&#x27;s CanPrimaryAttack checks (ticket fix-bot-shoot-empty-clip).</p></a>
 <a class="type-item" href="BotMimicRefusal.html"><span class="type-name">BotMimicRefusal</span><p>Why /botact mimic was refused.</p></a>
 <a class="type-item" href="BotMotion.html"><span class="type-name">BotMotion</span><p>Who moves a bot this frame: one owner writes the controller&#x27;s wish velocity (MotionOwner).</p></a>
 <a class="type-item" href="BotPoseKind.html"><span class="type-name">BotPoseKind</span><p>What a !botpose pose does.</p></a>
