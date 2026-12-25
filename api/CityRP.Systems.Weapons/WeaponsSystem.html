@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hf69e4c328a.js">
+<body data-root="../../" data-search="search.h6c679a3723.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (23)</a></li>
+<li><a href="#section-property">Properties (25)</a></li>
 <li><a href="#section-method">Methods (5)</a></li>
 <li><a href="#section-const">Constants (7)</a></li>
 </ul></details>
@@ -265,6 +265,8 @@
 <div class="member" id="WeaponsSystem.LocalBurst"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int LocalBurst</code><a class="anchor" href="#WeaponsSystem.LocalBurst" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: rounds per burst of the drawn gun's mode; 0 for none.</p></div></div>
 <div class="member" id="WeaponsSystem.LocalFireDelay"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float LocalFireDelay</code><a class="anchor" href="#WeaponsSystem.LocalFireDelay" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the drawn gun's seconds between shots after attachments.</p></div></div>
 <div class="member" id="WeaponsSystem.LocalMenu"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;AttachmentMenuSlot&gt; LocalMenu</code><a class="anchor" href="#WeaponsSystem.LocalMenu" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the drawn gun's attachment slots with the attachments the player has; empty for a gun with none.</p></div></div>
+<div class="member" id="WeaponsSystem.LocalSpeedDec"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float LocalSpeedDec</code><a class="anchor" href="#WeaponsSystem.LocalSpeedDec" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the drawn CW gun's speed penalty after attachments (core <code>GunMoveRules</code>), 0 for none.</p></div></div>
+<div class="member" id="WeaponsSystem.LocalSightFov"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float LocalSightFov</code><a class="anchor" href="#WeaponsSystem.LocalSightFov" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the drawn CW gun's fitted sight zoom in degrees, 0 for none (weapons-remainder-11).</p></div></div>
 <div class="member" id="WeaponsSystem.LastNotice"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string LastNotice</code><a class="anchor" href="#WeaponsSystem.LastNotice" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the last notice, for the verification scripts.</p></div></div>
 <div class="member" id="WeaponsSystem.LocalBackMenu"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;BackMenuGun&gt; LocalBackMenu</code><a class="anchor" href="#WeaponsSystem.LocalBackMenu" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the held guns of the <code>/weppos</code> menu with their slots, as the host last sent them.</p></div></div>
 <div class="member" id="WeaponsSystem.BackMenuOpen"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool BackMenuOpen</code><a class="anchor" href="#WeaponsSystem.BackMenuOpen" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client: whether the <code>/weppos</code> panel is open.</p></div></div>
