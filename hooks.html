@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.h3dc52541f3.css">
 </head>
-<body data-root="" data-search="search.h7dd69f8b09.js">
+<body data-root="" data-search="search.h2151e022ae.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -25,7 +25,7 @@
 <li><a href="#IBuildingEvents">IBuildingEvents</a></li>
 <li><a href="#ISessionEvents">ISessionEvents</a></li>
 <li><a href="#IDupesEvents">IDupesEvents</a></li>
-<li><a href="#events">C# events (21)</a></li>
+<li><a href="#events">C# events (22)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -70,7 +70,7 @@
 <li><a href="topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Hooks</h2><span class="count">33</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Hooks</h2><span class="count">34</span></summary><ul class="nav-list">
 <li><strong>All hooks and events</strong></li>
 <li><a href="hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="hooks.html#IWorldEvents">IWorldEvents</a></li>
@@ -163,7 +163,7 @@
 <li><a href="api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">82</span></summary><ul class="nav-list">
 <li><a href="api/CityRP/index.html">CityRP</a></li>
 <li><a href="api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -219,6 +219,7 @@
 <li><a href="api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
 <li><a href="api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
 <li><a href="api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="api/CityRP.Systems.Network/index.html">CityRP.Systems.Network</a></li>
 <li><a href="api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
 <li><a href="api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
 <li><a href="api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
@@ -250,7 +251,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="index.html">Home</a> › API</div>
-<div class="page-header"><h1>Hooks and events</h1><p class="page-meta">33 hooks</p></div>
+<div class="page-header"><h1>Hooks and events</h1><p class="page-meta">34 hooks</p></div>
 <div class="prose"><p>A system reacts to something happening elsewhere by implementing a hook interface (an <code>ISceneEvent&lt;T&gt;</code> interface: the engine calls every component in the scene that implements it, through <code>Scene.RunEvent</code>), or by subscribing to a C# event on the system that raises it. Hook methods have empty default bodies, so a system implements only the ones it needs.</p></div>
 <section class="hook-group" id="IClanEvents"><h2><a href="api/CityRP.Core.Clans/IClanEvents.html">IClanEvents</a> <span class="badge badge-shared">Shared</span></h2><p class="declared">CityRP.Core.Clans</p><p>Where the clan service reports events and notices for players other than the caller.</p>
 <div class="member" id="IClanEvents.Raise"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">void Raise(ClanEvent clanEvent)</code><a class="anchor" href="#IClanEvents.Raise" aria-label="Link to this member">#</a></div><div class="member-body"><p>Raises a lifecycle event.</p><h4>Parameters</h4><ul class="args"><li><code>clanEvent</code><span>The event.</span></li></ul></div></div>
@@ -275,6 +276,7 @@
 <div class="member" id="IDupesEvents.DupePasted"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">void DupePasted(string identity, string hash, int objectCount)</code><a class="anchor" href="#IDupesEvents.DupePasted" aria-label="Link to this member">#</a></div><div class="member-body"><p>A player's paste finished: every object exists and is theirs.</p><h4>Parameters</h4><ul class="args"><li><code>identity</code><span>The paster's identity.</span></li><li><code>hash</code><span>The package's SHA-256.</span></li><li><code>objectCount</code><span>Objects created.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="events">C# events</h2>
+<div class="member" id="event-CityRP.Adapters.BackendAuditLog.EntryWritten"><div class="member-head"><span class="badge badge-server">Server</span><code class="member-sig">public event Action&lt;AuditEntry&gt; EntryWritten</code><a class="anchor" href="#event-CityRP.Adapters.BackendAuditLog.EntryWritten" aria-label="Link to this member">#</a></div><div class="member-body"><p class="declared">On <code>CityRP.Adapters.BackendAuditLog</code></p><p>Host only: raised with every entry written to the port, after it is queued (the damage log reads the scenario types). Handlers must not throw; a throw is logged and dropped.</p></div></div>
 <div class="member" id="PlayerAccess.Changed"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public event Action&lt;AccessSnapshot, AccessSnapshot&gt; Changed</code><a class="anchor" href="#PlayerAccess.Changed" aria-label="Link to this member">#</a></div><div class="member-body"><p class="declared">On <a href="api/CityRP.Core.Access/PlayerAccess.html"><code>CityRP.Core.Access.PlayerAccess</code></a></p><p>Raised with the previous and current snapshot whenever the snapshot is replaced.</p></div></div>
 <div class="member" id="event-CityRP.Core.Chat.ChatCommands.Performed"><div class="member-head"><span class="badge badge-server">Server</span><code class="member-sig">public event Action&lt;ChatSpeaker&gt; Performed</code><a class="anchor" href="#event-CityRP.Core.Chat.ChatCommands.Performed" aria-label="Link to this member">#</a></div><div class="member-body"><p class="declared">On <code>CityRP.Core.Chat.ChatCommands</code></p><p>Raised after <code>/me</code>, <code>/it</code> and <code>/do</code> (CityRP2).</p></div></div>
 <div class="member" id="event-CityRP.Core.Chat.ChatCommands.RadioUsed"><div class="member-head"><span class="badge badge-server">Server</span><code class="member-sig">public event Action&lt;ChatSpeaker&gt; RadioUsed</code><a class="anchor" href="#event-CityRP.Core.Chat.ChatCommands.RadioUsed" aria-label="Link to this member">#</a></div><div class="member-body"><p class="declared">On <code>CityRP.Core.Chat.ChatCommands</code></p><p>Raised after <code>/radio</code> and <code>/pradio</code> (CityRP2).</p></div></div>

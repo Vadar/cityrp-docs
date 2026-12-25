@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7dd69f8b09.js">
+<body data-root="../../" data-search="search.h2151e022ae.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -68,7 +68,7 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">33</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">34</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
@@ -161,7 +161,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">81</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">82</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -217,6 +217,7 @@
 <li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
 <li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
 <li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Network/index.html">CityRP.Systems.Network</a></li>
 <li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
 <li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
 <li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
@@ -248,21 +249,35 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Damagelog</h1><p class="page-meta">8 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Damagelog</h1><p class="page-meta">22 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
+<a class="type-item" href="CombatStream.html"><span class="type-name">CombatStream</span><p>The last five minutes of combat (PLUGIN:PushCombat), bounded in time and in count.</p></a>
 <a class="type-item" href="DamagelogLimits.html"><span class="type-name">DamagelogLimits</span><p>Bounds of the damage log.</p></a>
 <a class="type-item" href="DamagelogText.html"><span class="type-name">DamagelogText</span><p>The lines staff read (CityRP2).</p></a>
 <a class="type-item" href="DamagelogWire.html"><span class="type-name">DamagelogWire</span><p>The page as one string from the host to the one staff member who asked (S5): a header line (status, next cursor), then one tab-separated row per line.</p></a>
+<a class="type-item" href="InjuryLedger.html"><span class="type-name">InjuryLedger</span><p>Which scenario each downed player&#x27;s injury opened (CityRP2): a death while still down takes the id and time over, and a player seen up again 3…</p></a>
+<a class="type-item" href="ScenarioBook.html"><span class="type-name">ScenarioBook</span><p>The scenarios held this run (CityRP2).</p></a>
+<a class="type-item" href="ScenarioBuilder.html"><span class="type-name">ScenarioBuilder</span><p>Builds a death scenario (CityRP2).</p></a>
+<a class="type-item" href="ScenarioFeed.html"><span class="type-name">ScenarioFeed</span><p>Turns an audit row into a combat stream event (CityRP2).</p></a>
+<a class="type-item" href="ScenarioRules.html"><span class="type-name">ScenarioRules</span><p>Numbers and rules of death scenarios (CityRP2).</p></a>
+<a class="type-item" href="ScenarioWire.html"><span class="type-name">ScenarioWire</span><p>The bounded text form of scenarios.</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
+<a class="type-item" href="CombatEvent.html"><span class="type-name">CombatEvent</span><p>One event of the combat stream.</p></a>
 <a class="type-item" href="DamagelogPage.html"><span class="type-name">DamagelogPage</span><p>A page of rows, newest first.</p></a>
 <a class="type-item" href="DamagelogReceived.html"><span class="type-name">DamagelogReceived</span><p>A page as a staff client received it.</p></a>
 <a class="type-item" href="DamagelogRow.html"><span class="type-name">DamagelogRow</span><p>One damage log row.</p></a>
+<a class="type-item" href="DeathScenario.html"><span class="type-name">DeathScenario</span><p>One scenario (BuildScenario&#x27;s result).</p></a>
+<a class="type-item" href="ScenarioInput.html"><span class="type-name">ScenarioInput</span><p>What Build reads.</p></a>
+<a class="type-item" href="ScenarioListReceived.html"><span class="type-name">ScenarioListReceived</span><p>What UnpackList read.</p></a>
+<a class="type-item" href="ScenarioPerson.html"><span class="type-name">ScenarioPerson</span><p>A person in a scenario.</p></a>
+<a class="type-item" href="ScenarioSummary.html"><span class="type-name">ScenarioSummary</span><p>A list line.</p></a>
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
 <a class="type-item" href="DamagelogParty.html"><span class="type-name">DamagelogParty</span><p>One side of a row: a player&#x27;s SteamID64, name and job when it happened; all empty for nobody.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
+<a class="type-item" href="CombatKind.html"><span class="type-name">CombatKind</span><p>What a combat stream event is (CityRP2).</p></a>
 <a class="type-item" href="DamagelogKind.html"><span class="type-name">DamagelogKind</span><p>What a damage log row records (CityRP2); flags, so a query names several.</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-25.</footer>
