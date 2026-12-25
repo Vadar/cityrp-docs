@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.he9629208ea.js">
+<body data-root="../../" data-search="search.h9756d22713.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -252,7 +252,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Weapons</h1><p class="page-meta">166 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Weapons</h1><p class="page-meta">171 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IWeaponInventory.html"><span class="type-name">IWeaponInventory</span><p>The inventory as the weapon verbs see it; the adapter implements it over Core.Inventory.</p></a>
 </div>
@@ -283,6 +283,7 @@
 <a class="type-item" href="DrawRules.html"><span class="type-name">DrawRules</span><p>The draw refusals in CityRP2&#x27;s order (UseWeapon).</p></a>
 <a class="type-item" href="FireAxeRules.html"><span class="type-name">FireAxeRules</span><p>Fire axe rules from CityRP2 cityrp_fireaxe, read from throwables.json.</p></a>
 <a class="type-item" href="FireControl.html"><span class="type-name">FireControl</span><p>The trigger state of one drawn gun.</p></a>
+<a class="type-item" href="FiredWeapon.html"><span class="type-name">FiredWeapon</span><p>The one answer to &quot;which weapon fired&quot;.</p></a>
 <a class="type-item" href="FireModeRules.html"><span class="type-name">FireModeRules</span><p>Fire mode selection.</p></a>
 <a class="type-item" href="FlareLook.html"><span class="type-name">FlareLook</span><p>How a fired flare looks and sounds (playtest 23 Dec W9: &quot;no sounds, effect too tame&quot;), from CityRP2&#x27;s ent_mad_flare and its effects.</p></a>
 <a class="type-item" href="GunMoveRules.html"><span class="type-name">GunMoveRules</span><p>How a drawn CW gun changes its holder&#x27;s top speed (CityRP2).</p></a>
@@ -297,6 +298,8 @@
 <a class="type-item" href="KitCharge.html"><span class="type-name">KitCharge</span><p>The charge of the Medic Kit and the first aid kit as the holder sees it (CityRP2).</p></a>
 <a class="type-item" href="KnockRules.html"><span class="type-name">KnockRules</span><p>Knock and unlock (CityRP2): secondary fire on a door or car within 128 units plays the knock sound; with Run held it unlocks instead and needs…</p></a>
 <a class="type-item" href="KnockTimes.html"><span class="type-name">KnockTimes</span><p>When each player last knocked, on the host.</p></a>
+<a class="type-item" href="LessLethalHit.html"><span class="type-name">LessLethalHit</span><p>The facts of one less-lethal round landing on a player, as the host sees them.</p></a>
+<a class="type-item" href="LessLethalRules.html"><span class="type-name">LessLethalRules</span><p>One entry for every less-lethal round; it delegates to the three existing rules and changes none of their numbers.</p></a>
 <a class="type-item" href="MagazineSync.html"><span class="type-name">MagazineSync</span><p>The magazine size of a drawn gun on every peer&#x27;s copy (engine sweep 23 Dec, HS-006, HS-012, HS-024).</p></a>
 <a class="type-item" href="MeleeClaims.html"><span class="type-name">MeleeClaims</span><p>How the host reads a melee hit a client claims.</p></a>
 <a class="type-item" href="MeleeDamage.html"><span class="type-name">MeleeDamage</span><p>Every melee item&#x27;s damage per hit in CityRP2.</p></a>
@@ -380,6 +383,7 @@
 <a class="type-item" href="FlashEffect.html"><span class="type-name">FlashEffect</span><p>What a flashbang does to one player.</p></a>
 <a class="type-item" href="JamOutcome.html"><span class="type-name">JamOutcome</span><p>What one jam did, decided from the two rolls.</p></a>
 <a class="type-item" href="KnockResult.html"><span class="type-name">KnockResult</span><p>The outcome and the line to show.</p></a>
+<a class="type-item" href="LessLethalOutcome.html"><span class="type-name">LessLethalOutcome</span><p>What one less-lethal round did, in the fields the host applies.</p></a>
 <a class="type-item" href="PunchResult.html"><span class="type-name">PunchResult</span><p>What a punch does: its kind, damage, knock-out length and stamina cost.</p></a>
 <a class="type-item" href="RecoilModel.Result.html"><span class="type-name">RecoilModel.Result</span><p>One shot&#x27;s kick: eye pitch and yaw, and the view punch pitch, all in degrees.</p></a>
 <a class="type-item" href="RetrieveResult.html"><span class="type-name">RetrieveResult</span><p>Whether a retrieval is allowed.</p></a>
@@ -423,6 +427,7 @@
 <a class="type-item" href="KnifeHit.html"><span class="type-name">KnifeHit</span><p>Which knife hit landed (CityRP2).</p></a>
 <a class="type-item" href="KnockOutcome.html"><span class="type-name">KnockOutcome</span><p>What the hands&#x27; secondary fire did.</p></a>
 <a class="type-item" href="KnockTarget.html"><span class="type-name">KnockTarget</span><p>What the knock or unlock was aimed at.</p></a>
+<a class="type-item" href="LessLethalKind.html"><span class="type-name">LessLethalKind</span><p>Which less-lethal weapon a round came from.</p></a>
 <a class="type-item" href="PhysgunColourKind.html"><span class="type-name">PhysgunColourKind</span><p>What Choose decided.</p></a>
 <a class="type-item" href="PunchKind.html"><span class="type-name">PunchKind</span><p>What a punch did.</p></a>
 <a class="type-item" href="ShieldPickupVerdict.html"><span class="type-name">ShieldPickupVerdict</span><p>What a press on a dropped ballistic shield does (PickUpVerdict).</p></a>

@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.he9629208ea.js">
+<body data-root="../../" data-search="search.h9756d22713.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -251,7 +251,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Network</h1><p class="page-meta">20 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Network</h1><p class="page-meta">22 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="InterestRules.html"><span class="type-name">InterestRules</span><p>Which object goes to which client (design 6).</p></a>
 <a class="type-item" href="NetBudgetLoader.html"><span class="type-name">NetBudgetLoader</span><p>Reads and validates the budget file.</p></a>
@@ -261,6 +261,7 @@
 <a class="type-item" href="NetTierTracker.html"><span class="type-name">NetTierTracker</span><p>Holds the current tier.</p></a>
 <a class="type-item" href="NetWarnGate.html"><span class="type-name">NetWarnGate</span><p>Lets a breach warning through at most once per five minutes per budget line.</p></a>
 <a class="type-item" href="PushRates.html"><span class="type-name">PushRates</span><p>The push intervals, in seconds, by class and tier.</p></a>
+<a class="type-item" href="TransmitPlan.html"><span class="type-name">TransmitPlan</span><p>Maps a TransmitClass to the spawn options (design 6; ticket network-budget-04).</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="NetBudget.html"><span class="type-name">NetBudget</span><p>The whole network budget table: the shipped game/Assets/data/network/budget.json, after validation.</p></a>
@@ -274,6 +275,7 @@
 <a class="type-item" href="NetSystemBytes.html"><span class="type-name">NetSystemBytes</span><p>One system&#x27;s sends over a window, by our own estimate.</p></a>
 <a class="type-item" href="PerTier.html"><span class="type-name">PerTier</span><p>A value for each tier.</p></a>
 <a class="type-item" href="TierPlan.html"><span class="type-name">TierPlan</span><p>What the host applies at a tier: the engine update rate and the four push intervals (design 5.1 to 5.4).</p></a>
+<a class="type-item" href="TransmitDecision.html"><span class="type-name">TransmitDecision</span><p>What the adapter sets on a spawn: always-transmit, or a range (InterestRange) in game units.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="NetTier.html"><span class="type-name">NetTier</span><p>The server&#x27;s size class, chosen from the connected player count (design 5.1).</p></a>
