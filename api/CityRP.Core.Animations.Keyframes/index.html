@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h0a37f8e7f6.js">
+<body data-root="../../" data-search="search.h27ff740eb4.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -247,14 +247,16 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Animations.Keyframes</h1><p class="page-meta">16 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Animations.Keyframes</h1><p class="page-meta">18 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="AnimationSource.html"><span class="type-name">AnimationSource</span><p>One sources.json row: whether an animation draws from keyframes, and how it is adjusted (design note 5.5).</p></a>
 <a class="type-item" href="AnimationSources.html"><span class="type-name">AnimationSources</span><p>data/animations/sources.json read against the loaded library and bone map.</p></a>
 <a class="type-item" href="BoneBinding.html"><span class="type-name">BoneBinding</span><p>A BoneMap joined to one library&#x27;s source bone list, so a body is posed with no allocation per frame.</p></a>
 <a class="type-item" href="BoneMap.html"><span class="type-name">BoneMap</span><p>data/animations/bone-map.json read into a table.</p></a>
 <a class="type-item" href="BoneRetarget.html"><span class="type-name">BoneRetarget</span><p>Turns a sampled ValveBiped entry into a turn and a movement for the mapped human bone (CityRP2).</p></a>
+<a class="type-item" href="KeyframeBudget.html"><span class="type-name">KeyframeBudget</span><p>Which bodies a client poses by keyframes in a frame (design note section 8): at most MaxBodies within Range units, nearest first, and the local player&#x27;s own body always.</p></a>
 <a class="type-item" href="KeyframeLibrary.html"><span class="type-name">KeyframeLibrary</span><p>data/animations/keyframes.json (CityRP2) read into clips indexed by bone.</p></a>
+<a class="type-item" href="KeyframePoseState.html"><span class="type-name">KeyframePoseState</span><p>One body&#x27;s keyframe clock on one client (design note 5.4).</p></a>
 <a class="type-item" href="KeyframeSampler.html"><span class="type-name">KeyframeSampler</span><p>CityRP2&#x27;s bone animation playback (CityRP2) as a pure function of time, so a client that starts late or skips frames lands on the same pose and nothing is advanced per frame…</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
