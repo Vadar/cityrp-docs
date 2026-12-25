@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hc1322e5eb8.js">
+<body data-root="../../" data-search="search.h7dd69f8b09.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -248,12 +248,13 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Replays</h1><p class="page-meta">64 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Replays</h1><p class="page-meta">72 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="ReloadStartWatch.html"><span class="type-name">ReloadStartWatch</span><p>Turns a gun&#x27;s &quot;is reloading&quot; flag, polled every frame by the host, into one reload gesture per reload (CityRP2).</p></a>
 <a class="type-item" href="ReplayAccess.html"><span class="type-name">ReplayAccess</span><p>Who may watch a replay.</p></a>
 <a class="type-item" href="ReplayArchive.html"><span class="type-name">ReplayArchive</span><p>Where a recorded minute lives: &lt;server&gt;/&lt;YYYY-MM-DD&gt;/&lt;HHMM&gt;.dat in UTC, under the replay root (CityRP2).</p></a>
 <a class="type-item" href="ReplayAudit.html"><span class="type-name">ReplayAudit</span><p>The audit entry for an open (security review finding 4): who watched which record, kept in audit_log beside the hub line.</p></a>
+<a class="type-item" href="ReplayAuditPacer.html"><span class="type-name">ReplayAuditPacer</span><p>Audit once per stretch of watching, not per minute (design D5): a row at the first minute, then one for each 10 further distinct minutes.</p></a>
 <a class="type-item" href="ReplayCache.html"><span class="type-name">ReplayCache</span><p>The viewer&#x27;s memory of recorded minutes: asks the host for the minutes ReplayWanted names, decodes each answer with core&#x27;s bounded TryDecode, and holds at most MaxHeld of them, three either side of…</p></a>
 <a class="type-item" href="ReplayCapture.html"><span class="type-name">ReplayCapture</span><p>Who the recorder writes down (finding 6).</p></a>
 <a class="type-item" href="ReplayCatalogue.html"><span class="type-name">ReplayCatalogue</span><p>The records of this boot: key and row lookups, the retention window, a daily count and byte budget, and a size cap whose evictions are handed back so their files are deleted (security review…</p></a>
@@ -264,7 +265,9 @@
 <a class="type-item" href="ReplayFile.html"><span class="type-name">ReplayFile</span><p>Reading a record file back: the size is checked before any byte is read, then the length, the decode and the key (finding 4).</p></a>
 <a class="type-item" href="ReplayFlags.html"><span class="type-name">ReplayFlags</span><p>Bits of the player flags column (CityRP2).</p></a>
 <a class="type-item" href="ReplayHitLog.html"><span class="type-name">ReplayHitLog</span><p>Hits kept for the timeline: per victim, the newest MaxHitsPerVictim by tick, for at most MaxHitVictims victims, so spam on one player cannot push out another&#x27;s markers (finding 5).</p></a>
+<a class="type-item" href="ReplayIndex.html"><span class="type-name">ReplayIndex</span><p>Builds the answer to an index request from a folder listing.</p></a>
 <a class="type-item" href="ReplayKeys.html"><span class="type-name">ReplayKeys</span><p>Record keys: random, so a key cannot be guessed from a row id or the boot time (security review 2026-12-21, finding 1).</p></a>
+<a class="type-item" href="ReplayLiveCache.html"><span class="type-name">ReplayLiveCache</span><p>One encoding of the live minute, reused for 3 s by every watcher (CityRP2).</p></a>
 <a class="type-item" href="ReplayMinute.html"><span class="type-name">ReplayMinute</span><p>One minute of the whole server: frame times, a string table, player, car and ragdoll tracks, shots, gestures and events (CityRP2).</p></a>
 <a class="type-item" href="ReplayMinuteCodec.html"><span class="type-name">ReplayMinuteCodec</span><p>A recorded minute as bytes: magic CRPM, version, block kind (0 main, 1 hidden staff), the inflated length (4 bytes, little endian), then one deflate stream of zig-zag varints.</p></a>
 <a class="type-item" href="ReplayMinuteRules.html"><span class="type-name">ReplayMinuteRules</span><p>Numbers of the recorded minute (CityRP2).</p></a>
@@ -274,6 +277,7 @@
 <a class="type-item" href="ReplayPaths.html"><span class="type-name">ReplayPaths</span><p>Where records live under the server data folder, and which names are accepted back.</p></a>
 <a class="type-item" href="ReplayPlayback.html"><span class="type-name">ReplayPlayback</span><p>The staff replay viewer&#x27;s clock and poses, read only from the one received record: play, pause, restart, scrub, speed 0.25 to 2, poses blended between 10 Hz frames and shot lines held for 0.2 s.</p></a>
 <a class="type-item" href="ReplayRecorder.html"><span class="type-name">ReplayRecorder</span><p>The recorder&#x27;s rules, free of the engine (CityRP2): which minute a frame belongs to and when a minute is finished, how long a prop stays recorded after a drop, and which…</p></a>
+<a class="type-item" href="ReplayRequests.html"><span class="type-name">ReplayRequests</span><p>Reads the two integers a client sends; nothing else about the request comes from the client (security rule S1).</p></a>
 <a class="type-item" href="ReplayRetention.html"><span class="type-name">ReplayRetention</span><p>How long a record is kept.</p></a>
 <a class="type-item" href="ReplayRing.html"><span class="type-name">ReplayRing</span><p>The recorder&#x27;s ring of the latest frames.</p></a>
 <a class="type-item" href="ReplayRules.html"><span class="type-name">ReplayRules</span><p>Numbers of the staff replay recorder (CityRP2).</p></a>
@@ -281,6 +285,7 @@
 <a class="type-item" href="ReplayScene.html"><span class="type-name">ReplayScene</span><p>Everything to draw at one instant across the held minutes.</p></a>
 <a class="type-item" href="ReplaySegment.html"><span class="type-name">ReplaySegment</span><p>A run of consecutive frames of one track: its first frame and one column of absolute values for each number in a sample.</p></a>
 <a class="type-item" href="ReplaySelector.html"><span class="type-name">ReplaySelector</span><p>Who goes into a record: the victim, the attacker and everyone within the radius of the death.</p></a>
+<a class="type-item" href="ReplaySendQueue.html"><span class="type-name">ReplaySendQueue</span><p>The paced send queue: 4 MB per viewer, a same-minute request dropped while one is queued, 4 chunks a tick (CityRP2).</p></a>
 <a class="type-item" href="ReplayTimeline.html"><span class="type-name">ReplayTimeline</span><p>What the timeline shows (CityRP2): loaded minutes shaded, ticks, event and death marks and the open mark.</p></a>
 <a class="type-item" href="ReplayTrack.html"><span class="type-name">ReplayTrack</span><p>The samples of one player, car or ragdoll over the minute, as segments (CityRP2).</p></a>
 <a class="type-item" href="ReplayWanted.html"><span class="type-name">ReplayWanted</span><p>Plans which minute to ask for next (CityRP2): the play head&#x27;s minute, then up to three either side; one request a quarter second; never a minute past the live one; the minute still…</p></a>
@@ -292,11 +297,13 @@
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="ReplayActor.html"><span class="type-name">ReplayActor</span><p>One recorded player in one frame.</p></a>
+<a class="type-item" href="ReplayChunk.html"><span class="type-name">ReplayChunk</span><p>One chunk of a minute on its way to one viewer.</p></a>
 <a class="type-item" href="ReplayDamage.html"><span class="type-name">ReplayDamage</span><p>A damage event in a replay (drawn on the timeline).</p></a>
 <a class="type-item" href="ReplayEntry.html"><span class="type-name">ReplayEntry</span><p>One record the host holds this boot.</p></a>
 <a class="type-item" href="ReplayEvent.html"><span class="type-name">ReplayEvent</span><p>A combat or log event: time in hundredths, then string indexes for kind, actor, target and weapon.</p></a>
 <a class="type-item" href="ReplayFrame.html"><span class="type-name">ReplayFrame</span><p>One tick of the recorder.</p></a>
 <a class="type-item" href="ReplayGesture.html"><span class="type-name">ReplayGesture</span><p>A gesture: time in hundredths, player (string index), kind, length in hundredths.</p></a>
+<a class="type-item" href="ReplayIndexEntry.html"><span class="type-name">ReplayIndexEntry</span><p>One line of a day&#x27;s index.</p></a>
 <a class="type-item" href="ReplayMarker.html"><span class="type-name">ReplayMarker</span><p>A damage event placed on the viewer&#x27;s timeline.</p></a>
 <a class="type-item" href="ReplayRecord.html"><span class="type-name">ReplayRecord</span><p>One replay: the frames around one damage log row.</p></a>
 <a class="type-item" href="ReplayShot.html"><span class="type-name">ReplayShot</span><p>A shot: frame, shooter (string index of the player key), from, to, time in hundredths.</p></a>
@@ -308,6 +315,7 @@
 <a class="type-item" href="ReplayMark.html"><span class="type-name">ReplayMark</span><p>A mark on the timeline, 0 to 1 across the window.</p></a>
 <a class="type-item" href="ReplayPose.html"><span class="type-name">ReplayPose</span><p>A player ghost at an instant.</p></a>
 <a class="type-item" href="ReplayRagdollPose.html"><span class="type-name">ReplayRagdollPose</span><p>A downed player&#x27;s bones at an instant: six numbers a bone, position then angles.</p></a>
+<a class="type-item" href="ReplayServeDecision.html"><span class="type-name">ReplayServeDecision</span><p>What a viewer may be served.</p></a>
 <a class="type-item" href="ReplayShotPose.html"><span class="type-name">ReplayShotPose</span><p>A tracer to draw.</p></a>
 <a class="type-item" href="ReplaySpan.html"><span class="type-name">ReplaySpan</span><p>A shaded stretch of the timeline, 0 to 1.</p></a>
 </div>
