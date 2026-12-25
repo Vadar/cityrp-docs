@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VehicleExtras · CityRP Documentation</title>
-<meta name="description" content="Extra vehicle fields; a null field is not drawn.">
+<title>RevZone · CityRP Documentation</title>
+<meta name="description" content="A rev strip segment&#x27;s colour band.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h1d8f38709b.js">
+<body data-root="../../" data-search="search.h71b230b8c4.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -19,6 +19,9 @@
 <div class="layout">
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#section-value">Values (3)</a></li>
+</ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
 <li><a href="../../topics/players/index.html">Overview of Players</a></li>
@@ -70,7 +73,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">84</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">84</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -152,11 +155,11 @@
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
 <li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
 <li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
-<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><strong>CityRP.Core.Vehicles</strong></li>
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">83</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">83</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -237,18 +240,23 @@
 <li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
 <li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
 <li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
-<li><strong>CityRP.UI.Hud</strong></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
 <div class="sidebar-footer"><p>Generated 2026-12-25 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
-<div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.UI.Hud</a></div>
-<div class="page-header"><h1>VehicleExtras</h1><p class="page-meta"><span class="badge">record struct</span> <span class="badge badge-shared">Shared</span></p></div>
-<div class="sig"><pre><code>public readonly record struct VehicleExtras(string Gear, bool? Locked, float? Fuel, float? Engine, float? Body, float? Heat, string TyreWarning, bool Electric, int? Rpm = null, float? MaxRpm = null, string EngineWarning = null, HeadlightBeam? Lights = null, bool? EngineOn = null, string DamageWarning = null, int? HealthPercent = null, TurnSignal? Signal = null, bool SignalBlink = false, int? CruiseMph = null, bool CruiseConstant = false)</code></pre></div>
-<p>Extra vehicle fields; a null field is not drawn. Fractions run 0 to 1. <code>Lights</code> is the headlights of either car kind (the Glide fleet's <code>GlideVehicle.Headlights</code> or the buggy's <code>VehicleLights.Mode</code>); <code>Signal</code> and <code>SignalBlink</code> are the Glide turn signals and their lit half.</p>
-<p class="declared">Declared in <code>game/Code/CityRP/UI/Hud/HudHooks.cs</code></p>
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Vehicles</a></div>
+<div class="page-header"><h1>RevZone</h1><p class="page-meta"><span class="badge">enum</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public enum RevZone</code></pre></div>
+<p>A rev strip segment's colour band.</p>
+<p class="declared">Declared in <code>game/Code/Core/Vehicles/RevStrip.cs</code></p>
+<section class="members"><h2 id="section-value">Values</h2>
+<div class="member" id="RevZone.Green"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Green</code><a class="anchor" href="#RevZone.Green" aria-label="Link to this member">#</a></div><div class="member-body"><p>Segments 1 to 7.</p></div></div>
+<div class="member" id="RevZone.Amber"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Amber</code><a class="anchor" href="#RevZone.Amber" aria-label="Link to this member">#</a></div><div class="member-body"><p>Segments 8 to 10.</p></div></div>
+<div class="member" id="RevZone.Red"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">Red</code><a class="anchor" href="#RevZone.Red" aria-label="Link to this member">#</a></div><div class="member-body"><p>Segments 11 and 12.</p></div></div>
+</section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-25.</footer>
 </main>
 </div>

@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h1d8f38709b.js">
+<body data-root="../../" data-search="search.h71b230b8c4.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -252,7 +252,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Vehicles</h1><p class="page-meta">259 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Vehicles</h1><p class="page-meta">262 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPlateItems.html"><span class="type-name">IPlateItems</span><p>Item meta schemas, for reading and writing the vin and plate fields.</p></a>
 <a class="type-item" href="IPlateRandom.html"><span class="type-name">IPlateRandom</span><p>Randomness for plates and VIN stamps, in CityRP2&#x27;s math.random(min, max) form.</p></a>
@@ -322,6 +322,7 @@
 <a class="type-item" href="PorterLampSet.html"><span class="type-name">PorterLampSet</span><p>The cars with CityRP2 lit lamps, from data/vehicles/porter_lamps.json (written by tools/mapconvert/vehicles.py porterlamps spec; the models by porterlamps build or the batch).</p></a>
 <a class="type-item" href="RemoteKeysPresses.html"><span class="type-name">RemoteKeysPresses</span><p>The host&#x27;s book of Remote Keys presses (CityRP2): a press acts only with the tool in hand, after the delay, on a car Pick chooses; the delay starts only when a car was…</p></a>
 <a class="type-item" href="RemoteKeysRules.html"><span class="type-name">RemoteKeysRules</span><p>The Remote Keys tool (CityRP2): primary fire locks and secondary fire unlocks the closest car within Range units that the player may drive; both…</p></a>
+<a class="type-item" href="RevStrip.html"><span class="type-name">RevStrip</span><p>The driver HUD&#x27;s rev strip: twelve segments, 1-7 green, 8-10 amber, 11-12 red (CityRP2).</p></a>
 <a class="type-item" href="SeatDiff.html"><span class="type-name">SeatDiff</span><p>Diffs who sits where against the last pass.</p></a>
 <a class="type-item" href="SeatSwitch.html"><span class="type-name">SeatSwitch</span><p>Changing seats inside a car (CityRP2).</p></a>
 <a class="type-item" href="SpikeStrip.html"><span class="type-name">SpikeStrip</span><p>The police spike strip&#x27;s rules (CityRP2).</p></a>
@@ -506,12 +507,14 @@
 <a class="type-item" href="GlideSpriteSignal.html"><span class="type-name">GlideSpriteSignal</span><p>The signal side a sprite also blinks with (Glide&#x27;s signal key).</p></a>
 <a class="type-item" href="GlideSpriteType.html"><span class="type-name">GlideSpriteType</span><p>A light sprite&#x27;s type (Glide&#x27;s LightSprites[].type).</p></a>
 <a class="type-item" href="HeadlightBeam.html"><span class="type-name">HeadlightBeam</span><p>The headlight state Glide networks as HeadlightState: 0 off, 1 low beam, 2 high beam.</p></a>
+<a class="type-item" href="HeatLook.html"><span class="type-name">HeatLook</span><p>The thermometer&#x27;s colour (CityRP2).</p></a>
 <a class="type-item" href="HotwireResult.html"><span class="type-name">HotwireResult</span><p>The verdict on one submitted wiring.</p></a>
 <a class="type-item" href="LampFlags.html"><span class="type-name">LampFlags</span><p>The lamp conditions a car&#x27;s own model lamps follow: CityRP2&#x27;s UpdatePorterLamps keys and Glide&#x27;s bodygroup light state.</p></a>
 <a class="type-item" href="MechanicFeeMode.html"><span class="type-name">MechanicFeeMode</span><p>How a mechanic&#x27;s markup is set, in CityRP2&#x27;s FEE_MODES order (1-based, as WriteFee sends it).</p></a>
 <a class="type-item" href="PlateChangeCause.html"><span class="type-name">PlateChangeCause</span><p>Why a car&#x27;s plate is being written; picks what the one transaction does besides the re-key.</p></a>
 <a class="type-item" href="PlateStoreFailure.html"><span class="type-name">PlateStoreFailure</span><p>What a plate store write did.</p></a>
 <a class="type-item" href="PlateStyle.html"><span class="type-name">PlateStyle</span><p>The plate a car is drawn with: the material and its text colour (CityRP2).</p></a>
+<a class="type-item" href="RevZone.html"><span class="type-name">RevZone</span><p>A rev strip segment&#x27;s colour band.</p></a>
 <a class="type-item" href="RiderSitPose.html"><span class="type-name">RiderSitPose</span><p>The citizen sit pose a rider takes (the engine&#x27;s BaseChair.AnimatorSitPose, animgraph sit).</p></a>
 <a class="type-item" href="RiderStyle.html"><span class="type-name">RiderStyle</span><p>How a motorcycle&#x27;s rider sits: a sport bike tucks forward over clip-ons, a cruiser sits up with its feet forward.</p></a>
 <a class="type-item" href="TowButtonAction.html"><span class="type-name">TowButtonAction</span><p>What a pad button does.</p></a>
