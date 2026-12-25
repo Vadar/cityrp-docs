@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h80b56216a3.js">
+<body data-root="../../" data-search="search.h192fa00bc1.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-field">Fields (4)</a></li>
-<li><a href="#section-const">Constants (13)</a></li>
+<li><a href="#section-const">Constants (15)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -264,6 +264,8 @@
 <div class="member" id="PerfNames.Seats"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Seats</code><a class="anchor" href="#PerfNames.Seats" aria-label="Link to this member">#</a></div><div class="member-body"><p>Time: the per-frame seat snapshot walk (optimisation-04).</p></div></div>
 <div class="member" id="PerfNames.Drawn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Drawn</code><a class="anchor" href="#PerfNames.Drawn" aria-label="Link to this member">#</a></div><div class="member-body"><p>Time: the drawn-class feed over every tracked player, one run per weapons tick (optimisation-06).</p></div></div>
 <div class="member" id="PerfNames.VoicePush"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string VoicePush</code><a class="anchor" href="#PerfNames.VoicePush" aria-label="Link to this member">#</a></div><div class="member-body"><p>Time: one voice routing pass, audiences computed and pushed (optimisation-02).</p></div></div>
+<div class="member" id="PerfNames.AfkScan"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string AfkScan</code><a class="anchor" href="#PerfNames.AfkScan" aria-label="Link to this member">#</a></div><div class="member-body"><p>Time: the per-frame AFK input scan over loaded players (optimisation-00-measure; the baseline for optimisation-08).</p></div></div>
+<div class="member" id="PerfNames.UseAim"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string UseAim</code><a class="anchor" href="#PerfNames.UseAim" aria-label="Link to this member">#</a></div><div class="member-body"><p>Time, client only: one use-aim tick, read by <code>cityrp_perfstats</code> (optimisation-00-measure); not in the host lists.</p></div></div>
 <div class="member" id="PerfNames.SendVoiceAudience"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string SendVoiceAudience</code><a class="anchor" href="#PerfNames.SendVoiceAudience" aria-label="Link to this member">#</a></div><div class="member-body"><p>Send: the voice audience packet to its owner (optimisation-02).</p></div></div>
 <div class="member" id="PerfNames.SendDrawn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string SendDrawn</code><a class="anchor" href="#PerfNames.SendDrawn" aria-label="Link to this member">#</a></div><div class="member-body"><p>Send: the drawn-class message to its owner, the one send that replaced the eight holding polls (optimisation-06).</p></div></div>
 <div class="member" id="PerfNames.SendMineHit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string SendMineHit</code><a class="anchor" href="#PerfNames.SendMineHit" aria-label="Link to this member">#</a></div><div class="member-body"><p>Send: the mining swing effect to those in hearing (optimisation-10).</p></div></div>
