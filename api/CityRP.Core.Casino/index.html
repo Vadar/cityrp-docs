@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h192fa00bc1.js">
+<body data-root="../../" data-search="search.h9b01d473e0.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -253,7 +253,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Casino</h1><p class="page-meta">99 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Casino</h1><p class="page-meta">101 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="ICasinoPrizes.html"><span class="type-name">ICasinoPrizes</span><p>Grants casino item prizes into a player&#x27;s inventory.</p></a>
 <a class="type-item" href="ICasinoRandom.html"><span class="type-name">ICasinoRandom</span><p>The casino&#x27;s randomness.</p></a>
@@ -264,6 +264,7 @@
 <a class="type-item" href="BlackjackRules.html"><span class="type-name">BlackjackRules</span><p>Blackjack with an infinite shoe and a one-card dealer start (G4).</p></a>
 <a class="type-item" href="BlackjackTable.html"><span class="type-name">BlackjackTable</span><p>A blackjack table&#x27;s round (G4 profit multipliers; the blackjack rate on any 21 that beats the dealer, as pCasino, owner 2026-11-22).</p></a>
 <a class="type-item" href="BlackjackTurns.html"><span class="type-name">BlackjackTurns</span><p>Blackjack turn order: one hand acts at a time, the highest pad first, a split player&#x27;s hands in order (CityRP2).</p></a>
+<a class="type-item" href="BotBlackjack.html"><span class="type-name">BotBlackjack</span><p>!botbj &lt;bot&gt; [seat] (port-only, ticket script-manual-checks-25e): a development-server staff tool that puts a bot&#x27;s hand on a free pad of the casino blackjack table the caller stands by, so the…</p></a>
 <a class="type-item" href="CasinoAccounts.html"><span class="type-name">CasinoAccounts</span><p>The casino&#x27;s ledger accounts (architect decision Q5, Q7).</p></a>
 <a class="type-item" href="CasinoBank.html"><span class="type-name">CasinoBank</span><p>Every casino cash move: stakes and payouts are ledger transfers between the player and House, pots and escrow are their own accounts, and the only new money is the named jackpot seed and the house…</p></a>
 <a class="type-item" href="CasinoChairHold.html"><span class="type-name">CasinoChairHold</span><p>Holding E to leave a casino seat (playtest 23 Dec K1, K2, K3).</p></a>
@@ -347,6 +348,7 @@
 <a class="type-item" href="WheelSegment.html"><span class="type-name">WheelSegment</span><p>One wheel segment.</p></a>
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
+<a class="type-item" href="BotBlackjackDecision.html"><span class="type-name">BotBlackjackDecision</span><p>What !botbj decided: whether the bot&#x27;s hand goes down, on which pad, and the reply when it does not.</p></a>
 <a class="type-item" href="CasinoDressing.html"><span class="type-name">CasinoDressing</span><p>A set piece&#x27;s intended place on a table (Dressing).</p></a>
 <a class="type-item" href="PadRect.html"><span class="type-name">PadRect</span><p>One button on an in-world casino panel, in pCasino&#x27;s panel units (x right, y up, the content sitting at y -11.7 to -0.4).</p></a>
 <a class="type-item" href="SeatSpot.html"><span class="type-name">SeatSpot</span><p>Where a seat&#x27;s panel and cards sit on a table, in the table model&#x27;s local inches (+X toward the players).</p></a>

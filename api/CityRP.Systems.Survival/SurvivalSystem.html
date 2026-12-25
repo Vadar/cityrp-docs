@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h192fa00bc1.js">
+<body data-root="../../" data-search="search.h9b01d473e0.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,8 +21,8 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (17)</a></li>
-<li><a href="#section-method">Methods (2)</a></li>
+<li><a href="#section-property">Properties (18)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -275,11 +275,13 @@
 <div class="member" id="SurvivalSystem.LocalPainkillers"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LocalPainkillers</code><a class="anchor" href="#SurvivalSystem.LocalPainkillers" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the local player's painkillers hide the low-health grey (CityRP2).</p></div></div>
 <div class="member" id="SurvivalSystem.LocalDrunk"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int LocalDrunk</code><a class="anchor" href="#SurvivalSystem.LocalDrunk" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the local player's drunk level.</p></div></div>
 <div class="member" id="SurvivalSystem.LocalDrug"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public CityRP.Core.Survival.DrugScreen LocalDrug</code><a class="anchor" href="#SurvivalSystem.LocalDrug" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the drug effect the local player's screen shows (core <code>DrugScreen</code>), none outside a drug's minute.</p></div></div>
+<div class="member" id="SurvivalSystem.LocalEcho"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LocalEcho</code><a class="anchor" href="#SurvivalSystem.LocalEcho" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the local player's hearing takes the shroom echo (core <code>DrugSound</code>), during a shroom's minute only.</p></div></div>
 <div class="member" id="SurvivalSystem.LocalSteroid"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int LocalSteroid</code><a class="anchor" href="#SurvivalSystem.LocalSteroid" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the steroid HUD icon fill, 0 to 100 (CityRP2); 0 hides it.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="SurvivalSystem.ExaminedInjuries"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string ExaminedInjuries(Guid target, float distance)</code><a class="anchor" href="#SurvivalSystem.ExaminedInjuries" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client: the "Injuries:" text for a downed player or a body, asking the host when the answer is stale and the target is close enough.</p><h4>Parameters</h4><ul class="args"><li><code>target</code><span>The examined player's connection id.</span></li><li><code>distance</code><span>How far the target is from the local pawn.</span></li></ul><h4>Returns</h4><p>The last answer, empty before the first.</p></div></div>
 <div class="member" id="SurvivalSystem.ExaminedLiving"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string ExaminedLiving(Guid target, float distance)</code><a class="anchor" href="#SurvivalSystem.ExaminedLiving" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client: the head and chest line for a standing player, asking the host when the answer is stale and the target is close enough.</p><h4>Parameters</h4><ul class="args"><li><code>target</code><span>The examined player's connection id.</span></li><li><code>distance</code><span>How far the target is from the local pawn.</span></li></ul><h4>Returns</h4><p>The last answer, empty before the first.</p></div></div>
+<div class="member" id="SurvivalSystem.Dispose"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public override void Dispose()</code><a class="anchor" href="#SurvivalSystem.Dispose" aria-label="Link to this member">#</a></div><div class="member-body"><p>A scene that ends mid-minute (a disconnect) takes the echo off the mixer, which outlives the scene.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-25.</footer>
 </main>

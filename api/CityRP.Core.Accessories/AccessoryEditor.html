@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h192fa00bc1.js">
+<body data-root="../../" data-search="search.h9b01d473e0.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (2)</a></li>
-<li><a href="#section-const">Constants (5)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
+<li><a href="#section-const">Constants (7)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -255,6 +255,7 @@
 <p>Who may save accessory offsets in the accessory editor (owner 2026-12-11: admins and developers only). The permission is CityRP2's <code>!accessories</code> developer access; <code>access/roles.json</code> grants it to <code>admin</code> and the developer roles. A player saving their own worn set needs nothing from here.</p>
 <p class="declared">Declared in <code>game/Code/Core/Accessories/AccessoryEditor.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="AccessoryEditor.OpenRefusal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string OpenRefusal(bool isConsole, bool hasScreen)</code><a class="anchor" href="#AccessoryEditor.OpenRefusal" aria-label="Link to this member">#</a></div><div class="member-body"><p>Why the editor cannot open for a caller, or null when it can.</p><h4>Parameters</h4><ul class="args"><li><code>isConsole</code><span>Whether the caller is the server console.</span></li><li><code>hasScreen</code><span>Whether the caller has a connected, loaded client.</span></li></ul><h4>Returns</h4><p>The reply to show, or null.</p></div></div>
 <div class="member" id="AccessoryEditor.MaySaveOffsets"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool MaySaveOffsets(AccessSnapshot caller)</code><a class="anchor" href="#AccessoryEditor.MaySaveOffsets" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a caller may save accessory offsets; false without a snapshot.</p><h4>Parameters</h4><ul class="args"><li><code>caller</code><span>The caller's resolved access.</span></li></ul><h4>Returns</h4><p>True when the caller holds <a href="#AccessoryEditor.Permission"><code>Permission</code></a>.</p></div></div>
 <div class="member" id="AccessoryEditor.Command"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static CommandDefinition Command(CommandHandler open)</code><a class="anchor" href="#AccessoryEditor.Command" aria-label="Link to this member">#</a></div><div class="member-body"><p>The <code>!accessories</code> command that opens the editor (CityRP2). The router checks <a href="#AccessoryEditor.Permission"><code>Permission</code></a> before the handler runs, so only holders are sent the open message.</p><h4>Parameters</h4><ul class="args"><li><code>open</code><span>What the host does for a permitted caller: send them the open message.</span></li></ul><h4>Returns</h4><p>The definition to register in the chat command registry.</p></div></div>
 </section>
@@ -264,6 +265,8 @@
 <div class="member" id="AccessoryEditor.CommandCategory"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string CommandCategory</code><a class="anchor" href="#AccessoryEditor.CommandCategory" aria-label="Link to this member">#</a></div><div class="member-body"><p>The command's category (CityRP2).</p></div></div>
 <div class="member" id="AccessoryEditor.CommandSyntax"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string CommandSyntax</code><a class="anchor" href="#AccessoryEditor.CommandSyntax" aria-label="Link to this member">#</a></div><div class="member-body"><p>The command's syntax (CityRP2).</p></div></div>
 <div class="member" id="AccessoryEditor.CommandTip"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string CommandTip</code><a class="anchor" href="#AccessoryEditor.CommandTip" aria-label="Link to this member">#</a></div><div class="member-body"><p>The command's tip, CityRP2's words (CityRP2).</p></div></div>
+<div class="member" id="AccessoryEditor.ConsoleReply"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ConsoleReply</code><a class="anchor" href="#AccessoryEditor.ConsoleReply" aria-label="Link to this member">#</a></div><div class="member-body"><p>The reply to the server console, which has no screen to open the editor on.</p></div></div>
+<div class="member" id="AccessoryEditor.NoScreenReply"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NoScreenReply</code><a class="anchor" href="#AccessoryEditor.NoScreenReply" aria-label="Link to this member">#</a></div><div class="member-body"><p>The reply to a staff caller with no loaded character, so no screen to open it on.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-25.</footer>
 </main>

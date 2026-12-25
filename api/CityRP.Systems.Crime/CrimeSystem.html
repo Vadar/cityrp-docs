@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h192fa00bc1.js">
+<body data-root="../../" data-search="search.h9b01d473e0.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (17)</a></li>
+<li><a href="#section-property">Properties (18)</a></li>
 <li><a href="#section-method">Methods (11)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
@@ -262,6 +262,7 @@
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="CrimeSystem.LocalHoldsRam"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LocalHoldsRam</code><a class="anchor" href="#CrimeSystem.LocalHoldsRam" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the local player has the police ram drawn, from the host's drawn-class feed; only then is a press sent.</p></div></div>
 <div class="member" id="CrimeSystem.LastResult"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string LastResult</code><a class="anchor" href="#CrimeSystem.LastResult" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the last result, for the verification scripts.</p></div></div>
+<div class="member" id="CrimeSystem.RecentResults"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;string&gt; RecentResults</code><a class="anchor" href="#CrimeSystem.RecentResults" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the last results in order, oldest first (at most 20), for the verification scripts: one press can answer twice in a frame (the lamp's heat, then the pickup).</p></div></div>
 <div class="member" id="CrimeSystem.TrimPot"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Guid TrimPot</code><a class="anchor" href="#CrimeSystem.TrimPot" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the pot of the open trim session, or empty.</p></div></div>
 <div class="member" id="CrimeSystem.TrimNodes"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;int&gt; TrimNodes</code><a class="anchor" href="#CrimeSystem.TrimNodes" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the node order the host issued.</p></div></div>
 <div class="member" id="CrimeSystem.TrimSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float TrimSeconds</code><a class="anchor" href="#CrimeSystem.TrimSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the trim time limit in seconds.</p></div></div>
