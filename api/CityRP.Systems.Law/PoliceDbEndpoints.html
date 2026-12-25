@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hd918af356c.js">
+<body data-root="../../" data-search="search.h26313b2327.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -22,7 +22,7 @@
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
 <li><a href="#section-property">Properties (6)</a></li>
-<li><a href="#section-method">Methods (4)</a></li>
+<li><a href="#section-method">Methods (5)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -264,6 +264,7 @@
 <div class="member" id="PoliceDbEndpoints.Version"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int Version</code><a class="anchor" href="#PoliceDbEndpoints.Version" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: changes whenever any store above does, so the panel redraws.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="PoliceDbEndpoints.OpenAndSearch"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public void OpenAndSearch(string userId)</code><a class="anchor" href="#PoliceDbEndpoints.OpenAndSearch" aria-label="Link to this member">#</a></div><div class="member-body"><p>Opens the police computer on the search tab and asks for one user id (the ID card's "Search Police DB", CityRP2 <code>cityrp searchsus</code>). The host still checks the officer.</p><h4>Parameters</h4><ul class="args"><li><code>userId</code><span>The card's user id; digits only.</span></li></ul></div></div>
 <div class="member" id="PoliceDbEndpoints.RequestPoliceSearch"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPoliceSearch(string query, bool byPlate)</code><a class="anchor" href="#PoliceDbEndpoints.RequestPoliceSearch" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host to look a suspect up by name, user id or plate (the police computer's search boxes).</p><h4>Parameters</h4><ul class="args"><li><code>query</code><span>The typed name, id or plate.</span></li><li><code>byPlate</code><span>Whether the query is a plate.</span></li></ul></div></div>
 <div class="member" id="PoliceDbEndpoints.RequestPoliceWanted"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPoliceWanted()</code><a class="anchor" href="#PoliceDbEndpoints.RequestPoliceWanted" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host for the active warrants overview.</p></div></div>
 <div class="member" id="PoliceDbEndpoints.RequestPoliceFleet"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void RequestPoliceFleet()</code><a class="anchor" href="#PoliceDbEndpoints.RequestPoliceFleet" aria-label="Link to this member">#</a></div><div class="member-body"><p>Asks the host for the government vehicle tracker.</p></div></div>
