@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h62dd9bce96.js">
+<body data-root="../../" data-search="search.h07f592469d.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -252,7 +252,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Characters</h1><p class="page-meta">63 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Characters</h1><p class="page-meta">66 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IMoneyTransferSender.html"><span class="type-name">IMoneyTransferSender</span><p>The sender&#x27;s spend state the money transfer gate reads and sets (the host&#x27;s character session).</p></a>
 </div>
@@ -266,6 +266,7 @@
 <a class="type-item" href="CharacterSlotChoice.html"><span class="type-name">CharacterSlotChoice</span><p>Which slot a join plays (per-character data, phase 4, (redacted) &quot;Slots&quot;).</p></a>
 <a class="type-item" href="CharacterStaffCommands.html"><span class="type-name">CharacterStaffCommands</span><p>The arguments and replies of !chardelete, !charrestore and !chartransfers (ADR 0017 Q3: staff delete a character, never a player; (redacted) &quot;Staff tools&quot;).</p></a>
 <a class="type-item" href="CharacterSwitchRules.html"><span class="type-name">CharacterSwitchRules</span><p>Gates and channel rules for switching character in session.</p></a>
+<a class="type-item" href="CharacterTextIntent.html"><span class="type-name">CharacterTextIntent</span><p>What the F1 Character tab&#x27;s Description and Job title boxes send (CityRP2).</p></a>
 <a class="type-item" href="CharacterTransferCommand.html"><span class="type-name">CharacterTransferCommand</span><p>/transferitem &lt;slot&gt; &lt;item&gt; [amount]: one stack from the played character to another character of the same account (per-character data, &quot;Transfer between characters&quot;; ADR 0017 Q4).</p></a>
 <a class="type-item" href="ClothingCatalog.html"><span class="type-name">ClothingCatalog</span><p>The clothing a character may wear: the platform&#x27;s free (not Steam-inventory) clothing, listed in data/characters/clothing.json.</p></a>
 <a class="type-item" href="CreationHoldLatch.html"><span class="type-name">CreationHoldLatch</span><p>The client&#x27;s view of the host&#x27;s first-join creation hold (Wave 6).</p></a>
@@ -283,6 +284,7 @@
 <a class="type-item" href="PlayerText.html"><span class="type-name">PlayerText</span><p>Shared checks for the roleplay text commands.</p></a>
 <a class="type-item" href="SavedDeaths.html"><span class="type-name">SavedDeaths</span><p>CityRP2 sv_savedeaths: a player&#x27;s death count, saved when they leave with at least one death, comes back when they join again on the same map.</p></a>
 <a class="type-item" href="ScoreboardHide.html"><span class="type-name">ScoreboardHide</span><p>Hiding on the scoreboard as a Citizen (CityRP2).</p></a>
+<a class="type-item" href="ScoreboardOrder.html"><span class="type-name">ScoreboardOrder</span><p>The scoreboard&#x27;s row order: players by job order, then rank, then name, with AFK players after everyone (CityRP2 CityRP2 GetSortGroup and…</p></a>
 <a class="type-item" href="SkinGenders.html"><span class="type-name">SkinGenders</span><p>Gender is a body choice in the engine: the Human Skin items (models/citizen_clothes/body/humanNN.clothing) carry a male or female body, so a character&#x27;s gender and the skin they wear have to agree.</p></a>
 <a class="type-item" href="SnapshotTable.html"><span class="type-name">SnapshotTable</span><p>A keyed table whose values are read as one list far more often than the table changes (the host&#x27;s loaded sessions and online players, read by every system tick).</p></a>
 <a class="type-item" href="StatusCommand.html"><span class="type-name">StatusCommand</span><p>/status (CityRP2): text under 5 bytes is refused unless it is none or quit, which clear it; over 100 is refused.</p></a>
@@ -308,6 +310,7 @@
 <a class="type-item" href="CharacterTarget.html"><span class="type-name">CharacterTarget</span><p>The target of an economic or RP staff command, and of a grant to one of the actor&#x27;s own characters ((redacted) &quot;Staff tools&quot;; ADR 0017): &lt;steamid&gt; names the account,…</p></a>
 <a class="type-item" href="MoneyTransferConditions.html"><span class="type-name">MoneyTransferConditions</span><p>What the host knows about the sender when a money transfer is asked for.</p></a>
 <a class="type-item" href="PawnChange.html"><span class="type-name">PawnChange</span><p>One pawn that joined or left the index.</p></a>
+<a class="type-item" href="ScoreboardEntry.html"><span class="type-name">ScoreboardEntry</span><p>A scoreboard row&#x27;s sort key.</p></a>
 <a class="type-item" href="ScoreboardHideResult.html"><span class="type-name">ScoreboardHideResult</span><p>What /scoreboard decided.</p></a>
 <a class="type-item" href="ScoreboardJob.html"><span class="type-name">ScoreboardJob</span><p>A job as the scoreboard, the look-at card and the HUD show it: everything about a player&#x27;s job that is published.</p></a>
 <a class="type-item" href="TargetLine.html"><span class="type-name">TargetLine</span><p>One line of the look-at card.</p></a>
