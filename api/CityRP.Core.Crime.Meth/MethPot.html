@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h2151e022ae.js">
+<body data-root="../../" data-search="search.hf69e4c328a.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (12)</a></li>
+<li><a href="#section-property">Properties (13)</a></li>
 <li><a href="#section-method">Methods (5)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -266,6 +266,7 @@
 <div class="member" id="MethPot.OnFire"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool OnFire</code><a class="anchor" href="#MethPot.OnFire" aria-label="Link to this member">#</a></div><div class="member-body"><p>Burning; gone at <a href="#MethPot.BurnsOutAt"><code>BurnsOutAt</code></a>.</p></div></div>
 <div class="member" id="MethPot.BurnsOutAt"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double BurnsOutAt</code><a class="anchor" href="#MethPot.BurnsOutAt" aria-label="Link to this member">#</a></div><div class="member-body"><p>When a burning pot is gone.</p></div></div>
 <div class="member" id="MethPot.Health"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int Health</code><a class="anchor" href="#MethPot.Health" aria-label="Link to this member">#</a></div><div class="member-body"><p>Health.</p></div></div>
+<div class="member" id="MethPot.DevSpoiled"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool DevSpoiled</code><a class="anchor" href="#MethPot.DevSpoiled" aria-label="Link to this member">#</a></div><div class="member-body"><p>Set by a forced spoil (<a href="MethDev.html"><code>MethDev</code></a>): once the pot cools below its critical temperature it drops straight to its start temperature, so a forced spoil never cooks the pot through its boiling band without gas (security review of test-tooling-unattended, finding 2). Cleared then.</p></div></div>
 <div class="member" id="MethPot.Product"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string Product</code><a class="anchor" href="#MethPot.Product" aria-label="Link to this member">#</a></div><div class="member-body"><p>The glass contents a finished pot pours out (<code>redp</code>, <code>sulfur</code> or <code>i-acid</code>), or null when it is not collectable.</p></div></div>
 <div class="member" id="MethPot.Collectable"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Collectable</code><a class="anchor" href="#MethPot.Collectable" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the product can be collected now: at boiling point, cooked, with its contents in.</p></div></div>
 </section>

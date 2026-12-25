@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h2151e022ae.js">
+<body data-root="../../" data-search="search.hf69e4c328a.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -22,6 +22,7 @@
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#Classes">Classes</a></li>
 <li><a href="#Records">Records</a></li>
+<li><a href="#Structs">Structs</a></li>
 <li><a href="#Enums">Enums</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -248,11 +249,12 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Crime.Meth</h1><p class="page-meta">19 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Crime.Meth</h1><p class="page-meta">22 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="ChemicalSheetCooldown.html"><span class="type-name">ChemicalSheetCooldown</span><p>The /chemical cooldown per player (10 s).</p></a>
 <a class="type-item" href="MethBuyer.html"><span class="type-name">MethBuyer</span><p>The meth buyer (M1), CityRP2&#x27;s cityrp_methman &quot;Tyrone&quot; (CityRP2): buys meth by purity across every stack worst first, within 100 units, with no government refusal,…</p></a>
 <a class="type-item" href="MethCookBook.html"><span class="type-name">MethCookBook</span><p>The rotation (M8): the formula rolled once when the host starts, as CityRP2 rolls it once per load, the seed every cook&#x27;s sheet derives from, and each cook&#x27;s best batch against it.</p></a>
+<a class="type-item" href="MethDev.html"><span class="type-name">MethDev</span><p>!methdev &lt;spoil|fail|cool&gt; (port-only, ticket test-tooling-unattended): a development-server staff tool that forces the caller&#x27;s own meth pots near them into a spoiling cook, a failed one or back to…</p></a>
 <a class="type-item" href="MethPallet.html"><span class="type-name">MethPallet</span><p>One placed pallet of tanks or barrels (CityRP2); the host owns the count.</p></a>
 <a class="type-item" href="MethPot.html"><span class="type-name">MethPot</span><p>A pot (CityRP2).</p></a>
 <a class="type-item" href="MethRigSettings.html"><span class="type-name">MethRigSettings</span><p>The rig&#x27;s tunables, read from meth.json&#x27;s CityRP2 settings with CityRP2&#x27;s values as defaults.</p></a>
@@ -270,7 +272,11 @@
 <a class="type-item" href="MethSupply.html"><span class="type-name">MethSupply</span><p>One inventory item that feeds the rig.</p></a>
 <a class="type-item" href="MethTankStep.html"><span class="type-name">MethTankStep</span><p>What one tank step did.</p></a>
 </div>
+<h2 id="Structs">Structs</h2><div class="type-list">
+<a class="type-item" href="MethDevOutcome.html"><span class="type-name">MethDevOutcome</span><p>What !methdev did to one pot.</p></a>
+</div>
 <h2 id="Enums">Enums</h2><div class="type-list">
+<a class="type-item" href="MethDevAction.html"><span class="type-name">MethDevAction</span><p>What !methdev does to the pots near the caller.</p></a>
 <a class="type-item" href="MethIngredient.html"><span class="type-name">MethIngredient</span><p>What goes into a tank or a pot.</p></a>
 <a class="type-item" href="MethPotKind.html"><span class="type-name">MethPotKind</span><p>The three pots (CityRP2).</p></a>
 </div>
