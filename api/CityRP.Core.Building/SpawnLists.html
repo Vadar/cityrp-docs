@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h70fc232ca7.js">
+<body data-root="../../" data-search="search.heac5a06158.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (3)</a></li>
-<li><a href="#section-const">Constants (2)</a></li>
+<li><a href="#section-method">Methods (6)</a></li>
+<li><a href="#section-const">Constants (3)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -254,13 +254,17 @@
 <p>Loads the approved spawn list and the banned models from data (<code>tools/extract/extract_spawn_lists.py</code>).</p>
 <p class="declared">Declared in <code>game/Code/Core/Building/SpawnGate.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="SpawnLists.IsCategory"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsCategory(string category)</code><a class="anchor" href="#SpawnLists.IsCategory" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a category name is a plain lower-case word of at most 32 letters (the Workshop's category names: prop, furniture, ...).</p><h4>Parameters</h4><ul class="args"><li><code>category</code><span>The name.</span></li></ul></div></div>
+<div class="member" id="SpawnLists.CloudCategoriesFromJson"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyDictionary&lt;string, IReadOnlyList&lt;string&gt;&gt; CloudCategoriesFromJson(string json)</code><a class="anchor" href="#SpawnLists.CloudCategoriesFromJson" aria-label="Link to this member">#</a></div><div class="member-body"><p>Parses <code>{&quot;categories&quot;:{&quot;&lt;cloud key&gt;&quot;:[&quot;prop&quot;, ...]}}</code>: keys normalised as the allowlist's, categories kept only when plain words.</p><h4>Parameters</h4><ul class="args"><li><code>json</code><span>The file's text.</span></li></ul><h4>Returns</h4><p>Key to its categories; a key with no usable category is left out.</p></div></div>
 <div class="member" id="SpawnLists.TryLoad"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool TryLoad(IDataFiles files, PropSpawnSettings settings, out string error)</code><a class="anchor" href="#SpawnLists.TryLoad" aria-label="Link to this member">#</a></div><div class="member-body"><p>Fills <a href="PropSpawnSettings.html#PropSpawnSettings.Allowlist"><code>Allowlist</code></a> and <a href="PropSpawnSettings.html#PropSpawnSettings.BannedModels"><code>BannedModels</code></a>. On any failure the list is set to <a href="SpawnAllowlist.html#SpawnAllowlist.NotLoaded"><code>NotLoaded</code></a> (fail closed) and the bans keep what was read, if anything.</p><h4>Parameters</h4><ul class="args"><li><code>files</code><span>The data files.</span></li><li><code>settings</code><span>The settings to fill.</span></li><li><code>error</code><span>Why loading failed, or null.</span></li></ul><h4>Returns</h4><p>True when both lists loaded.</p></div></div>
+<div class="member" id="SpawnLists.TryCloudCategories"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyDictionary&lt;string, IReadOnlyList&lt;string&gt;&gt; TryCloudCategories(IDataFiles files)</code><a class="anchor" href="#SpawnLists.TryCloudCategories" aria-label="Link to this member">#</a></div><div class="member-body"><p>The category file, or null when it is missing or unreadable: it only decides which Q-menu tabs show, so the spawn list loads without it.</p><h4>Parameters</h4><ul class="args"><li><code>files</code><span>The data files.</span></li></ul></div></div>
 <div class="member" id="SpawnLists.BansFromJson"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyDictionary&lt;string, string&gt; BansFromJson(string json)</code><a class="anchor" href="#SpawnLists.BansFromJson" aria-label="Link to this member">#</a></div><div class="member-body"><p>Parses the banned models: <code>{&quot;models&quot;:{&quot;path&quot;:reason-or-null}}</code>, keys in <a href="PropSpawnRules.html#PropSpawnRules.CanonicalPath"><code>CanonicalPath</code></a> form.</p><h4>Parameters</h4><ul class="args"><li><code>json</code><span>The file's text.</span></li></ul></div></div>
 <div class="member" id="SpawnLists.AllowlistFromJson"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static SpawnAllowlist AllowlistFromJson(string json)</code><a class="anchor" href="#SpawnLists.AllowlistFromJson" aria-label="Link to this member">#</a></div><div class="member-body"><p>Parses the approved spawn list: <code>{&quot;idents&quot;:[&quot;type:path&quot;, ...]}</code>.</p><h4>Parameters</h4><ul class="args"><li><code>json</code><span>The file's text.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="SpawnLists.AllowlistFile"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string AllowlistFile</code><a class="anchor" href="#SpawnLists.AllowlistFile" aria-label="Link to this member">#</a></div><div class="member-body"><p>The approved spawn list, under the mounted assets.</p></div></div>
 <div class="member" id="SpawnLists.BannedFile"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string BannedFile</code><a class="anchor" href="#SpawnLists.BannedFile" aria-label="Link to this member">#</a></div><div class="member-body"><p>The banned models (CityRP2), under the mounted assets.</p></div></div>
+<div class="member" id="SpawnLists.CloudCategoriesFile"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string CloudCategoriesFile</code><a class="anchor" href="#SpawnLists.CloudCategoriesFile" aria-label="Link to this member">#</a></div><div class="member-body"><p>The Workshop category of each listed cloud package (<code>tools/extract/spawn_cloud_categories.py</code>), under the mounted assets.</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-25.</footer>
 </main>
