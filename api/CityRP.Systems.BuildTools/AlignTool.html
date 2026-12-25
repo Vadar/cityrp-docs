@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h96bdd9cd51.js">
+<body data-root="../../" data-search="search.h3495db9806.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (8)</a></li>
+<li><a href="#section-property">Properties (10)</a></li>
 <li><a href="#section-method">Methods (1)</a></li>
 <li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
@@ -257,6 +257,8 @@
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/BuildTools/AlignTool.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="AlignTool.PointCount"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int PointCount</code><a class="anchor" href="#AlignTool.PointCount" aria-label="Link to this member">#</a></div><div class="member-body"><p>Points per side: 1 moves, 2 also turns along a line, 3 matches a plane.</p></div></div>
+<div class="member" id="AlignTool.Weld"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Weld</code><a class="anchor" href="#AlignTool.Weld" aria-label="Link to this member">#</a></div><div class="member-body"><p>Weld the prop to the one its first target point is on, and each linked prop to it (CityRP2); implies no-collide.</p></div></div>
+<div class="member" id="AlignTool.NoCollide"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool NoCollide</code><a class="anchor" href="#AlignTool.NoCollide" aria-label="Link to this member">#</a></div><div class="member-body"><p>No-collide every pair of touching props after the move.</p></div></div>
 <div class="member" id="AlignTool.SourceAnchor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public AlignAnchor SourceAnchor</code><a class="anchor" href="#AlignTool.SourceAnchor" aria-label="Link to this member">#</a></div><div class="member-body"><p>The point of the prop's set that lands on the target anchor (CityRP2).</p></div></div>
 <div class="member" id="AlignTool.TargetAnchor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public AlignAnchor TargetAnchor</code><a class="anchor" href="#AlignTool.TargetAnchor" aria-label="Link to this member">#</a></div><div class="member-body"><p>The point of the target set it lands on (CityRP2).</p></div></div>
 <div class="member" id="AlignTool.SourceMidPercent"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float SourceMidPercent</code><a class="anchor" href="#AlignTool.SourceMidPercent" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far along a side the prop's mid anchors sit, in percent; snaps to 5 (CityRP2).</p></div></div>

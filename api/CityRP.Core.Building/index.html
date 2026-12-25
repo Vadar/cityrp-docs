@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h96bdd9cd51.js">
+<body data-root="../../" data-search="search.h3495db9806.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -254,13 +254,14 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">217 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">227 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPlayerPresence.html"><span class="type-name">IPlayerPresence</span><p>Who is online, as prop protection needs it.</p></a>
 </div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="AdvMaterialRules.html"><span class="type-name">AdvMaterialRules</span><p>Advanced Material texture scale and offset (CityRP2).</p></a>
 <a class="type-item" href="AlignAnchors.html"><span class="type-name">AlignAnchors</span><p>Magic Align&#x27;s anchors: the point of a picked set (P1, P2, P3, a point along a side, or the middle) that lands on the chosen point of the target set.</p></a>
+<a class="type-item" href="AlignCommitRelations.html"><span class="type-name">AlignCommitRelations</span><p>What a Magic Align commit ties together once the props have moved: welds and no-collides.</p></a>
 <a class="type-item" href="AlignLinkRules.html"><span class="type-name">AlignLinkRules</span><p>Magic Align&#x27;s linked props: props that move with the main prop and keep their pose relative to it.</p></a>
 <a class="type-item" href="AlignRounding.html"><span class="type-name">AlignRounding</span><p>Magic Align&#x27;s display rounding: how many decimals the tool&#x27;s numbers show.</p></a>
 <a class="type-item" href="BuildingProps.html"><span class="type-name">BuildingProps</span><p>Whole-building props, which fire and breaching charges leave standing (CityRP2 CityRP2; read at CityRP2, CityRP2 and…</p></a>
@@ -270,6 +271,7 @@
 <a class="type-item" href="BuildZones.html"><span class="type-name">BuildZones</span><p>A map&#x27;s build zones (data/world/&lt;map&gt;/build_zones.json), for the dupe paste (coordinator 2026-12-11: with no reach or sight rule on the anchor, the anchor and every object must lie where the paster…</p></a>
 <a class="type-item" href="CallPacer.html"><span class="type-name">CallPacer</span><p>One client&#x27;s pacing of one call against a host token bucket: a bucket of its own, a little under the host&#x27;s (ClientRate).</p></a>
 <a class="type-item" href="CallPacers.html"><span class="type-name">CallPacers</span><p>One client&#x27;s pacers, one per RPC id, as the host keeps one bucket per player and id: two buttons, or two tools, that send the same RPC share one.</p></a>
+<a class="type-item" href="ColMatRules.html"><span class="type-name">ColMatRules</span><p>The Color Material tool (CityRP2): left click applies a material and a colour together, right click resets both, reload copies them from a prop.</p></a>
 <a class="type-item" href="ContraptionSpawnerLimits.html"><span class="type-name">ContraptionSpawnerLimits</span><p>Contraption spawner numbers (CityRP2).</p></a>
 <a class="type-item" href="ContraptionSpawnerRules.html"><span class="type-name">ContraptionSpawnerRules</span><p>The contraption spawner&#x27;s rules ((redacted) rule 13 and DP-6; CityRP2 gmod_contr_spawner): a small dupe kept in a placed spawner and pasted again each time its owner works it, no faster…</p></a>
 <a class="type-item" href="ContraptionSpawnerTimer.html"><span class="type-name">ContraptionSpawnerTimer</span><p>One spawner&#x27;s spawn pacing (CityRP2): a spawn, then none until the delay has passed.</p></a>
@@ -321,6 +323,7 @@
 <a class="type-item" href="PhysgunPlayerFreeze.html"><span class="type-name">PhysgunPlayerFreeze</span><p>The staff physgun freeze (CityRP2): staff with powers who let go of a grabbed player while holding the secondary key leave them pinned in place with their…</p></a>
 <a class="type-item" href="PhysgunPlayerGrab.html"><span class="type-name">PhysgunPlayerGrab</span><p>Who may pick a player up with the physgun.</p></a>
 <a class="type-item" href="PoseRules.html"><span class="type-name">PoseRules</span><p>Values the posing tools (face poser, finger poser, inflator, eye poser) accept.</p></a>
+<a class="type-item" href="PrecisionAlignRules.html"><span class="type-name">PrecisionAlignRules</span><p>Precision Align&#x27;s move and rotate placements, the maths of CityRP2 CityRP2: move precision_align_move_func, rotate…</p></a>
 <a class="type-item" href="PrecisionRules.html"><span class="type-name">PrecisionRules</span><p>Precision tool nudge and rotate amounts (CityRP2).</p></a>
 <a class="type-item" href="PropCleanup.html"><span class="type-name">PropCleanup</span><p>Who may clean up whose objects, and which objects (spp_cleanupprops, spp_cdp).</p></a>
 <a class="type-item" href="PropConsole.html"><span class="type-name">PropConsole</span><p>The rules of CityRP2&#x27;s prop protection console commands (CityRP2): spp_cdp, spp_cleanupprops, spp_applyfriends, spp_clearfriends and spp_apply…</p></a>
@@ -388,6 +391,7 @@
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="BuildZone.html"><span class="type-name">BuildZone</span><p>One build zone, a box.</p></a>
 <a class="type-item" href="BuildZoneResult.html"><span class="type-name">BuildZoneResult</span><p>A point&#x27;s decision.</p></a>
+<a class="type-item" href="ColMatLook.html"><span class="type-name">ColMatLook</span><p>A colour and material to put on a prop in one go (Color Material tool).</p></a>
 <a class="type-item" href="DupeAreaCandidate.html"><span class="type-name">DupeAreaCandidate</span><p>One object a radius copy found.</p></a>
 <a class="type-item" href="DupeAreaSelection.html"><span class="type-name">DupeAreaSelection</span><p>A radius copy&#x27;s decision.</p></a>
 <a class="type-item" href="DupeCopier.html"><span class="type-name">DupeCopier</span><p>Who is copying, as prop protection sees them.</p></a>
@@ -405,6 +409,7 @@
 <a class="type-item" href="MaterialUrlCheck.html"><span class="type-name">MaterialUrlCheck</span><p>The decision on a Material URL request.</p></a>
 <a class="type-item" href="MeasureUnit.html"><span class="type-name">MeasureUnit</span><p>One unit the G-Rule tool can read in (CityRP2).</p></a>
 <a class="type-item" href="PaidEntryDecision.html"><span class="type-name">PaidEntryDecision</span><p>A paid-entry decision.</p></a>
+<a class="type-item" href="PaPlan.html"><span class="type-name">PaPlan</span><p>What a Precision Align move or rotate does: the copies a stack leaves behind, in order, then where the original ends.</p></a>
 <a class="type-item" href="PasteChargerCap.html"><span class="type-name">PasteChargerCap</span><p>The combined charger cap a paste meets: the cap and the chargers the player owns in the world now (CityRP2).</p></a>
 <a class="type-item" href="PresenceChange.html"><span class="type-name">PresenceChange</span><p>What one Observe saw change.</p></a>
 <a class="type-item" href="PropCleanupPlan.html"><span class="type-name">PropCleanupPlan</span><p>A cleanup decision.</p></a>
@@ -423,9 +428,14 @@
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
 <a class="type-item" href="AlignAnchorOptions.html"><span class="type-name">AlignAnchorOptions</span><p>How far along each side of the picked triangle its mid anchors sit, in percent (CityRP2).</p></a>
+<a class="type-item" href="AlignCommitRelations.Box.html"><span class="type-name">AlignCommitRelations.Box</span><p>An axis-aligned world box.</p></a>
+<a class="type-item" href="AlignCommitRelations.Relation.html"><span class="type-name">AlignCommitRelations.Relation</span><p>One tie between two props.</p></a>
 <a class="type-item" href="DupeSpread.html"><span class="type-name">DupeSpread</span><p>How far a serialized object and its children reach from the paste origin, and how large they are in the world.</p></a>
 <a class="type-item" href="FadeStep.html"><span class="type-name">FadeStep</span><p>A fade call&#x27;s answer.</p></a>
 <a class="type-item" href="HullPlane.html"><span class="type-name">HullPlane</span><p>A clip plane in the prop&#x27;s model space: a point on it and a normal pointing to the side that is kept.</p></a>
+<a class="type-item" href="PaAngle.html"><span class="type-name">PaAngle</span><p>Source-style angles in degrees: pitch about the left axis (Y), yaw about up (Z), roll about forward (X).</p></a>
+<a class="type-item" href="PaPose.html"><span class="type-name">PaPose</span><p>A prop&#x27;s place and turn.</p></a>
+<a class="type-item" href="PaVec.html"><span class="type-name">PaVec</span><p>A point or direction, in engine units.</p></a>
 <a class="type-item" href="PropOwner.html"><span class="type-name">PropOwner</span><p>An object&#x27;s owner.</p></a>
 <a class="type-item" href="SavedProp.html"><span class="type-name">SavedProp</span><p>One saved prop (CityRP2): its model, where it stood in the world and its tint.</p></a>
 <a class="type-item" href="SecurityCodeStep.html"><span class="type-name">SecurityCodeStep</span><p>A digit&#x27;s answer.</p></a>

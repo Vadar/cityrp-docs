@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h96bdd9cd51.js">
+<body data-root="../../" data-search="search.h3495db9806.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-field">Fields (2)</a></li>
+<li><a href="#section-field">Fields (3)</a></li>
 <li><a href="#section-const">Constants (40)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -257,6 +257,7 @@
 <section class="members"><h2 id="section-field">Fields</h2>
 <div class="member" id="QuestEvents.All"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlySet&lt;string&gt; All</code><a class="anchor" href="#QuestEvents.All" aria-label="Link to this member">#</a></div><div class="member-body"><p>Every event name quests may count.</p></div></div>
 <div class="member" id="QuestEvents.ClientUi"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlySet&lt;string&gt; ClientUi</code><a class="anchor" href="#QuestEvents.ClientUi" aria-label="Link to this member">#</a></div><div class="member-body"><p>Events a client may report itself (everything else is raised by the host from its own systems). Opening the clan page and crafting are client requests the player repeats at will, so they are client UI events too (security review 2026-12-19, S2).</p></div></div>
+<div class="member" id="QuestEvents.Free"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlySet&lt;string&gt; Free</code><a class="anchor" href="#QuestEvents.Free" aria-label="Link to this member">#</a></div><div class="member-body"><p>Events a player can raise at will for nothing: the client UI ones plus chat, waypoints, doors, the phone bank and the first-use ones. A quest on one pays once per account, money only (security audit 2026-12, L-questfree-1).</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="QuestEvents.JobChanged"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string JobChanged</code><a class="anchor" href="#QuestEvents.JobChanged" aria-label="Link to this member">#</a></div><div class="member-body"><p>The character changed job.</p></div></div>

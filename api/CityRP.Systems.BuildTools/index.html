@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h96bdd9cd51.js">
+<body data-root="../../" data-search="search.h3495db9806.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -250,7 +250,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Systems.BuildTools</h1><p class="page-meta">49 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Systems.BuildTools</h1><p class="page-meta">52 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="AdvMaterialTool.html"><span class="type-name">AdvMaterialTool</span><p>CityRP2&#x27;s Advanced Material (CityRP2): a material with texture scale and offset on a prop.</p></a>
 <a class="type-item" href="AlignTool.html"><span class="type-name">AlignTool</span><p>No description.</p></a>
@@ -262,6 +262,7 @@
 <a class="type-item" href="BuildToolsModule.html"><span class="type-name">BuildToolsModule</span><p>Manifest of the builder helper tools ported from CityRP2&#x27;s toolgun addons ((redacted) rows marked Port): no pickup, measure, smart weld, sensor, /it button and /it emitter.</p></a>
 <a class="type-item" href="ClippingPhysicizeTool.html"><span class="type-name">ClippingPhysicizeTool</span><p>CityRP2&#x27;s Proper Clipping Physicize (CityRP2): left click makes a prop&#x27;s visual clip physical, so its collision is cut the…</p></a>
 <a class="type-item" href="ClippingTool.html"><span class="type-name">ClippingTool</span><p>CityRP2&#x27;s Proper Clipping (addons/proper_clipping), its &quot;hit plane&quot; mode: left click cuts a prop away along the aimed surface&#x27;s plane (Flip keeps the other side), reload clears.</p></a>
+<a class="type-item" href="ColMatTool.html"><span class="type-name">ColMatTool</span><p>CityRP2&#x27;s Color Material (CityRP2): left click puts a material and a colour on a prop in one click, right click resets both, reload copies a…</p></a>
 <a class="type-item" href="EasyElevatorTool.html"><span class="type-name">EasyElevatorTool</span><p>CityRP2&#x27;s Easy Elevator (addons/easy_elevator_tool): left click places a floor panel of your elevator System on a wall; floors number themselves 1 to 15, all within 2500 units of the system&#x27;s first…</p></a>
 <a class="type-item" href="ElevatorComponent.html"><span class="type-name">ElevatorComponent</span><p>CityRP2&#x27;s classic elevator (addons/elevator tool/lua/entities/elevator): a prop that slides between its start and end at a set speed.</p></a>
 <a class="type-item" href="ElevatorFloorComponent.html"><span class="type-name">ElevatorFloorComponent</span><p>Client: the floor display over the panel, a local text object (as billboards draw their text), showing the floor and where it is heading.</p></a>
@@ -284,6 +285,7 @@
 <a class="type-item" href="MirrorTool.html"><span class="type-name">MirrorTool</span><p>CityRP2&#x27;s Magic Mirror (CityRP2): mirrors a prop in place along one of its own axes (CityRP2), and mirroring again…</p></a>
 <a class="type-item" href="NoPickupTool.html"><span class="type-name">NoPickupTool</span><p>CityRP2&#x27;s No Pickup tool (CityRP2): left click stops a prop being picked up by hand, right click allows it again.</p></a>
 <a class="type-item" href="OneWayPropsSystem.html"><span class="type-name">OneWayPropsSystem</span><p>The one-way props warning (CityRP2): a player putting a material on a prop that becomes see-through from one side is told that shooting…</p></a>
+<a class="type-item" href="PrecisionAlignTool.html"><span class="type-name">PrecisionAlignTool</span><p>CityRP2&#x27;s Precision Align manipulation panel (CityRP2): move a prop by typed offsets and turn it by typed angles, about its origin or a pivot you type.</p></a>
 <a class="type-item" href="PrecisionTool.html"><span class="type-name">PrecisionTool</span><p>CityRP2&#x27;s Precision tool (CityRP2), its nudge and rotate: left click turns the prop about the aimed surface&#x27;s normal by RotationStep, right click…</p></a>
 <a class="type-item" href="PropLookComponent.html"><span class="type-name">PropLookComponent</span><p>Client: draws PropLookComponent on the prop&#x27;s renderer, from the synced values on every machine; nothing is sent back.</p></a>
 <a class="type-item" href="PropPlacerTool.html"><span class="type-name">PropPlacerTool</span><p>CityRP2&#x27;s Prop Placer tool (CityRP2): left click places a frozen prop of the chosen model where you look, at the chosen angles…</p></a>
@@ -301,6 +303,7 @@
 <a class="type-item" href="AlignAnchor.html"><span class="type-name">AlignAnchor</span><p>CityRP2&#x27;s Magic Align (addons/magic_align), its core move: pick up to three points on a prop, then as many target points anywhere, and the prop moves so its points land on the targets (one point…</p></a>
 <a class="type-item" href="MeasureMode.html"><span class="type-name">MeasureMode</span><p>How MeasureTool turns clicks into a distance: g-rule&#x27;s six modes in its own order, then the port&#x27;s path.</p></a>
 <a class="type-item" href="MeasureUnitChoice.html"><span class="type-name">MeasureUnitChoice</span><p>The units of MeasureUnits; a value&#x27;s name in lower case is the unit&#x27;s id.</p></a>
+<a class="type-item" href="PrecisionAlignMode.html"><span class="type-name">PrecisionAlignMode</span><p>How PrecisionAlignTool reads its angle (CityRP2).</p></a>
 <a class="type-item" href="SensorFilters.html"><span class="type-name">SensorFilters</span><p>Who sets a sensor off (CityRP2).</p></a>
 <a class="type-item" href="SmartWeldMode.html"><span class="type-name">SmartWeldMode</span><p>Which welds SmartWeldTool makes (CityRP2).</p></a>
 </div>
