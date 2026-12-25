@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h7d01f94305.js">
+<body data-root="../../" data-search="search.he9629208ea.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (4)</a></li>
+<li><a href="#section-property">Properties (7)</a></li>
 <li><a href="#section-const">Constants (6)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -258,6 +258,9 @@
 <div class="member" id="TentComponent.HasLamp"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool HasLamp</code><a class="anchor" href="#TentComponent.HasLamp" aria-label="Link to this member">#</a></div><div class="member-body"><p>A UV lamp is mounted.</p></div></div>
 <div class="member" id="TentComponent.LampOn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool LampOn</code><a class="anchor" href="#TentComponent.LampOn" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lamp is on.</p></div></div>
 <div class="member" id="TentComponent.LampRisk"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int LampRisk</code><a class="anchor" href="#TentComponent.LampRisk" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lamp's fire risk, 0 to 1000, written only by the host's heat tick (<code>CrimeSystem.Weed.Server.cs</code>). Public, as CityRP2 networked it (CityRP2) so every client hears the buzz and sees the sparks as it nears ignition (<code>TentComponent.Client.cs</code>).</p></div></div>
+<div class="member" id="TentComponent.HasMonitor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool HasMonitor</code><a class="anchor" href="#TentComponent.HasMonitor" aria-label="Link to this member">#</a></div><div class="member-body"><p>A moisture monitor is mounted (CityRP2).</p></div></div>
+<div class="member" id="TentComponent.MonitorOn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool MonitorOn</code><a class="anchor" href="#TentComponent.MonitorOn" aria-label="Link to this member">#</a></div><div class="member-body"><p>The monitor's auto-watering is on. Public, as CityRP2 networked it (CityRP2).</p></div></div>
+<div class="member" id="TentComponent.MonitorTarget"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int MonitorTarget</code><a class="anchor" href="#TentComponent.MonitorTarget" aria-label="Link to this member">#</a></div><div class="member-body"><p>The monitor's target moisture, 20 to 100. Public, as CityRP2 networked it (CityRP2); never the day's ideal band.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="TentComponent.HumSound"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const string HumSound</code><a class="anchor" href="#TentComponent.HumSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The lamp's running hum (CityRP2).</p></div></div>
