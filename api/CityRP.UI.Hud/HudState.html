@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h26313b2327.js">
+<body data-root="../../" data-search="search.h0a37f8e7f6.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (37)</a></li>
+<li><a href="#section-property">Properties (42)</a></li>
 <li><a href="#section-method">Methods (9)</a></li>
 <li><a href="#section-field">Fields (54)</a></li>
 <li><a href="#section-const">Constants (2)</a></li>
@@ -68,7 +68,7 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">32</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">33</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
@@ -261,6 +261,11 @@
 <div class="member" id="HudState.BarValues"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool BarValues</code><a class="anchor" href="#HudState.BarValues" aria-label="Link to this member">#</a></div><div class="member-body"><p>H-hud-vitals-numbers: every vitals bar prints its number all the time, including 100 at full. On by default; off keeps the compact-until-it-matters bars.</p></div></div>
 <div class="member" id="HudState.ShowAllValues"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool ShowAllValues</code><a class="anchor" href="#HudState.ShowAllValues" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the vitals bars print their number all the time: the statistics overlay is on and so is Show bar values.</p></div></div>
 <div class="member" id="HudState.TipsShown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool TipsShown</code><a class="anchor" href="#HudState.TipsShown" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2 <code>cl_llhud_tophints</code> (<code>/hud tophints</code>): the top-centre tips. On by default.</p></div></div>
+<div class="member" id="HudState.SalaryShownText"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string SalaryShownText</code><a class="anchor" href="#HudState.SalaryShownText" aria-label="Link to this member">#</a></div><div class="member-body"><p>The saved Salary Display toggle; read it through <a href="#HudState.SalaryShown"><code>SalaryShown</code></a>.</p></div></div>
+<div class="member" id="HudState.SalaryShown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool SalaryShown</code><a class="anchor" href="#HudState.SalaryShown" aria-label="Link to this member">#</a></div><div class="member-body"><p>Salary Display (CityRP2).</p></div></div>
+<div class="member" id="HudState.FpsShownText"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string FpsShownText</code><a class="anchor" href="#HudState.FpsShownText" aria-label="Link to this member">#</a></div><div class="member-body"><p>The saved Show FPS toggle (CityRP2); read it through <a href="#HudState.FpsShown"><code>FpsShown</code></a>.</p></div></div>
+<div class="member" id="HudState.FpsShown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool FpsShown</code><a class="anchor" href="#HudState.FpsShown" aria-label="Link to this member">#</a></div><div class="member-body"><p>Show FPS (CityRP2).</p></div></div>
+<div class="member" id="HudState.FpsText"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string FpsText</code><a class="anchor" href="#HudState.FpsText" aria-label="Link to this member">#</a></div><div class="member-body"><p>The frame-rate readout, refreshed twice a second from a smoothed frame time; blank while Show FPS is off.</p></div></div>
 <div class="member" id="HudState.ClockShown"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool ClockShown</code><a class="anchor" href="#HudState.ClockShown" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2 <code>cl_llhud_timeweather_clock</code> (<code>/hud daynightclock</code>): the day/night clock chip. On by default.</p></div></div>
 <div class="member" id="HudState.View"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static CityRP.Core.Menu.HudView View</code><a class="anchor" href="#HudState.View" aria-label="Link to this member">#</a></div><div class="member-body"><p>The HUD view the player chose.</p></div></div>
 <div class="member" id="HudState.Scale"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static float Scale</code><a class="anchor" href="#HudState.Scale" aria-label="Link to this member">#</a></div><div class="member-body"><p>The saved local scale, shared with the Sandbox HUD controls.</p></div></div>

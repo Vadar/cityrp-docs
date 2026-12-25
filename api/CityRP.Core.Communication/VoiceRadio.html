@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h26313b2327.js">
+<body data-root="../../" data-search="search.h0a37f8e7f6.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (5)</a></li>
+<li><a href="#section-method">Methods (6)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -65,7 +65,7 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">32</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">33</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
@@ -253,6 +253,7 @@
 <div class="member" id="VoiceRadio.Word"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Word(RadioChannel channel)</code><a class="anchor" href="#VoiceRadio.Word" aria-label="Link to this member">#</a></div><div class="member-body"><p>The channel's word in commands and replies (<code>team</code>, <code>private</code>, <code>clan</code>, <code>all</code>, <code>mod</code>, <code>admin</code>).</p><h4>Parameters</h4><ul class="args"><li><code>channel</code><span>The channel.</span></li></ul></div></div>
 <div class="member" id="VoiceRadio.SameTeam"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool SameTeam(JobCatalog jobs, string talkerJob, string listenerJob)</code><a class="anchor" href="#VoiceRadio.SameTeam" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether two jobs share a team radio, by chat's groups (K4): the talker's job has a radio; a talker in a shared group (<a href="../CityRP.Core.Chat/RadioGroups.html#RadioGroups.Shared"><code>Shared</code></a>) reaches that group, anyone else reaches their own job.</p><h4>Parameters</h4><ul class="args"><li><code>jobs</code><span>The job catalogue.</span></li><li><code>talkerJob</code><span>The talker's job key.</span></li><li><code>listenerJob</code><span>The listener's job key.</span></li></ul></div></div>
 <div class="member" id="VoiceRadio.Reaches"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool Reaches(VoiceSpeaker talker, VoiceSpeaker listener, VoiceContext context)</code><a class="anchor" href="#VoiceRadio.Reaches" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the talker's radio carries to the listener, from CityRP2's <code>teamvoicemanager</code> with K5 and K6 fixed.</p><h4>Parameters</h4><ul class="args"><li><code>talker</code><span>The talker.</span></li><li><code>listener</code><span>The listener.</span></li><li><code>context</code><span>Settings, jobs and vetoes.</span></li></ul></div></div>
+<div class="member" id="VoiceRadio.OutputChoices"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static System.Collections.Generic.IReadOnlyList&lt;RadioChannel&gt; OutputChoices(bool staff, bool admin)</code><a class="anchor" href="#VoiceRadio.OutputChoices" aria-label="Link to this member">#</a></div><div class="member-body"><p>The Radio Output buttons for Settings (CityRP2): team, private and clan, then Mod for staff, then Admin and All for an admin. Display only; <a href="#VoiceRadio.SetOutput"><code>SetOutput</code></a> checks the permission again on the host.</p><h4>Parameters</h4><ul class="args"><li><code>staff</code><span>Whether the player holds the staff channel permission.</span></li><li><code>admin</code><span>Whether the player holds the admin channel permission.</span></li></ul></div></div>
 <div class="member" id="VoiceRadio.SetOutput"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static RadioReply SetOutput(VoiceSpeaker player, string word, VoiceSettings settings)</code><a class="anchor" href="#VoiceRadio.SetOutput" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>/voice &lt;word&gt;</code>. Staff channels need their permission; team, private and clan emote.</p><h4>Parameters</h4><ul class="args"><li><code>player</code><span>The player.</span></li><li><code>word</code><span>The word.</span></li><li><code>settings</code><span>Tunables.</span></li></ul></div></div>
 <div class="member" id="VoiceRadio.SetInput"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static RadioReply SetInput(VoiceSpeaker player, string word)</code><a class="anchor" href="#VoiceRadio.SetInput" aria-label="Link to this member">#</a></div><div class="member-body"><p><code>/listen &lt;all|send|none&gt;</code>.</p><h4>Parameters</h4><ul class="args"><li><code>player</code><span>The player (their output names the <code>send</code> channel).</span></li><li><code>word</code><span>The word.</span></li></ul></div></div>
 </section>

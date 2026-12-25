@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h26313b2327.js">
+<body data-root="../../" data-search="search.h0a37f8e7f6.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (1)</a></li>
+<li><a href="#section-property">Properties (3)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -67,7 +67,7 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">32</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">33</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
@@ -256,6 +256,8 @@
 </section>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="SpawnBoxOutlines.ShowSpawns"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static bool ShowSpawns</code><a class="anchor" href="#SpawnBoxOutlines.ShowSpawns" aria-label="Link to this member">#</a></div><div class="member-body"><p>Draws the spawn boxes while a building tool is out. On by default, as CityRP2's <code>cl_showspawnpoints</code>.</p></div></div>
+<div class="member" id="SpawnBoxOutlines.ToolsOnlyText"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static string ToolsOnlyText</code><a class="anchor" href="#SpawnBoxOutlines.ToolsOnlyText" aria-label="Link to this member">#</a></div><div class="member-body"><p>"Only With Tool/Physgun" (CityRP2): off draws the spawn and parking boxes all the time. One saved text shared by every kind of builder point; read it through <a href="#SpawnBoxOutlines.ToolsOnly"><code>ToolsOnly</code></a>.</p></div></div>
+<div class="member" id="SpawnBoxOutlines.ToolsOnly"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public static bool ToolsOnly</code><a class="anchor" href="#SpawnBoxOutlines.ToolsOnly" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether builder points show only while a building tool is out.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="SpawnBoxOutlines.AskEvery"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public const float AskEvery</code><a class="anchor" href="#SpawnBoxOutlines.AskEvery" aria-label="Link to this member">#</a></div><div class="member-body"><p>Seconds between two asks for the boxes, however often the tool is swapped.</p></div></div>

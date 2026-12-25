@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h26313b2327.js">
+<body data-root="../../" data-search="search.h0a37f8e7f6.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -68,7 +68,7 @@
 <li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
 </ul></details></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">32</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">33</span></summary><ul class="nav-list">
 <li><a href="../../hooks.html">All hooks and events</a></li>
 <li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
 <li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
@@ -248,11 +248,16 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Menu</h1><p class="page-meta">40 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Menu</h1><p class="page-meta">51 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="AccessibilityPalette.html"><span class="type-name">AccessibilityPalette</span><p>Palettes for each ColourMode and the maths the tests use to prove them.</p></a>
+<a class="type-item" href="ChatAppearance.html"><span class="type-name">ChatAppearance</span><p>The ranges and defaults of the client-side chat appearance settings, as CityRP2 has them (CityRP2).</p></a>
+<a class="type-item" href="ChatLayout.html"><span class="type-name">ChatLayout</span><p>Client-side chat layout rules as CityRP2 has them (CityRP2).</p></a>
 <a class="type-item" href="CreditText.html"><span class="type-name">CreditText</span><p>Display clean-up for the third-party credits list: the owner&#x27;s internal approval notes are not player-facing.</p></a>
+<a class="type-item" href="CruiseKeyOptions.html"><span class="type-name">CruiseKeyOptions</span><p>The Cruise Control Options row (CityRP2): the key is one of fifteen letters or none (bind cityrp_cruise yourself), the mode is 1 (max speed) or 2 (constant speed).</p></a>
+<a class="type-item" href="HintSettings.html"><span class="type-name">HintSettings</span><p>One on/off switch per registered look-at hint.</p></a>
 <a class="type-item" href="HowToPlay.html"><span class="type-name">HowToPlay</span><p>The new-player pages of F1 (ticket E3-how-play-pages-f1): our own text, read from data/menu/howtoplay.json.</p></a>
+<a class="type-item" href="HudClientSettings.html"><span class="type-name">HudClientSettings</span><p>Client display toggles of CityRP2&#x27;s HUD and Tools tabs.</p></a>
 <a class="type-item" href="HudViewCommand.html"><span class="type-name">HudViewCommand</span><p>CityRP2&#x27;s /hud (CityRP2): no argument or toggle cycles full, hidden, chat only; mode &lt;full|hidden|chatonly&gt; sets one.</p></a>
 <a class="type-item" href="ItemBinds.html"><span class="type-name">ItemBinds</span><p>The player&#x27;s item binds, kept on their own machine.</p></a>
 <a class="type-item" href="JoinCurtain.html"><span class="type-name">JoinCurtain</span><p>The join curtain between the engine&#x27;s package loading screen and the world.</p></a>
@@ -262,6 +267,9 @@
 <a class="type-item" href="MenuMusicCommand.html"><span class="type-name">MenuMusicCommand</span><p>!menumusic on|off: new in CityRP, admin rank and above.</p></a>
 <a class="type-item" href="MenuMusicSetting.html"><span class="type-name">MenuMusicSetting</span><p>The host&#x27;s saved music switch.</p></a>
 <a class="type-item" href="MusicController.html"><span class="type-name">MusicController</span><p>The menu music&#x27;s playlist state machine: a shuffled order (every track once before any repeats, never the last-played track first), a history for Previous, the player&#x27;s wanted play state, and the…</p></a>
+<a class="type-item" href="NavAudioSettings.html"><span class="type-name">NavAudioSettings</span><p>Ranges and defaults of the minimap zoom and the billboard sound and update-distance settings, as CityRP2 has them (CityRP2, 745-771, CityRP2,…</p></a>
+<a class="type-item" href="PluginClientSettings.html"><span class="type-name">PluginClientSettings</span><p>Settings rows CityRP2 registers from outside player_settings: the two escort keys (CityRP2), mining rubble (CityRP2), builder…</p></a>
+<a class="type-item" href="StaffClientSettings.html"><span class="type-name">StaffClientSettings</span><p>Staff-tab client preferences of CityRP2 (CityRP2): the two notification sounds (CityRP2), contraband owner…</p></a>
 <a class="type-item" href="StreamHud.html"><span class="type-name">StreamHud</span><p>CityRP2&#x27;s !stream HUD side (CityRP2): turning it on saves the view and sets chat only; turning it off puts the saved view back only if the HUD is still chat only, so a manual /hud…</p></a>
 <a class="type-item" href="UiScale.html"><span class="type-name">UiScale</span><p>The kit-wide UI scale (E-player-settings): a client preference saved as the console variable cityrp_ui_scale.</p></a>
 <a class="type-item" href="UpdatesFeed.html"><span class="type-name">UpdatesFeed</span><p>Reads data/ui/updates.json, written at release time by tools/ops/make-updates.ps1 from commit subjects, or the same file from the public site (UpdatesUrl).</p></a>
@@ -283,6 +291,7 @@
 <a class="type-item" href="UpdateEntry.html"><span class="type-name">UpdateEntry</span><p>One line of the &quot;Latest updates&quot; card.</p></a>
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
+<a class="type-item" href="ChatResetValues.html"><span class="type-name">ChatResetValues</span><p>The values a chat reset writes.</p></a>
 <a class="type-item" href="HudViewRequest.html"><span class="type-name">HudViewRequest</span><p>A parsed /hud line.</p></a>
 <a class="type-item" href="Rgb.html"><span class="type-name">Rgb</span><p>An 8-bit sRGB colour.</p></a>
 <a class="type-item" href="StreamHudChange.html"><span class="type-name">StreamHudChange</span><p>The HUD change !stream asks for, and the hint that goes with it.</p></a>
@@ -294,8 +303,10 @@
 <a class="type-item" href="HudViewAction.html"><span class="type-name">HudViewAction</span><p>What a /hud line asks for.</p></a>
 <a class="type-item" href="MarkerRole.html"><span class="type-name">MarkerRole</span><p>A pair of colours that must stay tellable apart, or a state colour, on markers, bars and toasts.</p></a>
 <a class="type-item" href="MenuMusicAction.html"><span class="type-name">MenuMusicAction</span><p>What !menumusic was asked to do.</p></a>
+<a class="type-item" href="MinimapSize.html"><span class="type-name">MinimapSize</span><p>The persistent minimap&#x27;s size choice.</p></a>
 <a class="type-item" href="QuickArgument.html"><span class="type-name">QuickArgument</span><p>How a prompt field&#x27;s value goes into the command line.</p></a>
 <a class="type-item" href="QuickLineStatus.html"><span class="type-name">QuickLineStatus</span><p>What a pick or a prompt produced.</p></a>
+<a class="type-item" href="StaffNoticeSound.html"><span class="type-name">StaffNoticeSound</span><p>The four sounds a staff member can pick for an @ request or a staff chat message.</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-25.</footer>
 </main>
