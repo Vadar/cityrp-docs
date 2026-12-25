@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h4875bfe7d7.js">
+<body data-root="../../" data-search="search.hf2278f8f01.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -240,7 +240,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-24 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-25 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Weapons</a></div>
@@ -252,7 +252,7 @@
 <div class="member" id="MeleeClaims.ClassSwung"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string ClassSwung(string recordClass, string inHandClass, Func&lt;string, bool&gt; isClass)</code><a class="anchor" href="#MeleeClaims.ClassSwung" aria-label="Link to this member">#</a></div><div class="member-body"><p>The class a claimed hit is judged as. The loadout record follows a client's weapon switch only on its next read-back, so the class of the weapon in the engine's hand comes first; either matching the rule is enough for the host to re-decide the hit.</p><h4>Parameters</h4><ul class="args"><li><code>recordClass</code><span>The loadout record's active class, or null.</span></li><li><code>inHandClass</code><span>The class of the weapon in the engine's hand, or null when it cannot be read.</span></li><li><code>isClass</code><span>Whether a class is one the rule covers.</span></li></ul><h4>Returns</h4><p>The class, or null when neither is covered.</p></div></div>
 <div class="member" id="MeleeClaims.IsSwing"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsSwing(bool traced, bool byLiveCopy)</code><a class="anchor" href="#MeleeClaims.IsSwing" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a claimed hit is a swing of the melee class: a traced hit, or one dealt by the live copy of that class whatever damage tags the claim carries. A hit that is neither (the holder's own grenade going off) is left to the ordinary damage rules.</p><h4>Parameters</h4><ul class="args"><li><code>traced</code><span>Whether the hit reads as a traced one (not an explosion, fall, impact or crush).</span></li><li><code>byLiveCopy</code><span>Whether the hit's weapon is the attacker's live copy of the class.</span></li></ul><h4>Returns</h4><p>True when the host re-decides the hit as a swing.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-25.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

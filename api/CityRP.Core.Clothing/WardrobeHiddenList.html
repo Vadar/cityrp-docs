@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h4875bfe7d7.js">
+<body data-root="../../" data-search="search.hf2278f8f01.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -240,7 +240,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-24 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-25 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Clothing</a></div>
@@ -252,7 +252,7 @@
 <div class="member" id="WardrobeHiddenList.Of"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;string&gt; Of(WardrobeBlocklist blocked, ISet&lt;string&gt; accessoryPieces, ItemOnlyCatalog itemOnly, IEnumerable&lt;string&gt; unlocked, IEnumerable&lt;string&gt; unlisted = null, IEnumerable&lt;string&gt; restricted = null)</code><a class="anchor" href="#WardrobeHiddenList.Of" aria-label="Link to this member">#</a></div><div class="member-body"><p>The hidden pieces, in <a href="ClothingPathComparer.html"><code>ClothingPathComparer</code></a> order without repeats, ignoring ASCII case (engine re-check 24 Dec b, C-WHL-01): the files keep the mixed case of the resource files and the engine names pieces in lower case, so two spellings of one piece are one entry and an unlocked piece matches in any case.</p><h4>Parameters</h4><ul class="args"><li><code>blocked</code><span>The block-list, or null when it did not load.</span></li><li><code>accessoryPieces</code><span>Pieces an accessory item wears, or null.</span></li><li><code>itemOnly</code><span>The item-only map, or null when it did not load.</span></li><li><code>unlocked</code><span>The item-only pieces the player may pick now (<a href="ItemOnlyClothing.html#ItemOnlyClothing.Unlocked"><code>Unlocked</code></a>), or null for none.</span></li><li><code>unlisted</code><span>Pieces the game ships but the host's clothing catalogue does not list, which the host would refuse as unknown clothing, or null.</span></li><li><code>restricted</code><span>Job clothing (<code>JobOutfitCatalog.Restricted</code>), or null.</span></li></ul><h4>Returns</h4><p>The pieces to hide: engine paths only.</p></div></div>
 <div class="member" id="WardrobeHiddenList.Wire"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Wire(IEnumerable&lt;string&gt; pieces, out int dropped)</code><a class="anchor" href="#WardrobeHiddenList.Wire" aria-label="Link to this member">#</a></div><div class="member-body"><p>The wire text of a list (<a href="WardrobeUnlocked.html#WardrobeUnlocked.Pack"><code>Pack</code></a>) that <a href="WardrobeUnlocked.html#WardrobeUnlocked.TryUnpack"><code>TryUnpack</code></a> always accepts: a piece that is not a plain clothing path is dropped alone, and pieces past the count or length cap are dropped, so one bad data entry never stops the whole list (security review 2026-12-20). A dropped piece is only shown in the wardrobe; the host still refuses it.</p><h4>Parameters</h4><ul class="args"><li><code>pieces</code><span>The pieces to hide, or null.</span></li><li><code>dropped</code><span>How many pieces were left out.</span></li></ul><h4>Returns</h4><p>The wire text; empty for none.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-25.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

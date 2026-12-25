@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h4875bfe7d7.js">
+<body data-root="../../" data-search="search.hf2278f8f01.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -242,24 +242,34 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-24 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-25 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Animations.Keyframes</h1><p class="page-meta">6 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Animations.Keyframes</h1><p class="page-meta">16 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
+<a class="type-item" href="AnimationSource.html"><span class="type-name">AnimationSource</span><p>One sources.json row: whether an animation draws from keyframes, and how it is adjusted (design note 5.5).</p></a>
+<a class="type-item" href="AnimationSources.html"><span class="type-name">AnimationSources</span><p>data/animations/sources.json read against the loaded library and bone map.</p></a>
+<a class="type-item" href="BoneBinding.html"><span class="type-name">BoneBinding</span><p>A BoneMap joined to one library&#x27;s source bone list, so a body is posed with no allocation per frame.</p></a>
+<a class="type-item" href="BoneMap.html"><span class="type-name">BoneMap</span><p>data/animations/bone-map.json read into a table.</p></a>
+<a class="type-item" href="BoneRetarget.html"><span class="type-name">BoneRetarget</span><p>Turns a sampled ValveBiped entry into a turn and a movement for the mapped human bone (CityRP2).</p></a>
 <a class="type-item" href="KeyframeLibrary.html"><span class="type-name">KeyframeLibrary</span><p>data/animations/keyframes.json (CityRP2) read into clips indexed by bone.</p></a>
 <a class="type-item" href="KeyframeSampler.html"><span class="type-name">KeyframeSampler</span><p>CityRP2&#x27;s bone animation playback (CityRP2) as a pure function of time, so a client that starts late or skips frames lands on the same pose and nothing is advanced per frame…</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
+<a class="type-item" href="BoneMapEntry.html"><span class="type-name">BoneMapEntry</span><p>One bone-map.json row: a ValveBiped bone&#x27;s human bone and the basis that carries its turn across.</p></a>
 <a class="type-item" href="KeyframeClip.html"><span class="type-name">KeyframeClip</span><p>One animation&#x27;s keyframes (CityRP2).</p></a>
 <a class="type-item" href="KeyframeFrame.html"><span class="type-name">KeyframeFrame</span><p>One keyframe: how fast it plays and every bone&#x27;s key, indexed by the file&#x27;s bone list (a bone the keyframe leaves out is the zero key).</p></a>
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
 <a class="type-item" href="BoneKey.html"><span class="type-name">BoneKey</span><p>One bone&#x27;s six numbers in one keyframe, as CityRP2 wrote them (RU, RR, RF rotation up, right, forward in degrees, then MU, MR, MF movement in units).</p></a>
+<a class="type-item" href="BonePose.html"><span class="type-name">BonePose</span><p>A human bone&#x27;s turn and movement for one frame.</p></a>
+<a class="type-item" href="BoneRotation.html"><span class="type-name">BoneRotation</span><p>A turn as a quaternion, with no engine type.</p></a>
+<a class="type-item" href="BoneTrim.html"><span class="type-name">BoneTrim</span><p>Extra degrees added to a bone&#x27;s angles before its basis: RU yaw, RR pitch, RF roll (design note 5.5).</p></a>
 <a class="type-item" href="KeyframeLocation.html"><span class="type-name">KeyframeLocation</span><p>Where an animation is at a moment: the keyframe it is moving to, the one it moves from, how far, and whether a gesture is over.</p></a>
+<a class="type-item" href="PelvisExtra.html"><span class="type-name">PelvisExtra</span><p>Extra units added to the pelvis movement after the scale, in the order MU up, MR right, MF forward.</p></a>
 </div>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-24.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-25.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>
