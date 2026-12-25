@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h9b01d473e0.js">
+<body data-root="../../" data-search="search.hcce0b52d24.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -252,7 +252,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Community</h1><p class="page-meta">73 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Community</h1><p class="page-meta">80 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="ICommunityOutbox.html"><span class="type-name">ICommunityOutbox</span><p>The only way community sends anything out of the game.</p></a>
 <a class="type-item" href="ICommunityRandom.html"><span class="type-name">ICommunityRandom</span><p>Randomness for community, in CityRP2&#x27;s math.random(min, max) form.</p></a>
@@ -271,6 +271,7 @@
 <a class="type-item" href="CommunityTime.html"><span class="type-name">CommunityTime</span><p>UTC civil dates from unix seconds, without DateOnly or the system clock.</p></a>
 <a class="type-item" href="CommunityTopics.html"><span class="type-name">CommunityTopics</span><p>Outbox topics community writes (brief target design).</p></a>
 <a class="type-item" href="DiscordFeed.html"><span class="type-name">DiscordFeed</span><p>Builds the notices the game hands the Discord relay, with CityRP2&#x27;s rules for what is announced (CityRP2).</p></a>
+<a class="type-item" href="DiscordInbound.html"><span class="type-name">DiscordInbound</span><p>The rules of CityRP2&#x27;s inbound relay (CityRP2): which rows are handled, the bot commands, the chunked player list, staff tags and…</p></a>
 <a class="type-item" href="DiscordNoticeRules.html"><span class="type-name">DiscordNoticeRules</span><p>What the backend takes from a game server as a Discord notice: game-owned topics only, known field names, bounded sizes.</p></a>
 <a class="type-item" href="DiscordRelayConfig.html"><span class="type-name">DiscordRelayConfig</span><p>The operator&#x27;s Discord configuration: a bot token and a channel, read from the API&#x27;s environment (never committed, synced or logged).</p></a>
 <a class="type-item" href="DiscordRelayText.html"><span class="type-name">DiscordRelayText</span><p>Shapes outbox notices into Discord messages (CityRP2), neutralising whatever players wrote.</p></a>
@@ -291,6 +292,7 @@
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="AchievementDisplayRow.html"><span class="type-name">AchievementDisplayRow</span><p>One achievement as the F1 menu&#x27;s profile tab shows it (architect decision Q8).</p></a>
+<a class="type-item" href="BotPlayerLine.html"><span class="type-name">BotPlayerLine</span><p>One online player in the players reply.</p></a>
 <a class="type-item" href="CollectablePacing.html"><span class="type-name">CollectablePacing</span><p>Collectable spawn pacing (CityRP2).</p></a>
 <a class="type-item" href="CommunityGrant.html"><span class="type-name">CommunityGrant</span><p>One grant.</p></a>
 <a class="type-item" href="DiscordNoticeRequest.html"><span class="type-name">DiscordNoticeRequest</span><p>A game server&#x27;s request to relay one notice to Discord (host to backend).</p></a>
@@ -298,6 +300,8 @@
 <a class="type-item" href="DiscordOutbound.html"><span class="type-name">DiscordOutbound</span><p>One message ready for the transport: the content and the only roles it may mention.</p></a>
 <a class="type-item" href="DiscordRelaySettings.html"><span class="type-name">DiscordRelaySettings</span><p>The Discord relay&#x27;s shaping and rate settings (community/discord_relay.json): CityRP2&#x27;s announcement templates (CityRP2) without the connect link, port-chosen chat…</p></a>
 <a class="type-item" href="EventPrize.html"><span class="type-name">EventPrize</span><p>One weighted prize of an event.</p></a>
+<a class="type-item" href="InboundPlan.html"><span class="type-name">InboundPlan</span><p>The decision for one row.</p></a>
+<a class="type-item" href="InboundRow.html"><span class="type-name">InboundRow</span><p>One row of the shared chat table, as the transport read it.</p></a>
 <a class="type-item" href="LoginClaimRequest.html"><span class="type-name">LoginClaimRequest</span><p>A claim the backend applies in one transaction: the row&#x27;s compare-and-set and every grant (bug C2, C3).</p></a>
 <a class="type-item" href="LoginClaimResult.html"><span class="type-name">LoginClaimResult</span><p>What a claim did.</p></a>
 <a class="type-item" href="LoginLadder.html"><span class="type-name">LoginLadder</span><p>The login calendar&#x27;s configuration.</p></a>
@@ -318,7 +322,10 @@
 <a class="type-item" href="WebsiteRewardSettings.html"><span class="type-name">WebsiteRewardSettings</span><p>The website link reward.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
+<a class="type-item" href="BotCommand.html"><span class="type-name">BotCommand</span><p>A relay bot command.</p></a>
 <a class="type-item" href="CommunityGrantKind.html"><span class="type-name">CommunityGrantKind</span><p>What a community grant hands out.</p></a>
+<a class="type-item" href="InboundEffect.html"><span class="type-name">InboundEffect</span><p>What the host does for a row.</p></a>
+<a class="type-item" href="InboundKind.html"><span class="type-name">InboundKind</span><p>What an inbound chat-table row is for.</p></a>
 <a class="type-item" href="LoginClaimOutcome.html"><span class="type-name">LoginClaimOutcome</span><p>Result of a login claim.</p></a>
 <a class="type-item" href="LoginRewardKind.html"><span class="type-name">LoginRewardKind</span><p>What a login ladder entry hands out (CityRP2).</p></a>
 <a class="type-item" href="PickupOutcome.html"><span class="type-name">PickupOutcome</span><p>Result of a pickup.</p></a>
