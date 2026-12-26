@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hc442092cfb.js">
+<body data-root="../../" data-search="search.h111d636f49.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -255,7 +255,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Gathering</h1><p class="page-meta">46 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Gathering</h1><p class="page-meta">69 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IGatheringRandom.html"><span class="type-name">IGatheringRandom</span><p>Randomness for gathering, in CityRP2&#x27;s math.random(min, max) form.</p></a>
 <a class="type-item" href="ISkills.html"><span class="type-name">ISkills</span><p>The skill levels and progress gathering reads and reports (CityRP2).</p></a>
@@ -264,9 +264,17 @@
 <a class="type-item" href="ChopPity.html"><span class="type-name">ChopPity</span><p>A player&#x27;s pity counters on one axe, kept by the host (CityRP2).</p></a>
 <a class="type-item" href="DepositRespawns.html"><span class="type-name">DepositRespawns</span><p>Pending deposit respawns: at most one per deposit id, so a reload or a repeat cannot double one (footgun 7).</p></a>
 <a class="type-item" href="DepositState.html"><span class="type-name">DepositState</span><p>One deposit&#x27;s host state.</p></a>
+<a class="type-item" href="FishingAngler.html"><span class="type-name">FishingAngler</span><p>One player&#x27;s rod as the host holds it: the tackle on it and the checks so far without a bite (ply._fishAttempt).</p></a>
+<a class="type-item" href="FishingAngling.html"><span class="type-name">FishingAngling</span><p>The order of a bite check and of a landing over one angler&#x27;s state, so the host only reads the world and grants (CityRP2 PLUGIN:WaitForBite, FinishReelIn, CatchFish, CityRP2,…</p></a>
 <a class="type-item" href="FishingCatalog.html"><span class="type-name">FishingCatalog</span><p>Fishing as data: gathering/fishing.json (timings, odds, rods, lures, junk, texts) and the fishing skill&#x27;s species from progression/skills/fishing.json.</p></a>
+<a class="type-item" href="FishingLineRules.html"><span class="type-name">FishingLineRules</span><p>The host&#x27;s rules for a line that is out, ported from CityRP2 CityRP2 (hook and lure wear 291-333, judging 583-593) and CityRP2 (fish pick 95-114, junk 119-134, catch size…</p></a>
+<a class="type-item" href="FishingMinigame.html"><span class="type-name">FishingMinigame</span><p>The fishing tension minigame and its odds, ported from CityRP2 CityRP2 (tuning lines 70-200, difficulty 312-322, bite chance 342-348, simulation 363-515).</p></a>
+<a class="type-item" href="FishingReelIns.html"><span class="type-name">FishingReelIns</span><p>The host&#x27;s book of reel-ins in progress, one per player (CityRP2).</p></a>
 <a class="type-item" href="FishingRules.html"><span class="type-name">FishingRules</span><p>The fishing rules (CityRP2).</p></a>
+<a class="type-item" href="FishingRun.html"><span class="type-name">FishingRun</span><p>A run in progress.</p></a>
+<a class="type-item" href="FishingShore.html"><span class="type-name">FishingShore</span><p>The host&#x27;s side of the reworked fishing over what it sees of a player (CityRP2 PLUGIN:TickFishing, WaitForBite, OfferMinigame, CatchFish, CatchJunk, CityRP2, 225-340; the…</p></a>
 <a class="type-item" href="FishingState.html"><span class="type-name">FishingState</span><p>One player&#x27;s fishing attempt, held by the host (CityRP2).</p></a>
+<a class="type-item" href="FishingTackle.html"><span class="type-name">FishingTackle</span><p>The hook and lure on one character&#x27;s rod, with what each has left (CityRP2).</p></a>
 <a class="type-item" href="GatheringCatalog.html"><span class="type-name">GatheringCatalog</span><p>The gathering data: deposits, pickaxes, the buyer&#x27;s rows and the tunables.</p></a>
 <a class="type-item" href="GatheringService.html"><span class="type-name">GatheringService</span><p>The deposit rules (CityRP2) and the mining level gates.</p></a>
 <a class="type-item" href="GatherTools.html"><span class="type-name">GatherTools</span><p>The four gathering tools as held weapons (CityRP2).</p></a>
@@ -290,11 +298,14 @@
 <a class="type-item" href="BuyerRow.html"><span class="type-name">BuyerRow</span><p>One row a buyer NPC accepts.</p></a>
 <a class="type-item" href="DepositDefinition.html"><span class="type-name">DepositDefinition</span><p>One kind of deposit (CityRP2).</p></a>
 <a class="type-item" href="FishingCatch.html"><span class="type-name">FishingCatch</span><p>A catch.</p></a>
+<a class="type-item" href="FishingHaul.html"><span class="type-name">FishingHaul</span><p>What a settled reel-in brings.</p></a>
 <a class="type-item" href="FishingJunk.html"><span class="type-name">FishingJunk</span><p>A catch roll that gives junk instead of a fish (CityRP2).</p></a>
 <a class="type-item" href="FishingLure.html"><span class="type-name">FishingLure</span><p>A hook or lure and the fishing level it needs (CityRP2).</p></a>
 <a class="type-item" href="FishingRod.html"><span class="type-name">FishingRod</span><p>A fishing rod and the fishing level it needs (CityRP2).</p></a>
+<a class="type-item" href="FishingStep.html"><span class="type-name">FishingStep</span><p>What one two-second look at an angler came to, for the host to send.</p></a>
 <a class="type-item" href="FishingTick.html"><span class="type-name">FishingTick</span><p>What one tick tells the player.</p></a>
 <a class="type-item" href="FishingView.html"><span class="type-name">FishingView</span><p>What the host sees of a player at a fishing tick or reel-in.</p></a>
+<a class="type-item" href="FishOnLine.html"><span class="type-name">FishOnLine</span><p>The fish on a line.</p></a>
 <a class="type-item" href="GatheringSettings.html"><span class="type-name">GatheringSettings</span><p>Gathering tunables: CityRP2&#x27;s literals from gathering.json, plus the port&#x27;s own settings.</p></a>
 <a class="type-item" href="PickaxeDefinition.html"><span class="type-name">PickaxeDefinition</span><p>One mining tool.</p></a>
 <a class="type-item" href="SellResult.html"><span class="type-name">SellResult</span><p>The outcome of a sale.</p></a>
@@ -303,11 +314,23 @@
 </div>
 <h2 id="Structs">Structs</h2><div class="type-list">
 <a class="type-item" href="DepositRespawn.html"><span class="type-name">DepositRespawn</span><p>A deposit waiting to return.</p></a>
+<a class="type-item" href="FishingAttach.html"><span class="type-name">FishingAttach</span><p>The answer to attaching a hook or lure.</p></a>
+<a class="type-item" href="FishingBite.html"><span class="type-name">FishingBite</span><p>The answer to a bite check.</p></a>
+<a class="type-item" href="FishingClick.html"><span class="type-name">FishingClick</span><p>The answer to a right click.</p></a>
+<a class="type-item" href="FishingRunParams.html"><span class="type-name">FishingRunParams</span><p>The settings of one run, worked out by the host from the player&#x27;s level and rod.</p></a>
+<a class="type-item" href="FishingSettled.html"><span class="type-name">FishingSettled</span><p>A reel-in that has been settled, once.</p></a>
 <a class="type-item" href="GateResult.html"><span class="type-name">GateResult</span><p>An allowed-or-refused answer with the refusal&#x27;s text.</p></a>
 <a class="type-item" href="GatherAmount.html"><span class="type-name">GatherAmount</span><p>An item and an amount.</p></a>
+<a class="type-item" href="HookWear.html"><span class="type-name">HookWear</span><p>A rod&#x27;s hook after a reel-in.</p></a>
+<a class="type-item" href="LureWear.html"><span class="type-name">LureWear</span><p>A rod&#x27;s lure after a bite.</p></a>
 <a class="type-item" href="MiningSoundLayer.html"><span class="type-name">MiningSoundLayer</span><p>One sound of a pickaxe hit.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
+<a class="type-item" href="FishingCheck.html"><span class="type-name">FishingCheck</span><p>What a two-second check came to.</p></a>
+<a class="type-item" href="FishingClickKind.html"><span class="type-name">FishingClickKind</span><p>What a right click did.</p></a>
+<a class="type-item" href="FishingOutcome.html"><span class="type-name">FishingOutcome</span><p>How a reel-in&#x27;s minigame ended, in the order the result message carries them (CityRP2).</p></a>
+<a class="type-item" href="FishingReelInState.html"><span class="type-name">FishingReelInState</span><p>Where a reel-in stands (CityRP2).</p></a>
+<a class="type-item" href="FishingResult.html"><span class="type-name">FishingResult</span><p>How a tension run can end (CityRP2).</p></a>
 <a class="type-item" href="SellFailure.html"><span class="type-name">SellFailure</span><p>Why a sale was refused.</p></a>
 <a class="type-item" href="SmelteryCollect.html"><span class="type-name">SmelteryCollect</span><p>Who may collect a smeltery&#x27;s product.</p></a>
 <a class="type-item" href="SwingOutcome.html"><span class="type-name">SwingOutcome</span><p>How a swing ended.</p></a>

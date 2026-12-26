@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hc442092cfb.js">
+<body data-root="../../" data-search="search.h111d636f49.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,9 +21,9 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (7)</a></li>
-<li><a href="#section-method">Methods (1)</a></li>
-<li><a href="#section-const">Constants (1)</a></li>
+<li><a href="#section-property">Properties (14)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
+<li><a href="#section-const">Constants (3)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -269,12 +269,23 @@
 <div class="member" id="GatheringSystem.ActionSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float ActionSeconds</code><a class="anchor" href="#GatheringSystem.ActionSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: how long the action under way lasts, in seconds.</p></div></div>
 <div class="member" id="GatheringSystem.ActionStarted"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public RealTimeSince ActionStarted</code><a class="anchor" href="#GatheringSystem.ActionStarted" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: time since the action under way began.</p></div></div>
 <div class="member" id="GatheringSystem.LastFishing"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string LastFishing</code><a class="anchor" href="#GatheringSystem.LastFishing" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the last fishing line, for the verification scripts.</p></div></div>
+<div class="member" id="GatheringSystem.FishingHook"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string FishingHook</code><a class="anchor" href="#GatheringSystem.FishingHook" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store, own rod only: the hook on it, or empty.</p></div></div>
+<div class="member" id="GatheringSystem.FishingHookDurability"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int FishingHookDurability</code><a class="anchor" href="#GatheringSystem.FishingHookDurability" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the hook's durability left, of 100.</p></div></div>
+<div class="member" id="GatheringSystem.FishingLure"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string FishingLure</code><a class="anchor" href="#GatheringSystem.FishingLure" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store, own rod only: the lure on it, or empty.</p></div></div>
+<div class="member" id="GatheringSystem.FishingLureUses"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int FishingLureUses</code><a class="anchor" href="#GatheringSystem.FishingLureUses" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the lure's uses left, of 10.</p></div></div>
+<div class="member" id="GatheringSystem.FishingPromptUntil"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float FishingPromptUntil</code><a class="anchor" href="#GatheringSystem.FishingPromptUntil" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the real time a bite's right-click prompt ends, or 0 with none standing.</p></div></div>
+<div class="member" id="GatheringSystem.FishingRun"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public FishingIssuedRun FishingRun</code><a class="anchor" href="#GatheringSystem.FishingRun" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the run the host issued, or null. The minigame panel plays it and calls <a href="#GatheringSystem.SubmitFishingRun"><code>SubmitFishingRun</code></a>.</p></div></div>
+<div class="member" id="GatheringSystem.FishingLastOutcome"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int FishingLastOutcome</code><a class="anchor" href="#GatheringSystem.FishingLastOutcome" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the last reel-in's outcome (<code>CityRP.Core.Gathering.FishingOutcome</code> as a number), or -1 before any.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="GatheringSystem.OpenDepot"><div class="member-head"><span class="badge badge-client">Client</span><code class="member-sig">public void OpenDepot(Guid depotId)</code><a class="anchor" href="#GatheringSystem.OpenDepot" aria-label="Link to this member">#</a></div><div class="member-body"><p>Opens the recycling depot's panel for the depot just pressed. The prices shown come from the same data file as the host's; the host still sets every price.</p><h4>Parameters</h4><ul class="args"><li><code>depotId</code><span>The depot's object id.</span></li></ul></div></div>
+<div class="member" id="GatheringSystem.ReelInFishing"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void ReelInFishing()</code><a class="anchor" href="#GatheringSystem.ReelInFishing" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client: a right click with the rod out asks the host to reel in. The host ignores it with no prompt standing.</p></div></div>
+<div class="member" id="GatheringSystem.SubmitFishingRun"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void SubmitFishingRun(long[] transitions)</code><a class="anchor" href="#GatheringSystem.SubmitFishingRun" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client: sends a played run back as the ticks the hold flipped on. The host replays it; nothing else is believed.</p><h4>Parameters</h4><ul class="args"><li><code>transitions</code><span>The ticks, ascending, at most 300.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="GatheringSystem.RecyclingFile"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string RecyclingFile</code><a class="anchor" href="#GatheringSystem.RecyclingFile" aria-label="Link to this member">#</a></div><div class="member-body"><p>The recycling data file.</p></div></div>
+<div class="member" id="GatheringSystem.FishingBiteSound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string FishingBiteSound</code><a class="anchor" href="#GatheringSystem.FishingBiteSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2's bite sound (CityRP2), heard by the angler alone.</p></div></div>
+<div class="member" id="GatheringSystem.FishingReelSound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string FishingReelSound</code><a class="anchor" href="#GatheringSystem.FishingReelSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2's line-wound-in sound (<code>vadar/fishing_reelout.mp3</code>), from the angler for everyone near (EmitSound at 60 dB).</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-26.</footer>
 </main>
