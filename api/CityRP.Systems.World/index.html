@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h4412d33860.js">
+<body data-root="../../" data-search="search.hf6b7fe0341.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,6 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#Interfaces">Interfaces</a></li>
 <li><a href="#Classes">Classes</a></li>
 <li><a href="#Structs">Structs</a></li>
 </ul></details>
@@ -254,7 +255,10 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Systems.World</h1><p class="page-meta">33 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Systems.World</h1><p class="page-meta">35 types</p></div>
+<h2 id="Interfaces">Interfaces</h2><div class="type-list">
+<a class="type-item" href="IHoverOutlined.html"><span class="type-name">IHoverOutlined</span><p>A usable entity CityRP2 outlines while the local player looks at it (its PreDrawHalos halo).</p></a>
+</div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="AnnouncementSystem.html"><span class="type-name">AnnouncementSystem</span><p>Ambient announcements (CityRP2).</p></a>
 <a class="type-item" href="AtmosphereFogComponent.html"><span class="type-name">AtmosphereFogComponent</span><p>Art round 17: drives the Fog on its object (the map&#x27;s global fog, or one area volume the converter writes with a PostProcessVolume, tools/mapconvert/mapconvert/areafog.py) from the hour, through…</p></a>
@@ -265,6 +269,7 @@
 <a class="type-item" href="GroundMaskData.html"><span class="type-name">GroundMaskData</span><p>Carries the converter&#x27;s packed ground masks in the map scene (scatter.json&#x27;s fields) and loads them into GroundMasks.</p></a>
 <a class="type-item" href="GroundMasks.html"><span class="type-name">GroundMasks</span><p>The ground masks the map converter derives from the map (tools/mapconvert/mapconvert/groundmask.py): one byte per square cell over the map, a bit per mask (lawn, verge, forest, shore, kerb, canopy,…</p></a>
 <a class="type-item" href="GroundScatterLayer.html"><span class="type-name">GroundScatterLayer</span><p>One layer of ground clutter on the converted map (grass clumps, tall grass, flowers, ferns, rocks, reeds, leaves), written into the scene by the map converter (tools/mapconvert/mapconvert/scatter.py).</p></a>
+<a class="type-item" href="HoverOutlineSystem.html"><span class="type-name">HoverOutlineSystem</span><p>Client: outlines the usable entity under the local player&#x27;s crosshair, as CityRP2&#x27;s halos do (each entity&#x27;s PreDrawHalos hook, see core HoverHalo).</p></a>
 <a class="type-item" href="MapVisibilitySource.html"><span class="type-name">MapVisibilitySource</span><p>The scene&#x27;s visibility table: the BSP&#x27;s potentially visible set per camera cell, written by the map converter (tools/mapconvert/mapconvert/vis.py).</p></a>
 <a class="type-item" href="MaskScatterer.html"><span class="type-name">MaskScatterer</span><p>Places clutter where a ground mask says it belongs (GroundMasks), in clusters with gaps, never on an even grid (art direction R6: the stock SimpleScatterer jitters a grid, which reads as planted).</p></a>
 <a class="type-item" href="NightLightsComponent.html"><span class="type-name">NightLightsComponent</span><p>Art round 17: turns the renderers and lights under its object on between OnHour and OffHour (across midnight too, NightLit).</p></a>
