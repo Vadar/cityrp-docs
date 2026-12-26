@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.haa24a195f5.js">
+<body data-root="../../" data-search="search.h5f77734100.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -22,7 +22,7 @@
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (1)</a></li>
 <li><a href="#section-method">Methods (2)</a></li>
-<li><a href="#section-const">Constants (4)</a></li>
+<li><a href="#section-const">Constants (5)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -268,6 +268,7 @@
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="RigMotor.DefaultSound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string DefaultSound</code><a class="anchor" href="#RigMotor.DefaultSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The motor sound when the car names none (<code>ENT.LadderMotorSound</code>, the only rig motor CityRP2 has).</p></div></div>
+<div class="member" id="RigMotor.FallbackSound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string FallbackSound</code><a class="anchor" href="#RigMotor.FallbackSound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The sound event the client plays when <a href="#RigMotor.SoundFor"><code>SoundFor</code></a> resolves to no file: the three crane recordings at random (freesound CC0, approved 2026-12-25, cards <code>sound-fs25:car-crane-motor:*</code>). The Glide set maps the default to them only in the clear set, so with the private set mounted the winch was silent (engine re-check 26h CARHOOK-02).</p></div></div>
 <div class="member" id="RigMotor.Volume"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double Volume</code><a class="anchor" href="#RigMotor.Volume" aria-label="Link to this member">#</a></div><div class="member-body"><p>The loop's volume (<code>PlayEx(0.7, 130)</code>).</p></div></div>
 <div class="member" id="RigMotor.Pitch"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double Pitch</code><a class="anchor" href="#RigMotor.Pitch" aria-label="Link to this member">#</a></div><div class="member-body"><p>The loop's pitch, 1 unchanged (<code>PlayEx(0.7, 130)</code>).</p></div></div>
 <div class="member" id="RigMotor.Level"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int Level</code><a class="anchor" href="#RigMotor.Level" aria-label="Link to this member">#</a></div><div class="member-body"><p>The loop's sound level, dB: <code>CreateSound</code>'s default, <code>SNDLVL_NORM</code>.</p></div></div>

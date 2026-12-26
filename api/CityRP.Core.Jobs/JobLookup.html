@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.haa24a195f5.js">
+<body data-root="../../" data-search="search.h5f77734100.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (2)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
 <li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -260,6 +260,7 @@
 <p class="declared">Declared in <code>game/Code/Core/Jobs/JobLookup.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="JobLookup.Find"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static JobDefinition Find(JobCatalog catalog, string typed)</code><a class="anchor" href="#JobLookup.Find" aria-label="Link to this member">#</a></div><div class="member-body"><p>A number is a legacy job index; otherwise the shortest job name that contains the text, ignoring case, and the first of equals.</p><h4>Parameters</h4><ul class="args"><li><code>catalog</code><span>The jobs.</span></li><li><code>typed</code><span>The argument.</span></li></ul><h4>Returns</h4><p>The job, or null.</p></div></div>
+<div class="member" id="JobLookup.ResolveKey"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string ResolveKey(JobCatalog catalog, string typed)</code><a class="anchor" href="#JobLookup.ResolveKey" aria-label="Link to this member">#</a></div><div class="member-body"><p>The job a staff command names (CityRP2): a job key, in any case, first (ADR 0005 keys, which CityRP2 did not have); otherwise <a href="#JobLookup.Find"><code>Find</code></a>, so a part of the name works as it did in CityRP2 ("police" is the Police Chief, the shortest name holding it).</p><h4>Parameters</h4><ul class="args"><li><code>catalog</code><span>The jobs.</span></li><li><code>typed</code><span>The argument.</span></li></ul><h4>Returns</h4><p>The job's key, or null when nothing matches.</p></div></div>
 <div class="member" id="JobLookup.JoinableHere"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool JoinableHere(JobDefinition job)</code><a class="anchor" href="#JobLookup.JoinableHere" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether <code>/team</code> may join the job (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>job</code><span>The job.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
