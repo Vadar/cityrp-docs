@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h5b220554a1.js">
+<body data-root="../../" data-search="search.h34aa0a97d6.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -254,7 +254,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">227 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">238 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPlayerPresence.html"><span class="type-name">IPlayerPresence</span><p>Who is online, as prop protection needs it.</p></a>
 </div>
@@ -271,6 +271,7 @@
 <a class="type-item" href="BuildZones.html"><span class="type-name">BuildZones</span><p>A map&#x27;s build zones (data/world/&lt;map&gt;/build_zones.json), for the dupe paste (coordinator 2026-12-11: with no reach or sight rule on the anchor, the anchor and every object must lie where the paster…</p></a>
 <a class="type-item" href="CallPacer.html"><span class="type-name">CallPacer</span><p>One client&#x27;s pacing of one call against a host token bucket: a bucket of its own, a little under the host&#x27;s (ClientRate).</p></a>
 <a class="type-item" href="CallPacers.html"><span class="type-name">CallPacers</span><p>One client&#x27;s pacers, one per RPC id, as the host keeps one bucket per player and id: two buttons, or two tools, that send the same RPC share one.</p></a>
+<a class="type-item" href="ClipOffset.html"><span class="type-name">ClipOffset</span><p>The Proper Clipping &quot;Offset&quot; slider (CityRP2): the plane slides along the aimed normal by -100 to 100 units.</p></a>
 <a class="type-item" href="ColMatRules.html"><span class="type-name">ColMatRules</span><p>The Color Material tool (CityRP2): left click applies a material and a colour together, right click resets both, reload copies them from a prop.</p></a>
 <a class="type-item" href="ContraptionSpawnerLimits.html"><span class="type-name">ContraptionSpawnerLimits</span><p>Contraption spawner numbers (CityRP2).</p></a>
 <a class="type-item" href="ContraptionSpawnerRules.html"><span class="type-name">ContraptionSpawnerRules</span><p>The contraption spawner&#x27;s rules ((redacted) rule 13 and DP-6; CityRP2 gmod_contr_spawner): a small dupe kept in a placed spawner and pasted again each time its owner works it, no faster…</p></a>
@@ -310,9 +311,12 @@
 <a class="type-item" href="DupeUploadSession.html"><span class="type-name">DupeUploadSession</span><p>One player&#x27;s chunked upload ((redacted) &quot;Intake&quot;): a start declaring the size and chunk count, then each chunk in order, then a finish.</p></a>
 <a class="type-item" href="DupeValues.html"><span class="type-name">DupeValues</span><p>The per-prop values a pasted dupe carries, bounded on the host before any object is created ((redacted) &quot;Component forging&quot;).</p></a>
 <a class="type-item" href="ElevatorFloorRules.html"><span class="type-name">ElevatorFloorRules</span><p>Easy Elevator floors (addons/easy_elevator_tool): systems, floor numbers, radius and travel time.</p></a>
+<a class="type-item" href="ElevatorRules.html"><span class="type-name">ElevatorRules</span><p>The classic elevator&#x27;s use rule (CityRP2).</p></a>
 <a class="type-item" href="EntityInspectorRules.html"><span class="type-name">EntityInspectorRules</span><p>The value rules of the Easy Entity Inspector, CityRP2 CityRP2 (gap gap-entity-inspector-tool): unit conversion, the mode…</p></a>
 <a class="type-item" href="FloatMembership.html"><span class="type-name">FloatMembership</span><p>The bodies a waterized volume is floating, kept between ticks so entry (gravity to a tenth) and exit (gravity back to 1) each happen once (CityRP2).</p></a>
 <a class="type-item" href="HullClip.html"><span class="type-name">HullClip</span><p>CityRP2&#x27;s physical clip (CityRP2): every convex of the body is cut by each plane in turn, keeping the side the normal points to…</p></a>
+<a class="type-item" href="LadderPending.html"><span class="type-name">LadderPending</span><p>The ladder tool&#x27;s first click, kept by the host for each player until the second click (CityRP2 CityRP2 stores it on the server tool with SetObject; :126-130 needs it; :283-284 and Holster…</p></a>
+<a class="type-item" href="LadderRules.html"><span class="type-name">LadderRules</span><p>The ladder tool&#x27;s placement maths (CityRP2).</p></a>
 <a class="type-item" href="MaterialUrlRules.html"><span class="type-name">MaterialUrlRules</span><p>Material URL rules (CityRP2), on the shared image-host allow-list (ImageHosts).</p></a>
 <a class="type-item" href="MeasureRules.html"><span class="type-name">MeasureRules</span><p>The G-Rule measuring tool&#x27;s arithmetic and text, engine-free: the readout, map scale, the snap points of a prop, the leg along a surface normal and the angle line.</p></a>
 <a class="type-item" href="MeasureUnits.html"><span class="type-name">MeasureUnits</span><p>The G-Rule tool&#x27;s unit table, in its picker order (CityRP2).</p></a>
@@ -352,6 +356,7 @@
 <a class="type-item" href="SecurityDoorSettings.html"><span class="type-name">SecurityDoorSettings</span><p>Unisec keypad door tunables (CityRP2).</p></a>
 <a class="type-item" href="SecurityDoorState.html"><span class="type-name">SecurityDoorState</span><p>One linked door as the activation reads and the fade changes it.</p></a>
 <a class="type-item" href="SensorListRules.html"><span class="type-name">SensorListRules</span><p>The sensor&#x27;s manual player list (CityRP2).</p></a>
+<a class="type-item" href="SmartWeldRules.html"><span class="type-name">SmartWeldRules</span><p>The Smart Welder&#x27;s counting rules (CityRP2).</p></a>
 <a class="type-item" href="SoundEmitterRules.html"><span class="type-name">SoundEmitterRules</span><p>The sound emitter&#x27;s setting bounds and its activation line (CityRP2).</p></a>
 <a class="type-item" href="SpawnAllowlist.html"><span class="type-name">SpawnAllowlist</span><p>The approved spawn list: the non-local idents a player may spawn, as Key writes them.</p></a>
 <a class="type-item" href="SpawnCloudView.html"><span class="type-name">SpawnCloudView</span><p>A client&#x27;s copy of the host&#x27;s listed cloud packages (CloudText, served as SpawnCloudEntry).</p></a>
@@ -379,6 +384,7 @@
 <a class="type-item" href="ToolSpawnKinds.html"><span class="type-name">ToolSpawnKinds</span><p>What a tool mode spawns, as the adapter names it.</p></a>
 <a class="type-item" href="ToolSpawnLimits.html"><span class="type-name">ToolSpawnLimits</span><p>Limits on what tool modes spawn: CityRP2&#x27;s Banned Entities, the tool caps, and the registry limits (light, sign).</p></a>
 <a class="type-item" href="ToolSpawnLimitSettings.html"><span class="type-name">ToolSpawnLimitSettings</span><p>Tool spawn data with CityRP2&#x27;s defaults.</p></a>
+<a class="type-item" href="ToolTargetClass.html"><span class="type-name">ToolTargetClass</span><p>The CityRP2 entity class a tool target stands for.</p></a>
 <a class="type-item" href="ToolValues.html"><span class="type-name">ToolValues</span><p>The host&#x27;s bound on a toolgun setting (security audit 7.4 Y1).</p></a>
 <a class="type-item" href="TouchActor.html"><span class="type-name">TouchActor</span><p>The player doing the touching.</p></a>
 <a class="type-item" href="TouchTarget.html"><span class="type-name">TouchTarget</span><p>The object being touched, as the adapter reads it.</p></a>
@@ -406,6 +412,7 @@
 <a class="type-item" href="DupeSiteResult.html"><span class="type-name">DupeSiteResult</span><p>A site decision.</p></a>
 <a class="type-item" href="DupeSkipApplied.html"><span class="type-name">DupeSkipApplied</span><p>What Apply took out of a dupe.</p></a>
 <a class="type-item" href="HullClipResult.html"><span class="type-name">HullClipResult</span><p>The outcome of Clip.</p></a>
+<a class="type-item" href="LadderPlan.html"><span class="type-name">LadderPlan</span><p>Where a ladder&#x27;s climb zone and rung props go.</p></a>
 <a class="type-item" href="MaterialUrlCheck.html"><span class="type-name">MaterialUrlCheck</span><p>The decision on a Material URL request.</p></a>
 <a class="type-item" href="MeasureUnit.html"><span class="type-name">MeasureUnit</span><p>One unit the G-Rule tool can read in (CityRP2).</p></a>
 <a class="type-item" href="PaidEntryDecision.html"><span class="type-name">PaidEntryDecision</span><p>A paid-entry decision.</p></a>
@@ -433,6 +440,8 @@
 <a class="type-item" href="DupeSpread.html"><span class="type-name">DupeSpread</span><p>How far a serialized object and its children reach from the paste origin, and how large they are in the world.</p></a>
 <a class="type-item" href="FadeStep.html"><span class="type-name">FadeStep</span><p>A fade call&#x27;s answer.</p></a>
 <a class="type-item" href="HullPlane.html"><span class="type-name">HullPlane</span><p>A clip plane in the prop&#x27;s model space: a point on it and a normal pointing to the side that is kept.</p></a>
+<a class="type-item" href="LadderModel.html"><span class="type-name">LadderModel</span><p>One approved ladder model (CityRP2).</p></a>
+<a class="type-item" href="LadderZone.html"><span class="type-name">LadderZone</span><p>The upright box a player climbs in.</p></a>
 <a class="type-item" href="PaAngle.html"><span class="type-name">PaAngle</span><p>Source-style angles in degrees: pitch about the left axis (Y), yaw about up (Z), roll about forward (X).</p></a>
 <a class="type-item" href="PaPose.html"><span class="type-name">PaPose</span><p>A prop&#x27;s place and turn.</p></a>
 <a class="type-item" href="PaVec.html"><span class="type-name">PaVec</span><p>A point or direction, in engine units.</p></a>
@@ -467,6 +476,7 @@
 <a class="type-item" href="DupeSiteOutcome.html"><span class="type-name">DupeSiteOutcome</span><p>Why a paste&#x27;s site was decided as it was.</p></a>
 <a class="type-item" href="DupeSkipReason.html"><span class="type-name">DupeSkipReason</span><p>Why one object of a paste was left out.</p></a>
 <a class="type-item" href="DupeUploadOutcome.html"><span class="type-name">DupeUploadOutcome</span><p>Why an upload step was taken or refused.</p></a>
+<a class="type-item" href="ElevatorUse.html"><span class="type-name">ElevatorUse</span><p>What a use press does to a classic elevator.</p></a>
 <a class="type-item" href="FadeAction.html"><span class="type-name">FadeAction</span><p>What a fade call did.</p></a>
 <a class="type-item" href="HullClipVerdict.html"><span class="type-name">HullClipVerdict</span><p>Why a physical clip was refused, or that it was made.</p></a>
 <a class="type-item" href="InspectorBox.html"><span class="type-name">InspectorBox</span><p>Which box of the selection a mode draws.</p></a>
@@ -483,6 +493,7 @@
 <a class="type-item" href="SecurityDoorPermission.html"><span class="type-name">SecurityDoorPermission</span><p>The Unisec permissions (CityRP2).</p></a>
 <a class="type-item" href="SecurityDoorTool.html"><span class="type-name">SecurityDoorTool</span><p>Which tool placed a keypad; they give different open times.</p></a>
 <a class="type-item" href="SecurityDoorUse.html"><span class="type-name">SecurityDoorUse</span><p>What the fingerprint reader does.</p></a>
+<a class="type-item" href="SmartWeldCheck.html"><span class="type-name">SmartWeldCheck</span><p>Whether a Smart Welder selection may be welded in a mode.</p></a>
 <a class="type-item" href="SpawnGateOutcome.html"><span class="type-name">SpawnGateOutcome</span><p>Why the spawn gate decided as it did.</p></a>
 <a class="type-item" href="SpawnMenuEntryKind.html"><span class="type-name">SpawnMenuEntryKind</span><p>What kind of Q-menu entry this is, for VisibleFor.</p></a>
 <a class="type-item" href="ToolInput.html"><span class="type-name">ToolInput</span><p>Which toolgun input fired.</p></a>

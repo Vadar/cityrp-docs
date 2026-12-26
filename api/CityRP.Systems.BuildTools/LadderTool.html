@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LadderTool · CityRP Documentation</title>
-<meta name="description" content="CityRP2&#x27;s Ladder tool (CityRP2), adapted: CityRP2 stacked ladder models between two clicked points and added a…">
+<meta name="description" content="CityRP2&#x27;s Ladder tool (CityRP2): left click the top of a wall, then left click anywhere lower; the host stacks Facepunch&#x27;s metal…">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h5b220554a1.js">
+<body data-root="../../" data-search="search.h34aa0a97d6.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -253,7 +253,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.BuildTools</a></div>
 <div class="page-header"><h1>LadderTool</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class LadderTool : ToolMode</code></pre></div>
-<p>CityRP2's Ladder tool (CityRP2), adapted: CityRP2 stacked ladder models between two clicked points and added a <code>func_useableladder</code>; here left click makes one of your props climbable (a trigger over its bounds tagged <code>ladder</code>), so any ladder-looking prop works, and reload makes it plain again. Right click places a dismount point on a floor, as CityRP2's did; pressing use on a ladder while climbing it puts you on the nearest of its owner's dismount points. Five ladders and ten dismount points per player (<code>sbox_maxladders</code>, <code>sbox_maxladder_dismounts</code>). While the tool is held your dismount points are drawn.</p>
+<p>CityRP2's Ladder tool (CityRP2): left click the top of a wall, then left click anywhere lower; the host stacks Facepunch's metal ladder between the two heights and adds a climbable zone (core <code>LadderRules</code>, the host keeps the first point). Right click places a dismount point on a floor; pressing use on a climbable prop while climbing it puts you on the nearest of its owner's dismount points. Five ladders and ten dismount points per player (<code>sbox_maxladders</code>, <code>sbox_maxladder_dismounts</code>). While the tool is held your dismount points are drawn. Port extra, kept: reload on one of your props makes it climbable (a trigger over its bounds), and reload again makes it plain.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/BuildTools/LadderTool.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="LadderTool.Description"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public override string Description</code><a class="anchor" href="#LadderTool.Description" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>

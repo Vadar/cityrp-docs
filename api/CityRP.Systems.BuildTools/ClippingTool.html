@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h5b220554a1.js">
+<body data-root="../../" data-search="search.h34aa0a97d6.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (4)</a></li>
+<li><a href="#section-property">Properties (5)</a></li>
 <li><a href="#section-const">Constants (2)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -252,12 +252,13 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.BuildTools</a></div>
 <div class="page-header"><h1>ClippingTool</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed class ClippingTool : ToolMode</code></pre></div>
-<p>CityRP2's Proper Clipping (<code>addons/proper_clipping</code>), its "hit plane" mode: left click cuts a prop away along the aimed surface's plane (<a href="#ClippingTool.Flip"><code>Flip</code></a> keeps the other side), reload clears. A build server only (CityRP2). <a href="#ClippingTool.Physical"><code>Physical</code></a> cuts the prop's collision too (CityRP2), with <a href="#ClippingTool.KeepMass"><code>KeepMass</code></a>. Divergences: one clip per prop where CityRP2 allowed six, because a scene object has one clip plane (<code>SceneObject.ClipPlane</code>), so at most one of them is physical where CityRP2 allowed two; the point-to-point, two-plane and pitch/yaw modes are not ported.</p>
+<p>CityRP2's Proper Clipping (<code>addons/proper_clipping</code>), its "hit plane" mode: left click cuts a prop away along the aimed surface's plane (<a href="#ClippingTool.Flip"><code>Flip</code></a> keeps the other side), reload clears. A build server only (CityRP2). <a href="#ClippingTool.Physical"><code>Physical</code></a> cuts the prop's collision too (CityRP2), with <a href="#ClippingTool.KeepMass"><code>KeepMass</code></a>. Divergences: one clip per prop where CityRP2 allowed six, because a scene object has one clip plane (<code>SceneObject.ClipPlane</code>), so at most one of them is physical where CityRP2 allowed two; the point-to-point, two-plane and pitch/yaw modes are not ported (the Offset slider is).</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/BuildTools/ClippingTool.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="ClippingTool.Flip"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Flip</code><a class="anchor" href="#ClippingTool.Flip" aria-label="Link to this member">#</a></div><div class="member-body"><p>Cut away the other side of the plane.</p></div></div>
 <div class="member" id="ClippingTool.Physical"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Physical</code><a class="anchor" href="#ClippingTool.Physical" aria-label="Link to this member">#</a></div><div class="member-body"><p>Cut the prop's collision as well (CityRP2).</p></div></div>
 <div class="member" id="ClippingTool.KeepMass"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool KeepMass</code><a class="anchor" href="#ClippingTool.KeepMass" aria-label="Link to this member">#</a></div><div class="member-body"><p>Keep the prop's mass when the clip is physical (CityRP2).</p></div></div>
+<div class="member" id="ClippingTool.Offset"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public float Offset</code><a class="anchor" href="#ClippingTool.Offset" aria-label="Link to this member">#</a></div><div class="member-body"><p>Slide the plane along the aimed normal, -100 to 100 units (CityRP2).</p></div></div>
 <div class="member" id="ClippingTool.Description"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public override string Description</code><a class="anchor" href="#ClippingTool.Description" aria-label="Link to this member">#</a></div><div class="member-body"><p>No description.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
