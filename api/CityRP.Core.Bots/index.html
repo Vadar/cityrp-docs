@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h5f77734100.js">
+<body data-root="../../" data-search="search.hb10f128a3b.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -23,6 +23,7 @@
 <li><a href="#Interfaces">Interfaces</a></li>
 <li><a href="#Classes">Classes</a></li>
 <li><a href="#Records">Records</a></li>
+<li><a href="#Structs">Structs</a></li>
 <li><a href="#Enums">Enums</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -256,7 +257,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Bots</h1><p class="page-meta">37 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Bots</h1><p class="page-meta">44 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IBotRandom.html"><span class="type-name">IBotRandom</span><p>Randomness for the bots rules.</p></a>
 </div>
@@ -273,6 +274,7 @@
 <a class="type-item" href="BotNamePool.html"><span class="type-name">BotNamePool</span><p>Hands out pool names without repeats until the pool is spent, then starts a fresh pool (GetRandomBotName).</p></a>
 <a class="type-item" href="BotNames.html"><span class="type-name">BotNames</span><p>Bot names and slot tags (CityRP2): a bot is named &quot;&lt;name&gt; - Bot&lt;slot&gt;&quot; so staff target it by tag, the whole name fits NameMax characters, and a kicked bot&#x27;s tag…</p></a>
 <a class="type-item" href="BotRules.html"><span class="type-name">BotRules</span><p>The bot command rules (CityRP2): /bot :103-157, /kickbot :160-182, !forcesay and !forceemote :800-870, !botcar :875-1116, and the access bypasses of CityRP2…</p></a>
+<a class="type-item" href="DevSpots.html"><span class="type-name">DevSpots</span><p>The rules of !devspot (port-only, ticket runner-capabilities-2): a developer moves themself, or a bot, to a named spot of the map so unattended engine checks reach a wall, cover, a cell, a range, a…</p></a>
 </div>
 <h2 id="Records">Records</h2><div class="type-list">
 <a class="type-item" href="BotActParse.html"><span class="type-name">BotActParse</span><p>A parsed /botact line.</p></a>
@@ -287,6 +289,12 @@
 <a class="type-item" href="BotPoseDecision.html"><span class="type-name">BotPoseDecision</span><p>A !botpose decision: the pose, or the refusal and its reply.</p></a>
 <a class="type-item" href="BotShot.html"><span class="type-name">BotShot</span><p>The last shot a bot was told to fire: whom at and when (host seconds).</p></a>
 <a class="type-item" href="BotSpawnDecision.html"><span class="type-name">BotSpawnDecision</span><p>A /bot decision: the slot and tagged name, or the refusal and its reply.</p></a>
+<a class="type-item" href="DevSpot.html"><span class="type-name">DevSpot</span><p>One spot of a map&#x27;s devspots.json.</p></a>
+<a class="type-item" href="DevSpotCommand.html"><span class="type-name">DevSpotCommand</span><p>One parsed !devspot line.</p></a>
+<a class="type-item" href="DevSpotParse.html"><span class="type-name">DevSpotParse</span><p>A !devspot parse: the command, or the reply that refuses the line.</p></a>
+</div>
+<h2 id="Structs">Structs</h2><div class="type-list">
+<a class="type-item" href="DevPoint.html"><span class="type-name">DevPoint</span><p>A point in map units.</p></a>
 </div>
 <h2 id="Enums">Enums</h2><div class="type-list">
 <a class="type-item" href="BotButtons.html"><span class="type-name">BotButtons</span><p>Input button bits a mimicking bot copies; only the pairs the reverse swap needs are named, others pass through untouched.</p></a>
@@ -301,6 +309,8 @@
 <a class="type-item" href="BotTalkChannel.html"><span class="type-name">BotTalkChannel</span><p>Which voice a talk action keys.</p></a>
 <a class="type-item" href="BotWalkDirection.html"><span class="type-name">BotWalkDirection</span><p>A walking direction, relative to where the bot faces.</p></a>
 <a class="type-item" href="BotWanderAction.html"><span class="type-name">BotWanderAction</span><p>What a wandering bot does next.</p></a>
+<a class="type-item" href="DevSpotAction.html"><span class="type-name">DevSpotAction</span><p>What a !devspot line asks for.</p></a>
+<a class="type-item" href="DevSpotKind.html"><span class="type-name">DevSpotKind</span><p>How the host turns a !devspot spot into a place to stand.</p></a>
 </div>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-26.</footer>
 </main>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DevSpots · CityRP Documentation</title>
+<meta name="description" content="The rules of !devspot (port-only, ticket runner-capabilities-2): a developer moves themself, or a bot, to a named spot of the map so unattended engine checks reach a wall, cover,…">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../site.h3dc52541f3.css">
+</head>
+<body data-root="../../" data-search="search.hb10f128a3b.js">
+<header class="site-header"><div class="site-header-inner">
+<a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
+<a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
+</div></header>
+<div class="layout">
+<nav class="sidebar" aria-label="Site">
+<div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
+<details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
+<li><a href="#section-method">Methods (14)</a></li>
+<li><a href="#section-field">Fields (1)</a></li>
+<li><a href="#section-const">Constants (17)</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
+<li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
+<li><a href="../../topics/players/index.html">Overview of Players</a></li>
+<li><a href="../../topics/players/controls.html">Controls</a></li>
+<li><a href="../../topics/players/faq.html">FAQ</a></li>
+<li><a href="../../topics/players/new-player-guide.html">New-player guide</a></li>
+<li><a href="../../topics/players/overview.html">Player guide</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Staff</summary><ul class="nav-list">
+<li><a href="../../topics/staff/index.html">Overview of Staff</a></li>
+<li><a href="../../topics/staff/commands-by-rank.html">Staff commands by rank</a></li>
+<li><a href="../../topics/staff/handbook.html">Staff handbook</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Developers</summary><ul class="nav-list">
+<li><a href="../../topics/dev/index.html">Overview of Developers</a></li>
+<li><a href="../../topics/dev/add-a-system.html">How to add a system</a></li>
+<li><a href="../../topics/dev/architecture-overview.html">Architecture overview</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Design</summary><ul class="nav-list">
+<li><a href="../../topics/design/index.html">Overview of Design</a></li>
+<li><a href="../../topics/design/02-target-platform.html">Target platform: S&amp;amp;Box</a></li>
+<li><a href="../../topics/design/03-architecture.html">Architecture</a></li>
+<li><a href="../../topics/design/05-porting-method.html">Porting method</a></li>
+<li><a href="../../topics/design/07-standards.html">Standards</a></li>
+<li><a href="../../topics/design/13-module-topology.html">Module topology: files, realms and UI</a></li>
+<li><a href="../../topics/design/new-features.html">New features beyond CityRP2 (backlog)</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Decisions</summary><ul class="nav-list">
+<li><a href="../../topics/decisions/index.html">Overview of Decisions</a></li>
+<li><a href="../../topics/decisions/0015-permissions-model.html">ADR 0015: Named permissions, ranked roles and audited grants</a></li>
+<li><a href="../../topics/decisions/0017-per-character-data.html">ADR 0017: Per-character data</a></li>
+</ul></details></li>
+<li class="nav-folder"><details><summary>Reference</summary><ul class="nav-list">
+<li><a href="../../topics/reference/index.html">Overview of Reference</a></li>
+<li><a href="../../topics/reference/changelog.html">Changelog</a></li>
+<li><a href="../../topics/reference/commands.html">Chat commands</a></li>
+<li><a href="../../topics/reference/console.html">Console commands and variables</a></li>
+<li><a href="../../topics/reference/controls.html">Controls</a></li>
+<li><a href="../../topics/reference/endpoints.html">Client-callable endpoints</a></li>
+<li><a href="../../topics/reference/licences.html">Licence ledger</a></li>
+<li><a href="../../topics/reference/roles.html">Roles and permissions</a></li>
+</ul></details></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Hooks</h2><span class="count">34</span></summary><ul class="nav-list">
+<li><a href="../../hooks.html">All hooks and events</a></li>
+<li><a href="../../hooks.html#IClanEvents">IClanEvents</a></li>
+<li><a href="../../hooks.html#IWorldEvents">IWorldEvents</a></li>
+<li><a href="../../hooks.html#IBuildingEvents">IBuildingEvents</a></li>
+<li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
+<li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
+</ul></details>
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">86</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
+<li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
+<li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
+<li><a href="../../api/CityRP.Core.Animations.Keyframes/index.html">CityRP.Core.Animations.Keyframes</a></li>
+<li><a href="../../api/CityRP.Core.Apartments/index.html">CityRP.Core.Apartments</a></li>
+<li><a href="../../api/CityRP.Core.Audio/index.html">CityRP.Core.Audio</a></li>
+<li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
+<li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
+<li><strong>CityRP.Core.Bots</strong></li>
+<li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
+<li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
+<li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
+<li><a href="../../api/CityRP.Core.Characters/index.html">CityRP.Core.Characters</a></li>
+<li><a href="../../api/CityRP.Core.Chat/index.html">CityRP.Core.Chat</a></li>
+<li><a href="../../api/CityRP.Core.Clans/index.html">CityRP.Core.Clans</a></li>
+<li><a href="../../api/CityRP.Core.Clothing/index.html">CityRP.Core.Clothing</a></li>
+<li><a href="../../api/CityRP.Core.Codebook/index.html">CityRP.Core.Codebook</a></li>
+<li><a href="../../api/CityRP.Core.Collections/index.html">CityRP.Core.Collections</a></li>
+<li><a href="../../api/CityRP.Core.Commands/index.html">CityRP.Core.Commands</a></li>
+<li><a href="../../api/CityRP.Core.Communication/index.html">CityRP.Core.Communication</a></li>
+<li><a href="../../api/CityRP.Core.Community/index.html">CityRP.Core.Community</a></li>
+<li><a href="../../api/CityRP.Core.Content/index.html">CityRP.Core.Content</a></li>
+<li><a href="../../api/CityRP.Core.Cooking/index.html">CityRP.Core.Cooking</a></li>
+<li><a href="../../api/CityRP.Core.Courier/index.html">CityRP.Core.Courier</a></li>
+<li><a href="../../api/CityRP.Core.Crafting/index.html">CityRP.Core.Crafting</a></li>
+<li><a href="../../api/CityRP.Core.Crime/index.html">CityRP.Core.Crime</a></li>
+<li><a href="../../api/CityRP.Core.Crime.BlackMarket/index.html">CityRP.Core.Crime.BlackMarket</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Boosting/index.html">CityRP.Core.Crime.Boosting</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Breach/index.html">CityRP.Core.Crime.Breach</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Contraband/index.html">CityRP.Core.Crime.Contraband</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Heist/index.html">CityRP.Core.Crime.Heist</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Lockpick/index.html">CityRP.Core.Crime.Lockpick</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Meth/index.html">CityRP.Core.Crime.Meth</a></li>
+<li><a href="../../api/CityRP.Core.Crime.Weed/index.html">CityRP.Core.Crime.Weed</a></li>
+<li><a href="../../api/CityRP.Core.Damagelog/index.html">CityRP.Core.Damagelog</a></li>
+<li><a href="../../api/CityRP.Core.Diagnostics/index.html">CityRP.Core.Diagnostics</a></li>
+<li><a href="../../api/CityRP.Core.Economy/index.html">CityRP.Core.Economy</a></li>
+<li><a href="../../api/CityRP.Core.EventBox/index.html">CityRP.Core.EventBox</a></li>
+<li><a href="../../api/CityRP.Core.Fire/index.html">CityRP.Core.Fire</a></li>
+<li><a href="../../api/CityRP.Core.Flashlight/index.html">CityRP.Core.Flashlight</a></li>
+<li><a href="../../api/CityRP.Core.Gathering/index.html">CityRP.Core.Gathering</a></li>
+<li><a href="../../api/CityRP.Core.Hud/index.html">CityRP.Core.Hud</a></li>
+<li><a href="../../api/CityRP.Core.Inventory/index.html">CityRP.Core.Inventory</a></li>
+<li><a href="../../api/CityRP.Core.Items/index.html">CityRP.Core.Items</a></li>
+<li><a href="../../api/CityRP.Core.Items.Behaviours/index.html">CityRP.Core.Items.Behaviours</a></li>
+<li><a href="../../api/CityRP.Core.Items.Deployables/index.html">CityRP.Core.Items.Deployables</a></li>
+<li><a href="../../api/CityRP.Core.Jobs/index.html">CityRP.Core.Jobs</a></li>
+<li><a href="../../api/CityRP.Core.Knockout/index.html">CityRP.Core.Knockout</a></li>
+<li><a href="../../api/CityRP.Core.Laboratory/index.html">CityRP.Core.Laboratory</a></li>
+<li><a href="../../api/CityRP.Core.Law/index.html">CityRP.Core.Law</a></li>
+<li><a href="../../api/CityRP.Core.Layers/index.html">CityRP.Core.Layers</a></li>
+<li><a href="../../api/CityRP.Core.Limits/index.html">CityRP.Core.Limits</a></li>
+<li><a href="../../api/CityRP.Core.Loadouts/index.html">CityRP.Core.Loadouts</a></li>
+<li><a href="../../api/CityRP.Core.Logging/index.html">CityRP.Core.Logging</a></li>
+<li><a href="../../api/CityRP.Core.Maintenance/index.html">CityRP.Core.Maintenance</a></li>
+<li><a href="../../api/CityRP.Core.Market/index.html">CityRP.Core.Market</a></li>
+<li><a href="../../api/CityRP.Core.Media/index.html">CityRP.Core.Media</a></li>
+<li><a href="../../api/CityRP.Core.Menu/index.html">CityRP.Core.Menu</a></li>
+<li><a href="../../api/CityRP.Core.MessageBoards/index.html">CityRP.Core.MessageBoards</a></li>
+<li><a href="../../api/CityRP.Core.Modules/index.html">CityRP.Core.Modules</a></li>
+<li><a href="../../api/CityRP.Core.Network/index.html">CityRP.Core.Network</a></li>
+<li><a href="../../api/CityRP.Core.Peepholes/index.html">CityRP.Core.Peepholes</a></li>
+<li><a href="../../api/CityRP.Core.Phones/index.html">CityRP.Core.Phones</a></li>
+<li><a href="../../api/CityRP.Core.Ports/index.html">CityRP.Core.Ports</a></li>
+<li><a href="../../api/CityRP.Core.Progression/index.html">CityRP.Core.Progression</a></li>
+<li><a href="../../api/CityRP.Core.Property/index.html">CityRP.Core.Property</a></li>
+<li><a href="../../api/CityRP.Core.Quests/index.html">CityRP.Core.Quests</a></li>
+<li><a href="../../api/CityRP.Core.Radio/index.html">CityRP.Core.Radio</a></li>
+<li><a href="../../api/CityRP.Core.Replays/index.html">CityRP.Core.Replays</a></li>
+<li><a href="../../api/CityRP.Core.Restraint/index.html">CityRP.Core.Restraint</a></li>
+<li><a href="../../api/CityRP.Core.Rules/index.html">CityRP.Core.Rules</a></li>
+<li><a href="../../api/CityRP.Core.Servers/index.html">CityRP.Core.Servers</a></li>
+<li><a href="../../api/CityRP.Core.Shops/index.html">CityRP.Core.Shops</a></li>
+<li><a href="../../api/CityRP.Core.Signs/index.html">CityRP.Core.Signs</a></li>
+<li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
+<li><a href="../../api/CityRP.Core.Staff.Cases/index.html">CityRP.Core.Staff.Cases</a></li>
+<li><a href="../../api/CityRP.Core.Staff.Developer/index.html">CityRP.Core.Staff.Developer</a></li>
+<li><a href="../../api/CityRP.Core.Staff.Reports/index.html">CityRP.Core.Staff.Reports</a></li>
+<li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
+<li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
+<li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
+<li><a href="../../api/CityRP.Core.TimedActions/index.html">CityRP.Core.TimedActions</a></li>
+<li><a href="../../api/CityRP.Core.Transport/index.html">CityRP.Core.Transport</a></li>
+<li><a href="../../api/CityRP.Core.Vehicles/index.html">CityRP.Core.Vehicles</a></li>
+<li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
+<li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
+</ul></details>
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">86</span></summary><ul class="nav-list">
+<li><a href="../../api/CityRP/index.html">CityRP</a></li>
+<li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
+<li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
+<li><a href="../../api/CityRP.Systems.Accessories/index.html">CityRP.Systems.Accessories</a></li>
+<li><a href="../../api/CityRP.Systems.Animations/index.html">CityRP.Systems.Animations</a></li>
+<li><a href="../../api/CityRP.Systems.Animations.UI/index.html">CityRP.Systems.Animations.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Apartments/index.html">CityRP.Systems.Apartments</a></li>
+<li><a href="../../api/CityRP.Systems.Billboards/index.html">CityRP.Systems.Billboards</a></li>
+<li><a href="../../api/CityRP.Systems.Bodybags/index.html">CityRP.Systems.Bodybags</a></li>
+<li><a href="../../api/CityRP.Systems.Bots/index.html">CityRP.Systems.Bots</a></li>
+<li><a href="../../api/CityRP.Systems.Building/index.html">CityRP.Systems.Building</a></li>
+<li><a href="../../api/CityRP.Systems.Building.UI/index.html">CityRP.Systems.Building.UI</a></li>
+<li><a href="../../api/CityRP.Systems.BuildTools/index.html">CityRP.Systems.BuildTools</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting/index.html">CityRP.Systems.CarBoosting</a></li>
+<li><a href="../../api/CityRP.Systems.CarBoosting.UI/index.html">CityRP.Systems.CarBoosting.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Casino/index.html">CityRP.Systems.Casino</a></li>
+<li><a href="../../api/CityRP.Systems.Characters/index.html">CityRP.Systems.Characters</a></li>
+<li><a href="../../api/CityRP.Systems.Chat/index.html">CityRP.Systems.Chat</a></li>
+<li><a href="../../api/CityRP.Systems.Clans/index.html">CityRP.Systems.Clans</a></li>
+<li><a href="../../api/CityRP.Systems.Codebook/index.html">CityRP.Systems.Codebook</a></li>
+<li><a href="../../api/CityRP.Systems.Collections/index.html">CityRP.Systems.Collections</a></li>
+<li><a href="../../api/CityRP.Systems.Communication/index.html">CityRP.Systems.Communication</a></li>
+<li><a href="../../api/CityRP.Systems.Community/index.html">CityRP.Systems.Community</a></li>
+<li><a href="../../api/CityRP.Systems.ContainerCode/index.html">CityRP.Systems.ContainerCode</a></li>
+<li><a href="../../api/CityRP.Systems.Courier/index.html">CityRP.Systems.Courier</a></li>
+<li><a href="../../api/CityRP.Systems.Crafting/index.html">CityRP.Systems.Crafting</a></li>
+<li><a href="../../api/CityRP.Systems.Crime/index.html">CityRP.Systems.Crime</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog/index.html">CityRP.Systems.Damagelog</a></li>
+<li><a href="../../api/CityRP.Systems.Damagelog.UI/index.html">CityRP.Systems.Damagelog.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Deployables/index.html">CityRP.Systems.Deployables</a></li>
+<li><a href="../../api/CityRP.Systems.Developer/index.html">CityRP.Systems.Developer</a></li>
+<li><a href="../../api/CityRP.Systems.Doors/index.html">CityRP.Systems.Doors</a></li>
+<li><a href="../../api/CityRP.Systems.Dupes/index.html">CityRP.Systems.Dupes</a></li>
+<li><a href="../../api/CityRP.Systems.Dupes.UI/index.html">CityRP.Systems.Dupes.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Economy/index.html">CityRP.Systems.Economy</a></li>
+<li><a href="../../api/CityRP.Systems.EventBox/index.html">CityRP.Systems.EventBox</a></li>
+<li><a href="../../api/CityRP.Systems.Fire/index.html">CityRP.Systems.Fire</a></li>
+<li><a href="../../api/CityRP.Systems.Flashlight/index.html">CityRP.Systems.Flashlight</a></li>
+<li><a href="../../api/CityRP.Systems.Gathering/index.html">CityRP.Systems.Gathering</a></li>
+<li><a href="../../api/CityRP.Systems.Heist/index.html">CityRP.Systems.Heist</a></li>
+<li><a href="../../api/CityRP.Systems.HostData/index.html">CityRP.Systems.HostData</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory/index.html">CityRP.Systems.Inventory</a></li>
+<li><a href="../../api/CityRP.Systems.Inventory.UI/index.html">CityRP.Systems.Inventory.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Jobs/index.html">CityRP.Systems.Jobs</a></li>
+<li><a href="../../api/CityRP.Systems.Keypads/index.html">CityRP.Systems.Keypads</a></li>
+<li><a href="../../api/CityRP.Systems.Knockout/index.html">CityRP.Systems.Knockout</a></li>
+<li><a href="../../api/CityRP.Systems.Laboratory/index.html">CityRP.Systems.Laboratory</a></li>
+<li><a href="../../api/CityRP.Systems.Law/index.html">CityRP.Systems.Law</a></li>
+<li><a href="../../api/CityRP.Systems.Layers/index.html">CityRP.Systems.Layers</a></li>
+<li><a href="../../api/CityRP.Systems.LifeAlert/index.html">CityRP.Systems.LifeAlert</a></li>
+<li><a href="../../api/CityRP.Systems.Loadouts/index.html">CityRP.Systems.Loadouts</a></li>
+<li><a href="../../api/CityRP.Systems.Lockpick/index.html">CityRP.Systems.Lockpick</a></li>
+<li><a href="../../api/CityRP.Systems.Maintenance/index.html">CityRP.Systems.Maintenance</a></li>
+<li><a href="../../api/CityRP.Systems.Market/index.html">CityRP.Systems.Market</a></li>
+<li><a href="../../api/CityRP.Systems.Menu/index.html">CityRP.Systems.Menu</a></li>
+<li><a href="../../api/CityRP.Systems.MessageBoards/index.html">CityRP.Systems.MessageBoards</a></li>
+<li><a href="../../api/CityRP.Systems.Nametag/index.html">CityRP.Systems.Nametag</a></li>
+<li><a href="../../api/CityRP.Systems.Network/index.html">CityRP.Systems.Network</a></li>
+<li><a href="../../api/CityRP.Systems.Peepholes/index.html">CityRP.Systems.Peepholes</a></li>
+<li><a href="../../api/CityRP.Systems.Phone/index.html">CityRP.Systems.Phone</a></li>
+<li><a href="../../api/CityRP.Systems.Progression/index.html">CityRP.Systems.Progression</a></li>
+<li><a href="../../api/CityRP.Systems.Quests/index.html">CityRP.Systems.Quests</a></li>
+<li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
+<li><a href="../../api/CityRP.Systems.Replays/index.html">CityRP.Systems.Replays</a></li>
+<li><a href="../../api/CityRP.Systems.Reports/index.html">CityRP.Systems.Reports</a></li>
+<li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
+<li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
+<li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
+<li><a href="../../api/CityRP.Systems.Signs/index.html">CityRP.Systems.Signs</a></li>
+<li><a href="../../api/CityRP.Systems.Staff/index.html">CityRP.Systems.Staff</a></li>
+<li><a href="../../api/CityRP.Systems.Staff.UI/index.html">CityRP.Systems.Staff.UI</a></li>
+<li><a href="../../api/CityRP.Systems.Stats/index.html">CityRP.Systems.Stats</a></li>
+<li><a href="../../api/CityRP.Systems.Support/index.html">CityRP.Systems.Support</a></li>
+<li><a href="../../api/CityRP.Systems.Survival/index.html">CityRP.Systems.Survival</a></li>
+<li><a href="../../api/CityRP.Systems.Transport/index.html">CityRP.Systems.Transport</a></li>
+<li><a href="../../api/CityRP.Systems.Uniforms/index.html">CityRP.Systems.Uniforms</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles/index.html">CityRP.Systems.Vehicles</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Charging/index.html">CityRP.Systems.Vehicles.Charging</a></li>
+<li><a href="../../api/CityRP.Systems.Vehicles.Plates/index.html">CityRP.Systems.Vehicles.Plates</a></li>
+<li><a href="../../api/CityRP.Systems.Waypoints/index.html">CityRP.Systems.Waypoints</a></li>
+<li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
+<li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
+<li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
+<li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
+<li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
+</ul></details>
+<div class="sidebar-footer"><p>Generated 2026-12-26 from the project's Markdown and C# documentation comments.</p></div>
+</nav>
+<main class="content">
+<div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Bots</a></div>
+<div class="page-header"><h1>DevSpots</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
+<div class="sig"><pre><code>public static class DevSpots</code></pre></div>
+<p>The rules of <code>!devspot</code> (port-only, ticket runner-capabilities-2): a developer moves themself, or a bot, to a named spot of the map so unattended engine checks reach a wall, cover, a cell, a range, a quest place or the bins. Spots are data (<code>data/world/&lt;map&gt;/devspots.json</code>, built by <code>tools/extract/build_devspots.py</code> from the map's own positions); the host measures every surface, ground and sight line itself and refuses when the map does not match, so a wrong spot fails loudly. It runs through chat's router (permission <code>dev.beta.bot</code>, audited) and only on a development server (the gate of <code>!bot</code>). It moves only the caller or a bot, never another player, and buys, opens or gives nothing.</p>
+<p class="declared">Declared in <code>game/Code/Core/Bots/DevSpots.cs</code></p>
+<section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="DevSpots.Parse"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static DevSpotParse Parse(IReadOnlyList&lt;string&gt; args)</code><a class="anchor" href="#DevSpots.Parse" aria-label="Link to this member">#</a></div><div class="member-body"><p>Reads <code>&lt;name&gt; [n] [bot]</code>, <code>list</code> or <code>clear</code>.</p><h4>Parameters</h4><ul class="args"><li><code>args</code><span>The command arguments.</span></li></ul><h4>Returns</h4><p>The parse.</p></div></div>
+<div class="member" id="DevSpots.Load"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;DevSpot&gt; Load(string json, out int skipped)</code><a class="anchor" href="#DevSpots.Load" aria-label="Link to this member">#</a></div><div class="member-body"><p>Reads a spot file. Entries that are malformed (an unknown kind, a bad name, a coordinate off the map, a distance out of range, a cover with no match) are left out and counted, so one bad row never hides the rest.</p><h4>Parameters</h4><ul class="args"><li><code>json</code><span>The file's text, or null.</span></li><li><code>skipped</code><span>How many entries were left out.</span></li></ul><h4>Returns</h4><p>The spots in file order, numbered per name.</p></div></div>
+<div class="member" id="DevSpots.Resolve"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static DevSpot Resolve(IReadOnlyList&lt;DevSpot&gt; spots, string name, int index, out string reply)</code><a class="anchor" href="#DevSpots.Resolve" aria-label="Link to this member">#</a></div><div class="member-body"><p>The spot a name and number pick, or null after setting the reply (the names known, or the numbers a name has).</p><h4>Parameters</h4><ul class="args"><li><code>spots</code><span>The map's spots.</span></li><li><code>name</code><span>The name, lower case.</span></li><li><code>index</code><span>The number, from 1.</span></li><li><code>reply</code><span>The refusal when none is picked.</span></li></ul></div></div>
+<div class="member" id="DevSpots.Names"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Names(IReadOnlyList&lt;DevSpot&gt; spots)</code><a class="anchor" href="#DevSpots.Names" aria-label="Link to this member">#</a></div><div class="member-body"><p>The spot names, each once, with how many places each has.</p><h4>Parameters</h4><ul class="args"><li><code>spots</code><span>The map's spots.</span></li></ul></div></div>
+<div class="member" id="DevSpots.Forward"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static (double X, double Y) Forward(double yaw)</code><a class="anchor" href="#DevSpots.Forward" aria-label="Link to this member">#</a></div><div class="member-body"><p>The unit flat direction a yaw faces (x forward at 0, y at 90).</p><h4>Parameters</h4><ul class="args"><li><code>yaw</code><span>Degrees.</span></li></ul></div></div>
+<div class="member" id="DevSpots.Along"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static DevPoint Along(DevPoint from, double yaw, double units)</code><a class="anchor" href="#DevSpots.Along" aria-label="Link to this member">#</a></div><div class="member-body"><p>A point moved a distance along a yaw, keeping its height.</p><h4>Parameters</h4><ul class="args"><li><code>from</code><span>The start.</span></li><li><code>yaw</code><span>Degrees.</span></li><li><code>units</code><span>The distance; negative goes back.</span></li></ul></div></div>
+<div class="member" id="DevSpots.YawTo"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double YawTo(DevPoint from, DevPoint to, double fallback)</code><a class="anchor" href="#DevSpots.YawTo" aria-label="Link to this member">#</a></div><div class="member-body"><p>The yaw from one point to another, in degrees, or the fallback when they share a flat position.</p><h4>Parameters</h4><ul class="args"><li><code>from</code><span>The viewer.</span></li><li><code>to</code><span>The target.</span></li><li><code>fallback</code><span>The yaw when the two stand on one spot.</span></li></ul></div></div>
+<div class="member" id="DevSpots.CoverNormal"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static ((double X, double Y) Normal, double HalfThickness) CoverNormal(double objectYaw, double sizeX, double sizeY, DevPoint centre, DevPoint seed)</code><a class="anchor" href="#DevSpots.CoverNormal" aria-label="Link to this member">#</a></div><div class="member-body"><p>A cover object's face normal: its thin local axis (local x when the model is no thicker along x than along y, else local y), turned by its yaw and pointed toward the seed's side, so the player stands where the spot's author put the seed and a bot stands on the far side.</p><h4>Parameters</h4><ul class="args"><li><code>objectYaw</code><span>The object's yaw, degrees.</span></li><li><code>sizeX</code><span>The model's local size along x.</span></li><li><code>sizeY</code><span>The model's local size along y.</span></li><li><code>centre</code><span>The object's world centre.</span></li><li><code>seed</code><span>The spot's seed.</span></li></ul><h4>Returns</h4><p>The unit normal toward the seed, and the half thickness along it.</p></div></div>
+<div class="member" id="DevSpots.YawOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double YawOf(double x, double y)</code><a class="anchor" href="#DevSpots.YawOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The yaw of a flat direction, degrees.</p><h4>Parameters</h4><ul class="args"><li><code>x</code><span>X part.</span></li><li><code>y</code><span>Y part.</span></li></ul></div></div>
+<div class="member" id="DevSpots.Moved"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Moved(DevSpot spot, string who, DevPoint at, double yaw, string detail)</code><a class="anchor" href="#DevSpots.Moved" aria-label="Link to this member">#</a></div><div class="member-body"><p>The reply for a move.</p><h4>Parameters</h4><ul class="args"><li><code>spot</code><span>The spot.</span></li><li><code>who</code><span>"you" or the bot's name.</span></li><li><code>at</code><span>Where they were put.</span></li><li><code>yaw</code><span>The facing to look along.</span></li><li><code>detail</code><span>What the host measured, or null.</span></li></ul></div></div>
+<div class="member" id="DevSpots.Refused"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Refused(DevSpot spot, string why)</code><a class="anchor" href="#DevSpots.Refused" aria-label="Link to this member">#</a></div><div class="member-body"><p>The reply when the host's measurement does not fit the spot.</p><h4>Parameters</h4><ul class="args"><li><code>spot</code><span>The spot.</span></li><li><code>why</code><span>What was wrong.</span></li></ul></div></div>
+<div class="member" id="DevSpots.Cleared"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Cleared(bool removed)</code><a class="anchor" href="#DevSpots.Cleared" aria-label="Link to this member">#</a></div><div class="member-body"><p>The reply for a clear.</p><h4>Parameters</h4><ul class="args"><li><code>removed</code><span>Whether there was a panel to remove.</span></li></ul></div></div>
+<div class="member" id="DevSpots.Normalise"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double Normalise(double yaw)</code><a class="anchor" href="#DevSpots.Normalise" aria-label="Link to this member">#</a></div><div class="member-body"><p>A yaw folded into -180 to 180.</p><h4>Parameters</h4><ul class="args"><li><code>yaw</code><span>Degrees.</span></li></ul></div></div>
+<div class="member" id="DevSpots.F"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string F(double v)</code><a class="anchor" href="#DevSpots.F" aria-label="Link to this member">#</a></div><div class="member-body"><p>A whole number in invariant form.</p><h4>Parameters</h4><ul class="args"><li><code>v</code><span>The value.</span></li></ul></div></div>
+</section>
+<section class="members"><h2 id="section-field">Fields</h2>
+<div class="member" id="DevSpots.PanelSize"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly (double Thickness, double Width, double Height) PanelSize</code><a class="anchor" href="#DevSpots.PanelSize" aria-label="Link to this member">#</a></div><div class="member-body"><p>The panel's size, in units: thickness, width, height.</p></div></div>
+</section>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="DevSpots.FileName"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string FileName</code><a class="anchor" href="#DevSpots.FileName" aria-label="Link to this member">#</a></div><div class="member-body"><p>The data file's name in the map's world folder.</p></div></div>
+<div class="member" id="DevSpots.DoorMatch"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string DoorMatch</code><a class="anchor" href="#DevSpots.DoorMatch" aria-label="Link to this member">#</a></div><div class="member-body"><p>The cover match that means the nearest map door.</p></div></div>
+<div class="member" id="DevSpots.PanelObjectName"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string PanelObjectName</code><a class="anchor" href="#DevSpots.PanelObjectName" aria-label="Link to this member">#</a></div><div class="member-body"><p>The plain wall panel's object name.</p></div></div>
+<div class="member" id="DevSpots.BotGap"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double BotGap</code><a class="anchor" href="#DevSpots.BotGap" aria-label="Link to this member">#</a></div><div class="member-body"><p>Units ahead of the player a bot stands at a stand spot with no bot point.</p></div></div>
+<div class="member" id="DevSpots.MaxThickness"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MaxThickness</code><a class="anchor" href="#DevSpots.MaxThickness" aria-label="Link to this member">#</a></div><div class="member-body"><p>The thickest wall a face spot looks through for its far face, in units.</p></div></div>
+<div class="member" id="DevSpots.GroundDrop"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double GroundDrop</code><a class="anchor" href="#DevSpots.GroundDrop" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far below a stand point the host looks for the ground, in units.</p></div></div>
+<div class="member" id="DevSpots.LineGroundDrop"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double LineGroundDrop</code><a class="anchor" href="#DevSpots.LineGroundDrop" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far below a line spot's position the host looks for the ground (its position's height is a ceiling, not the road).</p></div></div>
+<div class="member" id="DevSpots.EyeHeight"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double EyeHeight</code><a class="anchor" href="#DevSpots.EyeHeight" aria-label="Link to this member">#</a></div><div class="member-body"><p>The eye height the sight line is drawn from and to, above the ground.</p></div></div>
+<div class="member" id="DevSpots.DefaultReach"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double DefaultReach</code><a class="anchor" href="#DevSpots.DefaultReach" aria-label="Link to this member">#</a></div><div class="member-body"><p>The default face trace length and cover search radius.</p></div></div>
+<div class="member" id="DevSpots.MaxIndex"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxIndex</code><a class="anchor" href="#DevSpots.MaxIndex" aria-label="Link to this member">#</a></div><div class="member-body"><p>The largest spot number.</p></div></div>
+<div class="member" id="DevSpots.Usage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Usage</code><a class="anchor" href="#DevSpots.Usage" aria-label="Link to this member">#</a></div><div class="member-body"><p>The usage line.</p></div></div>
+<div class="member" id="DevSpots.NotAllowedHere"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NotAllowedHere</code><a class="anchor" href="#DevSpots.NotAllowedHere" aria-label="Link to this member">#</a></div><div class="member-body"><p>The reply off a development server.</p></div></div>
+<div class="member" id="DevSpots.NoSpots"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NoSpots</code><a class="anchor" href="#DevSpots.NoSpots" aria-label="Link to this member">#</a></div><div class="member-body"><p>The reply when the map has no spot file.</p></div></div>
+<div class="member" id="DevSpots.NotInWorld"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NotInWorld</code><a class="anchor" href="#DevSpots.NotInWorld" aria-label="Link to this member">#</a></div><div class="member-body"><p>The reply when the caller is not in the world.</p></div></div>
+<div class="member" id="DevSpots.HeldInPlace"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string HeldInPlace</code><a class="anchor" href="#DevSpots.HeldInPlace" aria-label="Link to this member">#</a></div><div class="member-body"><p>The reply for a caller frozen or held in place (a staff or physgun freeze, a jail cell or the AFK slab pin).</p></div></div>
+<div class="member" id="DevSpots.ClearOfOthers"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double ClearOfOthers</code><a class="anchor" href="#DevSpots.ClearOfOthers" aria-label="Link to this member">#</a></div><div class="member-body"><p>Units around a destination, or the panel, that must be clear of other players.</p></div></div>
+<div class="member" id="DevSpots.NotABot"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NotABot</code><a class="anchor" href="#DevSpots.NotABot" aria-label="Link to this member">#</a></div><div class="member-body"><p>The reply for a bot name that is not a live bot.</p></div></div>
+</section>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-26.</footer>
+</main>
+</div>
+<script src="../../site.h72a159c4b9.js"></script>
+</body>
+</html>
