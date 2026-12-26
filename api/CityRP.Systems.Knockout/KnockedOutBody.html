@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hf6b7fe0341.js">
+<body data-root="../../" data-search="search.ha1fcc5781b.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (2)</a></li>
-<li><a href="#section-method">Methods (2)</a></li>
+<li><a href="#section-method">Methods (3)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -266,6 +266,7 @@
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="KnockedOutBody.Of"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static KnockedOutBody Of(Player pawn)</code><a class="anchor" href="#KnockedOutBody.Of" aria-label="Link to this member">#</a></div><div class="member-body"><p>The body standing in for a downed player, or null when there is none here (not built yet, not sent to this client, or gone).</p><h4>Parameters</h4><ul class="args"><li><code>pawn</code><span>The player.</span></li></ul><h4>Returns</h4><p>The body, or null.</p></div></div>
 <div class="member" id="KnockedOutBody.PlayerOf"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static Player PlayerOf(GameObject hit)</code><a class="anchor" href="#KnockedOutBody.PlayerOf" aria-label="Link to this member">#</a></div><div class="member-body"><p>The player a traced or claimed hit object belongs to: the pawn it is part of, else the owner of the downed body it is part of (a hit box on the body's root, or one of its physics parts). Null for anything else.</p><h4>Parameters</h4><ul class="args"><li><code>hit</code><span>The object the hit names.</span></li></ul><h4>Returns</h4><p>The player, or null.</p></div></div>
+<div class="member" id="KnockedOutBody.AllowClaimedHit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public void AllowClaimedHit(Guid weapon, double now)</code><a class="anchor" href="#KnockedOutBody.AllowClaimedHit" aria-label="Link to this member">#</a></div><div class="member-body"><p>Host only: the shot-claim policy allowed a pellet from <code class="parameter">weapon</code> on this body, which the engine deals in this same call; the body passes on one hit from that weapon, now (ticket ko-body-hardening, security review row 11).</p><h4>Parameters</h4><ul class="args"><li><code>weapon</code><span>The weapon's object id: the engine's <code>DamageInfo.Weapon</code> for the claim's hits.</span></li><li><code>now</code><span>Host seconds.</span></li></ul></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="KnockedOutBody.Tag"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Tag</code><a class="anchor" href="#KnockedOutBody.Tag" aria-label="Link to this member">#</a></div><div class="member-body"><p>The tag every downed body carries, beside the engine's <code>ragdoll</code>.</p></div></div>
