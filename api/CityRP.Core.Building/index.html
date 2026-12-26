@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.ha1fcc5781b.js">
+<body data-root="../../" data-search="search.hf08f9bea60.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -258,7 +258,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">239 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Building</h1><p class="page-meta">243 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IPlayerPresence.html"><span class="type-name">IPlayerPresence</span><p>Who is online, as prop protection needs it.</p></a>
 </div>
@@ -281,6 +281,7 @@
 <a class="type-item" href="ContraptionSpawnerRules.html"><span class="type-name">ContraptionSpawnerRules</span><p>The contraption spawner&#x27;s rules ((redacted) rule 13 and DP-6; CityRP2 gmod_contr_spawner): a small dupe kept in a placed spawner and pasted again each time its owner works it, no faster…</p></a>
 <a class="type-item" href="ContraptionSpawnerTimer.html"><span class="type-name">ContraptionSpawnerTimer</span><p>One spawner&#x27;s spawn pacing (CityRP2): a spawn, then none until the delay has passed.</p></a>
 <a class="type-item" href="ContraptionSpawnHistory.html"><span class="type-name">ContraptionSpawnHistory</span><p>The spawns one contraption spawner has made, oldest first (CityRP2).</p></a>
+<a class="type-item" href="DevKeypad.html"><span class="type-name">DevKeypad</span><p>The rules of !devkeypad (port-only, ticket runner-capabilities-1): a developer places a fading door and a keypad linked to it where they aim, so unattended engine checks of the keypad cracker and…</p></a>
 <a class="type-item" href="DisconnectCleanup.html"><span class="type-name">DisconnectCleanup</span><p>Deadlines for removing a disconnected player&#x27;s objects (CityRP2).</p></a>
 <a class="type-item" href="DupeAreaBudget.html"><span class="type-name">DupeAreaBudget</span><p>The cost bound on large radius copies (security review 2026-12-11): a copy over AreaLargeRadius waits a per-player cooldown, and the whole server runs at most AreaServerLargeScans of them a window.</p></a>
 <a class="type-item" href="DupeAreaCopy.html"><span class="type-name">DupeAreaCopy</span><p>Radius copy (CityRP2): every object within the radius of the aimed point that the copier may copy under DupeCopyRules: their own, a friend&#x27;s,…</p></a>
@@ -403,6 +404,8 @@
 <a class="type-item" href="BuildZone.html"><span class="type-name">BuildZone</span><p>One build zone, a box.</p></a>
 <a class="type-item" href="BuildZoneResult.html"><span class="type-name">BuildZoneResult</span><p>A point&#x27;s decision.</p></a>
 <a class="type-item" href="ColMatLook.html"><span class="type-name">ColMatLook</span><p>A colour and material to put on a prop in one go (Color Material tool).</p></a>
+<a class="type-item" href="DevKeypadCommand.html"><span class="type-name">DevKeypadCommand</span><p>One parsed !devkeypad line.</p></a>
+<a class="type-item" href="DevKeypadParse.html"><span class="type-name">DevKeypadParse</span><p>A !devkeypad parse: the command, or the reply that refuses the line.</p></a>
 <a class="type-item" href="DupeAreaCandidate.html"><span class="type-name">DupeAreaCandidate</span><p>One object a radius copy found.</p></a>
 <a class="type-item" href="DupeAreaSelection.html"><span class="type-name">DupeAreaSelection</span><p>A radius copy&#x27;s decision.</p></a>
 <a class="type-item" href="DupeCopier.html"><span class="type-name">DupeCopier</span><p>Who is copying, as prop protection sees them.</p></a>
@@ -466,6 +469,7 @@
 <a class="type-item" href="BuildZoneOutcome.html"><span class="type-name">BuildZoneOutcome</span><p>Why a point was decided as it was.</p></a>
 <a class="type-item" href="ContraptionSpawnerOutcome.html"><span class="type-name">ContraptionSpawnerOutcome</span><p>Why a contraption spawner may or may not be made from a dupe.</p></a>
 <a class="type-item" href="ContraptionSpawnerRoute.html"><span class="type-name">ContraptionSpawnerRoute</span><p>What a press on an object does to a contraption spawner.</p></a>
+<a class="type-item" href="DevKeypadAction.html"><span class="type-name">DevKeypadAction</span><p>What a !devkeypad line asks for.</p></a>
 <a class="type-item" href="DoorDrive.html"><span class="type-name">DoorDrive</span><p>How to drive one door.</p></a>
 <a class="type-item" href="DupeAreaOutcome.html"><span class="type-name">DupeAreaOutcome</span><p>Why a radius copy went as it did.</p></a>
 <a class="type-item" href="DupeComponentKind.html"><span class="type-name">DupeComponentKind</span><p>How the intake treats one component type in a dupe.</p></a>

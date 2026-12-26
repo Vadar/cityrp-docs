@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.ha1fcc5781b.js">
+<body data-root="../../" data-search="search.hf08f9bea60.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (1)</a></li>
-<li><a href="#section-method">Methods (5)</a></li>
+<li><a href="#section-method">Methods (6)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -266,6 +266,7 @@
 <div class="member" id="IDeveloperPorts.Inspect"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">string Inspect(string account, string target)</code><a class="anchor" href="#IDeveloperPorts.Inspect" aria-label="Link to this member">#</a></div><div class="member-body"><p>Inspects <code>player &lt;id&gt;</code> (<code>self</code> is the caller) or <code>entity &lt;guid&gt;</code>, through <a href="DeveloperInspect.html"><code>DeveloperInspect</code></a>. Never returns inventory contents (hard rule 5), tokens or private notes.</p><h4>Parameters</h4><ul class="args"><li><code>account</code><span>The caller's account id, from the host.</span></li><li><code>target</code><span>The inspect argument.</span></li></ul></div></div>
 <div class="member" id="IDeveloperPorts.TrySet"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">bool TrySet(string field, double value, out string oldValue, out string newValue)</code><a class="anchor" href="#IDeveloperPorts.TrySet" aria-label="Link to this member">#</a></div><div class="member-body"><p>Sets an allow-listed field; false when the host refuses it or the value did not take. <code class="parameter">oldValue</code> is what it held, <code class="parameter">newValue</code> what it holds afterwards (read back).</p></div></div>
 <div class="member" id="IDeveloperPorts.RunStaff"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">string RunStaff(string account, string command)</code><a class="anchor" href="#IDeveloperPorts.RunStaff" aria-label="Link to this member">#</a></div><div class="member-body"><p>Runs one staff command through the same pipeline chat uses, under the caller's own permissions (no elevation).</p></div></div>
+<div class="member" id="IDeveloperPorts.RedactsArguments"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">bool RedactsArguments(string command)</code><a class="anchor" href="#IDeveloperPorts.RedactsArguments" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a staff command (as typed after <code>run</code>, e.g. <code>!devkeypad 1234</code>) withholds its arguments from logs (the command's <code>RedactArguments</code>); the staff log then names the command only.</p><h4>Parameters</h4><ul class="args"><li><code>command</code><span>The command line.</span></li></ul></div></div>
 <div class="member" id="IDeveloperPorts.WriteLog"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">void WriteLog(string line)</code><a class="anchor" href="#IDeveloperPorts.WriteLog" aria-label="Link to this member">#</a></div><div class="member-body"><p>Writes one staff-log line (<code>StaffLogKinds.Developer</code>).</p></div></div>
 </section>
 <footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-26.</footer>
