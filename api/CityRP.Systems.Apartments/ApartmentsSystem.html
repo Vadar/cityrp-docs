@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hb10013f598.js">
+<body data-root="../../" data-search="search.h8b28823950.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -255,7 +255,7 @@
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Apartments</a></div>
 <div class="page-header"><h1>ApartmentsSystem</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
-<div class="sig"><pre><code>public sealed partial class ApartmentsSystem : GameObjectSystem&lt;ApartmentsSystem&gt;</code></pre></div>
+<div class="sig"><pre><code>public sealed partial class ApartmentsSystem : GameObjectSystem&lt;ApartmentsSystem&gt;, Global.ISpawnEvents, IToolActionEvents</code></pre></div>
 <p>Apartments system shell. The host loads the catalogue, keeps core's occupancy book and builds or destroys each instance as a host-local clone of the shell (<code>ApartmentsSystem.Server.cs</code>, <code>ApartmentsSystem.Instances.Server.cs</code>). Nothing about an instance is a synced property: clients get no state from this class.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Apartments/ApartmentsSystem.cs</code></p>
 <section class="members"><h2 id="section-constructor">Constructors</h2>
