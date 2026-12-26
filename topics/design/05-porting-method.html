@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h5b220554a1.js">
+<body data-root="../../" data-search="search.hba93df7a43.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -81,7 +81,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">84</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">85</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -158,6 +158,7 @@
 <li><a href="../../api/CityRP.Core.Staff/index.html">CityRP.Core.Staff</a></li>
 <li><a href="../../api/CityRP.Core.Staff.Cases/index.html">CityRP.Core.Staff.Cases</a></li>
 <li><a href="../../api/CityRP.Core.Staff.Developer/index.html">CityRP.Core.Staff.Developer</a></li>
+<li><a href="../../api/CityRP.Core.Staff.Reports/index.html">CityRP.Core.Staff.Reports</a></li>
 <li><a href="../../api/CityRP.Core.Stats/index.html">CityRP.Core.Stats</a></li>
 <li><a href="../../api/CityRP.Core.Support/index.html">CityRP.Core.Support</a></li>
 <li><a href="../../api/CityRP.Core.Survival/index.html">CityRP.Core.Survival</a></li>
@@ -167,7 +168,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">84</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Game modules</h2><span class="count">85</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -231,6 +232,7 @@
 <li><a href="../../api/CityRP.Systems.Quests/index.html">CityRP.Systems.Quests</a></li>
 <li><a href="../../api/CityRP.Systems.Radio/index.html">CityRP.Systems.Radio</a></li>
 <li><a href="../../api/CityRP.Systems.Replays/index.html">CityRP.Systems.Replays</a></li>
+<li><a href="../../api/CityRP.Systems.Reports/index.html">CityRP.Systems.Reports</a></li>
 <li><a href="../../api/CityRP.Systems.Restraint/index.html">CityRP.Systems.Restraint</a></li>
 <li><a href="../../api/CityRP.Systems.SecurityDoors/index.html">CityRP.Systems.SecurityDoors</a></li>
 <li><a href="../../api/CityRP.Systems.Shops/index.html">CityRP.Systems.Shops</a></li>
@@ -253,7 +255,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-25 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-26 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › <a href="index.html">Design</a></div><div class="page-header"><h1>Porting method</h1><p class="page-meta"><span class="badge">Design</span> Last updated <time datetime="2026-12-16">16 December 2026</time></p></div><article class="prose"><p>How one CityRP2 system becomes one S&amp;Box system. Follow the procedure; use the mapping tables when
@@ -308,7 +310,7 @@ of truth; later CityRP2 changes are pulled by re-running and diffing.</p>
 <h2 id="keeping-the-two-games-aligned">Keeping the two games aligned</h2>
 <p>CityRP2 stays live and keeps changing. Until a cut-over decision:</p>
 <ul><li>Record the CityRP2 commit each brief was written against.</li><li>Before a system's port closes, diff CityRP2 from that commit for the system's files and fold in behaviour changes.</li><li>A monthly pass re-runs the extractors and reports data drift.</li><li>Player data is not migrated by default (separate economy). Any carry-over of entitlements such as membership or playtime is a product decision listed in <span class="unlinked">an internal document</span>.</li></ul></article>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-25.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-26.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>
