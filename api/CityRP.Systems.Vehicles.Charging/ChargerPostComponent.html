@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ChargerPostComponent · CityRP Documentation</title>
-<meta name="description" content="Plays the hum while the host says the unit is Humming (CityRP2): the 4 s clip (tools/audio/charger_hum.py) is played again just before it ends,…">
+<meta name="description" content="Plays the hum while the host says the unit is Humming (CityRP2).">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' aria-hidden='true'%3E%3Crect width='32' height='32' rx='8' fill='%231683d8'/%3E%3Cpath d='M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z' fill='%23fff'/%3E%3Cpath d='M14.5 11h3v2h-3zM14.5 15h3v2h-3z' fill='%231683d8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h230a1303fa.js">
+<body data-root="../../" data-search="search.h6819c900ca.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -256,7 +256,7 @@
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Vehicles.Charging</a></div>
 <div class="page-header"><h1>ChargerPostComponent</h1><p class="page-meta"><span class="badge">class</span> <span class="badge badge-shared">Shared</span></p></div>
 <div class="sig"><pre><code>public sealed partial class ChargerPostComponent</code></pre></div>
-<p>Plays the hum while the host says the unit is <a href="#ChargerPostComponent.Humming"><code>Humming</code></a> (CityRP2): the 4 s clip (<code>tools/audio/charger_hum.py</code>) is played again just before it ends, each copy faded in and out over the overlap so the loop has no seam.</p>
+<p>Plays the hum while the host says the unit is <a href="#ChargerPostComponent.Humming"><code>Humming</code></a> (CityRP2). The event plays Facepunch's recorded fluorescent hum loop (engine <code>sounds/ambience/fluorescent-humming-loop</code>), which loops by itself as the laboratory's does [U: not heard in game]; one voice is held and started again only if it ends.</p>
 <p class="declared">Declared in <code>game/Code/CityRP/Systems/Vehicles/Charging/ChargerPostComponent.Client.cs</code>, <code>game/Code/CityRP/Systems/Vehicles/Charging/ChargerPostComponent.cs</code></p>
 <section class="members"><h2 id="section-property">Properties</h2>
 <div class="member" id="ChargerPostComponent.Status"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public int Status</code><a class="anchor" href="#ChargerPostComponent.Status" aria-label="Link to this member">#</a></div><div class="member-body"><p>Free, busy or out of order (core <a href="../CityRP.Core.Vehicles/ChargerPostStatus.html"><code>ChargerPostStatus</code></a>). Set by the host only.</p></div></div>
