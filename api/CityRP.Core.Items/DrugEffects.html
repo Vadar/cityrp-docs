@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hc06ad8d47e.js">
+<body data-root="../../" data-search="search.h10c105ac2d.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (1)</a></li>
+<li><a href="#section-method">Methods (2)</a></li>
 <li><a href="#section-field">Fields (1)</a></li>
 <li><a href="#section-const">Constants (5)</a></li>
 </ul></details>
@@ -261,6 +261,7 @@
 <p class="declared">Declared in <code>game/Code/Core/Items/DrugEffects.cs</code></p>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="DrugEffects.Multiplier"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static double Multiplier(double flat, double baseValue)</code><a class="anchor" href="#DrugEffects.Multiplier" aria-label="Link to this member">#</a></div><div class="member-body"><p>The layer multiplier for a flat CityRP2 value: the port's <code>runspeed</code> and <code>jumppower</code> attributes are multipliers.</p><h4>Parameters</h4><ul class="args"><li><code>flat</code><span>The flat value (400 or 200).</span></li><li><code>baseValue</code><span>The base it is read against.</span></li></ul><h4>Returns</h4><p>The multiplier (1.25 for both cocaine values).</p></div></div>
+<div class="member" id="DrugEffects.UseIsSilent"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool UseIsSilent(string item)</code><a class="anchor" href="#DrugEffects.UseIsSilent" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether using the item keeps it and answers nothing: CityRP2's rags have an <code>onUse</code> that returns false, so <code>CityRP2</code> keeps the item and sends no message (engine sweep 2026-12-26i E-DRUG-05: the port answered "You cannot use your Piece of Rag.").</p><h4>Parameters</h4><ul class="args"><li><code>item</code><span>The item id, or null.</span></li></ul><h4>Returns</h4><p>True for a crafting-only item.</p></div></div>
 </section>
 <section class="members"><h2 id="section-field">Fields</h2>
 <div class="member" id="DrugEffects.CraftingOnlyItems"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlyList&lt;string&gt; CraftingOnlyItems</code><a class="anchor" href="#DrugEffects.CraftingOnlyItems" aria-label="Link to this member">#</a></div><div class="member-body"><p>Items that are crafting ingredients and do nothing when used.</p></div></div>
