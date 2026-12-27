@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h83e648687c.js">
+<body data-root="../../" data-search="search.h430f5d2305.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -22,7 +22,7 @@
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (1)</a></li>
 <li><a href="#section-method">Methods (8)</a></li>
-<li><a href="#section-const">Constants (8)</a></li>
+<li><a href="#section-const">Constants (9)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -278,6 +278,7 @@
 <div class="member" id="HostDataFiles.MaxPathLength"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int MaxPathLength</code><a class="anchor" href="#HostDataFiles.MaxPathLength" aria-label="Link to this member">#</a></div><div class="member-body"><p>The longest path a client may ask for.</p></div></div>
 <div class="member" id="HostDataFiles.MapIdEntry"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string MapIdEntry</code><a class="anchor" href="#HostDataFiles.MapIdEntry" aria-label="Link to this member">#</a></div><div class="member-body"><p>The host's world map id (a <code>data/world/</code> folder name), which a joined client cannot resolve without the world files.</p></div></div>
 <div class="member" id="HostDataFiles.ItemCategoriesEntry"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ItemCategoriesEntry</code><a class="anchor" href="#HostDataFiles.ItemCategoriesEntry" aria-label="Link to this member">#</a></div><div class="member-body"><p>The item id to category table, built by the host from <code>data/items/*.json</code> (about 4 MB of JSON reduced to one line per item).</p></div></div>
+<div class="member" id="HostDataFiles.ItemModelsEntry"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string ItemModelsEntry</code><a class="anchor" href="#HostDataFiles.ItemModelsEntry" aria-label="Link to this member">#</a></div><div class="member-body"><p>The item id to picture reference table (one <code>id TAB reference</code> line per visible item), built by the host with the same source the inventory and market tiles use, so a panel that lists an item the player does not hold (the car boot) draws its real picture.</p></div></div>
 <div class="member" id="HostDataFiles.SpawnCloudEntry"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string SpawnCloudEntry</code><a class="anchor" href="#HostDataFiles.SpawnCloudEntry" aria-label="Link to this member">#</a></div><div class="member-body"><p>The host's listed cloud packages (core <a href="../CityRP.Core.Building/SpawnAllowlist.html#SpawnAllowlist.CloudText"><code>CloudText</code></a>), so the Q menu offers only what the host spawns.</p></div></div>
 <div class="member" id="HostDataFiles.CourierConfigFile"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string CourierConfigFile</code><a class="anchor" href="#HostDataFiles.CourierConfigFile" aria-label="Link to this member">#</a></div><div class="member-body"><p>The courier job's tunables, served as <a href="../CityRP.Core.Courier/CourierClientView.html"><code>CourierClientView</code></a>.</p></div></div>
 <div class="member" id="HostDataFiles.TransportConfigFile"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string TransportConfigFile</code><a class="anchor" href="#HostDataFiles.TransportConfigFile" aria-label="Link to this member">#</a></div><div class="member-body"><p>The taxi and bus tunables, served as <a href="../CityRP.Core.Transport/TransportClientView.html"><code>TransportClientView</code></a>.</p></div></div>
