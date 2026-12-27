@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h80d6f8fb6c.js">
+<body data-root="../../" data-search="search.h160ec07b15.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -257,7 +257,7 @@
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Staff</h1><p class="page-meta">109 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Staff</h1><p class="page-meta">114 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IAccessRows.html"><span class="type-name">IAccessRows</span><p>What the staff access commands (!giveaccess, !takeaccess, !blacklist, !unblacklist) run against: the backend&#x27;s per-player rows and this server&#x27;s live players.</p></a>
 <a class="type-item" href="IAccessTakeEffects.html"><span class="type-name">IAccessTakeEffects</span><p>The host&#x27;s side of a staff take on a player on this server (CityRP2): what job they hold, and each AccessTakeEffect applied at once.</p></a>
@@ -318,6 +318,9 @@
 <a class="type-item" href="StaffLookViews.html"><span class="type-name">StaffLookViews</span><p>The host&#x27;s own record of who is phased (!phase) and who is in stealth (!stealth), and the per-viewer views built from it.</p></a>
 <a class="type-item" href="StaffModelKeys.html"><span class="type-name">StaffModelKeys</span><p>The job/outfit keys of !setmodel over the job outfit table.</p></a>
 <a class="type-item" href="StaffMoneyMove.html"><span class="type-name">StaffMoneyMove</span><p>A money grant or take through the ledger.</p></a>
+<a class="type-item" href="StaffMovePlan.html"><span class="type-name">StaffMovePlan</span><p>The order of a staff move (ticket fix-noclip-apply).</p></a>
+<a class="type-item" href="StaffNoclipOwner.html"><span class="type-name">StaffNoclipOwner</span><p>The owner&#x27;s side of staff noclip (ticket fix-noclip-apply).</p></a>
+<a class="type-item" href="StaffNoclipWish.html"><span class="type-name">StaffNoclipWish</span><p>The host&#x27;s last word on this client&#x27;s staff noclip, kept apart from any pawn so it outlives a pawn that is not there yet or is replaced.</p></a>
 <a class="type-item" href="StaffOptions.html"><span class="type-name">StaffOptions</span><p>Server settings for the staff tools.</p></a>
 <a class="type-item" href="StaffOverlayRules.html"><span class="type-name">StaffOverlayRules</span><p>Shared rules of the staff overlay: how markers are drawn and the wire the host sends them on.</p></a>
 <a class="type-item" href="StaffPermissions.html"><span class="type-name">StaffPermissions</span><p>The permissions the staff tools declare, from Assets/data/access/permissions.json.</p></a>
@@ -367,12 +370,14 @@
 <a class="type-item" href="EspMarkKind.html"><span class="type-name">EspMarkKind</span><p>What one overlay marker is.</p></a>
 <a class="type-item" href="HubTone.html"><span class="type-name">HubTone</span><p>The colour role of an admin hub line (CityRP2).</p></a>
 <a class="type-item" href="ModelRestrictionKind.html"><span class="type-name">ModelRestrictionKind</span><p>CityRP2&#x27;s player-model restriction kinds (CityRP2); the values are CityRP2&#x27;s.</p></a>
+<a class="type-item" href="NoclipStep.html"><span class="type-name">NoclipStep</span><p>What the owner&#x27;s pawn does about noclip this control tick.</p></a>
 <a class="type-item" href="ResponseIdentityKind.html"><span class="type-name">ResponseIdentityKind</span><p>Which response command a name setting covers.</p></a>
 <a class="type-item" href="StaffActionKind.html"><span class="type-name">StaffActionKind</span><p>An engine effect or world query a full-set staff command asks the adapter for.</p></a>
 <a class="type-item" href="StaffCommandFate.html"><span class="type-name">StaffCommandFate</span><p>What became of a CityRP2 command in the port.</p></a>
 <a class="type-item" href="StaffCommandGroup.html"><span class="type-name">StaffCommandGroup</span><p>The groups of the full staff set ((redacted)).</p></a>
 <a class="type-item" href="StaffEffectKind.html"><span class="type-name">StaffEffectKind</span><p>What a staff command does to a player in the engine.</p></a>
 <a class="type-item" href="StaffGrantOutcome.html"><span class="type-name">StaffGrantOutcome</span><p>How a grant or take ended.</p></a>
+<a class="type-item" href="StaffMoveStep.html"><span class="type-name">StaffMoveStep</span><p>One step of a staff move (goto, bring, teleport, return).</p></a>
 <a class="type-item" href="StaffRecordSearchMode.html"><span class="type-name">StaffRecordSearchMode</span><p>How a records search reads (CityRP2).</p></a>
 <a class="type-item" href="StaffRestartOrigin.html"><span class="type-name">StaffRestartOrigin</span><p>Which command started the restart countdown that is running.</p></a>
 <a class="type-item" href="StaffVisibility.html"><span class="type-name">StaffVisibility</span><p>Who sees a staff echo (CityRP2).</p></a>
