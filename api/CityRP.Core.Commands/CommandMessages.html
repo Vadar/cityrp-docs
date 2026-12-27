@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h430f5d2305.js">
+<body data-root="../../" data-search="search.hd966c6b6e8.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-property">Properties (1)</a></li>
-<li><a href="#section-method">Methods (3)</a></li>
+<li><a href="#section-method">Methods (4)</a></li>
 <li><a href="#section-const">Constants (10)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -263,6 +263,7 @@
 <div class="member" id="CommandMessages.TooLong"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string TooLong</code><a class="anchor" href="#CommandMessages.TooLong" aria-label="Link to this member">#</a></div><div class="member-body"><p>The line is too long.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
+<div class="member" id="CommandMessages.NoAccessFor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string NoAccessFor(string name)</code><a class="anchor" href="#CommandMessages.NoAccessFor" aria-label="Link to this member">#</a></div><div class="member-body"><p>The refusal with the caller's name (CityRP2); the plain text when there is no name.</p><h4>Parameters</h4><ul class="args"><li><code>name</code><span>The caller's character name, or null.</span></li></ul></div></div>
 <div class="member" id="CommandMessages.Ambiguous"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string Ambiguous(TargetLookup lookup)</code><a class="anchor" href="#CommandMessages.Ambiguous" aria-label="Link to this member">#</a></div><div class="member-body"><p>The reply for an ambiguous lookup: the matching players when known (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>lookup</code><span>The lookup.</span></li></ul></div></div>
 <div class="member" id="CommandMessages.UsePrefix"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string UsePrefix(char prefix, string name)</code><a class="anchor" href="#CommandMessages.UsePrefix" aria-label="Link to this member">#</a></div><div class="member-body"><p>The command exists only for the other prefix.</p><h4>Parameters</h4><ul class="args"><li><code>prefix</code><span>The prefix to use.</span></li><li><code>name</code><span>The command name.</span></li></ul></div></div>
 <div class="member" id="CommandMessages.TooFewArguments"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string TooFewArguments(int count, string helpLine)</code><a class="anchor" href="#CommandMessages.TooFewArguments" aria-label="Link to this member">#</a></div><div class="member-body"><p>Too few arguments, with the help line (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>count</code><span>The fewest arguments the command takes.</span></li><li><code>helpLine</code><span>The command's help line.</span></li></ul></div></div>
