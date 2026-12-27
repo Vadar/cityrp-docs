@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.h025782f8f4.js">
+<body data-root="../../" data-search="search.h83e648687c.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -22,7 +22,7 @@
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
 <li><a href="#section-property">Properties (2)</a></li>
-<li><a href="#section-method">Methods (4)</a></li>
+<li><a href="#section-method">Methods (5)</a></li>
 <li><a href="#section-const">Constants (6)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -271,6 +271,7 @@
 <div class="member" id="TreeLife.RollHealth"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int RollHealth(Func&lt;int, int&gt; next)</code><a class="anchor" href="#TreeLife.RollHealth" aria-label="Link to this member">#</a></div><div class="member-body"><p>Rolls a health value (<code>math.random(min/step, max/step) * step</code>).</p><h4>Parameters</h4><ul class="args"><li><code>next</code><span>A uniform integer in [0, max).</span></li></ul><h4>Returns</h4><p>The health.</p></div></div>
 <div class="member" id="TreeLife.RollRegrowSeconds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int RollRegrowSeconds(Func&lt;int, int&gt; next)</code><a class="anchor" href="#TreeLife.RollRegrowSeconds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Rolls a regrow delay in whole seconds, 15 to 25 minutes inclusive.</p><h4>Parameters</h4><ul class="args"><li><code>next</code><span>A uniform integer in [0, max).</span></li></ul><h4>Returns</h4><p>The seconds.</p></div></div>
 <div class="member" id="TreeLife.Hit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Hit(double now, int regrowSeconds = RegrowMinSeconds)</code><a class="anchor" href="#TreeLife.Hit" aria-label="Link to this member">#</a></div><div class="member-body"><p>Applies one landed chop. Does nothing to a stump.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>The game clock.</span></li><li><code>regrowSeconds</code><span>The regrow delay to use if this chop fells the tree.</span></li></ul><h4>Returns</h4><p>True when this chop felled the tree.</p></div></div>
+<div class="member" id="TreeLife.RegrowNow"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool RegrowNow(double now)</code><a class="anchor" href="#TreeLife.RegrowNow" aria-label="Link to this member">#</a></div><div class="member-body"><p>Development time-skip (<code>!devskip regrow</code>, ticket engine-check-quality-2026-12-27): a stump's regrow time comes now, so the next press regrows it through <a href="#TreeLife.TryRegrow"><code>TryRegrow</code></a> as the real wait would. A standing tree is untouched.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>The game clock.</span></li></ul><h4>Returns</h4><p>True when the tree was a stump.</p></div></div>
 <div class="member" id="TreeLife.TryRegrow"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool TryRegrow(double now, bool blocked, int newHealth)</code><a class="anchor" href="#TreeLife.TryRegrow" aria-label="Link to this member">#</a></div><div class="member-body"><p>Regrows a stump when its time has come and nothing stands where it grows.</p><h4>Parameters</h4><ul class="args"><li><code>now</code><span>The game clock.</span></li><li><code>blocked</code><span>Whether a player or vehicle is in the way.</span></li><li><code>newHealth</code><span>The health to regrow with.</span></li></ul><h4>Returns</h4><p>True when it regrew.</p></div></div>
 </section>
 <section class="members"><h2 id="section-const">Constants</h2>
