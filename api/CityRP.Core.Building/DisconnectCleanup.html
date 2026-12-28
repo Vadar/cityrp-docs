@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hb81c853657.js">
+<body data-root="../../" data-search="search.hc14038432c.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,6 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
+<li><a href="#section-property">Properties (1)</a></li>
 <li><a href="#section-method">Methods (6)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -261,6 +262,9 @@
 <p class="declared">Declared in <code>game/Code/Core/Building/PropProtection.cs</code></p>
 <section class="members"><h2 id="section-constructor">Constructors</h2>
 <div class="member" id="DisconnectCleanup.DisconnectCleanup"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public DisconnectCleanup(PropProtectionSettings settings, IClock clock)</code><a class="anchor" href="#DisconnectCleanup.DisconnectCleanup" aria-label="Link to this member">#</a></div><div class="member-body"><p>Creates the deadlines.</p><h4>Parameters</h4><ul class="args"><li><code>settings</code><span>The tunables.</span></li><li><code>clock</code><span>The clock.</span></li></ul></div></div>
+</section>
+<section class="members"><h2 id="section-property">Properties</h2>
+<div class="member" id="DisconnectCleanup.Enabled"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool Enabled</code><a class="anchor" href="#DisconnectCleanup.Enabled" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the admin's disconnect cleanup setting (<code>spp_apply</code> <code>dpd</code>) is on; off, a leaver gets no deadline.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
 <div class="member" id="DisconnectCleanup.OnDisconnect"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long? OnDisconnect(string steamId, AccessSnapshot access)</code><a class="anchor" href="#DisconnectCleanup.OnDisconnect" aria-label="Link to this member">#</a></div><div class="member-body"><p>Starts a player's deadline when cleanup is on. Returns the deadline, or null when off.</p><h4>Parameters</h4><ul class="args"><li><code>steamId</code><span>The SteamID64.</span></li><li><code>access</code><span>The player's access; <code>build.props.admin</code> gets the longer grace.</span></li></ul></div></div>
