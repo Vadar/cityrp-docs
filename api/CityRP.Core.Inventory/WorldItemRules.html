@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hd966c6b6e8.js">
+<body data-root="../../" data-search="search.ha2e9e91b6a.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,6 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-method">Methods (17)</a></li>
+<li><a href="#section-field">Fields (1)</a></li>
 <li><a href="#section-const">Constants (12)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
@@ -162,7 +163,7 @@
 <li><a href="../../api/CityRP.Core.Weapons/index.html">CityRP.Core.Weapons</a></li>
 <li><a href="../../api/CityRP.Core.World/index.html">CityRP.Core.World</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">86</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Game modules</h2><span class="count">87</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP/index.html">CityRP</a></li>
 <li><a href="../../api/CityRP.Adapters/index.html">CityRP.Adapters</a></li>
 <li><a href="../../api/CityRP.Systems.Access/index.html">CityRP.Systems.Access</a></li>
@@ -246,11 +247,12 @@
 <li><a href="../../api/CityRP.Systems.Weapons/index.html">CityRP.Systems.Weapons</a></li>
 <li><a href="../../api/CityRP.Systems.World/index.html">CityRP.Systems.World</a></li>
 <li><a href="../../api/CityRP.Systems.World.Screens/index.html">CityRP.Systems.World.Screens</a></li>
+<li><a href="../../api/CityRP.UI/index.html">CityRP.UI</a></li>
 <li><a href="../../api/CityRP.UI.Hud/index.html">CityRP.UI.Hud</a></li>
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-27 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2026-12-28 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Inventory</a></div>
@@ -277,6 +279,9 @@
 <div class="member" id="WorldItemRules.CountLine"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string CountLine(long amount)</code><a class="anchor" href="#WorldItemRules.CountLine" aria-label="Link to this member">#</a></div><div class="member-body"><p>The count line, <code>&quot;Count: 12&quot;</code>, or null for one (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>amount</code><span>How many.</span></li></ul><h4>Returns</h4><p>The line, or null.</p></div></div>
 <div class="member" id="WorldItemRules.SizeLine"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string SizeLine(int sizeTenths, long amount)</code><a class="anchor" href="#WorldItemRules.SizeLine" aria-label="Link to this member">#</a></div><div class="member-body"><p>The size line (CityRP2): size per unit times the amount, rounded to one place. A container or free item shows 0, as CityRP2 never set its size; a fractional size shows its true value where CityRP2's integer networked variable truncated it.</p><h4>Parameters</h4><ul class="args"><li><code>sizeTenths</code><span>The size per unit in tenths.</span></li><li><code>amount</code><span>How many.</span></li></ul><h4>Returns</h4><p>The line.</p></div></div>
 </section>
+<section class="members"><h2 id="section-field">Fields</h2>
+<div class="member" id="WorldItemRules.SeeThroughTags"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static readonly IReadOnlyList&lt;string&gt; SeeThroughTags</code><a class="anchor" href="#WorldItemRules.SeeThroughTags" aria-label="Link to this member">#</a></div><div class="member-body"><p>The collider tags a drop's aim, its settle and a pickup's sight line pass through: triggers and player clips, which CityRP2's eye trace (<code>util.GetPlayerTrace</code>, <code>MASK_SOLID</code>) never meets. Players stay solid to the aim, as in GMod (fix-round-2026-12-28).</p></div></div>
+</section>
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="WorldItemRules.PickupReach"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float PickupReach</code><a class="anchor" href="#WorldItemRules.PickupReach" aria-label="Link to this member">#</a></div><div class="member-body"><p>Pickup reach from the player's feet (CityRP2).</p></div></div>
 <div class="member" id="WorldItemRules.DropReach"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double DropReach</code><a class="anchor" href="#WorldItemRules.DropReach" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far the aim point may be from the feet for a drop (CityRP2).</p></div></div>
@@ -291,7 +296,7 @@
 <div class="member" id="WorldItemRules.CannotDropMessage"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string CannotDropMessage</code><a class="anchor" href="#WorldItemRules.CannotDropMessage" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2's general drop refusal (CityRP2), used when the world holds <a href="#WorldItemRules.MaxStacks"><code>MaxStacks</code></a>.</p></div></div>
 <div class="member" id="WorldItemRules.HintLine"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string HintLine</code><a class="anchor" href="#WorldItemRules.HintLine" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2's look-at hint (CityRP2) with the use key named.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-27.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-28.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>
