@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hc14038432c.js">
+<body data-root="../../" data-search="search.hd4d53555e7.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,8 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (15)</a></li>
-<li><a href="#section-const">Constants (6)</a></li>
+<li><a href="#section-method">Methods (17)</a></li>
+<li><a href="#section-const">Constants (7)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">86</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">87</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -84,6 +84,7 @@
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
 <li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.BugReports/index.html">CityRP.Core.BugReports</a></li>
 <li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
 <li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
 <li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
@@ -251,7 +252,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-28 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2027-01-01 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Clothing</a></div>
@@ -269,6 +270,8 @@
 <div class="member" id="ItemOnlyClothing.HeldIndex"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static Dictionary&lt;string, int&gt; HeldIndex(ItemOnlyCatalog catalog, IEnumerable&lt;KeyValuePair&lt;string, long&gt;&gt; stacks)</code><a class="anchor" href="#ItemOnlyClothing.HeldIndex" aria-label="Link to this member">#</a></div><div class="member-body"><p>Indexes one inventory read into held counts for the mapped items only, summing every meta key and clamping at <code>MaxValue</code>.</p><h4>Parameters</h4><ul class="args"><li><code>catalog</code><span>The map.</span></li><li><code>stacks</code><span>Item id and quantity per stack.</span></li></ul><h4>Returns</h4><p>Held count per mapped item that is held.</p></div></div>
 <div class="member" id="ItemOnlyClothing.Use"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static ClothingUse Use(ItemOnlyCatalog catalog, string item, IEnumerable&lt;string&gt; worn, WearContext ctx)</code><a class="anchor" href="#ItemOnlyClothing.Use" aria-label="Link to this member">#</a></div><div class="member-body"><p>Using a clothing item (CityRP2): its pieces go on, replacing worn pieces they clash with; using it again while all its pieces are worn takes them off. The same held, membership, staff and free-job rules as the wardrobe apply.</p><h4>Parameters</h4><ul class="args"><li><code>catalog</code><span>The map.</span></li><li><code>item</code><span>The item used.</span></li><li><code>worn</code><span>The pieces worn now.</span></li><li><code>ctx</code><span>The host's facts.</span></li></ul><h4>Returns</h4><p>The refusal, or the pieces worn afterwards.</p></div></div>
 <div class="member" id="ItemOnlyClothing.Use-2"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static ClothingUse Use(ItemOnlyCatalog catalog, string item, IEnumerable&lt;CityRP.Core.Characters.AppearanceItem&gt; worn, WearContext ctx)</code><a class="anchor" href="#ItemOnlyClothing.Use-2" aria-label="Link to this member">#</a></div><div class="member-body"><p>Using a clothing item when the look records the item chosen for each piece (engine check on release 9790a70e: recoloured items share pieces). It comes off only when it is the item chosen for all its pieces. Otherwise it goes on: clashing pieces come off, and so does every piece of an item it displaces (one chosen for a piece it puts on or clashes with); it becomes the chosen item for its pieces, so the tint follows. Free companions carry no chosen item. The same held, membership, staff and free-job rules apply as <a href="../CityRP.Core.Maintenance/WaterSplashLook.Use.html"><code>Use</code></a>.</p><h4>Parameters</h4><ul class="args"><li><code>catalog</code><span>The map.</span></li><li><code>item</code><span>The item used.</span></li><li><code>worn</code><span>The pieces worn now, each with its tint and the item chosen for it.</span></li><li><code>ctx</code><span>The host's facts.</span></li></ul><h4>Returns</h4><p>The refusal, or the pieces worn afterwards with <code>Items</code> set.</p></div></div>
+<div class="member" id="ItemOnlyClothing.HiddenUnderOutfit"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool HiddenUnderOutfit(string worn, string put)</code><a class="anchor" href="#ItemOnlyClothing.HiddenUnderOutfit" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether a worn piece of category <code class="parameter">worn</code> comes off when a clothing item puts on a piece of category <code class="parameter">put</code>: an outer layer (coat, jacket, hoodie, gilet, cardigan, knitwear, vest) under a base top (shirt, T-shirt, dress, suit, costume). CityRP2's clothing item swaps the whole player model (CityRP2), so the old look's coat is never worn over it (look review of run 20270101-003217, D-COB-02 and D-COB-03). Only a clothing item's Use reads it; the wardrobe still lets a player layer a coat.</p><h4>Parameters</h4><ul class="args"><li><code>worn</code><span>The worn piece's engine category.</span></li><li><code>put</code><span>The category of a piece the item puts on.</span></li></ul><h4>Returns</h4><p>True when the worn piece comes off.</p></div></div>
+<div class="member" id="ItemOnlyClothing.TakeOff"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static ClothingUse TakeOff(ItemOnlyCatalog catalog, string item, IEnumerable&lt;CityRP.Core.Characters.AppearanceItem&gt; worn, WearContext ctx)</code><a class="anchor" href="#ItemOnlyClothing.TakeOff" aria-label="Link to this member">#</a></div><div class="member-body"><p>Taking a clothing item off (CityRP2): its pieces come off as a second <a href="../CityRP.Core.Maintenance/WaterSplashLook.Use.html"><code>Use</code></a> would take them off. An item that is not the one chosen for all its pieces is refused with <a href="#ItemOnlyClothing.NotWorn"><code>NotWorn</code></a> and nothing changes: a take-off never puts anything on.</p><h4>Parameters</h4><ul class="args"><li><code>catalog</code><span>The map.</span></li><li><code>item</code><span>The item to take off.</span></li><li><code>worn</code><span>The pieces worn now, each with its tint and the item chosen for it.</span></li><li><code>ctx</code><span>The host's facts.</span></li></ul><h4>Returns</h4><p>The refusal, or the pieces worn afterwards with <code>Items</code> set.</p></div></div>
 <div class="member" id="ItemOnlyClothing.UseEmote"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string UseEmote(string name, bool wentOn, bool suit)</code><a class="anchor" href="#ItemOnlyClothing.UseEmote" aria-label="Link to this member">#</a></div><div class="member-body"><p>The emote line for wearing or removing a clothing item (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>name</code><span>The item's display name.</span></li><li><code>wentOn</code><span>True when it went on, false when it came off.</span></li><li><code>suit</code><span>True for a suit, which has its own wording.</span></li></ul><h4>Returns</h4><p>The text after the player's name.</p></div></div>
 <div class="member" id="ItemOnlyClothing.LookKey"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static string LookKey(ItemOnlyEntry entry)</code><a class="anchor" href="#ItemOnlyClothing.LookKey" aria-label="Link to this member">#</a></div><div class="member-body"><p>What an item looks like worn: its pieces and companions as a set, plus its colour. Two items with the same key look identical.</p><h4>Parameters</h4><ul class="args"><li><code>entry</code><span>The item row.</span></li></ul><h4>Returns</h4><p>The key.</p></div></div>
 <div class="member" id="ItemOnlyClothing.IdenticalLooks"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static IReadOnlyList&lt;IReadOnlyList&lt;string&gt;&gt; IdenticalLooks(ItemOnlyCatalog catalog, Func&lt;string, bool&gt; sellable)</code><a class="anchor" href="#ItemOnlyClothing.IdenticalLooks" aria-label="Link to this member">#</a></div><div class="member-body"><p>The groups of sellable items that resolve to an identical look (owner rule 2026-12-18: identical items are never sold under different names).</p><h4>Parameters</h4><ul class="args"><li><code>catalog</code><span>The map.</span></li><li><code>sellable</code><span>Whether an item id is for sale.</span></li></ul><h4>Returns</h4><p>Each group of two or more identical sellable items; empty when every sellable look is distinct.</p></div></div>
@@ -283,8 +286,9 @@
 <div class="member" id="ItemOnlyClothing.NotFreeJob"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NotFreeJob</code><a class="anchor" href="#ItemOnlyClothing.NotFreeJob" aria-label="Link to this member">#</a></div><div class="member-body"><p>The player's job sets their look.</p></div></div>
 <div class="member" id="ItemOnlyClothing.Clashes"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string Clashes</code><a class="anchor" href="#ItemOnlyClothing.Clashes" aria-label="Link to this member">#</a></div><div class="member-body"><p>Two pieces clash.</p></div></div>
 <div class="member" id="ItemOnlyClothing.NotClothing"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NotClothing</code><a class="anchor" href="#ItemOnlyClothing.NotClothing" aria-label="Link to this member">#</a></div><div class="member-body"><p>The item is not a mapped clothing item.</p></div></div>
+<div class="member" id="ItemOnlyClothing.NotWorn"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NotWorn</code><a class="anchor" href="#ItemOnlyClothing.NotWorn" aria-label="Link to this member">#</a></div><div class="member-body"><p>The take-off of a clothing item that is not the one worn (port wording; CityRP2's onRemove did nothing silently).</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-28.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2027-01-01.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

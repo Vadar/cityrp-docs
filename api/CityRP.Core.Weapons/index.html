@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hc14038432c.js">
+<body data-root="../../" data-search="search.hd4d53555e7.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -77,7 +77,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">86</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">87</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -87,6 +87,7 @@
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
 <li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.BugReports/index.html">CityRP.Core.BugReports</a></li>
 <li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
 <li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
 <li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
@@ -254,11 +255,11 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-28 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2027-01-01 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Weapons</h1><p class="page-meta">173 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Weapons</h1><p class="page-meta">181 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IWeaponInventory.html"><span class="type-name">IWeaponInventory</span><p>The inventory as the weapon verbs see it; the adapter implements it over Core.Inventory.</p></a>
 </div>
@@ -292,13 +293,16 @@
 <a class="type-item" href="FiredWeapon.html"><span class="type-name">FiredWeapon</span><p>The one answer to &quot;which weapon fired&quot;.</p></a>
 <a class="type-item" href="FireModeRules.html"><span class="type-name">FireModeRules</span><p>Fire mode selection.</p></a>
 <a class="type-item" href="FlareLook.html"><span class="type-name">FlareLook</span><p>How a fired flare looks and sounds (playtest 23 Dec W9: &quot;no sounds, effect too tame&quot;), from CityRP2&#x27;s ent_mad_flare and its effects.</p></a>
+<a class="type-item" href="GunAimRules.html"><span class="type-name">GunAimRules</span><p>The aimed view of a CW 2.0 gun (ticket weapons-ads-carry).</p></a>
 <a class="type-item" href="GunMoveRules.html"><span class="type-name">GunMoveRules</span><p>How a drawn CW gun changes its holder&#x27;s top speed (CityRP2).</p></a>
 <a class="type-item" href="GunStateRules.html"><span class="type-name">GunStateRules</span><p>When a CW gun may fire or aim (ticket weapons-remainder-11): not while sprinting, not airborne for aim, not with the muzzle against a wall (CityRP2, :1123-1124, :1486-1491,…</p></a>
+<a class="type-item" href="HandsCarry.html"><span class="type-name">HandsCarry</span><p>The hands&#x27; right-click carry (CityRP2).</p></a>
 <a class="type-item" href="HandsRules.html"><span class="type-name">HandsRules</span><p>The hands (CityRP2), every player&#x27;s baseline tool.</p></a>
 <a class="type-item" href="HeldThrowRules.html"><span class="type-name">HeldThrowRules</span><p>The checks a throw passes again after its inventory save (security review 2026-12-18 M3, M4).</p></a>
 <a class="type-item" href="HeldUseGate.html"><span class="type-name">HeldUseGate</span><p>Per-player press cooldowns, host side.</p></a>
 <a class="type-item" href="HeldUseRules.html"><span class="type-name">HeldUseRules</span><p>The press table of the held throwables and tools, with cooldowns and throw forces from throwables.json.</p></a>
 <a class="type-item" href="HitGroupRules.html"><span class="type-name">HitGroupRules</span><p>The body part of a claimed hit on a player, decided by the host (ticket weapons-remainder-04; design 5.3).</p></a>
+<a class="type-item" href="HostDealtDamage.html"><span class="type-name">HostDealtDamage</span><p>Damage the host deals itself and credits to a player, which is never a swing or a shot of that player&#x27;s weapon (ticket fail-fix-31dec-evening).</p></a>
 <a class="type-item" href="ItemModelParity.html"><span class="type-name">ItemModelParity</span><p>The rule that an item&#x27;s market and inventory icon, its turning preview and its dropped model show the same approved art as the weapon or tool in hand (ticket fix-item-world-drops: the AK-101 was held…</p></a>
 <a class="type-item" href="JammerRules.html"><span class="type-name">JammerRules</span><p>The makeshift ECM jammer (CityRP2) and the identical breakout tool issued to the Rebel Leader and Mafia Boss (CityRP2),…</p></a>
 <a class="type-item" href="KitCharge.html"><span class="type-name">KitCharge</span><p>The charge of the Medic Kit and the first aid kit as the holder sees it (CityRP2).</p></a>
@@ -361,6 +365,8 @@
 <a class="type-item" href="FireModeDefinition.html"><span class="type-name">FireModeDefinition</span><p>A registered fire mode.</p></a>
 <a class="type-item" href="GunHandling.html"><span class="type-name">GunHandling</span><p>One record of a CW gun&#x27;s handling numbers after its attachments, sent once by the host to every peer&#x27;s copy of the weapon (ticket weapons-remainder-05).</p></a>
 <a class="type-item" href="HandCrackInput.html"><span class="type-name">HandCrackInput</span><p>The facts of a hand crack at one moment.</p></a>
+<a class="type-item" href="HandsCarryFacts.html"><span class="type-name">HandsCarryFacts</span><p>The facts of one carry, measured by the host.</p></a>
+<a class="type-item" href="HandsPressFacts.html"><span class="type-name">HandsPressFacts</span><p>The local facts of one right-click with the hands, read on the client.</p></a>
 <a class="type-item" href="HitResult.html"><span class="type-name">HitResult</span><p>A resolved hit.</p></a>
 <a class="type-item" href="InventoryChange.html"><span class="type-name">InventoryChange</span><p>The result of an inventory change.</p></a>
 <a class="type-item" href="KnockInput.html"><span class="type-name">KnockInput</span><p>The facts of one secondary fire of the hands, read by the host.</p></a>
@@ -428,6 +434,9 @@
 <a class="type-item" href="FireDecision.html"><span class="type-name">FireDecision</span><p>What pressing the trigger did.</p></a>
 <a class="type-item" href="GasKind.html"><span class="type-name">GasKind</span><p>Which cost a gas cuts.</p></a>
 <a class="type-item" href="HandCrackState.html"><span class="type-name">HandCrackState</span><p>State of a hand crack.</p></a>
+<a class="type-item" href="HandsCarryRefusal.html"><span class="type-name">HandsCarryRefusal</span><p>Why the hands refused a carry; None carries.</p></a>
+<a class="type-item" href="HandsCarryTarget.html"><span class="type-name">HandsCarryTarget</span><p>What the hands&#x27; eye trace hit, as the carry rule sees it.</p></a>
+<a class="type-item" href="HandsPress.html"><span class="type-name">HandsPress</span><p>Which of the hands&#x27; actions a right-click is.</p></a>
 <a class="type-item" href="HeldUse.html"><span class="type-name">HeldUse</span><p>What a press does with a held class (CityRP2).</p></a>
 <a class="type-item" href="HitGroup.html"><span class="type-name">HitGroup</span><p>A body part a bullet hit (the engine&#x27;s hit groups).</p></a>
 <a class="type-item" href="HitOutcome.html"><span class="type-name">HitOutcome</span><p>What became of a hit on a player.</p></a>
@@ -442,7 +451,7 @@
 <a class="type-item" href="TranqOutcome.html"><span class="type-name">TranqOutcome</span><p>How a tranquilliser dart hit ended.</p></a>
 <a class="type-item" href="WeaponEventKind.html"><span class="type-name">WeaponEventKind</span><p>What the adapter must show or do.</p></a>
 </div>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-28.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2027-01-01.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

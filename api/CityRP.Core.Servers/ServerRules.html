@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hc14038432c.js">
+<body data-root="../../" data-search="search.hd4d53555e7.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,8 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-method">Methods (11)</a></li>
+<li><a href="#section-method">Methods (13)</a></li>
+<li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
 <details class="nav-group" open><summary><h2 class="nav-title">Topics</h2><span class="count">23</span></summary><ul class="nav-list">
 <li class="nav-folder"><details><summary>Players</summary><ul class="nav-list">
@@ -73,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">86</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">87</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -83,6 +84,7 @@
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
 <li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.BugReports/index.html">CityRP.Core.BugReports</a></li>
 <li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
 <li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
 <li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
@@ -250,7 +252,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-28 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2027-01-01 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Servers</a></div>
@@ -262,6 +264,7 @@
 <div class="member" id="ServerRules.IsEventServer"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsEventServer(ServerType type)</code><a class="anchor" href="#ServerRules.IsEventServer" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether this is the event server (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>type</code><span>This server's type.</span></li></ul><h4>Returns</h4><p>True on the event server.</p></div></div>
 <div class="member" id="ServerRules.AllowsEventManager"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool AllowsEventManager(ServerType type)</code><a class="anchor" href="#ServerRules.AllowsEventManager" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether <code>!eventmgr</code> may run here: only on the event server (owner decision 2026-11-19).</p><h4>Parameters</h4><ul class="args"><li><code>type</code><span>This server's type.</span></li></ul><h4>Returns</h4><p>True on the event server.</p></div></div>
 <div class="member" id="ServerRules.AllowsGotoCollectable"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool AllowsGotoCollectable(ServerType type)</code><a class="anchor" href="#ServerRules.AllowsGotoCollectable" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether <code>!gotocol</code> may run here: CityRP2 <code>CityRP2</code> registered it only when <code>LLServer == &quot;beta&quot;</code>; a local development server keeps it too.</p><h4>Parameters</h4><ul class="args"><li><code>type</code><span>This server's type.</span></li></ul><h4>Returns</h4><p>True on beta and dev.</p></div></div>
+<div class="member" id="ServerRules.AllowsBugReport"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool AllowsBugReport(ServerType type)</code><a class="anchor" href="#ServerRules.AllowsBugReport" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether <code>/bugreport</code> is registered here: beta, test and a local development server only (owner 2026-12-28).</p><h4>Parameters</h4><ul class="args"><li><code>type</code><span>This server's type.</span></li></ul><h4>Returns</h4><p>True on beta, test and dev.</p></div></div>
 <div class="member" id="ServerRules.AllowsSelfApprovedRefunds"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool AllowsSelfApprovedRefunds(ServerType type)</code><a class="anchor" href="#ServerRules.AllowsSelfApprovedRefunds" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether any approver may approve a refund of their own (the beta servers; backend <code>CityRP:Support:AllowSelfApproval</code>).</p><h4>Parameters</h4><ul class="args"><li><code>type</code><span>This server's type.</span></li></ul><h4>Returns</h4><p>True on beta.</p></div></div>
 <div class="member" id="ServerRules.StaffReasonOptional"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool StaffReasonOptional(ServerType type)</code><a class="anchor" href="#ServerRules.StaffReasonOptional" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether staff may leave out a kick, grant or take reason (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>type</code><span>This server's type.</span></li></ul><h4>Returns</h4><p>True on beta.</p></div></div>
 <div class="member" id="ServerRules.DebugLogging"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool DebugLogging(ServerType type)</code><a class="anchor" href="#ServerRules.DebugLogging" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the root logger defaults to DEBUG (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>type</code><span>This server's type.</span></li></ul><h4>Returns</h4><p>True on beta.</p></div></div>
@@ -270,8 +273,12 @@
 <div class="member" id="ServerRules.TracksContraband"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool TracksContraband(ServerType type)</code><a class="anchor" href="#ServerRules.TracksContraband" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether placed contraband is tracked for refunds (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>type</code><span>This server's type.</span></li></ul><h4>Returns</h4><p>False on build.</p></div></div>
 <div class="member" id="ServerRules.IsBuildServer"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool IsBuildServer(ServerType type)</code><a class="anchor" href="#ServerRules.IsBuildServer" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether this is the build server, where CityRP2 lifted play rules: vehicles spawn for any job and are picked up (CityRP2), melee deals no player damage, hunger and salary stop, and stools such as proper clipping open up.</p><h4>Parameters</h4><ul class="args"><li><code>type</code><span>This server's type.</span></li></ul><h4>Returns</h4><p>True on build.</p></div></div>
 <div class="member" id="ServerRules.AppliesRemoteEconomyCommands"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool AppliesRemoteEconomyCommands(ServerType type)</code><a class="anchor" href="#ServerRules.AppliesRemoteEconomyCommands" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether queued website economy commands apply here (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>type</code><span>This server's type.</span></li></ul><h4>Returns</h4><p>False on build, beta and event.</p></div></div>
+<div class="member" id="ServerRules.AllowsBackendTestDelay"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static bool AllowsBackendTestDelay(ServerType type)</code><a class="anchor" href="#ServerRules.AllowsBackendTestDelay" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the backend may slow its signed requests for an engine check (ticket person-checks-08-backend-steps): only on the servers that hold the development-only commands (dev, beta, test; <a href="ServerTypes.html#ServerTypes.Default"><code>Default</code></a> fails closed). Not a CityRP2 rule: a test-harness setting.</p><h4>Parameters</h4><ul class="args"><li><code>type</code><span>A server's type.</span></li></ul><h4>Returns</h4><p>True on dev, beta and test.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-28.</footer>
+<section class="members"><h2 id="section-const">Constants</h2>
+<div class="member" id="ServerRules.BackendTestDelayMaxMs"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const int BackendTestDelayMaxMs</code><a class="anchor" href="#ServerRules.BackendTestDelayMaxMs" aria-label="Link to this member">#</a></div><div class="member-body"><p>The longest request delay an engine check may set, in milliseconds.</p></div></div>
+</section>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2027-01-01.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

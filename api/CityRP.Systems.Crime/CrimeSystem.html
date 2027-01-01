@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hc14038432c.js">
+<body data-root="../../" data-search="search.hd4d53555e7.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -21,7 +21,7 @@
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
-<li><a href="#section-property">Properties (18)</a></li>
+<li><a href="#section-property">Properties (19)</a></li>
 <li><a href="#section-method">Methods (11)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
@@ -76,7 +76,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">86</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">87</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -86,6 +86,7 @@
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
 <li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.BugReports/index.html">CityRP.Core.BugReports</a></li>
 <li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
 <li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
 <li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
@@ -253,7 +254,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-28 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2027-01-01 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules › <a href="index.html">CityRP.Systems.Crime</a></div>
@@ -280,6 +281,7 @@
 <div class="member" id="CrimeSystem.DealerBoard"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;DemandLine&gt; DealerBoard</code><a class="anchor" href="#CrimeSystem.DealerBoard" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the dealer's demand board, one line per strain.</p></div></div>
 <div class="member" id="CrimeSystem.DealerListCost"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long DealerListCost</code><a class="anchor" href="#CrimeSystem.DealerListCost" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the price of the dealer's full price list, or 0 when the caller already knows every strain.</p></div></div>
 <div class="member" id="CrimeSystem.MarketRows"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;MarketRow&gt; MarketRows</code><a class="anchor" href="#CrimeSystem.MarketRows" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the black market's rows; empty before the host sent them.</p></div></div>
+<div class="member" id="CrimeSystem.BlastsReceived"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public static int BlastsReceived</code><a class="anchor" href="#CrimeSystem.BlastsReceived" aria-label="Link to this member">#</a></div><div class="member-body"><p>Contraband blasts this machine has received, counted before any draw-distance test (engine check PT29S-05: a client beyond the blast's reach never gets the call, so its count never moves; the drawn fireball cannot show that, as it is only drawn within 3,000 units anyway).</p></div></div>
 <div class="member" id="CrimeSystem.MethBuyerId"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public Guid MethBuyerId</code><a class="anchor" href="#CrimeSystem.MethBuyerId" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the meth buyer last talked to, or empty.</p></div></div>
 <div class="member" id="CrimeSystem.MethBuyerName"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string MethBuyerName</code><a class="anchor" href="#CrimeSystem.MethBuyerName" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: the meth buyer's name.</p></div></div>
 <div class="member" id="CrimeSystem.MethHeld"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public long MethHeld</code><a class="anchor" href="#CrimeSystem.MethHeld" aria-label="Link to this member">#</a></div><div class="member-body"><p>Client store: how much meth the caller held when the buyer last answered.</p></div></div>
@@ -300,7 +302,7 @@
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="CrimeSystem.Reach"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const float Reach</code><a class="anchor" href="#CrimeSystem.Reach" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far from the caller eyes a crime object may be used, in units (CityRP2).</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-28.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2027-01-01.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hc14038432c.js">
+<body data-root="../../" data-search="search.hd4d53555e7.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -20,7 +20,7 @@
 <nav class="sidebar" aria-label="Site">
 <div class="search"><input type="search" id="search-input" autocomplete="off" spellcheck="false" placeholder="Search docs… ( / )" aria-label="Search the documentation"><ul id="search-results" class="search-results" hidden></ul></div>
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
-<li><a href="#section-property">Properties (10)</a></li>
+<li><a href="#section-property">Properties (11)</a></li>
 <li><a href="#section-method">Methods (12)</a></li>
 <li><a href="#section-const">Constants (3)</a></li>
 </ul></details>
@@ -75,7 +75,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">86</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">87</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -85,6 +85,7 @@
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
 <li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.BugReports/index.html">CityRP.Core.BugReports</a></li>
 <li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
 <li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
 <li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
@@ -252,7 +253,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-28 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2027-01-01 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Weapons</a></div>
@@ -265,11 +266,12 @@
 <div class="member" id="WeaponVisual.DrySound"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string DrySound</code><a class="anchor" href="#WeaponVisual.DrySound" aria-label="Link to this member">#</a></div><div class="member-body"><p>The sound event the class plays when the trigger is pulled on an empty clip (data <code>drySound</code>), or null for the template's.</p></div></div>
 <div class="member" id="WeaponVisual.TintRgb"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public (float R, float G, float B)? TintRgb</code><a class="anchor" href="#WeaponVisual.TintRgb" aria-label="Link to this member">#</a></div><div class="member-body"><p>The tint as red, green and blue in 0 to 1, or null when the class has none.</p></div></div>
 <div class="member" id="WeaponVisual.LightMaterials"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public IReadOnlyList&lt;string&gt; LightMaterials</code><a class="anchor" href="#WeaponVisual.LightMaterials" aria-label="Link to this member">#</a></div><div class="member-body"><p>Material file stems (data <code>lightMaterials</code>, for example <code>v_mp5_magazine</code>) whose slots the adapter gives a white colour texture so the tint reads on them (engine sweep T23: the MP5's albedo is near-black, and a tint is a multiply). Empty for every other class.</p></div></div>
-<div class="member" id="WeaponVisual.WorldOffset"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public ToolViewOffset? WorldOffset</code><a class="anchor" href="#WeaponVisual.WorldOffset" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the class's own <code>WorldModel</code> sits on the holder's hold bone (data <code>worldOffset</code>, ticket fix-weapons-worn-22f), in place of the template's placement of its native mesh; null keeps the template's. The 21 Dec item check found the AK-74 below the hands: the Sketchfab rifles are built in CityRP2's CSS frame (grip at the origin, barrel line 3.96 up), the rifle template's mesh sits 5.9 lower.</p></div></div>
+<div class="member" id="WeaponVisual.WorldOffset"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public ToolViewOffset? WorldOffset</code><a class="anchor" href="#WeaponVisual.WorldOffset" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the class's own <code>WorldModel</code> sits on the holder's hold bone (data <code>worldOffset</code>, ticket fix-weapons-worn-22f), in place of the template's placement of its native mesh; null keeps the template's. The 21 Dec item check found the AK-74 below the hands: the Sketchfab rifles are built in CityRP2's CSS frame (grip at the origin, barrel line 3.96 up), the rifle template's mesh sits 5.9 lower. With no <code>WorldModel</code> it re-places the template's own world mesh (look review 2026-12-31, C-FIT-04: the knife template's turn held the blade toward the wrist).</p></div></div>
 <div class="member" id="WeaponVisual.BodyOffset"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public ToolViewOffset? BodyOffset</code><a class="anchor" href="#WeaponVisual.BodyOffset" aria-label="Link to this member">#</a></div><div class="member-body"><p>The model fit of the class's world model on a body slot (data <code>bodyOffset</code>, ticket fix-weapons-worn-22f): the model's local transform under the slot's pose, so the point the slot holds (a long gun's CSS grip, a bat's handle) is at the slot's origin; null for none.</p></div></div>
 <div class="member" id="WeaponVisual.ViewOffset"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public ToolViewOffset? ViewOffset</code><a class="anchor" href="#WeaponVisual.ViewOffset" aria-label="Link to this member">#</a></div><div class="member-body"><p>Where the class's own <code>WorldModel</code> sits in first person (data <code>viewOffset</code>, ticket held-viewmodels): its local transform on <a href="#WeaponVisual.ViewBoneOrDefault"><code>ViewBoneOrDefault</code></a> of the template's native viewmodel, whose own gun mesh is then hidden, so the native arms and clips carry the class's gun. Null keeps the template's native gun (audit of 22 Dec, problem 7: the AK-74 showed an M4). Only for a class with art and no original <code>ViewModel</code>. Positions up to <a href="ToolViewOffset.html#ToolViewOffset.MaxFitDistance"><code>MaxFitDistance</code></a>.</p></div></div>
 <div class="member" id="WeaponVisual.ViewBone"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string ViewBone</code><a class="anchor" href="#WeaponVisual.ViewBone" aria-label="Link to this member">#</a></div><div class="member-body"><p>The native viewmodel bone the view prop goes on (data <code>viewBone</code>), or null for <a href="#WeaponVisual.DefaultViewBone"><code>DefaultViewBone</code></a>.</p></div></div>
 <div class="member" id="WeaponVisual.ViewBoneOrDefault"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public string ViewBoneOrDefault</code><a class="anchor" href="#WeaponVisual.ViewBoneOrDefault" aria-label="Link to this member">#</a></div><div class="member-body"><p>The bone the view prop goes on.</p></div></div>
+<div class="member" id="WeaponVisual.ViewArmsOffset"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public ToolViewOffset? ViewArmsOffset</code><a class="anchor" href="#WeaponVisual.ViewArmsOffset" aria-label="Link to this member">#</a></div><div class="member-body"><p>A shift of the template's whole native arms in view space (data <code>viewArmsOffset</code>: x forward, y left, z up, no scale, positions up to <a href="ToolViewOffset.html#ToolViewOffset.MaxArmsShift"><code>MaxArmsShift</code></a>), as a carrier's <a href="ToolCarrier.html#ToolCarrier.ViewArmsOffset"><code>ViewArmsOffset</code></a>; only with a <a href="#WeaponVisual.ViewOffset"><code>ViewOffset</code></a>. Look review 2026-12-31 (C-FIT-05): the pan sits in the crowbar arms' hand, which their idle clip holds under the bottom of the view. Null leaves the arms.</p></div></div>
 <div class="member" id="WeaponVisual.ViewAimDrop"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public double ViewAimDrop</code><a class="anchor" href="#WeaponVisual.ViewAimDrop" aria-label="Link to this member">#</a></div><div class="member-body"><p>How far the view prop lowers along the bone's z at full aim (data <code>viewAimDrop</code>), so its own sight line meets the template's aim line: the fit puts the grip in the hand, and a gun whose sights stand higher over its grip than the template's would fill the aimed view. Negative raises it. Zero for none.</p></div></div>
 </section>
 <section class="members"><h2 id="section-method">Methods</h2>
@@ -291,7 +293,7 @@
 <div class="member" id="WeaponVisual.DefaultViewBone"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string DefaultViewBone</code><a class="anchor" href="#WeaponVisual.DefaultViewBone" aria-label="Link to this member">#</a></div><div class="member-body"><p>The bone of the template's native viewmodel a class's view prop goes on unless its <code>viewBone</code> names another.</p></div></div>
 <div class="member" id="WeaponVisual.MaxViewAimDrop"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const double MaxViewAimDrop</code><a class="anchor" href="#WeaponVisual.MaxViewAimDrop" aria-label="Link to this member">#</a></div><div class="member-body"><p>The largest aim drop, up or down.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-28.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2027-01-01.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

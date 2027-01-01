@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hc14038432c.js">
+<body data-root="../../" data-search="search.hd4d53555e7.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">86</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">87</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -84,6 +84,7 @@
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
 <li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.BugReports/index.html">CityRP.Core.BugReports</a></li>
 <li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
 <li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
 <li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
@@ -251,11 +252,11 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-28 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2027-01-01 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Clothing</h1><p class="page-meta">18 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Core.Clothing</h1><p class="page-meta">19 types</p></div>
 <h2 id="Classes">Classes</h2><div class="type-list">
 <a class="type-item" href="ClothingColours.html"><span class="type-name">ClothingColours</span><p>The worn pieces&#x27; tints as one synced string (piece=#rrggbb;...).</p></a>
 <a class="type-item" href="ClothingPathComparer.html"><span class="type-name">ClothingPathComparer</span><p>Compares clothing resource paths ignoring ASCII letter case only (engine re-check 24 Dec b, C-WHL-01): the data files keep the files&#x27; mixed case (Nerdy_Glasses) while the engine hands the client…</p></a>
@@ -265,6 +266,7 @@
 <a class="type-item" href="CloudClothingCatalog.html"><span class="type-name">CloudClothingCatalog</span><p>The closed list of approved s&amp;box Workshop clothing packages the game ships (data/clothing/cloud-clothing.json, ticket E-cloud-clothing).</p></a>
 <a class="type-item" href="ItemOnlyCatalog.html"><span class="type-name">ItemOnlyCatalog</span><p>The item-only clothing map (data/clothing/item-only.json): which pieces are worn only while the player holds a clothing item, plus pairs that clash though their engine slots do not (the engine&#x27;s…</p></a>
 <a class="type-item" href="ItemOnlyClothing.html"><span class="type-name">ItemOnlyClothing</span><p>Rules for clothing worn only while its item is held (CityRP2).</p></a>
+<a class="type-item" href="ItemUnderLooks.html"><span class="type-name">ItemUnderLooks</span><p>What each worn clothing item was put on over, so taking it off gives that look back (ticket fix-body-groups; CityRP2&#x27;s clothing item swapped the model and onRemove called RestoreDefaultModel,…</p></a>
 <a class="type-item" href="SerialQueue.html"><span class="type-name">SerialQueue</span><p>Runs async jobs one at a time in the order they were queued, so two overlapping saves of one player&#x27;s look cannot revert each other (security review 2026-12-18).</p></a>
 <a class="type-item" href="WardrobeBlocklist.html"><span class="type-name">WardrobeBlocklist</span><p>The wardrobe block-list (data/clothing/wardrobe-blocked.json, owner 2026-12-18): pieces no citizen may pick, each with a reason.</p></a>
 <a class="type-item" href="WardrobeGate.html"><span class="type-name">WardrobeGate</span><p>Wardrobe rules that need no inventory: a piece is free unless it is blocked or an accessory item wears it (owner 2026-12-18).</p></a>
@@ -278,7 +280,7 @@
 <a class="type-item" href="WardrobeRules.html"><span class="type-name">WardrobeRules</span><p>The data files the host checks a look against.</p></a>
 <a class="type-item" href="WearContext.html"><span class="type-name">WearContext</span><p>What the host knows when a player asks to wear something.</p></a>
 </div>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-28.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2027-01-01.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hc14038432c.js">
+<body data-root="../../" data-search="search.hd4d53555e7.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -22,7 +22,7 @@
 <details class="nav-group" open><summary><h2 class="nav-title">Contents</h2></summary><ul class="nav-list">
 <li><a href="#section-constructor">Constructors (1)</a></li>
 <li><a href="#section-property">Properties (4)</a></li>
-<li><a href="#section-method">Methods (40)</a></li>
+<li><a href="#section-method">Methods (42)</a></li>
 <li><a href="#section-event">Events (2)</a></li>
 <li><a href="#section-const">Constants (1)</a></li>
 </ul></details>
@@ -77,7 +77,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">86</span></summary><ul class="nav-list">
+<details class="nav-group" open><summary><h2 class="nav-title">Core modules</h2><span class="count">87</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -87,6 +87,7 @@
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
 <li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.BugReports/index.html">CityRP.Core.BugReports</a></li>
 <li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
 <li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
 <li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
@@ -254,7 +255,7 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-28 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2027-01-01 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Core modules › <a href="index.html">CityRP.Core.Property</a></div>
@@ -301,6 +302,8 @@
 <div class="member" id="PropertyService.CanOpen"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool CanOpen(DoorActor actor, int door)</code><a class="anchor" href="#PropertyService.CanOpen" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the player may open the door through the menu: not jammed, then the team's open list, then lock access (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The player.</span></li><li><code>door</code><span>The door.</span></li></ul></div></div>
 <div class="member" id="PropertyService.TeamMayOpen"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool TeamMayOpen(DoorActor actor, int door)</code><a class="anchor" href="#PropertyService.TeamMayOpen" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether the door's team open list lets the player open it even when locked: not jammed, then <a href="TeamDoors.html#TeamDoors.CanOpen"><code>CanOpen</code></a> on the server-side job (CityRP2).</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The player.</span></li><li><code>door</code><span>The door.</span></li></ul></div></div>
 <div class="member" id="PropertyService.MenuOpen"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public DoorMenuOpen MenuOpen(DoorActor actor, int door, bool staff)</code><a class="anchor" href="#PropertyService.MenuOpen" aria-label="Link to this member">#</a></div><div class="member-body"><p>The door menu's Open option (CityRP2): a jammed door refuses everyone; staff, team open rights or lock access open it, a locked door included; staff with neither are a force-open for the log.</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The player.</span></li><li><code>door</code><span>The door.</span></li><li><code>staff</code><span>The host says the player holds the Trial Moderator permission; never a client value.</span></li></ul></div></div>
+<div class="member" id="PropertyService.MenuClose"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public DoorMenuOpen MenuClose(DoorActor actor, int door, bool staff)</code><a class="anchor" href="#PropertyService.MenuClose" aria-label="Link to this member">#</a></div><div class="member-body"><p>The door menu's Close option (CityRP2): the Open option's filter, so whoever may open a locked door from the menu may shut it again (security review pt29 #7); <a href="DoorMenuOpen.html#DoorMenuOpen.ForceOpen"><code>ForceOpen</code></a> here is a force-close for the log.</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The player.</span></li><li><code>door</code><span>The door.</span></li><li><code>staff</code><span>The host says the player holds the Trial Moderator permission; never a client value.</span></li></ul></div></div>
+<div class="member" id="PropertyService.MayUseToggle"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public bool MayUseToggle(DoorActor actor, int door)</code><a class="anchor" href="#PropertyService.MayUseToggle" aria-label="Link to this member">#</a></div><div class="member-body"><p>Whether plain use (E) may open or shut the door: never while locked or jammed, for anyone, owner and staff included. CityRP2 locks a door with the engine's <code>lock</code> input (CityRP2), which makes it ignore +use; opening a locked door is the menu's Open (<a href="#PropertyService.MenuOpen"><code>MenuOpen</code></a>). Playtest 2026-12-29 B16.</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The player.</span></li><li><code>door</code><span>The door.</span></li></ul></div></div>
 <div class="member" id="PropertyService.SetLocked"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public DoorOutcome SetLocked(DoorActor actor, int door, bool locked)</code><a class="anchor" href="#PropertyService.SetLocked" aria-label="Link to this member">#</a></div><div class="member-body"><p>Locks or unlocks a door and its paired leaf: needs access and the door not jammed.</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The player.</span></li><li><code>door</code><span>The door.</span></li><li><code>locked</code><span>True to lock.</span></li></ul></div></div>
 <div class="member" id="PropertyService.NameDoor"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public DoorOutcome NameDoor(DoorActor actor, int door, string name)</code><a class="anchor" href="#PropertyService.NameDoor" aria-label="Link to this member">#</a></div><div class="member-body"><p>Names one door; owner only; empty gives <code>&lt;name&gt;&#x27;s door</code>.</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The owner.</span></li><li><code>door</code><span>The door.</span></li><li><code>name</code><span>The name.</span></li></ul></div></div>
 <div class="member" id="PropertyService.NameProperty"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public DoorOutcome NameProperty(DoorActor actor, int door, string name)</code><a class="anchor" href="#PropertyService.NameProperty" aria-label="Link to this member">#</a></div><div class="member-body"><p>Names the property (and the door); owner only.</p><h4>Parameters</h4><ul class="args"><li><code>actor</code><span>The owner.</span></li><li><code>door</code><span>The door.</span></li><li><code>name</code><span>The name; empty clears it.</span></li></ul></div></div>
@@ -320,7 +323,7 @@
 <section class="members"><h2 id="section-const">Constants</h2>
 <div class="member" id="PropertyService.NotOwnerLine"><div class="member-head"><span class="badge badge-shared">Shared</span><code class="member-sig">public const string NotOwnerLine</code><a class="anchor" href="#PropertyService.NotOwnerLine" aria-label="Link to this member">#</a></div><div class="member-body"><p>CityRP2's refusal when a player acts on a door they do not own.</p></div></div>
 </section>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-28.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2027-01-01.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>

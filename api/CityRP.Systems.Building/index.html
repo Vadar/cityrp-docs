@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../site.h3dc52541f3.css">
 </head>
-<body data-root="../../" data-search="search.hc14038432c.js">
+<body data-root="../../" data-search="search.hd4d53555e7.js">
 <header class="site-header"><div class="site-header-inner">
 <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1683d8"/><path d="M7 25V15h4v10zM13 25V8h6v17zM21 25v-7h4v7z" fill="#fff"/><path d="M14.5 11h3v2h-3zM14.5 15h3v2h-3z" fill="#1683d8"/></svg><span>CityRP Documentation</span></a>
 <a class="repo-link" href="https://github.com/Vadar/cityrp-docs" rel="noopener">Repository</a>
@@ -74,7 +74,7 @@
 <li><a href="../../hooks.html#ISessionEvents">ISessionEvents</a></li>
 <li><a href="../../hooks.html#IDupesEvents">IDupesEvents</a></li>
 </ul></details>
-<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">86</span></summary><ul class="nav-list">
+<details class="nav-group"><summary><h2 class="nav-title">Core modules</h2><span class="count">87</span></summary><ul class="nav-list">
 <li><a href="../../api/CityRP.Core.Access/index.html">CityRP.Core.Access</a></li>
 <li><a href="../../api/CityRP.Core.Accessories/index.html">CityRP.Core.Accessories</a></li>
 <li><a href="../../api/CityRP.Core.Animations/index.html">CityRP.Core.Animations</a></li>
@@ -84,6 +84,7 @@
 <li><a href="../../api/CityRP.Core.Billboards/index.html">CityRP.Core.Billboards</a></li>
 <li><a href="../../api/CityRP.Core.Bodybags/index.html">CityRP.Core.Bodybags</a></li>
 <li><a href="../../api/CityRP.Core.Bots/index.html">CityRP.Core.Bots</a></li>
+<li><a href="../../api/CityRP.Core.BugReports/index.html">CityRP.Core.BugReports</a></li>
 <li><a href="../../api/CityRP.Core.Building/index.html">CityRP.Core.Building</a></li>
 <li><a href="../../api/CityRP.Core.Casino/index.html">CityRP.Core.Casino</a></li>
 <li><a href="../../api/CityRP.Core.Casino.Holdem/index.html">CityRP.Core.Casino.Holdem</a></li>
@@ -251,11 +252,11 @@
 <li><a href="../../api/CityRP.UI.Kit/index.html">CityRP.UI.Kit</a></li>
 <li><a href="../../api/CityRP.UI.Menu/index.html">CityRP.UI.Menu</a></li>
 </ul></details>
-<div class="sidebar-footer"><p>Generated 2026-12-28 from the project's Markdown and C# documentation comments.</p></div>
+<div class="sidebar-footer"><p>Generated 2027-01-01 from the project's Markdown and C# documentation comments.</p></div>
 </nav>
 <main class="content">
 <div class="breadcrumbs"><a href="../../index.html">Home</a> › Game modules</div>
-<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Systems.Building</h1><p class="page-meta">7 types</p></div>
+<div class="page-header"><p class="eyebrow">Module</p><h1>CityRP.Systems.Building</h1><p class="page-meta">9 types</p></div>
 <h2 id="Interfaces">Interfaces</h2><div class="type-list">
 <a class="type-item" href="IBuildingEvents.html"><span class="type-name">IBuildingEvents</span> <span class="badge badge-hook">Hook</span><p>Building lifecycle events, raised on the host only.</p></a>
 </div>
@@ -264,10 +265,12 @@
 <a class="type-item" href="BuildingEndpoints.html"><span class="type-name">BuildingEndpoints</span><p>Every client-callable building method.</p></a>
 <a class="type-item" href="BuildingModule.html"><span class="type-name">BuildingModule</span><p>Manifest of the building module: prop ownership, prop protection, spawn limits and buddies.</p></a>
 <a class="type-item" href="PartStamp.html"><span class="type-name">PartStamp</span><p>The durable owner of a tool object parented to a prop (a hidden speaker stuck to one), so the tool cap counts it for the player who placed it and not for the prop&#x27;s owner (core ToolKindCount;…</p></a>
+<a class="type-item" href="PlacedGrabGuard.html"><span class="type-name">PlacedGrabGuard</span><p>The physgun veto on a placed entity item (grow pot, tent, rack, packager, money printer, drug lab, deployable), which carries no PropStamp because it is not a prop: it does not count toward the prop…</p></a>
 <a class="type-item" href="PropGhostSystem.html"><span class="type-name">PropGhostSystem</span><p>Physgun ghosting (owner 2026-12-22, playtest pt22): while the host moves a prop for a physgun, the prop&#x27;s root carries core GhostTag, which Collision.config sets to ignore players and cars, so held…</p></a>
+<a class="type-item" href="PropOwnerClass.html"><span class="type-name">PropOwnerClass</span><p>The CityRP2 entity class of an object, as far as the owner overlay&#x27;s hidden classes need it (core PropOwnerHint): a money printer or drug lab&#x27;s synced ContrabandComponent.Kind, or cityrp_collectable.</p></a>
 <a class="type-item" href="PropStamp.html"><span class="type-name">PropStamp</span><p>The durable owner of a spawned object: the owner&#x27;s SteamID64 (the access identity) and display name, stamped on the host whenever Sandbox&#x27;s Ownable.Set runs.</p></a>
 </div>
-<footer class="site-footer">CityRP for s&amp;box. Generated 2026-12-28.</footer>
+<footer class="site-footer">CityRP for s&amp;box. Generated 2027-01-01.</footer>
 </main>
 </div>
 <script src="../../site.h72a159c4b9.js"></script>
